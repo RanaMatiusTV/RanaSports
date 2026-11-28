@@ -141,9 +141,10 @@
   const all=anchor('futbol','Todo el fútbol',true);all.className='nav-see-all';list.append(all);
   list.append(makeGroup('Clubes',footballMenu.clubs,key=>'club:'+key));
   list.append(makeGroup('Torneos',footballMenu.tournaments,key=>'torneo:'+key));
-  list.append(anchor('seleccion-mayor','Selección Argentina',true));
+  list.append(anchor('seleccion-mayor','Selección Argentina masculina',true));
+  list.append(anchor('seleccion-femenina','Selección Argentina femenina',true));
   const youth=document.createElement('details');youth.className='nav-category-group nav-youth';
-  const youthTitle=document.createElement('summary');youthTitle.textContent='Juveniles';
+  const youthTitle=document.createElement('summary');youthTitle.textContent='Juveniles masculinas';
   const youthLinks=document.createElement('div');youthLinks.className='nav-category-items';
   for(const [key,label] of footballMenu.youth)youthLinks.append(anchor('seleccion-'+key,label,true));
   if(!footballMenu.youth.length){const p=document.createElement('p');p.className='nav-group-empty';p.textContent='Sin Sub publicadas por ahora';youthLinks.append(p);}
