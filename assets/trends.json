@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-11-28T13:01:33.457Z",
+  "updatedAt": "2026-11-28T20:54:49.238Z",
   "trends": [
     {
-      "query": "amenaza",
-      "startedAt": "2026-11-28T12:40:00.000Z",
-      "volume": 100
+      "query": "carlos miguel",
+      "startedAt": "2026-11-28T20:40:00.000Z",
+      "volume": 200
     },
     {
-      "query": "real betis - rayo vallecano",
-      "startedAt": "2026-11-28T12:30:00.000Z",
+      "query": "sosa palmeiras",
+      "startedAt": "2026-11-28T20:30:00.000Z",
       "volume": 500
     },
     {
-      "query": "jubilaciones docentes y por regimenes especiales - buenos aires",
-      "startedAt": "2026-11-28T12:20:00.000Z",
+      "query": "tomas palacios",
+      "startedAt": "2026-11-28T20:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "horarios f1",
-      "startedAt": "2026-11-28T12:10:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "28 de noviembre",
-      "startedAt": "2026-11-28T12:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "clima bahia blanca",
-      "startedAt": "2026-11-28T12:00:00.000Z",
+      "query": "estadísticas de palmeiras contra estudiantes de la plata",
+      "startedAt": "2026-11-28T20:20:00.000Z",
       "volume": 500
     },
     {
-      "query": "delantero",
-      "startedAt": "2026-11-28T11:50:00.000Z",
+      "query": "alexis castro",
+      "startedAt": "2026-11-28T20:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "clima montevideo",
+      "startedAt": "2026-11-28T20:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "le mans football club - losc",
+      "startedAt": "2026-11-28T20:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "estancamiento económico",
-      "startedAt": "2026-11-28T11:30:00.000Z",
-      "volume": 200
+      "query": "gustavo gómez",
+      "startedAt": "2026-11-28T20:10:00.000Z",
+      "volume": 500
     },
     {
-      "query": "mclaren",
-      "startedAt": "2026-11-28T11:20:00.000Z",
-      "volume": 200
+      "query": "abel ferreira",
+      "startedAt": "2026-11-28T20:10:00.000Z",
+      "volume": 500
     },
     {
-      "query": "pobreza",
-      "startedAt": "2026-11-28T11:20:00.000Z",
-      "volume": 200
+      "query": "disney",
+      "startedAt": "2026-11-28T20:10:00.000Z",
+      "volume": 1000
     }
   ]
 }
