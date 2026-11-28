@@ -34,16 +34,16 @@
  const simpleSlug=value=>normalize(value).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
  const footballText=value=>' '+normalize(value).replace(/[^a-z0-9]+/g,' ').replace(/\s+/g,' ').trim()+' ';
  const footballHas=(text,words)=>text.includes(' '+words+' ');
- const footballClubs=FOOTBALL_CLUBS;
- const footballTournaments=FOOTBALL_TOURNAMENTS;
+ const footballClubs=[...FOOTBALL_CLUBS, ...[["Atlético de Madrid","atletico de madrid|atletico madrid"],["Atlético Mineiro","atletico mineiro"],["Central Argentino de La Banda","central argentino de la banda"],["FC Ezeiza","fc ezeiza"],["Gimnasia de Chivilcoy","gimnasia de chivilcoy"],["Inter Miami","inter miami"],["Manchester City","manchester city"],["Manchester United","manchester united"],["Municipal de San Francisco de Laishí","municipal de san francisco de laishi|municipal de laishi"],["Paris Saint-Germain","paris saint germain|psg"],["Racing de Olavarría","racing de olavarria"],["San Jorge de Tucumán","san jorge de tucuman"],["San Miguel","san miguel"]]];
+ const footballTournaments=[...FOOTBALL_TOURNAMENTS, ...[["Brasileirão","brasileirao"],["Bundesliga","bundesliga"],["Champions League Asiática","champions league asiatica"],["Copa Africana de Naciones","copa africana de naciones"],["Copa América","copa america"],["Copa Mundial Femenina","copa mundial femenina"],["Eliminatorias Sudamericanas","eliminatorias sudamericanas"],["La Liga","la liga"],["Liga MX","liga mx"],["Ligue 1","ligue 1"],["MLS","mls"],["Premier League","premier league"],["Primera B","primera b"],["Torneo Argentino del Interior","torneo argentino del interior"]]];
  const footballClubDefs=footballClubs.map(([name,aliases])=>({key:simpleSlug(name),label:name,aliases:aliases.split('|').map(x=>footballText(x).trim())}));
  const footballTournamentDefs=footballTournaments.map(([name,aliases])=>({key:simpleSlug(name),label:name,aliases:aliases.split('|').map(x=>footballText(x).trim())}));
- const genericFootballCategories=/^(?:futbol|futbol argentino|futbol internacional|futbol femenino|internacional|argentinos por el mundo|argentina|seleccion argentina|seleccion argentina sub[- ]?\d+|superclasico|ascenso|reserva|mercado internacional|mundial sub[- ]?\d+|messi|maradona)$/;
+ const genericFootballCategories=/^(?:futbol|futbol argentino|futbol internacional|futbol femenino|internacional|argentinos por el mundo|afa|chile|ecuador|uruguay|lionel messi|argentina|seleccion argentina|seleccion argentina sub[- ]?\d+|superclasico|ascenso|reserva|mercado internacional|mundial sub[- ]?\d+|messi|maradona)$/;
  const nonFootballCategories=/^(?:f1|formula 1|formula uno|formula 2|formula 3|automovilismo|motogp|tenis|rugby|basquet|polideportivo|ciclismo|natacion|padel|voley|voley playa|judo|atletismo|boxeo|ufc|vela|gimnasia|tenis de mesa|remo|wushu|equitacion|skate|hockey|nba)$/;
  function classifyFootball(category,title,summary){
   const cat=footballText(category),heading=footballText(title),excerpt=footballText(summary);
   const catRaw=normalize(category);
-  const isOtherSport=nonFootballCategories.test(catRaw);
+  const isOtherSport=nonFootballCategories.test(catRaw)||Boolean(window.RanaSportsSportCategory?.(catRaw));
   const youthMatch=(category+' '+title).match(/\bsub[\s-]*(1[0-9]|2[0-3])\b/i);
   const youth=youthMatch?'Sub-'+youthMatch[1]:'';
   const titleArgentine=/\b(?:seleccion argentina|argentina|albiceleste|la sub[- ]?\d+ argentina)\b/i.test(heading);
@@ -56,7 +56,7 @@
    // Priorizar la categoría, luego el título: no sumar clubes nombrados incidentalmente en el cuerpo.
    if(club.aliases.some(alias=>footballHas(combined,alias))){
     if(club.key==='independiente'&&!/\bindependiente(?! rivadavia)\b/.test(combined))continue;
-    if(club.key==='racing-club'&&!/\bracing(?! de cordoba| cordoba)\b/.test(combined))continue;
+    if(club.key==='racing-club'&&!/\bracing(?! de cordoba| cordoba| de olavarria)\b/.test(combined))continue;
     if(club.key==='estudiantes-de-la-plata'&&!/\bestudiantes(?! de rio cuarto| rio cuarto| de caseros| caseros)\b/.test(combined))continue;
     if(club.key==='ferro-carril-oeste'&&!/\bferro(?! de general pico| general pico)\b/.test(combined))continue;
     clubNames.push(club.key);
@@ -414,11 +414,12 @@
    let category=normalize(row.categoria);category=categoryAlias[category]||category;
    const date=timestamp(row.fecha,row.hora);if(!category||!row.titulo||!row.resumen||date===null)return [];
    const footballInfo=classifyFootball(row.categoria,row.titulo,row.resumen);
+   const sportGroup=window.RanaSportsSportCategory?.(category)?.key||'';
    const youthLabel=footballInfo.selection.startsWith('sub-')?'Selección Argentina Sub-'+footballInfo.selection.slice(4):'';
    const sportLabel=youthLabel||categoryLabel[category]||row.categoria;
    const video=imageDataURL(row['url video'])||safeURL(row['url video']);const video2=imageDataURL(row['url video 2'])||safeURL(row['url video 2']);const hasYouTubeVideo=!!youtubeEmbedURL(video),hasFormula1Video=!!formula1EmbedURL(video),hasXPost=isXPost(video),hasVideo=!!video&&!hasXPost,hasEmbed=!!video;
    const eventText=normalize([row.categoria,row.titulo,row.resumen,row.fuente,row['url fuente']].filter(Boolean).join(' '));const isSuramericanos=/(juegos suramericanos|santa fe 2026|santafe2026)/.test(eventText);
-   return [{category,group:Object.hasOwn(categories,category)?category:'otros',sport:sportLabel,footballInfo,isSuramericanos,photoCredit:row['credito foto']||'',imageStatus:normalize(row['estado imagen']||''),date,title:row.titulo,summary:row.resumen,body:row.cuerpo||row.contenido||row['texto completo']||'',note:safeURL(row['url nota']),image:imageURL(row['url imagen']),source:row.fuente,sourceURL:safeURL(row['url fuente']),video,video2,extraImage:imageDataURL(row['url imagen candidata']),featured:normalize(row.destacada)==='si',hasYouTubeVideo,hasFormula1Video,hasVideo,hasXPost,hasEmbed}];
+   return [{category,group:Object.hasOwn(categories,category)?category:(footballInfo.football?'futbol':'otros'),sport:sportLabel,sportGroup,footballInfo,isSuramericanos,photoCredit:row['credito foto']||'',imageStatus:normalize(row['estado imagen']||''),date,title:row.titulo,summary:row.resumen,body:row.cuerpo||row.contenido||row['texto completo']||'',note:safeURL(row['url nota']),image:imageURL(row['url imagen']),source:row.fuente,sourceURL:safeURL(row['url fuente']),video,video2,extraImage:imageDataURL(row['url imagen candidata']),featured:normalize(row.destacada)==='si',hasYouTubeVideo,hasFormula1Video,hasVideo,hasXPost,hasEmbed}];
   }).sort((a,b)=>b.date-a.date);
   const available=new Map();
   const clubs=new Set(),tournaments=new Set(),youth=new Set(),footballCategories=new Set();
@@ -553,7 +554,8 @@
   else if(section==='seleccion'||section==='seleccion-mayor')filtered=filtered.filter(item=>item.footballInfo.selection==='mayor');
   else if(section==='independiente')filtered=filtered.filter(item=>item.footballInfo.clubs.includes('independiente'));
   else if(section.startsWith('seleccion-sub-'))filtered=filtered.filter(item=>item.footballInfo.selection==='sub-'+section.slice(14));
-  if(!['','ultimas','agenda','en-vivo','futbol','seleccion','seleccion-mayor','independiente','suramericanos-2026'].includes(section)&&!section.startsWith('club:')&&!section.startsWith('torneo:')&&!section.startsWith('seleccion-sub-'))filtered=filtered.filter(item=>item.category===section||item.group===section);
+  else if(section.startsWith('deporte:'))filtered=filtered.filter(item=>item.sportGroup===section.slice(8));
+  if(!['','ultimas','agenda','en-vivo','futbol','seleccion','seleccion-mayor','independiente','suramericanos-2026'].includes(section)&&!section.startsWith('club:')&&!section.startsWith('torneo:')&&!section.startsWith('seleccion-sub-')&&!section.startsWith('deporte:'))filtered=filtered.filter(item=>item.category===section||item.group===section);
   if(query)filtered=filtered.filter(item=>matchesSearch(item,query));
   // No adelantar destacadas antiguas: la portada se recorre solo por fecha y hora.
   const visibleNews=filtered.slice(0,renderLimit);
@@ -562,7 +564,7 @@
   const canAppend=appendPage&&alreadyLoaded>0&&alreadyLoaded<visibleNews.length;
   (canAppend?visibleNews.slice(alreadyLoaded):visibleNews).forEach((item,offset)=>{
    const index=offset+(canAppend?alreadyLoaded:0);
-   const card=element('article','news-card');card.dataset.category=item.group;card.dataset.sport=item.category;card.dataset.football=item.footballInfo.football?'1':'0';card.dataset.clubs=item.footballInfo.clubs.join(',');card.dataset.tournaments=item.footballInfo.tournaments.join(',');card.dataset.selection=item.footballInfo.selection;card.dataset.suramericanos=item.isSuramericanos?'1':'0';card.dataset.featured=item.featured?'1':'0';const body=element('div','card-body');
+   const card=element('article','news-card');card.dataset.category=item.group;card.dataset.sport=item.category;card.dataset.sportgroup=item.sportGroup||'';card.dataset.football=item.footballInfo.football?'1':'0';card.dataset.clubs=item.footballInfo.clubs.join(',');card.dataset.tournaments=item.footballInfo.tournaments.join(',');card.dataset.selection=item.footballInfo.selection;card.dataset.suramericanos=item.isSuramericanos?'1':'0';card.dataset.featured=item.featured?'1':'0';const body=element('div','card-body');
    {const candidates=fallbackVisualCandidates(item),primary=candidates.shift()||'';if(primary){const visual=link(articleURL(item),'','card-visual news-image'),img=element('img');img.alt=item.title;img.width=800;img.height=450;img.loading=index<4?'eager':'lazy';if(index<2)img.fetchPriority='high';img.decoding='async';img.referrerPolicy='no-referrer';imageWithFallback(img,primary,candidates,()=>{visual.remove();queueMicrotask(()=>document.dispatchEvent(new Event('ranasports:news-updated')));});visual.append(img);card.append(visual);}else{queueMicrotask(()=>document.dispatchEvent(new Event('ranasports:news-updated')));}}
    const meta=element('div','meta');meta.append(element('span','badge '+(item.category==='f1'?'badge-f1':item.category==='agenda'?'badge-agenda':'badge-site'),item.sport));const time=element('time','',dateFormat.format(item.date)+' (ARG)');time.dateTime=new Date(item.date).toISOString();meta.append(time);body.append(meta);const heading=element('h3');heading.append(link(articleURL(item),item.title));body.append(heading,element('p','news-excerpt',item.summary));const actions=element('div','hero-actions');actions.append(link(articleURL(item),'Leer →','read-more'));body.append(actions);card.append(body);fragment.append(card);});
   if(canAppend)grid.append(fragment);else grid.replaceChildren(fragment);mountLoadMore(filtered.length);document.dispatchEvent(new Event('ranasports:news-updated'));if(footballArchiveRoute()&&!historicalFootballNews)fetchFootballArchive();
