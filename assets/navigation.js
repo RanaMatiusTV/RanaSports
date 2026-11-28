@@ -1,15 +1,25 @@
-/* Navigation only. The remaining sports are provided by the CSV. */
+/* Navigation: controlled sports taxonomy, independent of arbitrary news tags. */
+(() => {
+ const definitions=[
+ ['ajedrez','Ajedrez','ajedrez'],['apnea','Apnea','apnea'],['atletismo','Atletismo','atletismo'],['automovilismo','Automovilismo','automovilismo|formula 2|formula 3|f2|f3|f1 academy|formula e|karting|rally|dakar|turismo nacional|turismo carretera|tc|tc2000|indycar|nascar|wec|top race'],['basquet','Básquet','basquet|basquetbol|baloncesto|nba|wnba|liga nacional|liga nacional de basquet|liga argentina de basquet|euroliga'],['beisbol','Béisbol','beisbol|mlb'],['boxeo','Boxeo','boxeo'],['ciclismo','Ciclismo','ciclismo|bmx'],['cricket','Cricket','cricket'],['equitacion','Equitación','equitacion|hipismo'],['esgrima','Esgrima','esgrima'],['esports','Esports','esports|e-sports'],['futbol-americano','Fútbol americano','futbol americano|nfl'],['gimnasia','Gimnasia','gimnasia|gimnasia artistica|gimnasia ritmica'],['golf','Golf','golf'],['handball','Handball','handball|balonmano'],['hockey','Hockey','hockey|hockey sobre cesped|hockey sobre hielo|hockey sobre patines|las leonas|los leones|nhl'],['judo','Judo','judo'],['karate','Karate','karate'],['lucha','Lucha','lucha|lucha olimpica'],['mma','MMA','mma|ufc|artes marciales mixtas'],['motociclismo','Motociclismo','motociclismo|motogp|moto2|moto3|superbike|motocross'],['natacion','Natación','natacion|aguas abiertas|natacion artistica'],['padel','Pádel','padel'],['patinaje','Patinaje','patinaje|patin artistico'],['pesas','Levantamiento de pesas','levantamiento de pesas|halterofilia'],['polo','Polo','polo'],['remo','Remo','remo'],['rugby','Rugby','rugby|los pumas|los pumas 7s|rugby championship|sevens'],['skate','Skate','skate|skateboarding'],['surf','Surf','surf'],['taekwondo','Taekwondo','taekwondo'],['tenis','Tenis','tenis|atp|wta|copa davis'],['tenis-de-mesa','Tenis de mesa','tenis de mesa|ping pong'],['tiro','Tiro deportivo','tiro deportivo|tiro con arco'],['triatlon','Triatlón','triatlon'],['vela','Vela','vela|yachting'],['voley','Vóley','voley|voleibol|voley playa'],['waterpolo','Waterpolo','waterpolo'],['wushu','Wushu','wushu']
+ ];
+ const normalize=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim().replace(/\s+/g,' ');
+ const lookup=new Map(definitions.flatMap(([key,label,aliases])=>aliases.split('|').map(alias=>[alias,{key,label}])));
+ window.RanaSportsSportCategory=value=>lookup.get(normalize(value))||null;
+})();
 (() => {
  const nav=document.querySelector('.dynamic-nav');if(!nav)return;
  nav.closest('.header-inner')?.classList.add('rs-responsive-header');
  const navScript=document.querySelector('script[src*="assets/navigation.js"]');
  const base=new URL('../',navScript?.src||location.href);
  const home=Boolean(document.querySelector('#newsGrid'));
- const primary=[['ultimas','Noticias'],['f1','F1']];
+ 
  const drawer=document.createElement('dialog');drawer.id='navDrawer';drawer.className='nav-drawer';drawer.setAttribute('aria-label','Menú de navegación');
- const close=document.createElement('button');close.type='button';close.className='drawer-close ghost-btn';close.textContent='× Cerrar';
+ const close=document.createElement('button');close.type='button';close.className='drawer-close ghost-btn';close.setAttribute('aria-label','Cerrar menú');close.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
  const drawerNav=document.createElement('nav');drawerNav.className='drawer-nav';drawerNav.setAttribute('aria-label','Secciones');const drawerHeader=document.createElement('div');drawerHeader.className='rs-drawer-header';
- const drawerTitle=document.createElement('strong');drawerTitle.textContent='Explorá RanaSports';
+ const drawerTitle=document.createElement('a');drawerTitle.className='rs-drawer-brand';drawerTitle.href=base.href;drawerTitle.setAttribute('aria-label','RanaSports inicio');
+ const logo=document.createElement('img');logo.src=new URL('assets/icon.svg',base).href;logo.alt='';logo.width=36;logo.height=36;
+ const wordmark=document.createElement('strong');wordmark.innerHTML='Rana<span>Sports</span>';drawerTitle.append(logo,wordmark);
  drawerHeader.append(drawerTitle,close);drawer.append(drawerHeader,drawerNav);document.body.append(drawer);
  const toggle=document.createElement('button');toggle.type='button';toggle.className='mobile-menu-button ghost-btn';toggle.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span>Menú</span>';toggle.setAttribute('aria-label','Abrir menú');toggle.setAttribute('aria-controls','navDrawer');toggle.setAttribute('aria-expanded','false');document.querySelector('.header-inner')?.append(toggle);
  if(!document.querySelector('#rs-category-menu-style')){
@@ -23,26 +33,37 @@
    .site-header .dynamic-nav>a{display:flex;align-items:center;justify-content:center;flex:1 0 auto;white-space:nowrap;min-height:44px;padding:8px 12px;font-size:13px;text-transform:none;line-height:1.25;border-bottom:3px solid transparent;border-radius:0}
    .site-header .dynamic-nav>a.active{background:transparent!important;color:var(--text)!important;border-bottom-color:var(--red)!important}
    .site-header .dynamic-nav>a:focus-visible,.nav-drawer button:focus-visible,.nav-drawer a:focus-visible,.nav-drawer summary:focus-visible,.mobile-menu-button:focus-visible{outline:2px solid var(--red);outline-offset:-3px}
-   #navDrawer{position:fixed;inset:0 0 0 auto;margin:0 0 0 auto;width:min(100%,420px);max-width:100%;height:100vh;height:100dvh;max-height:100vh;max-height:100dvh;padding:0;border:0;border-left:1px solid var(--line);border-radius:0;background:var(--panel);color:var(--text);box-shadow:-12px 0 40px rgba(0,0,0,.3);overflow:auto;overscroll-behavior:contain}
-   #navDrawer::backdrop{background:rgba(0,0,0,.52)}
+   #navDrawer{position:fixed;inset:0 0 0 auto;margin:0 0 0 auto;width:min(100%,390px);max-width:100%;height:100vh;height:100dvh;max-height:100vh;max-height:100dvh;padding:0;border:0;border-left:1px solid var(--line);border-radius:0;background:var(--panel);color:var(--text);box-shadow:-12px 0 40px rgba(0,0,0,.3);overflow:auto;overscroll-behavior:contain}
+   #navDrawer::backdrop{background:rgba(0,0,0,.5)}
    html:has(#navDrawer[open]){overflow:hidden}
-   .rs-drawer-header{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:max(14px,env(safe-area-inset-top)) 16px 14px;background:var(--panel);border-bottom:1px solid var(--line)}
-   .rs-drawer-header strong{font-size:19px;line-height:1.2}
-   #navDrawer .drawer-close{display:inline-flex!important;min-height:44px;margin:0;padding:0 12px;font-size:14px}
-   #navDrawer .drawer-nav{display:flex;flex-direction:column;padding:10px 16px max(20px,env(safe-area-inset-bottom));gap:3px}
-   #navDrawer .drawer-nav a,#navDrawer .drawer-nav summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:46px;padding:10px 12px;color:var(--text)!important;text-decoration:none;font-size:15px;font-weight:650;border:0;border-radius:8px;white-space:normal;line-height:1.3;overflow-wrap:anywhere}
-   #navDrawer .drawer-nav a:hover,#navDrawer .drawer-nav summary:hover,#navDrawer .drawer-nav a.active{background:var(--panel2)!important}
-   #navDrawer .drawer-nav a.active{box-shadow:inset 3px 0 var(--red)}
+   #navDrawer .rs-drawer-header{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:max(10px,env(safe-area-inset-top)) 16px 10px;background:var(--panel);border-bottom:1px solid var(--line)}
+   #navDrawer .rs-drawer-brand{display:flex;align-items:center;gap:7px;color:var(--text);text-decoration:none;min-width:0}
+   #navDrawer .rs-drawer-brand img{width:36px;height:36px;object-fit:contain}
+   #navDrawer .rs-drawer-brand strong{font-size:22px;letter-spacing:-.7px;line-height:1.2;white-space:nowrap}
+   #navDrawer .rs-drawer-brand span{color:var(--red)}
+   #navDrawer .drawer-close{display:grid!important;place-items:center;width:44px;min-width:44px;min-height:44px;height:44px;margin:0;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;color:var(--text)!important}
+   #navDrawer .drawer-nav{display:flex;flex-direction:column;padding:6px 16px max(14px,env(safe-area-inset-bottom));gap:0}
+   #navDrawer .drawer-nav a,#navDrawer .drawer-nav summary{display:flex;align-items:center;justify-content:flex-start;gap:11px;min-height:46px;padding:8px 9px;color:var(--text)!important;text-decoration:none;font-size:15px;font-weight:600;border:0;border-radius:0;white-space:normal;line-height:1.25;overflow-wrap:anywhere;box-shadow:none;background:transparent}
+   #navDrawer .drawer-nav>a,#navDrawer .drawer-nav>details{border-bottom:1px solid var(--line)}
+   #navDrawer .drawer-nav a:hover,#navDrawer .drawer-nav summary:hover{background:var(--panel2)}
+   #navDrawer .drawer-nav a.active{color:var(--red)!important;background:transparent!important;box-shadow:none!important}
    #navDrawer .drawer-nav summary{list-style:none;cursor:pointer}
    #navDrawer .drawer-nav summary::-webkit-details-marker{display:none}
-   #navDrawer .drawer-nav summary::after{content:'';width:8px;height:8px;flex:0 0 8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-right:4px}
+   #navDrawer .drawer-nav summary::after{content:'';width:7px;height:7px;flex:0 0 7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-left:auto;margin-right:5px}
    #navDrawer .drawer-nav details[open]>summary::after{transform:rotate(225deg)}
-   #navDrawer .drawer-nav details{margin:0;padding:0;border:0}
-   #navDrawer .drawer-nav .nav-more-list,#navDrawer .drawer-nav .nav-category-items{position:static;display:flex;flex-direction:column;gap:2px;min-width:0;max-height:none;overflow:visible;margin:0 0 4px 12px;padding:0 0 0 8px;border:0;border-left:2px solid var(--line);box-shadow:none;background:transparent}
-   #navDrawer .drawer-nav .nav-category-items a,#navDrawer .drawer-nav .nav-category-group>summary{font-size:14px;font-weight:550}
-   #navDrawer .drawer-nav .nav-see-all{font-weight:750!important}
-   #navDrawer .drawer-nav .nav-group-empty{font-size:13px;padding:8px 10px;margin:0;color:var(--muted)}
-   #navDrawer .drawer-nav .nav-utility-links{display:flex;flex-direction:column;border-top:1px solid var(--line);margin-top:7px;padding-top:7px}
+   #navDrawer .drawer-nav details{margin:0;padding:0}
+   #navDrawer .drawer-nav .nav-more-list,#navDrawer .drawer-nav .nav-category-items{position:static;display:flex;flex-direction:column;gap:0;min-width:0;max-height:none;overflow:visible;margin:0;padding:0 0 8px 28px;border:0;box-shadow:none;background:transparent}
+   #navDrawer .drawer-nav .nav-category-items a,#navDrawer .drawer-nav .nav-category-group>summary,#navDrawer .drawer-nav .nav-more-list>a{font-size:14px;font-weight:500;min-height:44px}
+   #navDrawer .drawer-nav .nav-see-all{font-weight:700!important;color:var(--red)!important}
+   #navDrawer .drawer-nav .rs-sports-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;padding:0 0 6px 8px}
+   #navDrawer .drawer-nav .rs-sports-grid>a{min-width:0;min-height:44px;padding:7px 8px;font-size:14px;font-weight:500}
+   #navDrawer .drawer-nav .rs-sports-grid>.nav-see-all{grid-column:1/-1}
+   #navDrawer .drawer-nav .nav-group-empty{font-size:13px;padding:8px 10px;margin:0;color:var(--muted);grid-column:1/-1}
+   #navDrawer .drawer-nav .nav-utility-links{display:flex;flex-direction:column;margin:0;padding:0;border:0}
+   #navDrawer .drawer-nav .nav-utility-links>a{border-bottom:1px solid var(--line)}
+   #navDrawer .rs-nav-icon{flex:0 0 20px;width:20px;height:20px;color:var(--muted)}
+   #navDrawer a.active .rs-nav-icon,#navDrawer a[href$="#en-vivo"] .rs-nav-icon{color:var(--red)}
+   @media(max-width:320px){#navDrawer .drawer-nav .rs-sports-grid{grid-template-columns:1fr}}
    @media(max-width:1049px){
     .site-header .header-inner{padding-bottom:0!important;gap:8px!important}
     .site-header .header-inner .rs-live-btn{display:none!important}
@@ -83,7 +104,7 @@
   `;
   document.head.append(style);
  }
- toggle.addEventListener('click',()=>{if(!drawer.open){drawer.showModal();toggle.setAttribute('aria-expanded','true');close.focus();}});close.addEventListener('click',()=>drawer.close());drawer.addEventListener('close',()=>{toggle.setAttribute('aria-expanded','false');toggle.focus({preventScroll:true});});
+ toggle.addEventListener('click',()=>{if(!drawer.open){drawerNav.querySelectorAll('details[open]').forEach(group=>group.open=false);drawer.scrollTop=0;drawer.showModal();toggle.setAttribute('aria-expanded','true');close.focus();}});close.addEventListener('click',()=>drawer.close());drawer.addEventListener('close',()=>{toggle.setAttribute('aria-expanded','false');toggle.focus({preventScroll:true});});
  drawer.addEventListener('click',event=>{if(event.target===drawer){const r=drawer.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)drawer.close();}});
  function anchor(key,label,mobile){const a=document.createElement('a');a.textContent=mobile?label:label.toUpperCase();a.href=home?'#'+encodeURIComponent(key):new URL('#'+encodeURIComponent(key),base).href;return a;}
  function prettyName(value){
@@ -103,12 +124,8 @@
  }
  let latestCategories=[];
  let lastNavSignature='';
- function groupName(key){
-  const text=key.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-  if(/(?:automovilismo|motogp|formula|karting|motociclismo)/.test(text))return 'motor';
-  if(/(?:independiente|boca|river|racing|san.lorenzo|huracan|estudiantes|velez|banfield|argentinos|union|atletico.tucuman|rosario.central|futbol|futsal|liga|copa|libertadores|sudamericana|superclasico|ascenso|primera.nacional|federal.a|torneo|recopa|mundial.sub|mercado.internacional|champions|uefa|messi|maradona|reserva|seleccion|internacional)/.test(text))return 'futbol';
-  return 'otros';
- }
+ const iconPaths={ultimas:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/>',futbol:'<circle cx="12" cy="12" r="9"/><path d="m12 8 4 3-1.5 4.5h-5L8 11zM12 8V3M16 11l5-2M14.5 15.5l3.5 4M9.5 15.5 6 19.5M8 11l-5-2"/>',f1:'<path d="M5 21V3m0 1c5-4 9 4 14 0v11c-5 4-9-4-14 0"/>',otros:'<path d="M8 3h8v7a4 4 0 0 1-8 0zM8 5H4v3a4 4 0 0 0 4 4m8-7h4v3a4 4 0 0 1-4 4m-4 2v5m-4 2h8"/>',agenda:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m5 5h1m4 0h1"/>','en-vivo':'<circle cx="12" cy="12" r="2"/><path d="M8 8a6 6 0 0 0 0 8m8-8a6 6 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/>'};
+ function withIcon(node,key){const path=iconPaths[key];if(path)node.insertAdjacentHTML('afterbegin','<svg class="rs-nav-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+path+'</svg>');return node;}
  function makeGroup(label,items,hrefFor){
   const section=document.createElement('details');section.className='nav-category-group';
   const title=document.createElement('summary');title.textContent=label;
@@ -119,7 +136,7 @@
  }
  function footballSection(mobile){
   const section=document.createElement('details');section.className='nav-more nav-football';
-  const heading=document.createElement('summary');heading.textContent=mobile?'Fútbol':'FÚTBOL';
+  const heading=document.createElement('summary');heading.textContent=mobile?'Fútbol':'FÚTBOL';withIcon(heading,'futbol');
   const list=document.createElement('div');list.className='nav-more-list';
   const all=anchor('futbol','Todo el fútbol',true);all.className='nav-see-all';list.append(all);
   list.append(makeGroup('Clubes',footballMenu.clubs,key=>'club:'+key));
@@ -138,31 +155,27 @@
   const signature=JSON.stringify([entries,footballMenu]);
   if(signature===lastNavSignature)return;
   lastNavSignature=signature;
-  const footballKeys=new Set(footballMenu.footballCategories);
-  const extras=entries
-   .filter(([key])=>!primary.some(([fixed])=>fixed===key)&&!['agenda','en-vivo','otros','futbol','seleccion'].includes(key)&&!footballKeys.has(key)&&groupName(key)!=='futbol')
-   .sort((a,b)=>prettyName(a[1]).localeCompare(prettyName(b[1]),'es',{sensitivity:'base'}));
+  const sports=new Map();
+  for(const [key] of entries){const sport=window.RanaSportsSportCategory(key);if(sport)sports.set(sport.key,sport.label);}
+  const extras=[...sports].sort((a,b)=>a[1].localeCompare(b[1],'es',{sensitivity:'base'}));
   nav.replaceChildren(...[['ultimas','Noticias'],['futbol','Fútbol'],['f1','F1'],['otros','Más deportes'],['agenda','Agenda'],['en-vivo','En vivo']].map(([key,label])=>anchor(key,label,true)));
   nav.hidden=false;
   for(const [parent,mobile] of [[drawerNav,true]]){
    const openGroups=new Set([...parent.querySelectorAll('details[open] > summary')].map(el=>el.textContent));
    parent.replaceChildren();
-   parent.append(anchor('ultimas','Últimas noticias',mobile));
+   parent.append(withIcon(anchor('ultimas','Últimas noticias',mobile),'ultimas'));
    parent.append(footballSection(mobile));
-   parent.append(anchor('f1','F1',mobile));
+   parent.append(withIcon(anchor('f1','Fórmula 1',mobile),'f1'));
    const more=document.createElement('details');more.className='nav-more';
-   const summary=document.createElement('summary');summary.textContent=mobile?'Más deportes':'MÁS DEPORTES';
-   const list=document.createElement('div');list.className='nav-more-list';
-   const allSports=anchor('otros','Ver más deportes',true);allSports.className='nav-see-all';list.append(allSports);
-   for(const [group,label] of [['motor','Automovilismo'],['otros','Otros deportes']]){
-    const items=extras.filter(([key])=>groupName(key)===group);
-    if(items.length)list.append(makeGroup(label,items,key=>key));
-   }
+   const summary=document.createElement('summary');summary.textContent=mobile?'Más deportes':'MÁS DEPORTES';withIcon(summary,'otros');
+   const list=document.createElement('div');list.className='nav-more-list rs-sports-grid';
+   const allSports=anchor('otros','Todos los deportes',true);allSports.className='nav-see-all';list.append(allSports);
+   for(const [key,label] of extras)list.append(anchor('deporte:'+key,label,true));
    if(!extras.length){const p=document.createElement('p');p.className='nav-group-empty';p.textContent='Sin otras categorías publicadas';list.append(p);}
    more.append(summary,list);parent.append(more);
    if(mobile){
     const utilities=document.createElement('div');utilities.className='nav-utility-links';
-    utilities.append(anchor('agenda','Agenda',true),anchor('en-vivo','En Vivo',true));parent.append(utilities);
+    utilities.append(withIcon(anchor('agenda','Agenda y resultados',true),'agenda'),withIcon(anchor('en-vivo','En vivo',true),'en-vivo'));parent.append(utilities);
    }
    for(const summary of parent.querySelectorAll('details > summary'))if(openGroups.has(summary.textContent))summary.parentElement.open=true;
   }
