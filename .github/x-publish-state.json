@@ -1,6 +1,62 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/colapinto-largara-14-en-qatar-y-russell-consiguio-la-pole/": {
+      "account": "f1",
+      "title": "COLAPINTO LARGARÁ 14° EN QATAR Y RUSSELL CONSIGUIÓ LA POLE",
+      "dueAt": "2026-11-28T22:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0b40115e276ead9fd27c5d",
+      "createdAt": "2026-11-28T20:56:49.357Z"
+    },
+    "https://ranasports.com.ar/f1/colapinto-explico-los-problemas-de-agarre-del-alpine-tras-clasificar-en-qatar/": {
+      "account": "f1",
+      "title": "COLAPINTO EXPLICÓ LOS PROBLEMAS DE AGARRE DEL ALPINE TRAS CLASIFICAR EN QATAR",
+      "dueAt": "2026-11-28T21:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0b4010c2c05b6cf49f7674",
+      "createdAt": "2026-11-28T20:56:48.986Z"
+    },
+    "https://ranasports.com.ar/futbol/reportaron-problemas-de-ingreso-al-centenario-antes-de-la-final-de-la-libertadores/": {
+      "account": "sports",
+      "title": "REPORTARON PROBLEMAS DE INGRESO AL CENTENARIO ANTES DE LA FINAL DE LA LIBERTADORES",
+      "dueAt": "2026-11-28T22:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0b401064285fb33737df74",
+      "createdAt": "2026-11-28T20:56:48.283Z"
+    },
+    "https://ranasports.com.ar/futbol/una-camara-se-enredo-con-la-copa-inflable-y-demoro-el-inicio-de-la-final/": {
+      "account": "sports",
+      "title": "UNA CÁMARA SE ENREDÓ CON LA COPA INFLABLE Y DEMORÓ EL INICIO DE LA FINAL",
+      "dueAt": "2026-11-28T21:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0b400f6deb644351db0dc2",
+      "createdAt": "2026-11-28T20:56:47.514Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-pone-en-juego-su-invicto-como-visitante-ante-un-velez-invicto-en-liniers/": {
+      "account": "main",
+      "title": "INDEPENDIENTE PONE EN JUEGO SU INVICTO COMO VISITANTE ANTE UN VÉLEZ INVICTO EN LINIERS",
+      "dueAt": "2026-11-28T21:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0b400e6deb644351db0d81",
+      "createdAt": "2026-11-28T20:56:46.719Z"
+    },
+    "https://ranasports.com.ar/futbol/el-brentford-goleo-4-0-al-manchester-united-de-pochettino-en-old-trafford/": {
+      "account": "sports",
+      "title": "EL BRENTFORD GOLEÓ 4-0 AL MANCHESTER UNITED DE POCHETTINO EN OLD TRAFFORD",
+      "dueAt": "2026-11-28T21:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0b400e6deb644351db0d54",
+      "createdAt": "2026-11-28T20:56:46.276Z"
+    },
+    "https://ranasports.com.ar/motogp/bezzecchi-gano-la-sprint-de-valencia-y-supero-a-martin-en-la-lucha-por-el-subcampeonato/": {
+      "account": "sports",
+      "title": "BEZZECCHI GANÓ LA SPRINT DE VALENCIA Y SUPERÓ A MARTÍN EN LA LUCHA POR EL SUBCAMPEONATO",
+      "dueAt": "2026-11-28T20:56:43.220Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b0b400bc2c05b6cf49f748a",
+      "createdAt": "2026-11-28T20:56:45.337Z"
+    },
     "https://ranasports.com.ar/afa/allanaron-otra-propiedad-en-pilar-en-una-causa-vinculada-a-dirigentes-de-la-afa/": {
       "account": "sports",
       "title": "ALLANARON OTRA PROPIEDAD EN PILAR EN UNA CAUSA VINCULADA A DIRIGENTES DE LA AFA",
@@ -4752,62 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ad99642b086d40f57335424",
       "createdAt": "2026-10-22T04:51:14.458Z"
-    },
-    "https://ranasports.com.ar/f1/la-fia-endurecio-el-control-de-recursos-y-la-medida-podria-afectar-a-alpine/": {
-      "account": "f1",
-      "title": "LA FIA ENDURECIÓ EL CONTROL DE RECURSOS Y LA MEDIDA PODRÍA AFECTAR A ALPINE",
-      "dueAt": "2026-10-22T04:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ad996411093844846df6eea",
-      "createdAt": "2026-10-22T04:51:14.005Z"
-    },
-    "https://ranasports.com.ar/futbol/angel-romero-cruzo-a-thiago-mendes/": {
-      "account": "sports",
-      "title": "ÁNGEL ROMERO CRUZÓ A THIAGO MENDES: «ROMPELA AHORA»",
-      "dueAt": "2026-10-22T05:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ad99641ecaa6cda04294a06",
-      "createdAt": "2026-10-22T04:51:13.343Z"
-    },
-    "https://ranasports.com.ar/futbol/dominguez-advirtio-sobre-el-poderio-de-boca-antes-de-la-final/": {
-      "account": "sports",
-      "title": "DOMÍNGUEZ ADVIRTIÓ SOBRE EL PODERÍO DE BOCA ANTES DE LA FINAL",
-      "dueAt": "2026-10-22T05:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ad9963fecaa6cda042949c7",
-      "createdAt": "2026-10-22T04:51:12.084Z"
-    },
-    "https://ranasports.com.ar/futbol/real-madrid-goleo-4-1-al-leipzig-de-demichelis/": {
-      "account": "sports",
-      "title": "REAL MADRID GOLEÓ 4-1 AL LEIPZIG DE DEMICHELIS",
-      "dueAt": "2026-10-22T04:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ad9963aecaa6cda042948d1",
-      "createdAt": "2026-10-22T04:51:06.399Z"
-    },
-    "https://ranasports.com.ar/futbol/inter-gano-con-diez-y-sumo-sus-primeros-puntos-en-la-champions/": {
-      "account": "sports",
-      "title": "INTER GANÓ CON DIEZ Y SUMÓ SUS PRIMEROS PUNTOS EN LA CHAMPIONS",
-      "dueAt": "2026-10-22T04:51:03.320Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ad996371093844846df6cb7",
-      "createdAt": "2026-10-22T04:51:05.433Z"
-    },
-    "https://ranasports.com.ar/futbol/talleres-evalua-sancionar-a-matias-galarza-por-sus-elogios-a-boca/": {
-      "account": "sports",
-      "title": "TALLERES EVALÚA SANCIONAR A MATÍAS GALARZA POR SUS ELOGIOS A BOCA",
-      "dueAt": "2026-10-22T00:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ad9498dcf322174cebbed70",
-      "createdAt": "2026-10-21T23:23:57.827Z"
-    },
-    "https://ranasports.com.ar/futbol/la-esposa-de-thiago-mendes-mostro-su-desanimo-tras-la-eliminacion-ante-boca/": {
-      "account": "sports",
-      "title": "LA ESPOSA DE THIAGO MENDES MOSTRÓ SU DESÁNIMO TRAS LA ELIMINACIÓN ANTE BOCA",
-      "dueAt": "2026-10-21T23:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ad9498d7d56fe463dad0875",
-      "createdAt": "2026-10-21T23:23:57.222Z"
     }
   },
   "nextAt": {
