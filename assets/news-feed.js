@@ -49,7 +49,13 @@
   const titleArgentine=/\b(?:seleccion argentina|argentina|albiceleste|la sub[- ]?\d+ argentina)\b/i.test(heading);
   const categoryArgentine=/seleccion argentina/.test(catRaw);
   const isFutsal=/(?:^futsal$|futsal|futbol sala)/.test(catRaw+' '+normalize(title));
-  const selection=(!isFutsal&&(categoryArgentine||titleArgentine&&youth||/seleccion argentina|seleccion mayor|seleccion de argentina/.test(heading)))?(youth?'sub-'+youth.slice(4):'mayor'):'';
+  const selectionSubject=!isFutsal&&(categoryArgentine||titleArgentine&&Boolean(youth)||/\b(?:seleccion argentina|seleccion de argentina|seleccion mayor argentina|seleccion argentina mayor)\b/.test(heading)||(/\bseleccion mayor\b/.test(heading)&&titleArgentine)||(/\bseleccion (?:mayor )?femenina\b/.test(heading)&&titleArgentine));
+  const femaleCategory=/\b(?:femenin[ao]s?|mujeres)\b/.test(cat);
+  const femaleHeading=/\b(?:femenin[ao]s?|mujeres|german portanova|las pibas)\b/.test(heading);
+  const explicitlyMale=/\b(?:masculin[oa]|scaloni)\b/.test(cat+heading);
+  const femaleLead=/\b(?:seleccion (?:argentina |mayor )?femenina|seleccion femenina argentina|seleccion de argentina femenina|seleccionado argentino femenino|albiceleste femenina|futbol femenino|german portanova)\b/.test(excerpt.slice(0,700));
+  const female=femaleCategory||femaleHeading||(!explicitlyMale&&femaleLead);
+  const selection=selectionSubject?(female?(youth?'femenina-sub-'+youth.slice(4):'femenina'):(youth?'sub-'+youth.slice(4):'mayor')):'';
   const clubNames=[];
   const combined=cat+heading;
   for(const club of footballClubDefs){
@@ -416,7 +422,8 @@
    const footballInfo=classifyFootball(row.categoria,row.titulo,row.resumen);
    const sportGroup=window.RanaSportsSportCategory?.(category)?.key||'';
    const youthLabel=footballInfo.selection.startsWith('sub-')?'Selección Argentina Sub-'+footballInfo.selection.slice(4):'';
-   const sportLabel=youthLabel||categoryLabel[category]||row.categoria;
+   const femaleLabel=footballInfo.selection.startsWith('femenina')?'Selección Argentina Femenina'+(footballInfo.selection.startsWith('femenina-sub-')?' Sub-'+footballInfo.selection.slice(13):''):'';
+   const sportLabel=femaleLabel||youthLabel||categoryLabel[category]||row.categoria;
    const video=imageDataURL(row['url video'])||safeURL(row['url video']);const video2=imageDataURL(row['url video 2'])||safeURL(row['url video 2']);const hasYouTubeVideo=!!youtubeEmbedURL(video),hasFormula1Video=!!formula1EmbedURL(video),hasXPost=isXPost(video),hasVideo=!!video&&!hasXPost,hasEmbed=!!video;
    const eventText=normalize([row.categoria,row.titulo,row.resumen,row.fuente,row['url fuente']].filter(Boolean).join(' '));const isSuramericanos=/(juegos suramericanos|santa fe 2026|santafe2026)/.test(eventText);
    return [{category,group:Object.hasOwn(categories,category)?category:(footballInfo.football?'futbol':'otros'),sport:sportLabel,sportGroup,footballInfo,isSuramericanos,photoCredit:row['credito foto']||'',imageStatus:normalize(row['estado imagen']||''),date,title:row.titulo,summary:row.resumen,body:row.cuerpo||row.contenido||row['texto completo']||'',note:safeURL(row['url nota']),image:imageURL(row['url imagen']),source:row.fuente,sourceURL:safeURL(row['url fuente']),video,video2,extraImage:imageDataURL(row['url imagen candidata']),featured:normalize(row.destacada)==='si',hasYouTubeVideo,hasFormula1Video,hasVideo,hasXPost,hasEmbed}];
@@ -520,7 +527,7 @@
  let historicalFootballNews=null,footballArchiveRequest=null,footballArchiveUnavailable=false;
  function footballArchiveRoute(){
   const section=decodeURIComponent(location.hash.slice(1));
-  return section==='futbol'||section==='seleccion'||section==='seleccion-mayor'||section==='independiente'||section.startsWith('club:')||section.startsWith('torneo:')||section.startsWith('seleccion-sub-');
+  return section==='futbol'||section==='seleccion'||section==='seleccion-mayor'||section==='seleccion-femenina'||section==='independiente'||section.startsWith('club:')||section.startsWith('torneo:')||section.startsWith('seleccion-sub-');
  }
  function fetchFootballArchive(){
   if(historicalFootballNews||footballArchiveRequest||footballArchiveUnavailable)return;
@@ -552,10 +559,11 @@
   else if(section.startsWith('club:'))filtered=filtered.filter(item=>item.footballInfo.clubs.includes(section.slice(5)));
   else if(section.startsWith('torneo:'))filtered=filtered.filter(item=>item.footballInfo.tournaments.includes(section.slice(7)));
   else if(section==='seleccion'||section==='seleccion-mayor')filtered=filtered.filter(item=>item.footballInfo.selection==='mayor');
+  else if(section==='seleccion-femenina')filtered=filtered.filter(item=>item.footballInfo.selection.startsWith('femenina'));
   else if(section==='independiente')filtered=filtered.filter(item=>item.footballInfo.clubs.includes('independiente'));
   else if(section.startsWith('seleccion-sub-'))filtered=filtered.filter(item=>item.footballInfo.selection==='sub-'+section.slice(14));
   else if(section.startsWith('deporte:'))filtered=filtered.filter(item=>item.sportGroup===section.slice(8));
-  if(!['','ultimas','agenda','en-vivo','futbol','seleccion','seleccion-mayor','independiente','suramericanos-2026'].includes(section)&&!section.startsWith('club:')&&!section.startsWith('torneo:')&&!section.startsWith('seleccion-sub-')&&!section.startsWith('deporte:'))filtered=filtered.filter(item=>item.category===section||item.group===section);
+  if(!['','ultimas','agenda','en-vivo','futbol','seleccion','seleccion-mayor','seleccion-femenina','independiente','suramericanos-2026'].includes(section)&&!section.startsWith('club:')&&!section.startsWith('torneo:')&&!section.startsWith('seleccion-sub-')&&!section.startsWith('deporte:'))filtered=filtered.filter(item=>item.category===section||item.group===section);
   if(query)filtered=filtered.filter(item=>matchesSearch(item,query));
   // No adelantar destacadas antiguas: la portada se recorre solo por fecha y hora.
   const visibleNews=filtered.slice(0,renderLimit);
