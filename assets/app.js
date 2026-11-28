@@ -2,7 +2,7 @@ let cards = [...document.querySelectorAll('#newsGrid .news-card')];
 let tabs = [...document.querySelectorAll('.tab')];
 const search = document.querySelector('#searchInput');
 const empty = document.querySelector('#emptyState');
-const sections = {ultimas:'Últimas noticias', independiente:'Independiente', futbol:'Fútbol', f1:'F1', seleccion:'Selección mayor', 'seleccion-mayor':'Selección Argentina — Mayor', 'suramericanos-2026':'Juegos Suramericanos 2026', otros:'Más deportes', agenda:'Agenda'};
+const sections = {ultimas:'Últimas noticias', independiente:'Independiente', futbol:'Fútbol', f1:'F1', seleccion:'Selección Argentina masculina', 'seleccion-mayor':'Selección Argentina masculina — Mayor', 'seleccion-femenina':'Selección Argentina femenina', 'suramericanos-2026':'Juegos Suramericanos 2026', otros:'Más deportes', agenda:'Agenda'};
 let active = 'todas';
 let liveModule=document.querySelector('#en-vivo');
 if(!liveModule){liveModule=document.createElement('section');liveModule.id='en-vivo';liveModule.className='dashboard-module live-module';}
@@ -146,6 +146,7 @@ function apply() {
   else if(active.startsWith('club:'))matchesSection=tag(card.dataset.clubs,active.slice(5));
   else if(active.startsWith('torneo:'))matchesSection=tag(card.dataset.tournaments,active.slice(7));
   else if(active==='seleccion'||active==='seleccion-mayor')matchesSection=card.dataset.selection==='mayor';
+  else if(active==='seleccion-femenina')matchesSection=(card.dataset.selection||'').startsWith('femenina');
   else if(active.startsWith('seleccion-sub-'))matchesSection=card.dataset.selection==='sub-'+active.slice(14);
   else if(active.startsWith('deporte:'))matchesSection=card.dataset.sportgroup===active.slice(8);
   else if(!matchesSection&&active!=='suramericanos-2026')matchesSection=card.dataset.sport===active||(active==='otros'&&card.dataset.category==='otros')||(!card.dataset.sport&&card.dataset.category===active);
