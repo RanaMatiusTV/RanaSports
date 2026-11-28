@@ -147,6 +147,7 @@ function apply() {
   else if(active.startsWith('torneo:'))matchesSection=tag(card.dataset.tournaments,active.slice(7));
   else if(active==='seleccion'||active==='seleccion-mayor')matchesSection=card.dataset.selection==='mayor';
   else if(active.startsWith('seleccion-sub-'))matchesSection=card.dataset.selection==='sub-'+active.slice(14);
+  else if(active.startsWith('deporte:'))matchesSection=card.dataset.sportgroup===active.slice(8);
   else if(!matchesSection&&active!=='suramericanos-2026')matchesSection=card.dataset.sport===active||(active==='otros'&&card.dataset.category==='otros')||(!card.dataset.sport&&card.dataset.category===active);
   const matches=!liveView&&matchesSection&&normalize((card.dataset.search || '') + ' ' + card.textContent).includes(q);
   card.hidden = !matches;
@@ -157,7 +158,7 @@ function apply() {
  const key = liveView ? 'en-vivo' : active === 'todas' ? 'ultimas' : active;
  const heading = document.querySelector('#feedTitle');
  if (heading) heading.textContent = liveView?'EN VIVO':(active==='todas'&&!search?.value.trim()?'DESTACADAS':sections[key] || (active.startsWith('club:')?'Club':active.startsWith('torneo:')?'Torneo':active.startsWith('seleccion-sub-')?'Selección Argentina '+active.slice(10).toUpperCase():sections.ultimas));
- document.querySelectorAll('.desktop-nav a, .mobile-nav a, .drawer-nav a').forEach(link => {const selected = link.getAttribute('href') === '#' + key || (key === 'ultimas' && link.getAttribute('href') === './');link.classList.toggle('active',selected); if(selected) link.setAttribute('aria-current','true');else link.removeAttribute('aria-current');});
+ document.querySelectorAll('.desktop-nav a, .mobile-nav a, .drawer-nav a').forEach(link => {const selected = link.hash && decodeURIComponent(link.hash.slice(1)) === key || (key === 'ultimas' && link.getAttribute('href') === './');link.classList.toggle('active',selected); if(selected) link.setAttribute('aria-current','true');else link.removeAttribute('aria-current');});
  const f1Channel = document.querySelector('#f1Channel');
  if (f1Channel) f1Channel.hidden = liveView || active !== 'f1';
  const presentations = document.querySelector('#presentations');
@@ -172,7 +173,7 @@ function applyHashFilter() {
  const key = decodeURIComponent(location.hash.slice(1)) || 'ultimas';
  if(key==='agenda'&&document.querySelector('#rsAgendaView')){active='todas';apply();document.querySelector('#rsAgendaView').scrollIntoView({behavior:'instant'});return;}
  if(key==='en-vivo'){active='todas';apply();liveModule?.scrollIntoView({behavior:'instant'});return;}
- if (!Object.hasOwn(sections, key)&&!key.startsWith('club:')&&!key.startsWith('torneo:')&&!key.startsWith('seleccion-sub-')) return;
+ if (!Object.hasOwn(sections, key)&&!key.startsWith('club:')&&!key.startsWith('torneo:')&&!key.startsWith('seleccion-sub-')&&!key.startsWith('deporte:')) return;
  active = key === 'ultimas' ? 'todas' : key;
  apply();
  if (location.hash) document.querySelector(key==='agenda'?'#agendaModule':'#ultimas')?.scrollIntoView({behavior: 'instant'});
@@ -193,7 +194,7 @@ document.querySelector('.category-tabs')?.addEventListener('click',event=>{
 });
 document.addEventListener('ranasports:navigation-ready',()=>{tabs=[...document.querySelectorAll('.tab')];applyHashFilter();});
 document.addEventListener('ranasports:categories',event=>{
- for(const [key,label] of event.detail)if(!['ultimas','en-vivo'].includes(key))sections[key]=label;
+ for(const [key,label] of event.detail){if(!['ultimas','en-vivo'].includes(key))sections[key]=label;const sport=window.RanaSportsSportCategory?.(key);if(sport)sections['deporte:'+sport.key]=sport.label;}
  tabs=[...document.querySelectorAll('.tab')];
  applyHashFilter();
 });
