@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-11-29T10:20:16.521Z",
+  "updatedAt": "2026-11-29T18:52:22.369Z",
   "trends": [
     {
-      "query": "guillermo barros schelotto",
-      "startedAt": "2026-11-29T09:10:00.000Z",
+      "query": "clima viedma",
+      "startedAt": "2026-11-29T18:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "el niño",
-      "startedAt": "2026-11-29T08:20:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "mike love",
-      "startedAt": "2026-11-29T06:40:00.000Z",
+      "query": "canapino",
+      "startedAt": "2026-11-29T18:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "plantium s.a.",
-      "startedAt": "2026-11-29T06:10:00.000Z",
-      "volume": 5000
-    },
-    {
-      "query": "ministro de economía",
-      "startedAt": "2026-11-29T06:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "radio",
-      "startedAt": "2026-11-29T06:00:00.000Z",
+      "query": "francia sudafrica",
+      "startedAt": "2026-11-29T18:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "loto plus",
-      "startedAt": "2026-11-29T05:10:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "los ángeles",
-      "startedAt": "2026-11-29T05:10:00.000Z",
+      "query": "coritiba - flamengo",
+      "startedAt": "2026-11-29T18:10:00.000Z",
       "volume": 1000
     },
     {
-      "query": "ferrocarril",
-      "startedAt": "2026-11-29T03:50:00.000Z",
+      "query": "rosario central",
+      "startedAt": "2026-11-29T18:10:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "vitória - santos",
+      "startedAt": "2026-11-29T18:10:00.000Z",
       "volume": 500
     },
     {
-      "query": "boca gimnasia",
-      "startedAt": "2026-11-29T03:30:00.000Z",
+      "query": "aerolíneas argentinas",
+      "startedAt": "2026-11-29T17:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "dortmund - leverkusen",
+      "startedAt": "2026-11-29T17:40:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "city vs arsenal",
+      "startedAt": "2026-11-29T17:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "el pais españa",
+      "startedAt": "2026-11-29T17:30:00.000Z",
       "volume": 200
     }
   ]
