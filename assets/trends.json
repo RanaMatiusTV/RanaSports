@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-11-28T20:54:49.238Z",
+  "updatedAt": "2026-11-29T02:03:12.487Z",
   "trends": [
     {
-      "query": "carlos miguel",
-      "startedAt": "2026-11-28T20:40:00.000Z",
+      "query": "promedios",
+      "startedAt": "2026-11-29T01:40:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "rockets - 76ers",
+      "startedAt": "2026-11-29T01:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "sosa palmeiras",
-      "startedAt": "2026-11-28T20:30:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "tomas palacios",
-      "startedAt": "2026-11-28T20:30:00.000Z",
+      "query": "atlas - toluca",
+      "startedAt": "2026-11-29T01:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "estadísticas de palmeiras contra estudiantes de la plata",
-      "startedAt": "2026-11-28T20:20:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "alexis castro",
-      "startedAt": "2026-11-28T20:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "clima montevideo",
-      "startedAt": "2026-11-28T20:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "le mans football club - losc",
-      "startedAt": "2026-11-28T20:20:00.000Z",
+      "query": "bucks - thunder",
+      "startedAt": "2026-11-29T01:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "gustavo gómez",
-      "startedAt": "2026-11-28T20:10:00.000Z",
+      "query": "sebastián driussi",
+      "startedAt": "2026-11-29T01:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "cai",
+      "startedAt": "2026-11-29T01:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "el niño película netflix",
+      "startedAt": "2026-11-29T01:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "vele",
+      "startedAt": "2026-11-29T01:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "ronaldo martínez",
+      "startedAt": "2026-11-29T01:10:00.000Z",
       "volume": 500
     },
     {
-      "query": "abel ferreira",
-      "startedAt": "2026-11-28T20:10:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "disney",
-      "startedAt": "2026-11-28T20:10:00.000Z",
-      "volume": 1000
+      "query": "bulls - pacers",
+      "startedAt": "2026-11-29T01:10:00.000Z",
+      "volume": 200
     }
   ]
 }
