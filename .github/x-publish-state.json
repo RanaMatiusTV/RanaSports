@@ -1,6 +1,54 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/mundial-de-clubes/palmeiras-consiguio-su-boleto-al-mundial-de-clubes-2029-tras-ganar-la-libertadores/": {
+      "account": "sports",
+      "title": "PALMEIRAS CONSIGUIÓ SU BOLETO AL MUNDIAL DE CLUBES 2029 TRAS GANAR LA LIBERTADORES",
+      "dueAt": "2026-11-29T11:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0bfe02ddde5ee10f188c11",
+      "createdAt": "2026-11-29T10:27:15.043Z"
+    },
+    "https://ranasports.com.ar/futbol/driussi-estrello-un-penal-en-el-palo-y-river-dejo-pasar-la-chance-de-ampliar-ante-instituto/": {
+      "account": "sports",
+      "title": "DRIUSSI ESTRELLÓ UN PENAL EN EL PALO Y RIVER DEJÓ PASAR LA CHANCE DE AMPLIAR ANTE INSTITUTO",
+      "dueAt": "2026-11-29T11:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0bfe02c0909a51060a274e",
+      "createdAt": "2026-11-29T10:27:14.341Z"
+    },
+    "https://ranasports.com.ar/polo/la-natividad-la-dolfina-goleo-a-la-irenita-y-definira-el-pase-a-la-final-con-la-hache/": {
+      "account": "sports",
+      "title": "LA NATIVIDAD LA DOLFINA GOLEÓ A LA IRENITA Y DEFINIRÁ EL PASE A LA FINAL CON LA HACHE",
+      "dueAt": "2026-11-29T10:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0bfe01ddde5ee10f188bcf",
+      "createdAt": "2026-11-29T10:27:13.649Z"
+    },
+    "https://ranasports.com.ar/deportivo-madryn/deportivo-madryn-elimino-a-gimnasia-de-jujuy-y-enfrentara-a-atlanta-en-semifinales/": {
+      "account": "sports",
+      "title": "DEPORTIVO MADRYN ELIMINÓ A GIMNASIA DE JUJUY Y ENFRENTARÁ A ATLANTA EN SEMIFINALES",
+      "dueAt": "2026-11-29T10:27:11.558Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b0bfdffddde5ee10f188b82",
+      "createdAt": "2026-11-29T10:27:12.672Z"
+    },
+    "https://ranasports.com.ar/futbol/la-derrota-de-estudiantes-dejo-a-independiente-sin-el-cupo-extra-para-la-sudamericana/": {
+      "account": "main",
+      "title": "LA DERROTA DE ESTUDIANTES DEJÓ A INDEPENDIENTE SIN EL CUPO EXTRA PARA LA SUDAMERICANA",
+      "dueAt": "2026-11-29T11:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0bfdfeb0c89c1e601cc8f0",
+      "createdAt": "2026-11-29T10:27:10.912Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-elimino-a-velez-por-penales-y-se-metio-en-semifinales-del-clausura/": {
+      "account": "main",
+      "title": "INDEPENDIENTE ELIMINÓ A VÉLEZ POR PENALES Y SE METIÓ EN SEMIFINALES DEL CLAUSURA",
+      "dueAt": "2026-11-29T10:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0bfdfe6bb6589bea677609",
+      "createdAt": "2026-11-29T10:27:10.182Z"
+    },
     "https://ranasports.com.ar/turismo-nacional/lambiris-logro-la-pole-en-viedma-y-santero-fue-sancionado-por-una-maniobra-con-canapino/": {
       "account": "sports",
       "title": "LAMBIRIS LOGRÓ LA POLE EN VIEDMA Y SANTERO FUE SANCIONADO POR UNA MANIOBRA CON CANAPINO",
@@ -4760,54 +4808,6 @@
       "mode": "shareNow",
       "bufferPostId": "6ada6d6580b62e6575044370",
       "createdAt": "2026-10-22T20:09:13.070Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-cambio-el-volante-por-las-riendas-en-austin/": {
-      "account": "f1",
-      "title": "COLAPINTO CAMBIÓ EL VOLANTE POR LAS RIENDAS EN AUSTIN",
-      "dueAt": "2026-10-22T16:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada2a07f09f431dcae5fe7b",
-      "createdAt": "2026-10-22T15:21:43.274Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-ya-tiene-horarios-para-salir-a-pista-en-austin/": {
-      "account": "f1",
-      "title": "COLAPINTO YA TIENE HORARIOS PARA SALIR A PISTA EN AUSTIN",
-      "dueAt": "2026-10-22T15:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada2a06eb1348c17ac71782",
-      "createdAt": "2026-10-22T15:21:42.291Z"
-    },
-    "https://ranasports.com.ar/futbol/abel-ferreira-supero-una-marca-de-bianchi-y-se-acerca-a-gallardo/": {
-      "account": "sports",
-      "title": "ABEL FERREIRA SUPERÓ UNA MARCA DE BIANCHI Y SE ACERCA A GALLARDO",
-      "dueAt": "2026-10-22T16:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada2a051cc831fdc3c4fd18",
-      "createdAt": "2026-10-22T15:21:41.431Z"
-    },
-    "https://ranasports.com.ar/futbol/un-titulo-de-boca-podria-abrirle-a-river-la-libertadores-2027/": {
-      "account": "sports",
-      "title": "UN TÍTULO DE BOCA PODRÍA ABRIRLE A RIVER LA LIBERTADORES 2027",
-      "dueAt": "2026-10-22T15:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada2a04f09f431dcae5fdc4",
-      "createdAt": "2026-10-22T15:21:41.098Z"
-    },
-    "https://ranasports.com.ar/futbol/atletico-mineiro-perdio-a-alan-franco-para-la-final-con-boca/": {
-      "account": "sports",
-      "title": "ATLÉTICO MINEIRO PERDIÓ A ALAN FRANCO PARA LA FINAL CON BOCA",
-      "dueAt": "2026-10-22T15:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada2a04bf6d801ac6f48495",
-      "createdAt": "2026-10-22T15:21:40.631Z"
-    },
-    "https://ranasports.com.ar/futbol/lucas-beltran-le-gano-la-pulseada-a-driussi-en-river/": {
-      "account": "sports",
-      "title": "LUCAS BELTRÁN LE GANÓ LA PULSEADA A DRIUSSI EN RIVER",
-      "dueAt": "2026-10-22T15:21:37.653Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ada2a01a6a09108d2722a17",
-      "createdAt": "2026-10-22T15:21:39.797Z"
     }
   },
   "nextAt": {
