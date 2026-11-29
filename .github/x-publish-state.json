@@ -1,6 +1,46 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/rugby/los-pumas-7s-vencieron-a-francia-y-jugaran-la-final-de-dubai-ante-fiji/": {
+      "account": "sports",
+      "title": "LOS PUMAS 7S VENCIERON A FRANCIA Y JUGARÁN LA FINAL DE DUBÁI ANTE FIJI",
+      "dueAt": "2026-11-29T20:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0c79fefdca5b4894f68e5e",
+      "createdAt": "2026-11-29T19:16:14.793Z"
+    },
+    "https://ranasports.com.ar/futbol/boca-puede-igualar-su-record-de-siete-partidos-sin-recibir-goles-ante-gimnasia/": {
+      "account": "sports",
+      "title": "BOCA PUEDE IGUALAR SU RÉCORD DE SIETE PARTIDOS SIN RECIBIR GOLES ANTE GIMNASIA",
+      "dueAt": "2026-11-29T19:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0c79fd7409e3e862a4c205",
+      "createdAt": "2026-11-29T19:16:13.632Z"
+    },
+    "https://ranasports.com.ar/futbol/river-sigue-de-cerca-a-tomas-palacios-tras-la-final-de-la-libertadores/": {
+      "account": "sports",
+      "title": "RIVER SIGUE DE CERCA A TOMÁS PALACIOS TRAS LA FINAL DE LA LIBERTADORES",
+      "dueAt": "2026-11-29T19:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0c79fcfdca5b4894f68dab",
+      "createdAt": "2026-11-29T19:16:12.609Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-dejo-en-el-camino-a-dos-candidatos-al-banco-de-racing/": {
+      "account": "main",
+      "title": "INDEPENDIENTE DEJÓ EN EL CAMINO A DOS CANDIDATOS AL BANCO DE RACING",
+      "dueAt": "2026-11-29T19:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0c79fbccd88670282133b2",
+      "createdAt": "2026-11-29T19:16:11.953Z"
+    },
+    "https://ranasports.com.ar/moto2/manu-gonzalez-se-consagro-campeon-mundial-de-moto2-por-dos-puntos-y-medio/": {
+      "account": "sports",
+      "title": "MANU GONZÁLEZ SE CONSAGRÓ CAMPEÓN MUNDIAL DE MOTO2 POR DOS PUNTOS Y MEDIO",
+      "dueAt": "2026-11-29T19:16:08.967Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b0c79f87409e3e862a4c102",
+      "createdAt": "2026-11-29T19:16:11.095Z"
+    },
     "https://ranasports.com.ar/mundial-de-clubes/palmeiras-consiguio-su-boleto-al-mundial-de-clubes-2029-tras-ganar-la-libertadores/": {
       "account": "sports",
       "title": "PALMEIRAS CONSIGUIÓ SU BOLETO AL MUNDIAL DE CLUBES 2029 TRAS GANAR LA LIBERTADORES",
@@ -4768,46 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ada6d6ae391db54dafcc372",
       "createdAt": "2026-10-22T20:09:15.144Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-eligio-a-messi-para-el-balon-de-oro/": {
-      "account": "f1",
-      "title": "COLAPINTO ELIGIÓ A MESSI PARA EL BALÓN DE ORO: “SERÍA MUY LINDO QUE LO VUELVA A GANAR”",
-      "dueAt": "2026-10-22T20:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada6d6ae391db54dafcc33e",
-      "createdAt": "2026-10-22T20:09:14.758Z"
-    },
-    "https://ranasports.com.ar/futbol/mineiro-espera-recuperar-al-arquero-everson-para-la-final-contra-boca/": {
-      "account": "sports",
-      "title": "MINEIRO ESPERA RECUPERAR AL ARQUERO EVERSON PARA LA FINAL CONTRA BOCA",
-      "dueAt": "2026-10-22T21:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada6d6ae391db54dafcc315",
-      "createdAt": "2026-10-22T20:09:14.407Z"
-    },
-    "https://ranasports.com.ar/futbol/san-lorenzo-sigue-a-farias-y-sumo-otra-baja/": {
-      "account": "sports",
-      "title": "SAN LORENZO SIGUE A FARÍAS Y SUMÓ OTRA BAJA",
-      "dueAt": "2026-10-22T20:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada6d699a872e86219fe7ce",
-      "createdAt": "2026-10-22T20:09:13.934Z"
-    },
-    "https://ranasports.com.ar/futbol/patanian-chicaneo-a-boca-desde-el-bernabeu-con-el-9/": {
-      "account": "sports",
-      "title": "PATANIAN CHICANEÓ A BOCA DESDE EL BERNABÉU CON EL 9:12",
-      "dueAt": "2026-10-22T20:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada6d69e374ecc98223bb67",
-      "createdAt": "2026-10-22T20:09:13.541Z"
-    },
-    "https://ranasports.com.ar/basquet/argentino-de-junin-le-gano-84-82-a-boca-en-la-liga-nacional/": {
-      "account": "sports",
-      "title": "ARGENTINO DE JUNÍN LE GANÓ 84-82 A BOCA EN LA LIGA NACIONAL",
-      "dueAt": "2026-10-22T20:09:09.922Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ada6d6580b62e6575044370",
-      "createdAt": "2026-10-22T20:09:13.070Z"
     }
   },
   "nextAt": {
