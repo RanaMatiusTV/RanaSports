@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-11-30T01:19:21.387Z",
+  "updatedAt": "2026-11-30T10:36:30.858Z",
   "trends": [
     {
-      "query": "mauricio pochettino",
-      "startedAt": "2026-11-30T01:00:00.000Z",
+      "query": "la voz del interior",
+      "startedAt": "2026-11-30T10:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "warriors - clippers",
-      "startedAt": "2026-11-30T00:50:00.000Z",
+      "query": "radio sudamericana",
+      "startedAt": "2026-11-30T10:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "c5n en vivo",
+      "startedAt": "2026-11-30T10:10:00.000Z",
+      "volume": 20000
+    },
+    {
+      "query": "contexto tucuman",
+      "startedAt": "2026-11-30T10:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "feriados diciembre 2026",
+      "startedAt": "2026-11-30T09:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "nelson insfrán",
-      "startedAt": "2026-11-30T00:40:00.000Z",
+      "query": "el once",
+      "startedAt": "2026-11-30T09:50:00.000Z",
       "volume": 100
     },
     {
-      "query": "lucas janson",
-      "startedAt": "2026-11-30T00:30:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "everton - o'higgins",
-      "startedAt": "2026-11-30T00:30:00.000Z",
+      "query": "la capital",
+      "startedAt": "2026-11-30T09:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "boc",
-      "startedAt": "2026-11-30T00:20:00.000Z",
+      "query": "enrico preziosi",
+      "startedAt": "2026-11-30T09:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "sarampión",
-      "startedAt": "2026-11-30T00:20:00.000Z",
-      "volume": 100
+      "query": "contexto",
+      "startedAt": "2026-11-30T09:20:00.000Z",
+      "volume": 200
     },
     {
-      "query": "medellín - once caldas",
-      "startedAt": "2026-11-30T00:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "sportivo desamparados",
-      "startedAt": "2026-11-30T00:10:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "habitación",
-      "startedAt": "2026-11-29T23:50:00.000Z",
-      "volume": 100
+      "query": "tn en vivo",
+      "startedAt": "2026-11-30T09:10:00.000Z",
+      "volume": 200
     }
   ]
 }
