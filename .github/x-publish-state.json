@@ -1,6 +1,22 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/briatore-hizo-autocritica-por-el-desempeno-de-alpine-en-qatar/": {
+      "account": "f1",
+      "title": "BRIATORE HIZO AUTOCRÍTICA POR EL DESEMPEÑO DE ALPINE EN QATAR",
+      "dueAt": "2026-11-30T03:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0cd7adfdca5b489422c945",
+      "createdAt": "2026-11-30T01:55:57.285Z"
+    },
+    "https://ranasports.com.ar/f1/antonelli-gano-en-qatar-y-mercedes-firmo-un-1-2/": {
+      "account": "f1",
+      "title": "ANTONELLI GANÓ EN QATAR Y MERCEDES FIRMÓ UN 1-2",
+      "dueAt": "2026-11-30T02:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0cd7acf3fb6202568959f8",
+      "createdAt": "2026-11-30T01:55:56.522Z"
+    },
     "https://ranasports.com.ar/rugby/los-pumas-7s-vencieron-a-francia-y-jugaran-la-final-de-dubai-ante-fiji/": {
       "account": "sports",
       "title": "LOS PUMAS 7S VENCIERON A FRANCIA Y JUGARÁN LA FINAL DE DUBÁI ANTE FIJI",
@@ -4792,22 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ada9b32cc1b7cdc08bec49f",
       "createdAt": "2026-10-22T23:24:34.174Z"
-    },
-    "https://ranasports.com.ar/futbol/la-plata-asegura-que-el-estadio-unico-sera-sede-del-mundial-2030-pero-falta-confirmacion-de/": {
-      "account": "sports",
-      "title": "LA PLATA ASEGURA QUE EL ESTADIO ÚNICO SERÁ SEDE DEL MUNDIAL 2030, PERO FALTA CONFIRMACIÓN DE FIFA",
-      "dueAt": "2026-10-22T23:30:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada9b318d2197cb2a0686b7",
-      "createdAt": "2026-10-22T23:24:33.562Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-y-gasly-protagonizaron-un-video-para-anunciar-la-alianza-de-alpine-con-adobe/": {
-      "account": "f1",
-      "title": "COLAPINTO Y GASLY PROTAGONIZARON UN VIDEO PARA ANUNCIAR LA ALIANZA DE ALPINE CON ADOBE",
-      "dueAt": "2026-10-22T21:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada6d6ae391db54dafcc372",
-      "createdAt": "2026-10-22T20:09:15.144Z"
     }
   },
   "nextAt": {
