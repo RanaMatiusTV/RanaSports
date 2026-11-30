@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-11-30T10:36:30.858Z",
+  "updatedAt": "2026-11-30T23:42:15.024Z",
   "trends": [
     {
-      "query": "la voz del interior",
-      "startedAt": "2026-11-30T10:20:00.000Z",
-      "volume": 100
+      "query": "playa",
+      "startedAt": "2026-11-30T23:00:00.000Z",
+      "volume": 500
     },
     {
-      "query": "radio sudamericana",
-      "startedAt": "2026-11-30T10:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "c5n en vivo",
-      "startedAt": "2026-11-30T10:10:00.000Z",
-      "volume": 20000
-    },
-    {
-      "query": "contexto tucuman",
-      "startedAt": "2026-11-30T10:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "feriados diciembre 2026",
-      "startedAt": "2026-11-30T09:50:00.000Z",
+      "query": "selección de fútbol de croacia",
+      "startedAt": "2026-11-30T23:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "el once",
-      "startedAt": "2026-11-30T09:50:00.000Z",
+      "query": "adoctrinamiento",
+      "startedAt": "2026-11-30T23:00:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "río limay",
+      "startedAt": "2026-11-30T23:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "la capital",
-      "startedAt": "2026-11-30T09:40:00.000Z",
+      "query": "eben etzebeth",
+      "startedAt": "2026-11-30T23:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "enrico preziosi",
-      "startedAt": "2026-11-30T09:20:00.000Z",
-      "volume": 200
+      "query": "televisión",
+      "startedAt": "2026-11-30T22:50:00.000Z",
+      "volume": 500
     },
     {
-      "query": "contexto",
-      "startedAt": "2026-11-30T09:20:00.000Z",
-      "volume": 200
+      "query": "índice dólar",
+      "startedAt": "2026-11-30T22:50:00.000Z",
+      "volume": 100
     },
     {
-      "query": "tn en vivo",
-      "startedAt": "2026-11-30T09:10:00.000Z",
-      "volume": 200
+      "query": "punta arenas",
+      "startedAt": "2026-11-30T22:30:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "súper rugby américas",
+      "startedAt": "2026-11-30T22:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "posiciones de rcd espanyol de barcelona contra getafe cf",
+      "startedAt": "2026-11-30T22:20:00.000Z",
+      "volume": 500
     }
   ]
 }
