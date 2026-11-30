@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-11-29T18:52:22.369Z",
+  "updatedAt": "2026-11-30T01:19:21.387Z",
   "trends": [
     {
-      "query": "clima viedma",
-      "startedAt": "2026-11-29T18:30:00.000Z",
+      "query": "mauricio pochettino",
+      "startedAt": "2026-11-30T01:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "canapino",
-      "startedAt": "2026-11-29T18:20:00.000Z",
+      "query": "warriors - clippers",
+      "startedAt": "2026-11-30T00:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "francia sudafrica",
-      "startedAt": "2026-11-29T18:20:00.000Z",
+      "query": "nelson insfrán",
+      "startedAt": "2026-11-30T00:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "coritiba - flamengo",
-      "startedAt": "2026-11-29T18:10:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "rosario central",
-      "startedAt": "2026-11-29T18:10:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "vitória - santos",
-      "startedAt": "2026-11-29T18:10:00.000Z",
+      "query": "lucas janson",
+      "startedAt": "2026-11-30T00:30:00.000Z",
       "volume": 500
     },
     {
-      "query": "aerolíneas argentinas",
-      "startedAt": "2026-11-29T17:50:00.000Z",
+      "query": "everton - o'higgins",
+      "startedAt": "2026-11-30T00:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "boc",
+      "startedAt": "2026-11-30T00:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "dortmund - leverkusen",
-      "startedAt": "2026-11-29T17:40:00.000Z",
+      "query": "sarampión",
+      "startedAt": "2026-11-30T00:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "medellín - once caldas",
+      "startedAt": "2026-11-30T00:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "sportivo desamparados",
+      "startedAt": "2026-11-30T00:10:00.000Z",
       "volume": 1000
     },
     {
-      "query": "city vs arsenal",
-      "startedAt": "2026-11-29T17:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "el pais españa",
-      "startedAt": "2026-11-29T17:30:00.000Z",
-      "volume": 200
+      "query": "habitación",
+      "startedAt": "2026-11-29T23:50:00.000Z",
+      "volume": 100
     }
   ]
 }
