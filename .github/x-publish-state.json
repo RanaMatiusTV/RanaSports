@@ -1,6 +1,46 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/boca-vencio-a-gimnasia-en-el-alargue-y-enfrentara-a-rosario-central-en-semifinales/": {
+      "account": "sports",
+      "title": "BOCA VENCIÓ A GIMNASIA EN EL ALARGUE Y ENFRENTARÁ A ROSARIO CENTRAL EN SEMIFINALES",
+      "dueAt": "2026-11-30T12:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0d604ad37dfcbb4a1dd5ba",
+      "createdAt": "2026-11-30T11:38:50.894Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-y-river-necesitan-ganar-el-clausura-para-clasificar-a-la-libertadores/": {
+      "account": "main",
+      "title": "INDEPENDIENTE Y RIVER NECESITAN GANAR EL CLAUSURA PARA CLASIFICAR A LA LIBERTADORES",
+      "dueAt": "2026-11-30T11:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0d604ad37dfcbb4a1dd579",
+      "createdAt": "2026-11-30T11:38:50.446Z"
+    },
+    "https://ranasports.com.ar/futbol/giay-festejo-la-libertadores-con-la-camiseta-de-san-lorenzo/": {
+      "account": "sports",
+      "title": "GIAY FESTEJÓ LA LIBERTADORES CON LA CAMISETA DE SAN LORENZO",
+      "dueAt": "2026-11-30T12:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0d604ad37dfcbb4a1dd551",
+      "createdAt": "2026-11-30T11:38:50.114Z"
+    },
+    "https://ranasports.com.ar/seleccion-argentina-sub-17/argentina-sub-17-enfrenta-a-mexico-por-un-lugar-en-octavos-del-mundial/": {
+      "account": "sports",
+      "title": "ARGENTINA SUB-17 ENFRENTA A MÉXICO POR UN LUGAR EN OCTAVOS DEL MUNDIAL",
+      "dueAt": "2026-11-30T11:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0d60495eb6485c3ec15fcb",
+      "createdAt": "2026-11-30T11:38:49.428Z"
+    },
+    "https://ranasports.com.ar/futbol/enner-valencia-volvio-a-ser-decisivo-y-boca-va-por-otro-titulo/": {
+      "account": "sports",
+      "title": "ENNER VALENCIA VOLVIÓ A SER DECISIVO Y BOCA VA POR OTRO TÍTULO",
+      "dueAt": "2026-11-30T11:38:46.703Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b0d60468c031e5c765b8af6",
+      "createdAt": "2026-11-30T11:38:48.780Z"
+    },
     "https://ranasports.com.ar/f1/briatore-hizo-autocritica-por-el-desempeno-de-alpine-en-qatar/": {
       "account": "f1",
       "title": "BRIATORE HIZO AUTOCRÍTICA POR EL DESEMPEÑO DE ALPINE EN QATAR",
@@ -4768,46 +4808,6 @@
       "mode": "shareNow",
       "bufferPostId": "6adacb3bd447d56a64726314",
       "createdAt": "2026-10-23T02:49:33.987Z"
-    },
-    "https://ranasports.com.ar/futbol/viera-evalua-cambiar-el-esquema-de-independiente-para-recibir-a-boca/": {
-      "account": "main",
-      "title": "VIERA EVALÚA CAMBIAR EL ESQUEMA DE INDEPENDIENTE PARA RECIBIR A BOCA",
-      "dueAt": "2026-10-22T23:30:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada9b341dc335d347e3a4f3",
-      "createdAt": "2026-10-22T23:24:36.264Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-sorprendio-al-llegar-en-una-moto-de-motogp-al-paddock-de-austin/": {
-      "account": "f1",
-      "title": "COLAPINTO SORPRENDIÓ AL LLEGAR EN UNA MOTO DE MOTOGP AL PADDOCK DE AUSTIN",
-      "dueAt": "2026-10-23T00:30:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada9b338d2197cb2a068708",
-      "createdAt": "2026-10-22T23:24:35.558Z"
-    },
-    "https://ranasports.com.ar/boca/davo-xeneize-y-neymar-intercambiaron-camisetas-en-un-encuentro-especial/": {
-      "account": "sports",
-      "title": "DAVO XENEIZE Y NEYMAR INTERCAMBIARON CAMISETAS EN UN ENCUENTRO ESPECIAL",
-      "dueAt": "2026-10-23T00:30:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada9b32535235087b6f96c2",
-      "createdAt": "2026-10-22T23:24:34.960Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-presento-un-casco-con-colores-de-boca-para-el-gp-de-estados-unidos/": {
-      "account": "f1",
-      "title": "COLAPINTO PRESENTÓ UN CASCO CON COLORES DE BOCA PARA EL GP DE ESTADOS UNIDOS",
-      "dueAt": "2026-10-22T23:30:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada9b32535235087b6f9699",
-      "createdAt": "2026-10-22T23:24:34.615Z"
-    },
-    "https://ranasports.com.ar/boca/aranda-y-bareiro-volvieron-a-hacer-trabajos-de-campo-en-boca/": {
-      "account": "sports",
-      "title": "ARANDA Y BAREIRO VOLVIERON A HACER TRABAJOS DE CAMPO EN BOCA",
-      "dueAt": "2026-10-23T00:00:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ada9b32cc1b7cdc08bec49f",
-      "createdAt": "2026-10-22T23:24:34.174Z"
     }
   },
   "nextAt": {
