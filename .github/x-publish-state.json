@@ -1,6 +1,22 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/independiente-avanza-con-la-renovacion-de-ivan-marcone-hasta-2027/": {
+      "account": "main",
+      "title": "INDEPENDIENTE AVANZA CON LA RENOVACIÓN DE IVÁN MARCONE HASTA 2027",
+      "dueAt": "2026-12-01T23:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0f4258667b9591ece49a8f",
+      "createdAt": "2026-12-01T21:55:36.112Z"
+    },
+    "https://ranasports.com.ar/futbol/mastrangelo-dirigira-river-independiente/": {
+      "account": "main",
+      "title": "MASTRÁNGELO DIRIGIRÁ RIVER-INDEPENDIENTE: LOS ANTECEDENTES QUE GENERAN POLÉMICA",
+      "dueAt": "2026-12-01T22:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0f4257a547c92df816924b",
+      "createdAt": "2026-12-01T21:55:35.650Z"
+    },
     "https://ranasports.com.ar/f1/colapinto-cierra-la-temporada-en-abu-dhabi/": {
       "account": "f1",
       "title": "COLAPINTO CIERRA LA TEMPORADA EN ABU DHABI: EL CRONOGRAMA DEL ÚLTIMO GRAN PREMIO",
@@ -4790,22 +4806,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6adb319f40662d30d7bad0d8",
       "createdAt": "2026-10-23T10:06:23.277Z"
-    },
-    "https://ranasports.com.ar/futbol/rojo-emocionado/": {
-      "account": "sports",
-      "title": "ROJO, EMOCIONADO: “ESTE CLUB NO SABE DE IMPOSIBLES”",
-      "dueAt": "2026-10-23T05:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adae82e9ef33e7811ba8ee4",
-      "createdAt": "2026-10-23T04:53:03.009Z"
-    },
-    "https://ranasports.com.ar/futbol/muslera-atajo-tres-penales-bailo-como-dibu-y-llevo-a-estudiantes-a-la-final/": {
-      "account": "sports",
-      "title": "MUSLERA ATAJÓ TRES PENALES, BAILÓ COMO DIBU Y LLEVÓ A ESTUDIANTES A LA FINAL",
-      "dueAt": "2026-10-23T05:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adae82ecc1b7cdc08cf5752",
-      "createdAt": "2026-10-23T04:53:02.571Z"
     }
   },
   "nextAt": {
