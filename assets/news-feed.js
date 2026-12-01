@@ -117,6 +117,7 @@
   try{
    const u=new URL(url);
    if(/\.(?:png|jpe?g|webp|gif|avif)$/i.test(u.pathname))return url;
+   if(u.origin===siteBase.origin&&u.pathname.startsWith(siteBase.pathname+'assets/graphics/')&&/^[a-z0-9-]+\.svg$/i.test(u.pathname.split('/').pop()))return url;
    if(u.hostname==='pbs.twimg.com'&&/^(?:png|jpe?g|webp|gif)$/i.test(u.searchParams.get('format')||''))return url;
    return '';
   }catch{return '';}
@@ -359,7 +360,7 @@
   const src=imageEmbedURL(url);
   if(!src||container.querySelector('.video-embed,.x-embed,.image-embed'))return false;
   const wrap=element('figure','image-embed'),img=element('img');
-  img.src=src;img.alt='Captura relacionada con la noticia';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';
+  img.src=src;img.alt=/\/assets\/graphics\//.test(src)?'Gráfica informativa de elaboración propia de RanaSports; fuentes indicadas en la gráfica':'Captura relacionada con la noticia';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';
   wrap.append(img);container.append(wrap);return true;
  }
  function renderLinkEmbed(container,url){
