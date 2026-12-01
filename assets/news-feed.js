@@ -583,6 +583,13 @@
  const newsIdentity=item=>item.category+'\n'+item.date+'\n'+item.title;
  const newsSignature=item=>[newsIdentity(item),item.summary,item.body,item.source,item.sourceURL,item.note,item.image,item.video,item.video2,item.extraImage,item.featured?'1':'0',item.photoCredit,item.imageStatus].join('\n');
  const sameNewsFeed=(a,b)=>a.length===b.length&&a.every((item,index)=>newsSignature(item)===newsSignature(b[index]));
+ // Backfilled stories may be newly added while the maximum timestamp stays unchanged.
+ function missingRecentNews(base,source){
+  if(!base.length)return source;
+  const oldest=base.reduce((min,item)=>Math.min(min,item.date||Infinity),Infinity);
+  const known=new Set(base.map(newsIdentity));
+  return source.filter(item=>item.date>=oldest&&!known.has(newsIdentity(item)));
+ }
  function protectAgainstFeedRegression(fresh,previous){
   if(!previous.length)return {news:fresh,regressed:false};
   const freshMax=fresh.reduce((max,item)=>Math.max(max,item.date||0),0);
@@ -632,7 +639,7 @@
       new Promise(resolve=>setTimeout(()=>resolve(null),900))
      ]);
     }catch{}
-    const firstAuthority=(primaryEarly&&primaryEarly.max>fastAttempt.max)?primaryEarly:fastAttempt;
+    const firstAuthority=(primaryEarly&&(primaryEarly.max>fastAttempt.max||(primaryEarly.max===fastAttempt.max&&missingRecentNews(fastAttempt.news,primaryEarly.news).length)))?primaryEarly:fastAttempt;
     const firstNews=firstAuthority.news.sort((a,b)=>b.date-a.date);
     const changed=!snapshot||!sameNewsFeed(firstNews,lastGoodNews);
     if(changed)render(firstNews);
@@ -649,6 +656,15 @@
       lastGoodNews=protectedFeed.news;snapshot=true;
       try{localStorage.setItem(CACHE_KEY,primaryAttempt.text);}catch{}
       return;
+     }
+     if(primaryAttempt.max===firstAuthority.max){
+      const additions=missingRecentNews(lastGoodNews,primaryAttempt.news);
+      if(additions.length){
+       const merged=[...lastGoodNews,...additions].sort((a,b)=>b.date-a.date);
+       if(!sameNewsFeed(merged,lastGoodNews))render(merged);
+       lastGoodNews=merged;snapshot=true;
+       try{localStorage.setItem(CACHE_KEY,primaryAttempt.text);}catch{}
+      }
      }
      if(primaryAttempt.max>=firstAuthority.max){
       // Even when timestamps match, reconcile H so homepage/article photos agree.
