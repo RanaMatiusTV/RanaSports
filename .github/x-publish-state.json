@@ -7,7 +7,8 @@
       "dueAt": "2026-12-01T23:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b0f4258667b9591ece49a8f",
-      "createdAt": "2026-12-01T21:55:36.112Z"
+      "createdAt": "2026-12-01T21:55:36.112Z",
+      "formattedFor": "https://ranasports.com.ar/futbol/independiente-avanza-con-la-renovacion-de-ivan-marcone-hasta-2027/"
     },
     "https://ranasports.com.ar/futbol/mastrangelo-dirigira-river-independiente/": {
       "account": "main",
@@ -15,7 +16,8 @@
       "dueAt": "2026-12-01T22:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b0f4257a547c92df816924b",
-      "createdAt": "2026-12-01T21:55:35.650Z"
+      "createdAt": "2026-12-01T21:55:35.650Z",
+      "formattedFor": "https://ranasports.com.ar/futbol/mastrangelo-dirigira-river-independiente/"
     },
     "https://ranasports.com.ar/f1/colapinto-cierra-la-temporada-en-abu-dhabi/": {
       "account": "f1",
