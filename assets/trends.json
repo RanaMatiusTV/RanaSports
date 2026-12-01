@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-11-30T23:42:15.024Z",
+  "updatedAt": "2026-12-01T12:12:53.491Z",
   "trends": [
     {
-      "query": "playa",
-      "startedAt": "2026-11-30T23:00:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "selección de fútbol de croacia",
-      "startedAt": "2026-11-30T23:00:00.000Z",
+      "query": "gran premio de abu dabi",
+      "startedAt": "2026-12-01T11:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "adoctrinamiento",
-      "startedAt": "2026-11-30T23:00:00.000Z",
+      "query": "sorteo de viviendas ipv formosa 2026",
+      "startedAt": "2026-12-01T11:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "río limay",
-      "startedAt": "2026-11-30T23:00:00.000Z",
-      "volume": 100
+      "query": "aguas cordobesas",
+      "startedAt": "2026-12-01T11:10:00.000Z",
+      "volume": 200
     },
     {
-      "query": "eben etzebeth",
-      "startedAt": "2026-11-30T23:00:00.000Z",
-      "volume": 100
+      "query": "bodega",
+      "startedAt": "2026-12-01T10:50:00.000Z",
+      "volume": 200
     },
     {
-      "query": "televisión",
-      "startedAt": "2026-11-30T22:50:00.000Z",
+      "query": "enzo francescoli",
+      "startedAt": "2026-12-01T10:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "pensión no contributiva",
+      "startedAt": "2026-12-01T10:40:00.000Z",
       "volume": 500
     },
     {
-      "query": "índice dólar",
-      "startedAt": "2026-11-30T22:50:00.000Z",
-      "volume": 100
+      "query": "pablo aimar",
+      "startedAt": "2026-12-01T10:40:00.000Z",
+      "volume": 200
     },
     {
-      "query": "punta arenas",
-      "startedAt": "2026-11-30T22:30:00.000Z",
-      "volume": 500
+      "query": "starlink",
+      "startedAt": "2026-12-01T10:40:00.000Z",
+      "volume": 200
     },
     {
-      "query": "súper rugby américas",
-      "startedAt": "2026-11-30T22:30:00.000Z",
-      "volume": 100
+      "query": "río neuquén",
+      "startedAt": "2026-12-01T10:20:00.000Z",
+      "volume": 200
     },
     {
-      "query": "posiciones de rcd espanyol de barcelona contra getafe cf",
-      "startedAt": "2026-11-30T22:20:00.000Z",
-      "volume": 500
+      "query": "clima",
+      "startedAt": "2026-12-01T09:30:00.000Z",
+      "volume": 1000000
     }
   ]
 }
