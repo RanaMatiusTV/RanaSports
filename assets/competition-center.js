@@ -7,7 +7,18 @@ const zone='America/Argentina/Buenos_Aires';
 const fold=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
 const dateKey=d=>new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).format(d);
 const stat=(entry,names)=>{const s=(entry.stats||[]).find(s=>names.includes(s.name)||names.includes(s.abbreviation));return s?.displayValue??s?.value??'—'};
-const rank=e=>stat(e,['rank','position','RK']);
+const numeric=v=>{if(typeof v==='number')return Number.isFinite(v)?v:null;if(typeof v!=='string'||!v.trim()||!/^[-+]?\d+(?:[.,]\d+)?$/.test(v.trim().replace('−','-')))return null;const n=Number(v.trim().replace('−','-').replace(',','.'));return Number.isFinite(n)?n:null};
+const numericStat=(e,keys)=>{const wanted=keys.map(k=>k.toLowerCase());const a=(e.stats||[]).find(x=>[x.name,x.abbreviation,x.shortDisplayName].some(k=>wanted.includes(String(k||'').toLowerCase())));return numeric(a?.value)??numeric(a?.displayValue)};
+const rank=e=>{const v=numeric(e.rank)??numeric(e.position)??numeric(e.standingRank)??numeric(e.note?.rank)??numericStat(e,['rank','position','RK','Rk','standingRank']);return Number.isInteger(v)&&v>0?v:null};
+const points=e=>numericStat(e,['points','PTS','Pts']);
+const goalsFor=e=>numericStat(e,['pointsFor','goalsFor','GF','F']);
+const goalDifference=e=>numericStat(e,['pointDifferential','goalDifference','goalDifferential','GD','differential','DIFF','+/-'])??(()=>{const f=goalsFor(e),a=numericStat(e,['pointsAgainst','goalsAgainst','GA','A']);return f!==null&&a!==null?f-a:null})();
+function orderStandings(entries){
+ const ranks=entries.map(rank),official=ranks.every(r=>r!==null)&&new Set(ranks).size===entries.length;
+ const hasPoints=entries.every(e=>points(e)!==null),hasGD=entries.every(e=>goalDifference(e)!==null),hasGF=entries.every(e=>goalsFor(e)!==null);
+ const sorted=entries.map((e,i)=>({e,i})).sort((a,b)=>official?rank(a.e)-rank(b.e):(hasPoints?points(b.e)-points(a.e):0)||(hasPoints&&hasGD?goalDifference(b.e)-goalDifference(a.e):0)||(hasPoints&&hasGD&&hasGF?goalsFor(b.e)-goalsFor(a.e):0)||a.i-b.i).map(x=>x.e);
+ return {entries:sorted,official,hasPoints};
+}
 const groups=data=>{const out=[];function visit(node,label){if(!node||typeof node!=='object')return;const n=node.name||node.displayName||label;const entries=node.standings?.entries||node.entries;if(Array.isArray(entries)&&entries.some(x=>x.team)){out.push({name:n,entries:entries.filter(x=>x.team)});}for(const child of node.children||[])visit(child,n);}visit(data,'');return out};
 function games(data,mode,ym){
  if(!Array.isArray(data?.events))throw Error('Formato de partidos no disponible');
@@ -22,7 +33,7 @@ function games(data,mode,ym){
  }).sort((a,b)=>mode==='results'?b.d-a.d:a.d-b.d).filter((x,i,all)=>all.findIndex(y=>y.id===x.id)===i);
 }
 function range(ym){const [y,m]=ym.split('-').map(Number);return `${ym.replace('-','')}01-${ym.replace('-','')}${new Date(Date.UTC(y,m,0)).getUTCDate()}`}
-if(test)return{groups,games,range,stat};
+if(test)return{groups,games,range,stat,orderStandings,rank,goalDifference};
 if(window.__rsCompetitionCenter)return;window.__rsCompetitionCenter=true;
 const cache=new Map();let dialog,select,body,month,monthWrap,refreshBtn,mode='standings',token=0,lastTrigger=null;
 function el(tag,txt,cls){const n=document.createElement(tag);if(txt!=null)n.textContent=String(txt);if(cls)n.className=cls;return n}
@@ -60,7 +71,7 @@ function renderStandings(data){
  if(data.season?.displayName)body.append(el('p',`Temporada: ${data.season.displayName}`,'rscc-note'));
  const cols=[['PJ',['gamesPlayed','GP','played']],['G',['wins','W']],['E',['ties','draws','D','T']],['P',['losses','L']],['DG',['pointDifferential','goalDifference','GD','differential']],['Pts',['points','PTS']]];
  for(const g of gs){if(g.name)body.append(el('h3',g.name));const wrap=el('div',null,'rscc-scroll'),table=el('table',null,'rscc-table'),head=el('thead'),row=el('tr');for(const name of ['#','Equipo',...cols.map(c=>c[0])]){const th=el('th',name);th.scope='col';row.append(th)}head.append(row);table.append(head);const tb=el('tbody');
- g.entries.forEach((entry,i)=>{const tr=el('tr'),position=rank(entry),name=el('td');name.append(teamCell(entry.team));tr.append(el('td',position==='—'?i+1:position),name);for(const [,keys] of cols)tr.append(el('td',stat(entry,keys)));tb.append(tr)});table.append(tb);wrap.append(table);body.append(wrap)}
+ const ordered=orderStandings(g.entries);ordered.entries.forEach((entry,i)=>{const tr=el('tr'),position=ordered.official?rank(entry):i+1,name=el('td');name.append(teamCell(entry.team));tr.append(el('td',position),name);for(const [label,keys] of cols)tr.append(el('td',label==='DG'?(goalDifference(entry)??stat(entry,keys)):stat(entry,keys)));tb.append(tr)});table.append(tb);wrap.append(table);body.append(wrap);if(!ordered.official)body.append(el('p',ordered.hasPoints?'Orden por puntos, diferencia de gol y goles a favor cuando están disponibles. Los desempates oficiales pueden variar.':'El proveedor no informa una clasificación completa; se conserva el orden recibido.','rscc-note'))}
 }
 function renderGames(data,ym){
  const list=games(data,mode,ym);if(!list.length){body.append(el('p',mode==='results'?'El proveedor no informa resultados finalizados para este mes. Probá otro mes.':'El proveedor no informa próximos partidos para este mes. Probá otro mes.','rscc-note'));return}
