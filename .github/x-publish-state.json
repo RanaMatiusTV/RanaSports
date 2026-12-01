@@ -1,6 +1,14 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/natacion/agostina-hein-termino-cuarta-en-el-mundial-y-volvio-a-batir-el-record-sudamericano/": {
+      "account": "sports",
+      "title": "AGOSTINA HEIN TERMINÓ CUARTA EN EL MUNDIAL Y VOLVIÓ A BATIR EL RÉCORD SUDAMERICANO",
+      "dueAt": "2026-12-01T19:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0f1e697b49d4706189c3fe",
+      "createdAt": "2026-12-01T19:22:17.600Z"
+    },
     "https://ranasports.com.ar/futbol/viera-evaluara-a-santiago-arias-y-chimy-avila-antes-de-enfrentar-a-river/": {
       "account": "main",
       "title": "VIERA EVALUARÁ A SANTIAGO ARIAS Y CHIMY ÁVILA ANTES DE ENFRENTAR A RIVER",
@@ -4798,15 +4806,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6adace891dc335d347eee019",
       "createdAt": "2026-10-23T03:03:37.455Z"
-    },
-    "https://ranasports.com.ar/boca/atletico-mineiro-ya-mide-el-impacto-de-la-hinchada-de-boca-para-la-final/": {
-      "account": "sports",
-      "title": "ATLÉTICO MINEIRO YA MIDE EL IMPACTO DE LA HINCHADA DE BOCA PARA LA FINAL",
-      "dueAt": "2026-10-23T03:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adacb3f9ef33e7811b3ddf6",
-      "createdAt": "2026-10-23T02:49:36.039Z",
-      "formattedFor": "https://ranasports.com.ar/boca/atletico-mineiro-ya-mide-el-impacto-de-la-hinchada-de-boca-para-la-final/"
     }
   },
   "nextAt": {
