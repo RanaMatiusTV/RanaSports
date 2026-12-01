@@ -1,6 +1,46 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/viera-evaluara-a-santiago-arias-y-chimy-avila-antes-de-enfrentar-a-river/": {
+      "account": "main",
+      "title": "VIERA EVALUARÁ A SANTIAGO ARIAS Y CHIMY ÁVILA ANTES DE ENFRENTAR A RIVER",
+      "dueAt": "2026-12-01T02:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0e2ca196b3c445a8b0aa12",
+      "createdAt": "2026-12-01T02:10:41.233Z"
+    },
+    "https://ranasports.com.ar/futbol/boca-termino-noviembre-con-seis-triunfos-dos-titulos-y-ningun-gol-en-contra/": {
+      "account": "sports",
+      "title": "BOCA TERMINÓ NOVIEMBRE CON SEIS TRIUNFOS, DOS TÍTULOS Y NINGÚN GOL EN CONTRA",
+      "dueAt": "2026-12-01T03:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0e2ca09c075e0c0e2efff2",
+      "createdAt": "2026-12-01T02:10:40.287Z"
+    },
+    "https://ranasports.com.ar/futbol/echeverri-marco-su-primer-gol-en-benfica-en-la-goleada-ante-famalicao/": {
+      "account": "sports",
+      "title": "ECHEVERRI MARCÓ SU PRIMER GOL EN BENFICA EN LA GOLEADA ANTE FAMALICÃO",
+      "dueAt": "2026-12-01T02:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0e2c9f96b3c445a8b0a9bc",
+      "createdAt": "2026-12-01T02:10:39.715Z"
+    },
+    "https://ranasports.com.ar/tenis/ficovich-cayo-ante-jarry-en-el-challenger-de-bogota/": {
+      "account": "sports",
+      "title": "FICOVICH CAYÓ ANTE JARRY EN EL CHALLENGER DE BOGOTÁ",
+      "dueAt": "2026-12-01T02:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0e2c9e3fa20eae53cd7efd",
+      "createdAt": "2026-12-01T02:10:38.653Z"
+    },
+    "https://ranasports.com.ar/seleccion-argentina-sub-17/argentina-goleo-4-1-a-mexico-y-avanzo-a-octavos-del-mundial-sub-17/": {
+      "account": "sports",
+      "title": "ARGENTINA GOLEÓ 4-1 A MÉXICO Y AVANZÓ A OCTAVOS DEL MUNDIAL SUB-17",
+      "dueAt": "2026-12-01T02:10:32.989Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b0e2c9880dc8b4d7f3b2a76",
+      "createdAt": "2026-12-01T02:10:35.117Z"
+    },
     "https://ranasports.com.ar/futbol/boca-vencio-a-gimnasia-en-el-alargue-y-enfrentara-a-rosario-central-en-semifinales/": {
       "account": "sports",
       "title": "BOCA VENCIÓ A GIMNASIA EN EL ALARGUE Y ENFRENTARÁ A ROSARIO CENTRAL EN SEMIFINALES",
@@ -4767,47 +4807,6 @@
       "bufferPostId": "6adacb3f9ef33e7811b3ddf6",
       "createdAt": "2026-10-23T02:49:36.039Z",
       "formattedFor": "https://ranasports.com.ar/boca/atletico-mineiro-ya-mide-el-impacto-de-la-hinchada-de-boca-para-la-final/"
-    },
-    "https://ranasports.com.ar/boca/cicinho-puso-a-atletico-mineiro-por-encima-de-boca-antes-de-la-final/": {
-      "account": "sports",
-      "title": "CICINHO PUSO A ATLÉTICO MINEIRO POR ENCIMA DE BOCA ANTES DE LA FINAL",
-      "dueAt": "2026-10-23T03:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adacb3fd447d56a647263bd",
-      "createdAt": "2026-10-23T02:49:35.647Z",
-      "formattedFor": "https://ranasports.com.ar/boca/cicinho-puso-a-atletico-mineiro-por-encima-de-boca-antes-de-la-final/"
-    },
-    "https://ranasports.com.ar/futbol/el-flamengo-estudiantes-tambien-puede-alterar-el-camino-al-mundial-de-clubes-2029/": {
-      "account": "sports",
-      "title": "EL FLAMENGO-ESTUDIANTES TAMBIÉN PUEDE ALTERAR EL CAMINO AL MUNDIAL DE CLUBES 2029",
-      "dueAt": "2026-10-23T02:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adacb3f535235087b79db1c",
-      "createdAt": "2026-10-23T02:49:35.175Z"
-    },
-    "https://ranasports.com.ar/f1/antonelli-puede-ser-campeon-de-formula-1-en-austin-pero-necesita-una-carambola/": {
-      "account": "f1",
-      "title": "ANTONELLI PUEDE SER CAMPEÓN DE FÓRMULA 1 EN AUSTIN, PERO NECESITA UNA CARÁMBOLA",
-      "dueAt": "2026-10-23T02:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adacb3ed447d56a6472637f",
-      "createdAt": "2026-10-23T02:49:34.819Z"
-    },
-    "https://ranasports.com.ar/futbol/murio-leonardo-cohen-arazi-condenado-en-la-causa-de-abuso-en-independiente/": {
-      "account": "main",
-      "title": "MURIÓ LEONARDO COHEN ARAZI, CONDENADO EN LA CAUSA DE ABUSO EN INDEPENDIENTE",
-      "dueAt": "2026-10-23T02:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adacb3e8d2197cb2a1084f9",
-      "createdAt": "2026-10-23T02:49:34.410Z"
-    },
-    "https://ranasports.com.ar/futbol/el-veredicto-del-juicio-por-la-muerte-de-maradona-se-conocera-el-22-de-diciembre/": {
-      "account": "sports",
-      "title": "EL VEREDICTO DEL JUICIO POR LA MUERTE DE MARADONA SE CONOCERÁ EL 22 DE DICIEMBRE",
-      "dueAt": "2026-10-23T02:49:31.904Z",
-      "mode": "shareNow",
-      "bufferPostId": "6adacb3bd447d56a64726314",
-      "createdAt": "2026-10-23T02:49:33.987Z"
     }
   },
   "nextAt": {
