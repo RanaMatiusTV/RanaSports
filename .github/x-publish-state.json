@@ -1,6 +1,22 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/colapinto-cierra-la-temporada-en-abu-dhabi/": {
+      "account": "f1",
+      "title": "COLAPINTO CIERRA LA TEMPORADA EN ABU DHABI: EL CRONOGRAMA DEL ÚLTIMO GRAN PREMIO",
+      "dueAt": "2026-12-01T21:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0f412b667b9591ece41d2c",
+      "createdAt": "2026-12-01T21:50:35.251Z"
+    },
+    "https://ranasports.com.ar/futbol/banfield-esta-cerca-de-llevarse-a-matheu-el-tecnico-de-la-reserva-del-rojo/": {
+      "account": "main",
+      "title": "BANFIELD ESTÁ CERCA DE LLEVARSE A MATHEU, EL TÉCNICO DE LA RESERVA DEL ROJO",
+      "dueAt": "2026-12-01T21:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b0f412ad1a17f10b9832f14",
+      "createdAt": "2026-12-01T21:50:34.107Z"
+    },
     "https://ranasports.com.ar/natacion/agostina-hein-termino-cuarta-en-el-mundial-y-volvio-a-batir-el-record-sudamericano/": {
       "account": "sports",
       "title": "AGOSTINA HEIN TERMINÓ CUARTA EN EL MUNDIAL Y VOLVIÓ A BATIR EL RÉCORD SUDAMERICANO",
@@ -4790,22 +4806,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6adae82ecc1b7cdc08cf5752",
       "createdAt": "2026-10-23T04:53:02.571Z"
-    },
-    "https://ranasports.com.ar/futbol/estudiantes-es-finalista-de-america-elimino-a-flamengo-por-penales-en-el-maracana/": {
-      "account": "sports",
-      "title": "¡ESTUDIANTES ES FINALISTA DE AMÉRICA! ELIMINÓ A FLAMENGO POR PENALES EN EL MARACANÁ",
-      "dueAt": "2026-10-23T04:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adae82ed447d56a6479564e",
-      "createdAt": "2026-10-23T04:53:02.132Z"
-    },
-    "https://ranasports.com.ar/boca/martin-ojeda-reconocio-que-le-gustaria-jugar-en-boca/": {
-      "account": "sports",
-      "title": "MARTÍN OJEDA RECONOCIÓ QUE LE GUSTARÍA JUGAR EN BOCA",
-      "dueAt": "2026-10-23T04:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adace891dc335d347eee019",
-      "createdAt": "2026-10-23T03:03:37.455Z"
     }
   },
   "nextAt": {
