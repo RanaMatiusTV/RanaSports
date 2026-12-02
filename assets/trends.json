@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-01T12:12:53.491Z",
+  "updatedAt": "2026-12-02T10:50:34.115Z",
   "trends": [
     {
-      "query": "gran premio de abu dabi",
-      "startedAt": "2026-12-01T11:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "sorteo de viviendas ipv formosa 2026",
-      "startedAt": "2026-12-01T11:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "aguas cordobesas",
-      "startedAt": "2026-12-01T11:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "bodega",
-      "startedAt": "2026-12-01T10:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "enzo francescoli",
-      "startedAt": "2026-12-01T10:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "pensión no contributiva",
-      "startedAt": "2026-12-01T10:40:00.000Z",
+      "query": "linea d",
+      "startedAt": "2026-12-02T10:20:00.000Z",
       "volume": 500
     },
     {
-      "query": "pablo aimar",
-      "startedAt": "2026-12-01T10:40:00.000Z",
+      "query": "la niña",
+      "startedAt": "2026-12-02T10:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "clima tucuman",
+      "startedAt": "2026-12-02T10:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "starlink",
-      "startedAt": "2026-12-01T10:40:00.000Z",
+      "query": "ypf",
+      "startedAt": "2026-12-02T09:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "río neuquén",
-      "startedAt": "2026-12-01T10:20:00.000Z",
+      "query": "lisandro martínez",
+      "startedAt": "2026-12-02T09:40:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "scuderia ferrari",
+      "startedAt": "2026-12-02T09:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "clima",
-      "startedAt": "2026-12-01T09:30:00.000Z",
-      "volume": 1000000
+      "query": "pronostico caba",
+      "startedAt": "2026-12-02T09:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "clima merlo",
+      "startedAt": "2026-12-02T09:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "agua",
+      "startedAt": "2026-12-02T09:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "quiniela",
+      "startedAt": "2026-12-02T09:10:00.000Z",
+      "volume": 1000
     }
   ]
 }
