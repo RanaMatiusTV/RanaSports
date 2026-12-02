@@ -5,3 +5,16 @@ EXPECTED_TITLE|MAXI MEZA VOLVERÁ AL MONUMENTAL COMO FIGURA Y GOLEADOR DE INDEPE
 EXPECTED_TITLE|RIVER DOMINA EL HISTORIAL DE MANO A MANO ANTE INDEPENDIENTE ANTES DE LA SEMIFINAL
 EXPECTED_TITLE|TEVEZ ELOGIÓ A TOMÁS ARANDA Y LEONEL FLORES, LAS DOS PROMESAS DE BOCA
 Videos complementarios: gol de Meza 21/11/2026, antecedente de Libertadores 2018 y entrevista de Flores sobre Aranda 07/11/2026; esta última no corresponde a la declaración de Tevez.
+
+RADAR EMBEDS — ampliación extraordinaria 02/12/2026 14:00 ART
+Cinco gráficas propias con fuente citada, celdas K guardadas y releídas.
+EXPECTED_TITLE|AGOSTINA HEIN BATIÓ OTRO RÉCORD SUDAMERICANO EN LOS 800 METROS LIBRES
+K5563|https://ranasports.com.ar/assets/graphics/20261202-hein-800-libre.svg
+EXPECTED_TITLE|SUARDI GANÓ EN JUJUY Y NORTE Y BARRIO JARDÍN FESTEJARON EN LA LIGA ARGENTINA
+K5589|https://ranasports.com.ar/assets/graphics/20261202-liga-argentina-resultados.svg
+EXPECTED_TITLE|JUAN MANUEL ARRAYAGO, EL JUVENIL QUE SE AFIANZA EN INDEPENDIENTE Y SUEÑA CON MARCARLE A RIVER
+K5591|https://ranasports.com.ar/assets/graphics/20261202-arrayago-independiente.svg
+EXPECTED_TITLE|ESTUDIANTES PROYECTA CAMBIOS EN EL PLANTEL PARA 2027 CON MEDINA CONFIRMADO
+K5594|https://ranasports.com.ar/assets/graphics/20261202-estudiantes-mercado.svg
+EXPECTED_TITLE|DOS JUVENILES DE RIVER FUERON APARTADOS TRAS UNA PELEA EN LA PRÁCTICA DE RESERVA
+K5601|https://ranasports.com.ar/assets/graphics/20261202-reserva-river.svg
