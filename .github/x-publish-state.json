@@ -1,6 +1,30 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/tevez-elogio-a-tomas-aranda-y-leonel-flores-las-dos-promesas-de-boca/": {
+      "account": "sports",
+      "title": "TEVEZ ELOGIÓ A TOMÁS ARANDA Y LEONEL FLORES, LAS DOS PROMESAS DE BOCA",
+      "dueAt": "2026-12-02T17:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1042c4e0c4074740153f1d",
+      "createdAt": "2026-12-02T16:09:40.333Z"
+    },
+    "https://ranasports.com.ar/velez-sarsfield/guillermo-barros-schelotto-dejo-velez-y-fernando-gago-es-el-principal-candidato/": {
+      "account": "sports",
+      "title": "GUILLERMO BARROS SCHELOTTO DEJÓ VÉLEZ Y FERNANDO GAGO ES EL PRINCIPAL CANDIDATO",
+      "dueAt": "2026-12-02T16:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1042c3f76f7f8c834798ff",
+      "createdAt": "2026-12-02T16:09:39.861Z"
+    },
+    "https://ranasports.com.ar/futbol/dos-juveniles-de-river-fueron-apartados-tras-una-pelea-en-la-practica-de-reserva/": {
+      "account": "sports",
+      "title": "DOS JUVENILES DE RIVER FUERON APARTADOS TRAS UNA PELEA EN LA PRÁCTICA DE RESERVA",
+      "dueAt": "2026-12-02T16:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1042c36b6400d5f7dfb6be",
+      "createdAt": "2026-12-02T16:09:39.302Z"
+    },
     "https://ranasports.com.ar/futbol/independiente-avanza-con-la-renovacion-de-ivan-marcone-hasta-2027/": {
       "account": "main",
       "title": "INDEPENDIENTE AVANZA CON LA RENOVACIÓN DE IVÁN MARCONE HASTA 2027",
@@ -4784,30 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6adb77f16bf37011a3800b78",
       "createdAt": "2026-10-23T15:06:25.928Z"
-    },
-    "https://ranasports.com.ar/futbol/tigre-y-atletico-tucuman-juegan-una-final-anticipada-por-la-clasificacion/": {
-      "account": "sports",
-      "title": "TIGRE Y ATLÉTICO TUCUMÁN JUEGAN UNA FINAL ANTICIPADA POR LA CLASIFICACIÓN",
-      "dueAt": "2026-10-23T11:10:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adb319fefac72e60fc153de",
-      "createdAt": "2026-10-23T10:06:24.023Z"
-    },
-    "https://ranasports.com.ar/futbol/cetre-se-resbalo-la-toco-dos-veces-y-fallo-el-penal-repetido/": {
-      "account": "sports",
-      "title": "CETRÉ SE RESBALÓ, LA TOCÓ DOS VECES Y FALLÓ EL PENAL REPETIDO",
-      "dueAt": "2026-10-23T10:40:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adb319fefac72e60fc153b4",
-      "createdAt": "2026-10-23T10:06:23.540Z"
-    },
-    "https://ranasports.com.ar/futbol/baltasar-rodriguez-es-la-primera-baja-de-estudiantes-para-la-final/": {
-      "account": "sports",
-      "title": "BALTASAR RODRÍGUEZ ES LA PRIMERA BAJA DE ESTUDIANTES PARA LA FINAL",
-      "dueAt": "2026-10-23T10:10:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adb319f40662d30d7bad0d8",
-      "createdAt": "2026-10-23T10:06:23.277Z"
     }
   },
   "nextAt": {
