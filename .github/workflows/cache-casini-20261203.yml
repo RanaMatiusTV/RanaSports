@@ -1,0 +1,58 @@
+name: Guardar foto del Sudamericano de Martín Casini
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/cache-casini-20261203.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar y validar una foto editorial de Casini
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p assets/noticias
+          python -m pip install --quiet Pillow
+          python - <<'PY'
+          import io, urllib.request
+          from PIL import Image, ImageOps
+          urls = [
+              'https://todounpais.com/wp-content/uploads/2026/12/931990909_1214924124195223_3637568243762131180_n.jpg',
+              'https://todounpais.com/wp-content/uploads/2026/12/Martin-Casini.png',
+          ]
+          for url in urls:
+              try:
+                  req = urllib.request.Request(url, headers={'User-Agent':'Mozilla/5.0', 'Referer':'https://todounpais.com/el-mercedino-martin-casini-es-campeon-sudamericano-de-parabadminton/'})
+                  with urllib.request.urlopen(req, timeout=20) as response:
+                      data = response.read(12 * 1024 * 1024)
+                  with Image.open(io.BytesIO(data)) as im:
+                      im.load()
+                      if im.width < 300 or im.height < 150:
+                          raise ValueError('Imagen demasiado pequeña')
+                      photo = ImageOps.exif_transpose(im).convert('RGB')
+                      photo.thumbnail((1600,1600))
+                      photo.save('assets/noticias/20261202-casini-sudamericano.jpg', quality=92)
+                      print('Fuente validada:', url, photo.size)
+                  break
+              except Exception as exc:
+                  print('No disponible:', url, repr(exc))
+          else:
+              raise SystemExit('No se pudo obtener una foto real; no se publicará un archivo sustituto')
+          PY
+      - name: Publicar foto validada
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/noticias/20261202-casini-sudamericano.jpg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Guardar foto real de Casini en el Sudamericano'
+          git pull --rebase origin main
+          git push origin HEAD:main
