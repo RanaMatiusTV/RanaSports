@@ -76,3 +76,8 @@ EXPECTED_TITLE|PLATENSE PERDIÓ LA FINAL PERO TIENE SU LUGAR EN LA LIBERTADORES 
 K5639|https://www.youtube.com/watch?v=NmsduBq8OoE
 EXPECTED_TITLE|BOCA SUPERÓ EL RÉCORD DE RIVER: TRES TÍTULOS EN 25 DÍAS
 K5607|https://ranasports.com.ar/assets/graphics/20261202-boca-record-25-dias.svg
+
+RADAR EMBEDS — resumen oficial final Copa Argentina 03/12/2026 08:05 ART
+EXPECTED_TITLE|BOCA CAMPEÓN DE LA COPA ARGENTINA: GOLEÓ 3-0 A PLATENSE
+K5636|https://www.youtube.com/watch?v=LBrmDhBQYmI
+S5636|https://ranasports.com.ar/assets/graphics/20261202-boca-platense-final.svg
