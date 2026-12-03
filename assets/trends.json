@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-02T10:50:34.115Z",
+  "updatedAt": "2026-12-03T13:20:32.268Z",
   "trends": [
     {
-      "query": "linea d",
-      "startedAt": "2026-12-02T10:20:00.000Z",
+      "query": "poder judicial santa fe",
+      "startedAt": "2026-12-03T12:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "faecys",
+      "startedAt": "2026-12-03T12:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "estatua",
+      "startedAt": "2026-12-03T12:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "administración nacional de la seguridad social",
+      "startedAt": "2026-12-03T11:50:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "amaia montero",
+      "startedAt": "2026-12-03T11:50:00.000Z",
       "volume": 500
     },
     {
-      "query": "la niña",
-      "startedAt": "2026-12-02T10:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "clima tucuman",
-      "startedAt": "2026-12-02T10:10:00.000Z",
+      "query": "estonia",
+      "startedAt": "2026-12-03T11:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "ypf",
-      "startedAt": "2026-12-02T09:50:00.000Z",
+      "query": "cueva",
+      "startedAt": "2026-12-03T11:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "lisandro martínez",
-      "startedAt": "2026-12-02T09:40:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "scuderia ferrari",
-      "startedAt": "2026-12-02T09:20:00.000Z",
+      "query": "agustín canapino",
+      "startedAt": "2026-12-03T11:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "pronostico caba",
-      "startedAt": "2026-12-02T09:20:00.000Z",
+      "query": "3 de diciembre que se celebra",
+      "startedAt": "2026-12-03T11:00:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "efemerides de hoy",
+      "startedAt": "2026-12-03T10:30:00.000Z",
       "volume": 200
-    },
-    {
-      "query": "clima merlo",
-      "startedAt": "2026-12-02T09:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "agua",
-      "startedAt": "2026-12-02T09:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "quiniela",
-      "startedAt": "2026-12-02T09:10:00.000Z",
-      "volume": 1000
     }
   ]
 }
