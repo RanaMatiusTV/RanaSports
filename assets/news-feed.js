@@ -487,13 +487,26 @@
  }
  function appendArticlePhoto(item){
   const candidates=fallbackVisualCandidates(item),primary=candidates.shift()||'';
-  if(!primary){queueMicrotask(()=>document.dispatchEvent(new Event('ranasports:news-updated')));return;}
   const figure=element('figure','article-photo');figure.style.display='none';const img=element('img','article-image');img.alt=item.title;img.width=800;img.height=450;img.decoding='async';img.referrerPolicy='no-referrer';
-  const caption=item.photoCredit?element('figcaption','photo-credit','Foto: '+item.photoCredit):null;
-  const syncCaption=()=>{if(!caption)return;const src=img.currentSrc||img.src||'';caption.hidden=/\/assets\/fallback-news\.svg(?:\?|$)/i.test(src)||src===mediaFallbackImage(item.video);};
+  const caption=element('figcaption','photo-credit',item.photoCredit?'Foto: '+item.photoCredit:'');
+  const syncCaption=()=>{const src=img.currentSrc||img.src||'';caption.hidden=!item.photoCredit||src===mediaFallbackImage(item.video);};
+  const editorialFallback=()=>{
+   if(!figure.isConnected)return;
+   const visual=[item.video,item.video2].map(imageEmbedURL).find(Boolean);
+   const panel=element('div','article-visual-fallback');
+   panel.style.cssText='box-sizing:border-box;padding:clamp(20px,5vw,48px);border-radius:8px;background:#152238;color:#f5f7fa;min-height:180px;border-top:4px solid #e91d48';
+   panel.append(element('div','','RANASPORTS · '+item.sport.toUpperCase()),element('h2','',item.title),element('p','','Imagen editorial no disponible. Fuente: '+(item.source||'RanaSports')));
+   const showPanel=()=>{if(!figure.isConnected)return;figure.replaceChildren(panel);figure.style.display='';};
+   if(visual){
+    const graphic=element('img','article-image');graphic.alt='Gráfico editorial: '+item.title;graphic.decoding='async';
+    graphic.addEventListener('load',()=>{if(!figure.isConnected)return;figure.replaceChildren(graphic,element('figcaption','photo-credit','Gráfico editorial · No es una fotografía'));figure.style.display='';},{once:true});
+    graphic.addEventListener('error',showPanel,{once:true});
+    showPanel();graphic.src=visual;
+   }else showPanel();
+  };
   img.addEventListener('load',()=>{syncCaption();figure.style.display='';});
-  imageWithFallback(img,primary,candidates,()=>{figure.remove();queueMicrotask(()=>document.dispatchEvent(new Event('ranasports:news-updated')));});
-  figure.append(img);if(caption)figure.append(caption);detail.append(figure);
+  figure.append(img,caption);detail.append(figure);
+  if(primary)imageWithFallback(img,primary,candidates,editorialFallback);else editorialFallback();
  }
  function requestedArticleId(){return new URL(location.href).searchParams.get('n')||window.RS_ARTICLE_ID||'';}
  function findRequested(news){
@@ -655,6 +668,22 @@
    return {text,news,max,index};
   }catch{return null;}
  }
+ async function fetchRequestedFromSheet(){
+  if(!detail)return null;
+  try{
+   const token=requestedArticleId();
+   const raw=atob(token.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-token.length%4)%4));
+   const identity=JSON.parse(new TextDecoder().decode(Uint8Array.from(raw,ch=>ch.charCodeAt(0))));
+   const title=String(identity?.[2]||'');
+   if(!title||title.length>500)return null;
+   // GViz string literals can use double quotes; reject control characters.
+   if(/[\x00-\x1f]/.test(title))return null;
+   const q='select * where E = '+JSON.stringify(title);
+   const url=new URL(CSV_URLS[1]);url.searchParams.set('tq',q);url.searchParams.set('headers','1');
+   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
+   try{const result=await fetchFeed(url.href,1,controller.signal);return result?findRequested(result.news):null;}finally{clearTimeout(timer);}
+  }catch{return null;}
+ }
  async function refresh(){
   if(busy)return;busy=true;
   if(status){
@@ -723,8 +752,9 @@
     const backups=await Promise.all(CSV_URLS.slice(2).map((baseURL,i)=>fetchFeed(baseURL,i+2,controller.signal)));
     attempts.push(...backups.filter(Boolean));
    }
-   const preferred=detail?[1,0,2,3,4]:[0,1,2,3,4];
-   const authority=attempts.sort((a,b)=>(b.max-a.max)||(preferred.indexOf(a.index)-preferred.indexOf(b.index)))[0];
+   const preferred=detail?[1,2,3,4,0]:[0,1,2,3,4];
+   const sheetArticle=detail?attempts.filter(a=>a.index!==0&&findRequested(a.news)).sort((a,b)=>preferred.indexOf(a.index)-preferred.indexOf(b.index))[0]:null;
+   const authority=sheetArticle||attempts.sort((a,b)=>(b.max-a.max)||(preferred.indexOf(a.index)-preferred.indexOf(b.index)))[0];
    if(!authority){
     if(!detail&&cachedFallback.length){render(cachedFallback);lastGoodNews=cachedFallback;snapshot=true;if(status){status.textContent='';status.hidden=true;}return;}
     if(detail&&!findRequested(lastGoodNews)){const archived=await fetchArchivedRequested();if(archived){detailLookupSettled=true;render([archived]);lastGoodNews=[archived];snapshot=true;return;}}
@@ -752,7 +782,7 @@
      return merged;
     });
    };
-   const fresh=enrichMedia(authority.news.sort((a,b)=>b.date-a.date));
+   const fresh=detail&&sheetArticle?authority.news.sort((a,b)=>b.date-a.date):enrichMedia(authority.news.sort((a,b)=>b.date-a.date));
    // Keep already-visible newer stories if any upstream source briefly lags.
    const protectedFeed=protectAgainstFeedRegression(fresh,lastGoodNews);
    let news=protectedFeed.news;
@@ -808,8 +838,9 @@
      }catch{}
     }
    }
-   // Always refresh after the fast article, even when it was found in bundled CSV.
-   // This fetch prefers Sheets on equal timestamps and picks up newly added K links.
+   // The inline snapshot is a speed optimization, never the editorial authority.
+   const liveArticle=await fetchRequestedFromSheet();
+   if(liveArticle){detailLookupSettled=true;if(!snapshot||!sameNewsFeed([liveArticle],lastGoodNews))render([liveArticle]);lastGoodNews=[liveArticle];snapshot=true;return;}
    await refresh();
   })();
   window.addEventListener('online',refresh);
