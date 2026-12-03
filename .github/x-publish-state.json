@@ -1,6 +1,22 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/alpine-mantendria-la-caja-de-cambios-de-mercedes-en-2027/": {
+      "account": "f1",
+      "title": "ALPINE MANTENDRÍA LA CAJA DE CAMBIOS DE MERCEDES EN 2027",
+      "dueAt": "2026-12-03T18:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b11b11eb350f86725651e65",
+      "createdAt": "2026-12-03T18:12:46.916Z"
+    },
+    "https://ranasports.com.ar/seleccion-argentina-sub-17/argentina-sub-17-remonto-ante-croacia-con-un-triplete-de-salinas-y-esta-en-cuartos/": {
+      "account": "sports",
+      "title": "ARGENTINA SUB-17 REMONTÓ ANTE CROACIA CON UN TRIPLETE DE SALINAS Y ESTÁ EN CUARTOS",
+      "dueAt": "2026-12-03T18:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b11b11e3ce872cc389aea3a",
+      "createdAt": "2026-12-03T18:12:46.331Z"
+    },
     "https://ranasports.com.ar/futbol/tevez-elogio-a-tomas-aranda-y-leonel-flores-las-dos-promesas-de-boca/": {
       "account": "sports",
       "title": "TEVEZ ELOGIÓ A TOMÁS ARANDA Y LEONEL FLORES, LAS DOS PROMESAS DE BOCA",
@@ -4792,22 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6adb77f2ce9fbd2e3b52d1f9",
       "createdAt": "2026-10-23T15:06:27.061Z"
-    },
-    "https://ranasports.com.ar/futbol/viera-evalua-cambiar-el-esquema-de-independiente-para-recibir-a-boca-20261023-0900/": {
-      "account": "main",
-      "title": "VIERA EVALÚA CAMBIAR EL ESQUEMA DE INDEPENDIENTE PARA RECIBIR A BOCA",
-      "dueAt": "2026-10-23T15:10:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adb77f26fe59a6ed27ea34a",
-      "createdAt": "2026-10-23T15:06:26.615Z"
-    },
-    "https://ranasports.com.ar/boca/boca-incorporo-a-franco-gayoso-como-entrenador-de-arqueros-de-las-infantiles/": {
-      "account": "sports",
-      "title": "BOCA INCORPORÓ A FRANCO GAYOSO COMO ENTRENADOR DE ARQUEROS DE LAS INFANTILES",
-      "dueAt": "2026-10-23T15:10:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adb77f16bf37011a3800b78",
-      "createdAt": "2026-10-23T15:06:25.928Z"
     }
   },
   "nextAt": {
