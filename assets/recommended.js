@@ -33,12 +33,13 @@
   if(!isXPost(url))return /(^|\.)instagram\.com$/.test(new URL(url).hostname)?'':url;
   try{const u=new URL(url),p=u.pathname.split('/').filter(Boolean),si=p.indexOf('status'),handle=p[0],id=p[si+1];return handle&&/^\d+$/.test(id||'')?`https://d.fxtwitter.com/${encodeURIComponent(handle)}/status/${id}/photo/1`:'';}catch{return '';}
  }
- function articleId(item){
-  const identity=JSON.stringify([item.category,item.date,item.title]);
+ const categoryAlias={'otros deportes':'otros','formula 1':'f1','formula uno':'f1','futbol argentino':'futbol','seleccion argentina':'seleccion','boca juniors':'boca','river plate':'river','racing club':'racing','velez sarsfield':'velez'};
+ function articleId(item,category=item.category){
+  const identity=JSON.stringify([category,item.date,item.title]);
   const bytes=new TextEncoder().encode(identity);
   return btoa(Array.from(bytes,b=>String.fromCharCode(b)).join('')).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'');
  }
- function articleURL(item){const u=new URL('noticia.html',siteBase);u.searchParams.set('n',articleId(item));return u.href;}
+ function articleURL(item){const routes=window.RS_ARTICLE_ROUTES||{},categories=[item.category,...Object.keys(categoryAlias).filter(key=>categoryAlias[key]===item.category)];for(const category of categories){const path=routes[articleId(item,category)];if(path&&/^\/[a-z0-9-]+\/[a-z0-9-]+\/$/.test(path))return new URL(path.slice(1),siteBase).href;}const u=new URL('noticia.html',siteBase);u.searchParams.set('n',articleId(item));return u.href;}
  function words(value){return new Set(normalize(value).replace(/[^a-z0-9ñ]+/g,' ').split(/\s+/).filter(word=>word.length>=3&&!STOP.has(word)));}
  function overlap(a,b){let total=0;for(const word of a)if(b.has(word))total++;return total;}
  function readNews(text){
@@ -46,7 +47,7 @@
   const keys=head.map(normalize),at=name=>keys.indexOf(normalize(name));
   return rows.flatMap(values=>{
    if(normalize(values[at('Publicar')])!=='si')return [];
-   let category=normalize(values[at('Categoría')]);category=({'otros deportes':'otros','formula 1':'f1','formula uno':'f1','futbol argentino':'futbol'})[category]||category;
+   let category=normalize(values[at('Categoría')]);category=categoryAlias[category]||category;
    const date=timestamp(values[at('Fecha')],values[at('Hora')]),title=(values[at('Título')]||'').trim(),summary=(values[at('Resumen')]||'').trim();
    if(!category||date===null||!title||!summary)return [];
    return [{category,sport:(values[at('Categoría')]||category).trim(),date,title,summary,image:imageURL(values[at('URL imagen')])}];
