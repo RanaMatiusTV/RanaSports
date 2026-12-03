@@ -61,3 +61,18 @@ EXPECTED_TITLE|EL CAMINO DE BOCA CAMPEÓN: SEIS PARTIDOS Y TRECE GOLES
 EXPECTED_TITLE|BOCA SUPERÓ A RIVER Y QUEDÓ COMO MÁXIMO CAMPEÓN DE LA COPA ARGENTINA MODERNA
 EXPECTED_TITLE|PLATENSE PERDIÓ LA FINAL PERO TIENE SU LUGAR EN LA LIBERTADORES 2027
 EXPECTED_TITLE|BOCA SUPERÓ EL RÉCORD DE RIVER: TRES TÍTULOS EN 25 DÍAS
+
+RADAR EMBEDS — final Copa Argentina 02/12/2026
+5 notas cubiertas, 6 nuevos complementos (4 gráficos, 2 videos oficiales de archivo/recorrido). Actualización foto real de la final y fuente AS en fila 5636.
+EXPECTED_TITLE|BOCA CAMPEÓN DE LA COPA ARGENTINA: GOLEÓ 3-0 A PLATENSE
+K5636|https://ranasports.com.ar/assets/graphics/20261202-boca-platense-final.svg
+EXPECTED_TITLE|EL CAMINO DE BOCA CAMPEÓN: SEIS PARTIDOS Y TRECE GOLES
+K5637|https://www.youtube.com/watch?v=wFw6phv7F80
+S5637|https://ranasports.com.ar/assets/graphics/20261202-boca-camino-campeon.svg
+EXPECTED_TITLE|BOCA SUPERÓ A RIVER Y QUEDÓ COMO MÁXIMO CAMPEÓN DE LA COPA ARGENTINA MODERNA
+K5638|https://ranasports.com.ar/assets/graphics/20261202-boca-palmares-copa.svg
+S5638|https://www.youtube.com/watch?v=Im6iea56TGs
+EXPECTED_TITLE|PLATENSE PERDIÓ LA FINAL PERO TIENE SU LUGAR EN LA LIBERTADORES 2027
+K5639|https://www.youtube.com/watch?v=NmsduBq8OoE
+EXPECTED_TITLE|BOCA SUPERÓ EL RÉCORD DE RIVER: TRES TÍTULOS EN 25 DÍAS
+K5607|https://ranasports.com.ar/assets/graphics/20261202-boca-record-25-dias.svg
