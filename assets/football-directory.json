@@ -39,8 +39,16 @@
       "Atlanta"
     ],
     [
+      "atletico-de-madrid",
+      "Atlético de Madrid"
+    ],
+    [
       "atletico-de-rafaela",
       "Atlético de Rafaela"
+    ],
+    [
+      "atletico-mineiro",
+      "Atlético Mineiro"
     ],
     [
       "atletico-tucuman",
@@ -71,6 +79,10 @@
       "Brown de Adrogué"
     ],
     [
+      "central-argentino-de-la-banda",
+      "Central Argentino de La Banda"
+    ],
+    [
       "central-cordoba-sde",
       "Central Córdoba (SdE)"
     ],
@@ -99,8 +111,16 @@
       "Colón de Santa Fe"
     ],
     [
+      "comunicaciones",
+      "Comunicaciones"
+    ],
+    [
       "defensa-y-justicia",
       "Defensa y Justicia"
+    ],
+    [
+      "defensores-de-belgrano",
+      "Defensores de Belgrano"
     ],
     [
       "deportivo-madryn",
@@ -135,12 +155,20 @@
       "Excursionistas"
     ],
     [
+      "fc-ezeiza",
+      "FC Ezeiza"
+    ],
+    [
       "ferro-carril-oeste",
       "Ferro Carril Oeste"
     ],
     [
       "ferro-de-general-pico",
       "Ferro de General Pico"
+    ],
+    [
+      "gimnasia-de-chivilcoy",
+      "Gimnasia de Chivilcoy"
     ],
     [
       "gimnasia-de-jujuy",
@@ -183,6 +211,10 @@
       "Instituto"
     ],
     [
+      "inter-miami",
+      "Inter Miami"
+    ],
+    [
       "laferrere",
       "Laferrere"
     ],
@@ -195,6 +227,18 @@
       "Liniers"
     ],
     [
+      "manchester-city",
+      "Manchester City"
+    ],
+    [
+      "manchester-united",
+      "Manchester United"
+    ],
+    [
+      "municipal-de-san-francisco-de-laishi",
+      "Municipal de San Francisco de Laishí"
+    ],
+    [
       "newell-s-old-boys",
       "Newell's Old Boys"
     ],
@@ -205,6 +249,10 @@
     [
       "olimpo",
       "Olimpo"
+    ],
+    [
+      "paris-saint-germain",
+      "Paris Saint-Germain"
     ],
     [
       "patronato",
@@ -227,12 +275,20 @@
       "Racing de Córdoba"
     ],
     [
+      "racing-de-olavarria",
+      "Racing de Olavarría"
+    ],
+    [
       "river-plate",
       "River Plate"
     ],
     [
       "rosario-central",
       "Rosario Central"
+    ],
+    [
+      "san-jorge-de-tucuman",
+      "San Jorge de Tucumán"
     ],
     [
       "san-lorenzo",
@@ -249,6 +305,10 @@
     [
       "san-martin-de-tucuman",
       "San Martín de Tucumán"
+    ],
+    [
+      "san-miguel",
+      "San Miguel"
     ],
     [
       "san-telmo",
@@ -285,16 +345,28 @@
   ],
   "tournaments": [
     [
+      "brasileirao",
+      "Brasileirão"
+    ],
+    [
+      "bundesliga",
+      "Bundesliga"
+    ],
+    [
       "champions-league",
       "Champions League"
     ],
     [
+      "champions-league-asiatica",
+      "Champions League Asiática"
+    ],
+    [
       "copa-africana-de-naciones",
-      "COPA AFRICANA DE NACIONES"
+      "Copa Africana de Naciones"
     ],
     [
       "copa-america",
-      "COPA AMÉRICA"
+      "Copa América"
     ],
     [
       "copa-argentina",
@@ -309,16 +381,24 @@
       "Copa de la Liga"
     ],
     [
+      "copa-del-rey",
+      "COPA DEL REY"
+    ],
+    [
       "copa-libertadores",
       "Copa Libertadores"
     ],
     [
       "copa-mundial-femenina",
-      "COPA MUNDIAL FEMENINA"
+      "Copa Mundial Femenina"
     ],
     [
       "copa-sudamericana",
       "Copa Sudamericana"
+    ],
+    [
+      "eliminatorias-sudamericanas",
+      "Eliminatorias Sudamericanas"
     ],
     [
       "europa-league",
@@ -329,8 +409,12 @@
       "Federal A"
     ],
     [
+      "la-liga",
+      "La Liga"
+    ],
+    [
       "liga-mx",
-      "LIGA MX"
+      "Liga MX"
     ],
     [
       "liga-nacional",
@@ -345,6 +429,14 @@
       "Liga Profesional"
     ],
     [
+      "ligue-1",
+      "Ligue 1"
+    ],
+    [
+      "mls",
+      "MLS"
+    ],
+    [
       "mundial-de-clubes",
       "Mundial de Clubes"
     ],
@@ -355,6 +447,14 @@
     [
       "mundial-sub-20",
       "Mundial Sub-20"
+    ],
+    [
+      "premier-league",
+      "Premier League"
+    ],
+    [
+      "primera-b",
+      "Primera B"
     ],
     [
       "primera-c",
@@ -378,7 +478,7 @@
     ],
     [
       "torneo-argentino-del-interior",
-      "TORNEO ARGENTINO DEL INTERIOR"
+      "Torneo Argentino del Interior"
     ],
     [
       "torneo-clausura",
@@ -399,22 +499,34 @@
       "Sub-17"
     ],
     [
+      "sub-18",
+      "Sub-18"
+    ],
+    [
       "sub-19",
       "Sub-19"
     ],
     [
       "sub-20",
       "Sub-20"
+    ],
+    [
+      "sub-23",
+      "Sub-23"
     ]
   ],
   "footballCategories": [
     "acassuso",
+    "afa",
+    "altos hornos zapla",
     "arbitraje",
     "argentinos en el exterior",
+    "argentinos en europa",
     "argentinos juniors",
     "argentinos por el mundo",
     "ascenso",
     "atlanta",
+    "atletico de madrid",
     "atletico mineiro",
     "atletico tucuman",
     "banfield",
@@ -427,69 +539,101 @@
     "boca / seleccion argentina",
     "boca / superclasico",
     "boca juniors",
+    "brasileirao",
+    "bundesliga",
+    "central argentino de la banda",
     "chacarita juniors",
     "champions league",
     "champions league asiatica",
+    "chile",
     "clasico de avellaneda",
     "colon",
     "color",
+    "comunicaciones",
     "conmebol libertadores",
     "copa africana de naciones",
     "copa america",
     "copa argentina",
     "copa davis",
+    "copa del rey",
     "copa libertadores",
     "copa libertadores femenina",
     "copa mundial femenina",
     "copa sudamericana",
     "copas internacionales",
+    "defensores de belgrano",
     "deportivo madryn",
     "deportivo maipu",
     "deportivo moron",
     "deportivo riestra",
+    "ecuador",
+    "eliminatorias sudamericanas",
+    "estrella del sur",
     "estudiantes",
     "estudiantes de la plata",
     "europa league",
     "f1 academy",
+    "fc ezeiza",
     "federal a",
     "ferro carril oeste",
     "futbol",
     "futbol adaptado",
     "futbol argentino",
+    "futbol de espana",
+    "futbol de italia",
+    "futbol de paraguay",
+    "futbol de portugal",
     "futbol de talla baja",
     "futbol femenino",
     "futbol internacional",
     "futbol juvenil",
     "futsal",
+    "gimnasia de chivilcoy",
     "gimnasia de mendoza",
     "gimnasia y esgrima de jujuy",
     "gimnasia y esgrima la plata",
+    "godoy cruz",
     "historias",
     "huracan",
     "independiente",
     "independiente rivadavia",
     "institucional",
     "instituto",
+    "inter miami",
     "interes general",
     "internacional",
     "juegos suramericanos",
+    "juventud unida de gualeguaychu",
+    "la liga",
+    "laliga",
     "lanus",
     "liga argentina de basquet",
     "liga mx",
     "liga nacional",
     "liga nacional de basquet",
     "liga profesional",
+    "ligue 1",
+    "lionel messi",
+    "manchester city",
+    "manchester united",
     "maradona",
     "mercado de pases",
     "mercado internacional",
     "messi",
+    "messi / inter miami",
+    "messi y argentinos",
+    "mls",
+    "mundial de clubes",
     "mundial sub 17",
+    "mundial sub-17",
     "municipal de san francisco de laishi",
     "newell's",
     "newell's old boys",
     "olimpo",
+    "paris saint-germain",
     "perlita",
     "platense",
+    "premier league",
     "primera b",
     "primera c",
     "primera nacional",
@@ -502,15 +646,20 @@
     "river / institucional",
     "river plate",
     "rosario central",
+    "san jorge de tucuman",
     "san lorenzo",
+    "san miguel",
     "santa fe 2026",
     "sarmiento",
     "seleccion",
     "seleccion argentina",
     "seleccion argentina / futbol internacional",
     "seleccion argentina / premier league",
+    "seleccion argentina femenina",
     "seleccion argentina sub-17",
+    "seleccion argentina sub-18",
     "seleccion argentina sub-20",
+    "seleccion argentina sub-23",
     "superclasico",
     "supercopa argentina",
     "talleres",
@@ -523,6 +672,7 @@
     "uefa europa league",
     "uefa nations league",
     "union",
+    "uruguay",
     "velez",
     "velez sarsfield",
     "viral",
