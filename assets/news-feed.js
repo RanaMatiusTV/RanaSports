@@ -140,6 +140,7 @@
   }catch{return '';}
  }
  function imageURL(value){
+  const data=imageDataURL(value);if(data)return data;
   const url=safeURL(value);if(!url)return '';
   if(isInstagramPost(url))return '';
   return isXPost(url)?xPostToDirectImage(url):url;
@@ -216,8 +217,6 @@
  }
  function fallbackVisualCandidates(item){
   const queue=[],push=url=>{if(url&&!queue.includes(url))queue.push(url);};
-  // Foto editorial local: se publica únicamente si el workflow consigue decodificar la original.
-  if(item?.title==='MARTÍN CASINI CERRÓ EL SUDAMERICANO CON ORO Y PLATA EN PARAGUAY')push(new URL('assets/noticias/20261202-casini-sudamericano.jpg',siteBase).href);
   const embedThumb=mediaFallbackImage(item?.video||'');
   const preferEmbedThumb=item?.imageStatus==='temporal'&&item?.hasYouTubeVideo;
   if(preferEmbedThumb){
@@ -248,9 +247,10 @@
 
    // Local editorial images load directly; external sports CDNs may need a proxy.
    const local=url=>{try{return new URL(url,location.href).origin===location.origin;}catch{return false;}};
-   for(const url of originals)if(local(url))push(url);
-   for(const url of originals)if(!local(url))push(proxiedImageURL(url));
-   for(const url of originals)push(url);
+   for(const url of originals){
+    push(url);
+    if(!local(url)&&/^https?:\/\//i.test(url))push(proxiedImageURL(url));
+   }
   let index=0,busy=false,settled=false;
   const next=()=>{
    while(index<queue.length){
