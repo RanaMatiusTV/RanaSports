@@ -61,7 +61,30 @@ jobs:
               expected_title = None
           elif expected_title and re.fullmatch(r'\d{1,2}/\d{1,2}/\d{4}\s+\d{1,2}:\d{2}(?::\d{2})?(?:\s+art)?\.?', expected_title):
               expected_title = None
-          print(f'Pulse headline manifest: {len(required_titles)} title(s)', flush=True)
+          # Each K/S entry belongs to the immediately preceding EXPECTED_TITLE.
+          # Last entry for a title/column wins when a pulse contains corrections.
+          expected_media = {}
+          media_title = None
+          for line in pulse.splitlines():
+              if line.startswith('EXPECTED_TITLE|'):
+                  media_title = line.split('|', 1)[1].strip().casefold()
+                  continue
+              media = re.fullmatch(r'([KS])\d+\|(.*)', line)
+              if media and media_title:
+                  col = 10 if media.group(1) == 'K' else 18
+                  expected_media[(media_title, col)] = media.group(2).strip()
+
+          def missing_media(rows):
+              actual = {}
+              for row in rows:
+                  if len(row) < 5:
+                      continue
+                  title = row[4].strip().casefold()
+                  for col in (10, 18):
+                      actual.setdefault((title, col), set()).add(row[col].strip() if len(row) > col else '')
+              return [key for key, url in expected_media.items() if url not in actual.get(key, set())]
+
+          print(f'Pulse headline manifest: {len(required_titles)} title(s); media entries: {len(expected_media)}', flush=True)
           # A backfilled article may receive an earlier, fact-checked event time.
           # Never accept a stale published Sheet on that basis alone: the pulse
           # must list every corrected title, date and time for this sync.
@@ -114,12 +137,15 @@ jobs:
                           and all(by_title.get(title) == day_time for title, day_time in corrections.items())
                           and previous_titles.issubset(by_title)
                       )
-                      if (current_max < previous_max and not checked_backdate) or not found or missing_titles:
+                      pending_media = missing_media(current)
+                      if (current_max < previous_max and not checked_backdate) or not found or missing_titles or pending_media:
                           print(f'::warning::{label} attempt {attempt} stale: '
                                 f'incoming={current_max}, existing={previous_max}, '
-                                f'pulse_title_present={found}, missing_titles={len(missing_titles)}', flush=True)
+                                f'pulse_title_present={found}, missing_titles={len(missing_titles)}, missing_media={len(pending_media)}', flush=True)
                           if missing_titles:
                               print('Still awaiting: ' + '; '.join(sorted(missing_titles)[:8]), flush=True)
+                          if pending_media:
+                              print('Still awaiting media: ' + '; '.join(f'{title} (column {col + 1})' for title, col in pending_media[:8]), flush=True)
                           continue
                       os.replace('/tmp/news-candidate.csv', '/tmp/news.csv')
                       print(f'Accepted {label} Sheet CSV: newest={current_max}; '
@@ -341,6 +367,29 @@ jobs:
               item = re.match(r'^\s*(?:EXPECTED_TITLE\||[0-9]{3,6}\s+)(.+?)\s*$', line)
               if item:
                   required_titles.add(item.group(1).strip().casefold())
+          # Each K/S entry belongs to the immediately preceding EXPECTED_TITLE.
+          # Last entry for a title/column wins when a pulse contains corrections.
+          expected_media = {}
+          media_title = None
+          for line in pulse.splitlines():
+              if line.startswith('EXPECTED_TITLE|'):
+                  media_title = line.split('|', 1)[1].strip().casefold()
+                  continue
+              media = re.fullmatch(r'([KS])\d+\|(.*)', line)
+              if media and media_title:
+                  col = 10 if media.group(1) == 'K' else 18
+                  expected_media[(media_title, col)] = media.group(2).strip()
+
+          def missing_media(rows):
+              actual = {}
+              for row in rows:
+                  if len(row) < 5:
+                      continue
+                  title = row[4].strip().casefold()
+                  for col in (10, 18):
+                      actual.setdefault((title, col), set()).add(row[col].strip() if len(row) > col else '')
+              return [key for key, url in expected_media.items() if url not in actual.get(key, set())]
+
           newest = max(map(stamp, expected), default=datetime.datetime.min)
           expected_latest = {(r[1], r[2], r[4]) for r in expected if stamp(r) == newest}
           for attempt in range(1, 13):
@@ -353,12 +402,13 @@ jobs:
                   identities = {(r[1], r[2], r[4]) for r in public}
                   public_titles = {r[4].strip().casefold() for r in public}
                   missing_titles = required_titles - public_titles
-                  if expected_latest <= identities and public_latest >= newest and not missing_titles:
+                  pending_media = missing_media(public)
+                  if expected_latest <= identities and public_latest >= newest and not missing_titles and not pending_media:
                       print(f'Portal verified: newest={public_latest}; '
-                            f'pulse_titles={len(required_titles)} all_present', flush=True)
+                            f'pulse_titles={len(required_titles)} all_present; media={len(expected_media)} all_present', flush=True)
                       break
                   print(f'Waiting for Pages: attempt={attempt}, public={public_latest}, '
-                        f'expected={newest}, missing_titles={len(missing_titles)}', flush=True)
+                        f'expected={newest}, missing_titles={len(missing_titles)}, missing_media={len(pending_media)}', flush=True)
               except Exception as error:
                   print(f'::warning::Portal verification attempt {attempt}: {error}', flush=True)
               if attempt < 12:
