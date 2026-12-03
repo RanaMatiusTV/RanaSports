@@ -282,3 +282,12 @@ EXPECTED_TITLE|HERRERA, LOZANO Y VALENCIA SUMAN MÁS TÍTULOS QUE DERROTAS EN BO
 K5690|https://ranasports.com.ar/assets/graphics/20261203-5690-herrera-titulos.svg
 EXPECTED_TITLE|MATEO CARRERAS SUFRIÓ UNA LESIÓN DE HOMBRO Y PODRÍA PERDERSE EL RESTO DEL AÑO
 K5691|https://ranasports.com.ar/assets/graphics/20261203-5691-carreras-bayonne.svg
+
+
+RADAR EMBEDS — 03/12/2026 20:01 ART · últimas tres pendientes
+EXPECTED_TITLE|LAS KAMIKAZES JUVENILES DERROTARON A BRASIL EN EL SUR-CENTRO
+K5676|https://ranasports.com.ar/assets/graphics/20261203-5676-beach-femenino-brasil.svg
+EXPECTED_TITLE|LOS KAMIKAZES SUPERARON A URUGUAY Y SUMARON SU SEGUNDA VICTORIA
+K5678|https://ranasports.com.ar/assets/graphics/20261203-5678-beach-masculino-uruguay.svg
+EXPECTED_TITLE|MENA Y ABOIAN CLASIFICARON A LOS CUARTOS DE FINAL DEL CHALLENGER DE BOGOTÁ
+K5680|https://ranasports.com.ar/assets/graphics/20261203-5680-bogota-argentinos-contexto.svg
