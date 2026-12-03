@@ -113,3 +113,7 @@ RADAR EMBEDS — corrección gráfica final Copa Argentina 03/12/2026 08:23 ART
 EXPECTED_TITLE|BOCA CAMPEÓN DE LA COPA ARGENTINA: GOLEÓ 3-0 A PLATENSE
 K5636|https://www.youtube.com/watch?v=LBrmDhBQYmI
 S5636|https://ranasports.com.ar/assets/graphics/20261202-boca-platense-incidencias-v2.svg
+
+RADAR — corrección visual Casini 03/12/2026
+EXPECTED_TITLE|MARTÍN CASINI CERRÓ EL SUDAMERICANO CON ORO Y PLATA EN PARAGUAY
+K5646|https://ranasports.com.ar/assets/graphics/20261203-casini-medallas.svg
