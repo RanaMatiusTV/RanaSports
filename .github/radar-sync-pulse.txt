@@ -141,3 +141,21 @@ K5650|https://www.youtube.com/watch?v=gUi2O-Zdm3E
 S5650|https://www.youtube.com/watch?v=SkQi-KVxdjI
 EXPECTED_TITLE|COLAPINTO PUEDE TERMINAR UNDÉCIMO EN EL MUNDIAL DE FÓRMULA 1
 K5652|https://www.youtube.com/watch?v=hcluEb4yy-Q
+
+RADAR EMBEDS — extraordinario 03/12/2026 15:22 ART
+3 nuevas K verificadas (1 video, 1 gráfica, 1 foto complementaria); 7/9 cubiertas. Pendientes 5653 y 5655.
+EXPECTED_TITLE|ARGENTINA SUB-17 REMONTÓ ANTE CROACIA CON UN TRIPLETE DE SALINAS Y ESTÁ EN CUARTOS
+K5647|https://www.youtube.com/watch?v=ICyzZCpA0jk
+EXPECTED_TITLE|EL FUTURO DE MARTÍN PALERMO EN PLATENSE QUEDÓ EN DUDA TRAS LA FINAL
+K5648|https://x.com/TyCSports/status/2128301666080629247
+EXPECTED_TITLE|LEONEL FLORES EXPRESÓ SU DESEO DE CONVERTIRSE EN ÍDOLO DE BOCA
+K5649|https://x.com/TyCSports/status/2128309192221970595
+EXPECTED_TITLE|INTERNACIONAL Y BOTAFOGO DESCENDIERON A LA SERIE B DE BRASIL
+K5650|https://www.youtube.com/watch?v=gUi2O-Zdm3E
+S5650|https://www.youtube.com/watch?v=SkQi-KVxdjI
+EXPECTED_TITLE|COLAPINTO PARTICIPARÁ DEL TEST DE POSTEMPORADA DE ABU DHABI
+K5651|https://ranasports.com.ar/assets/graphics/20261203-abu-dhabi-test-confirmados.svg
+EXPECTED_TITLE|COLAPINTO PUEDE TERMINAR UNDÉCIMO EN EL MUNDIAL DE FÓRMULA 1
+K5652|https://www.youtube.com/watch?v=hcluEb4yy-Q
+EXPECTED_TITLE|PERNÍA Y GIROLAMI DEFINIRÁN EL TÍTULO DEL TCR SOUTH AMERICA EN URUGUAY
+K5654|https://i0.wp.com/automundo.com.ar/wp-content/uploads/2026/11/Nestor-Girolami-2.webp?resize=820%2C546&ssl=1
