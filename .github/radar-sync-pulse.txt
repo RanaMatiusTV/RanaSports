@@ -159,3 +159,9 @@ EXPECTED_TITLE|COLAPINTO PUEDE TERMINAR UNDÉCIMO EN EL MUNDIAL DE FÓRMULA 1
 K5652|https://www.youtube.com/watch?v=hcluEb4yy-Q
 EXPECTED_TITLE|PERNÍA Y GIROLAMI DEFINIRÁN EL TÍTULO DEL TCR SOUTH AMERICA EN URUGUAY
 K5654|https://i0.wp.com/automundo.com.ar/wp-content/uploads/2026/11/Nestor-Girolami-2.webp?resize=820%2C546&ssl=1
+
+RADAR EMBEDS — complemento extraordinario 03/12/2026 15:31 ART
+EXPECTED_TITLE|ALPINE MANTENDRÍA LA CAJA DE CAMBIOS DE MERCEDES EN 2027
+K5653|https://ranasports.com.ar/assets/graphics/20261203-alpine-puntos-transmision.svg
+EXPECTED_TITLE|LAS KAMIKAZES JUVENILES CAYERON ANTE URUGUAY EN EL SUR-CENTRO
+K5655|https://ranasports.com.ar/assets/graphics/20261203-kamikazes-uruguay-parciales.svg
