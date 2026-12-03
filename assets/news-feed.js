@@ -15,7 +15,7 @@
   'https://docs.google.com/spreadsheets/d/e/2PACX-1vRmbZPf_uxPdpS-phGua9U3PccA2z7Uls3G8r49CLfi37qkMJkpRPDUU7VdAZg_IMI7Ynegy-yxyAhr/pub?gid=663081286&single=true&output=csv',
   'https://docs.google.com/spreadsheets/d/e/2PACX-1vRmbZPf_uxPdpS-phGua9U3PccA2z7Uls3G8r49CLfi37qkMJkpRPDUU7VdAZg_IMI7Ynegy-yxyAhr/pub?output=csv'
  ];
- const CACHE_KEY='ranasports-news-csv-v111:'+siteBase.pathname;
+ const CACHE_KEY='ranasports-news-csv-v112:'+siteBase.pathname;
  const REVOKED_ARTICLE_IDS=new Set(['WyJpbmRlcGVuZGllbnRlIiwxNzkwMzY0OTAwMDAwLCJEVVJPIEdPTFBFIFBBUkEgSU5ERVBFTkRJRU5URTogRkVSUk8gTEUgR0FOw5MgRU4gVklMTEEgRE9Nw41OSUNPIFBPUiBFTCBDTEFVU1VSQSBGRU1FTklOTyJd']);
  const status=document.querySelector('#newsStatus');
  const searchInput=document.querySelector('#searchInput');
@@ -226,6 +226,7 @@
    push(item?.image||'');
    push(originalBehindImageCDN(item?.image||''));
    push(item?.extraImage||'');
+   push(item?.candidateImage||'');
    push(embedThumb);
   }
   // No fabricar capturas de la fuente como fallback: la portada y la nota deben usar
@@ -394,6 +395,7 @@
   if(!src||container.querySelector('.video-embed,.x-embed,.image-embed'))return false;
   const wrap=element('figure','image-embed'),img=element('img');
   img.src=src;img.alt=/\/assets\/graphics\//.test(src)?'Gráfica informativa de elaboración propia de RanaSports; fuentes indicadas en la gráfica':'Captura relacionada con la noticia';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';
+  img.addEventListener('error',()=>{if(img.dataset.rsRetried)return;img.dataset.rsRetried='1';const local=new URL(src,siteBase);if(local.origin===siteBase.origin&&local.pathname.startsWith(siteBase.pathname+'assets/graphics/')){img.src='https://raw.githubusercontent.com/RanaMatiusTV/RanaSports/main/'+local.pathname.slice(siteBase.pathname.length);}},{once:true});
   wrap.append(img);container.append(wrap);return true;
  }
  function renderLinkEmbed(container,url){
@@ -460,7 +462,7 @@
    const sportLabel=femaleLabel||youthLabel||categoryLabel[category]||row.categoria;
    const video=imageDataURL(row['url video'])||safeURL(row['url video']);const video2=imageDataURL(row['url video 2'])||safeURL(row['url video 2']);const hasYouTubeVideo=!!youtubeEmbedURL(video),hasFormula1Video=!!formula1EmbedURL(video),hasXPost=isXPost(video),hasVideo=!!video&&!hasXPost,hasEmbed=!!video;
    const eventText=normalize([row.categoria,row.titulo,row.resumen,row.fuente,row['url fuente']].filter(Boolean).join(' '));const isSuramericanos=/(juegos suramericanos|santa fe 2026|santafe2026)/.test(eventText);
-   return [{category,group:Object.hasOwn(categories,category)?category:(footballInfo.football?'futbol':'otros'),sport:sportLabel,sportGroup,footballInfo,isSuramericanos,photoCredit:row['credito foto']||'',imageStatus:normalize(row['estado imagen']||''),date,title:row.titulo,summary:row.resumen,body:row.cuerpo||row.contenido||row['texto completo']||'',note:safeURL(row['url nota']),image:imageURL(row['url imagen']),source:row.fuente,sourceURL:safeURL(row['url fuente']),video,video2,extraImage:imageDataURL(row['url imagen candidata']),featured:normalize(row.destacada)==='si',hasYouTubeVideo,hasFormula1Video,hasVideo,hasXPost,hasEmbed}];
+   return [{category,group:Object.hasOwn(categories,category)?category:(footballInfo.football?'futbol':'otros'),sport:sportLabel,sportGroup,footballInfo,isSuramericanos,photoCredit:row['credito foto']||'',imageStatus:normalize(row['estado imagen']||''),date,title:row.titulo,summary:row.resumen,body:row.cuerpo||row.contenido||row['texto completo']||'',note:safeURL(row['url nota']),image:imageURL(row['url imagen']),source:row.fuente,sourceURL:safeURL(row['url fuente']),video,video2,extraImage:imageDataURL(row['url imagen candidata']),candidateImage:imageEmbedURL(row['url imagen candidata']),featured:normalize(row.destacada)==='si',hasYouTubeVideo,hasFormula1Video,hasVideo,hasXPost,hasEmbed}];
   }).sort((a,b)=>b.date-a.date);
   const available=new Map();
   const clubs=new Set(),tournaments=new Set(),youth=new Set(),footballCategories=new Set();
@@ -619,7 +621,7 @@
  let snapshot=false,busy=false;
  let lastGoodNews=[];
  const newsIdentity=item=>item.category+'\n'+item.date+'\n'+item.title;
- const newsSignature=item=>[newsIdentity(item),item.summary,item.body,item.source,item.sourceURL,item.note,item.image,item.video,item.video2,item.extraImage,item.featured?'1':'0',item.photoCredit,item.imageStatus].join('\n');
+ const newsSignature=item=>[newsIdentity(item),item.summary,item.body,item.source,item.sourceURL,item.note,item.image,item.video,item.video2,item.extraImage,item.candidateImage,item.featured?'1':'0',item.photoCredit,item.imageStatus].join('\n');
  const sameNewsFeed=(a,b)=>a.length===b.length&&a.every((item,index)=>newsSignature(item)===newsSignature(b[index]));
  // Backfilled stories may be newly added while the maximum timestamp stays unchanged.
  function missingRecentNews(base,source){
@@ -737,6 +739,8 @@
       if(!merged.video&&alt.video)merged.video=alt.video;
       if(!merged.image&&alt.image)merged.image=alt.image;
       if(!merged.extraImage&&alt.extraImage)merged.extraImage=alt.extraImage;
+       if(!merged.candidateImage&&alt.candidateImage)merged.candidateImage=alt.candidateImage;
+       if(!merged.video2&&alt.video2)merged.video2=alt.video2;
      }
      merged.hasYouTubeVideo=!!youtubeEmbedURL(merged.video);
      merged.hasFormula1Video=!!formula1EmbedURL(merged.video);
