@@ -385,3 +385,11 @@ EXPECTED_TITLE|VERSTAPPEN LIDERÓ LA PRIMERA PRÁCTICA DEL GRAN PREMIO DE ABU DH
 K5697|https://www.formula1.com/en/video/fp1-highlights-2026-abu-dhabi-grand-prix.1883646546561903802
 EXPECTED_TITLE|LA LIGA FEDERAL DE BÁSQUET DEFINIÓ LOS PRIMEROS LINEAMIENTOS PARA 2027
 K5698|https://ranasports.com.ar/assets/graphics/20261204-5698-liga-federal-2027-distribucion.svg
+
+
+RADAR NOTICIAS + EMBEDS — extraordinario 04/12/2026 11:08 ART
+2 altas verificadas, filas 5720–5721; 2 fotos visualizadas y 2 videos YouTube releídos. Última cronológica del lote: Juventus, 03/12 19:38. Total móvil al control: 51 notas.
+EXPECTED_TITLE|TOTTENHAM RESCATÓ UN EMPATE ANTE FULHAM CON MARCOS SENESI EN EL COMPLEMENTO
+K5720|https://www.youtube.com/watch?v=ct3d3Xqmm8E
+EXPECTED_TITLE|JUVENTUS ELIMINÓ A SASSUOLO Y AVANZÓ A LOS CUARTOS DE FINAL DE LA COPA ITALIA
+K5721|https://www.youtube.com/watch?v=17417rwQWA0
