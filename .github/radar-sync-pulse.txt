@@ -372,3 +372,16 @@ EXPECTED_TITLE|OVANDO Y ÁVILA ESTÁN EN DUDA PARA LA SEMIFINAL DE ROSARIO CENTR
 K5718|https://www.youtube.com/watch?v=TIbiTbXRlKU
 EXPECTED_TITLE|LA CORTE SUPREMA RECHAZÓ EL RECURSO DEL ESTADO Y MANTUVO LA CAUTELAR CONTRA LAS SAD
 K5719|https://ranasports.com.ar/assets/graphics/20261204-5719-sad-cronologia-judicial.svg
+
+
+RADAR EMBEDS — 04/12/2026 · cinco complementos nuevos, dos videos y tres gráficos. Auditoría de las últimas 24h solicitada por el usuario.
+EXPECTED_TITLE|MATHEU PIDIÓ UNIDAD EN INDEPENDIENTE TRAS LA ELIMINACIÓN DE LA RESERVA
+K5692|https://ranasports.com.ar/assets/graphics/20261204-5692-matheu-balance-previo.svg
+EXPECTED_TITLE|MARCONE POSTERGÓ SU RENOVACIÓN HASTA DESPUÉS DE LAS ELECCIONES DE INDEPENDIENTE
+K5693|https://ranasports.com.ar/assets/graphics/20261204-5693-marcone-elecciones-calendario.svg
+EXPECTED_TITLE|INDEPENDIENTE CAYÓ 3-0 ANTE BOCA Y QUEDÓ AFUERA DEL CLAUSURA DE RESERVA
+K5694|https://www.youtube.com/watch?v=0onnZcHA5eI
+EXPECTED_TITLE|VERSTAPPEN LIDERÓ LA PRIMERA PRÁCTICA DEL GRAN PREMIO DE ABU DHABI
+K5697|https://www.formula1.com/en/video/fp1-highlights-2026-abu-dhabi-grand-prix.1883646546561903802
+EXPECTED_TITLE|LA LIGA FEDERAL DE BÁSQUET DEFINIÓ LOS PRIMEROS LINEAMIENTOS PARA 2027
+K5698|https://ranasports.com.ar/assets/graphics/20261204-5698-liga-federal-2027-distribucion.svg
