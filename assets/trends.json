@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-04T08:23:16.275Z",
+  "updatedAt": "2026-12-04T17:25:47.256Z",
   "trends": [
     {
-      "query": "cristian medina",
-      "startedAt": "2026-12-04T08:00:00.000Z",
+      "query": "ribair rodríguez",
+      "startedAt": "2026-12-04T16:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "rockstar games gta vi",
-      "startedAt": "2026-12-04T05:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "nueva toyota hilux 2027",
-      "startedAt": "2026-12-04T03:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "trail blazers - jazz",
-      "startedAt": "2026-12-04T03:00:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "monterrey - guadalajara",
-      "startedAt": "2026-12-04T02:40:00.000Z",
+      "query": "galatasaray - rizespor",
+      "startedAt": "2026-12-04T16:20:00.000Z",
       "volume": 1000
     },
     {
-      "query": "opus dei",
-      "startedAt": "2026-12-04T02:40:00.000Z",
+      "query": "embarcación",
+      "startedAt": "2026-12-04T16:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "andy kusnetzoff",
-      "startedAt": "2026-12-04T02:30:00.000Z",
+      "query": "trabajo",
+      "startedAt": "2026-12-04T15:40:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "reglamento",
+      "startedAt": "2026-12-04T15:40:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "chino darín",
+      "startedAt": "2026-12-04T15:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "adrian suar",
-      "startedAt": "2026-12-04T02:30:00.000Z",
+      "query": "al-ahli saudi - al-faisaly",
+      "startedAt": "2026-12-04T15:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "edificio",
+      "startedAt": "2026-12-04T15:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "repartidor",
-      "startedAt": "2026-12-04T02:20:00.000Z",
-      "volume": 200
+      "query": "empleado público",
+      "startedAt": "2026-12-04T15:10:00.000Z",
+      "volume": 500
     },
     {
-      "query": "animal",
-      "startedAt": "2026-12-04T02:20:00.000Z",
-      "volume": 200
+      "query": "sarov",
+      "startedAt": "2026-12-04T14:20:00.000Z",
+      "volume": 500
     }
   ]
 }
