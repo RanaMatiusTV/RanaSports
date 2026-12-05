@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-04T17:25:47.256Z",
+  "updatedAt": "2026-12-05T00:11:23.509Z",
   "trends": [
     {
-      "query": "ribair rodríguez",
-      "startedAt": "2026-12-04T16:40:00.000Z",
-      "volume": 100
+      "query": "tiempo de mañana",
+      "startedAt": "2026-12-04T23:50:00.000Z",
+      "volume": 100000
     },
     {
-      "query": "galatasaray - rizespor",
-      "startedAt": "2026-12-04T16:20:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "embarcación",
-      "startedAt": "2026-12-04T16:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "trabajo",
-      "startedAt": "2026-12-04T15:40:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "reglamento",
-      "startedAt": "2026-12-04T15:40:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "chino darín",
-      "startedAt": "2026-12-04T15:40:00.000Z",
+      "query": "hawks - 76ers",
+      "startedAt": "2026-12-04T23:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "al-ahli saudi - al-faisaly",
-      "startedAt": "2026-12-04T15:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "edificio",
-      "startedAt": "2026-12-04T15:20:00.000Z",
+      "query": "pablo giralt",
+      "startedAt": "2026-12-04T23:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "empleado público",
-      "startedAt": "2026-12-04T15:10:00.000Z",
+      "query": "caf",
+      "startedAt": "2026-12-04T23:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "fecha de cobro anses",
+      "startedAt": "2026-12-04T23:30:00.000Z",
       "volume": 500
     },
     {
-      "query": "sarov",
-      "startedAt": "2026-12-04T14:20:00.000Z",
+      "query": "lunes 7 de diciembre es feriado",
+      "startedAt": "2026-12-04T23:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "rockstar gta vi pc",
+      "startedAt": "2026-12-04T23:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "star wars",
+      "startedAt": "2026-12-04T23:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "misil",
+      "startedAt": "2026-12-04T22:50:00.000Z",
       "volume": 500
+    },
+    {
+      "query": "wanda nara",
+      "startedAt": "2026-12-04T22:30:00.000Z",
+      "volume": 1000
     }
   ]
 }
