@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-05T16:36:13.472Z",
+  "updatedAt": "2026-12-05T22:50:44.731Z",
   "trends": [
     {
-      "query": "frosinone - inter",
-      "startedAt": "2026-12-05T16:10:00.000Z",
+      "query": "marlyne barrett",
+      "startedAt": "2026-12-05T22:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "posiciones de fc barcelona contra celta de vigo",
+      "startedAt": "2026-12-05T22:10:00.000Z",
+      "volume": 5000
+    },
+    {
+      "query": "rockstar gta vi pc",
+      "startedAt": "2026-12-05T22:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "cadena de supermercados",
+      "startedAt": "2026-12-05T22:00:00.000Z",
       "volume": 1000
     },
     {
-      "query": "2026",
-      "startedAt": "2026-12-05T16:10:00.000Z",
+      "query": "pronostico corrientes",
+      "startedAt": "2026-12-05T22:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "cuándo juega river",
+      "startedAt": "2026-12-05T21:50:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "roberto salvarezza",
+      "startedAt": "2026-12-05T21:30:00.000Z",
       "volume": 2000
     },
     {
-      "query": "clima puerto madryn",
-      "startedAt": "2026-12-05T16:10:00.000Z",
+      "query": "pronostico la plata",
+      "startedAt": "2026-12-05T21:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "bournemouth",
-      "startedAt": "2026-12-05T16:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "clima junin",
-      "startedAt": "2026-12-05T16:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "beca progresar diciembre",
-      "startedAt": "2026-12-05T15:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "rafaela",
-      "startedAt": "2026-12-05T15:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "javier mascherano",
-      "startedAt": "2026-12-05T15:40:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "united vs",
-      "startedAt": "2026-12-05T15:20:00.000Z",
+      "query": "teto medina",
+      "startedAt": "2026-12-05T21:20:00.000Z",
       "volume": 500
     },
     {
-      "query": "fortnite",
-      "startedAt": "2026-12-05T15:10:00.000Z",
-      "volume": 200
+      "query": "ldu quito - independiente del valle",
+      "startedAt": "2026-12-05T21:20:00.000Z",
+      "volume": 500
     }
   ]
 }
