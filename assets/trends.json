@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-05T00:11:23.509Z",
+  "updatedAt": "2026-12-05T07:42:10.293Z",
   "trends": [
     {
-      "query": "tiempo de mañana",
-      "startedAt": "2026-12-04T23:50:00.000Z",
-      "volume": 100000
-    },
-    {
-      "query": "hawks - 76ers",
-      "startedAt": "2026-12-04T23:50:00.000Z",
+      "query": "ruth empoderada",
+      "startedAt": "2026-12-05T07:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "pablo giralt",
-      "startedAt": "2026-12-04T23:40:00.000Z",
+      "query": "maxi lópez",
+      "startedAt": "2026-12-05T03:50:00.000Z",
       "volume": 100
     },
     {
-      "query": "caf",
-      "startedAt": "2026-12-04T23:30:00.000Z",
-      "volume": 200
+      "query": "nueva variante covid",
+      "startedAt": "2026-12-05T02:30:00.000Z",
+      "volume": 100
     },
     {
-      "query": "fecha de cobro anses",
-      "startedAt": "2026-12-04T23:30:00.000Z",
+      "query": "lockheed martin f-16 fighting falcon",
+      "startedAt": "2026-12-05T02:20:00.000Z",
       "volume": 500
     },
     {
-      "query": "lunes 7 de diciembre es feriado",
-      "startedAt": "2026-12-04T23:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "rockstar gta vi pc",
-      "startedAt": "2026-12-04T23:10:00.000Z",
+      "query": "lg boca",
+      "startedAt": "2026-12-05T02:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "star wars",
-      "startedAt": "2026-12-04T23:10:00.000Z",
+      "query": "haedo",
+      "startedAt": "2026-12-05T02:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "misil",
-      "startedAt": "2026-12-04T22:50:00.000Z",
+      "query": "marcelo palacios",
+      "startedAt": "2026-12-05T02:10:00.000Z",
       "volume": 500
     },
     {
-      "query": "wanda nara",
-      "startedAt": "2026-12-04T22:30:00.000Z",
+      "query": "alud",
+      "startedAt": "2026-12-05T02:00:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "mavericks - spurs",
+      "startedAt": "2026-12-05T01:50:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "universitario - sport huancayo",
+      "startedAt": "2026-12-05T01:20:00.000Z",
       "volume": 1000
     }
   ]
