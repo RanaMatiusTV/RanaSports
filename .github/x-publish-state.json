@@ -1,6 +1,70 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/gaudio-anuncio-que-buscara-los-regresos-de-tagliafico-y-barco-si-gana-las-elecciones/": {
+      "account": "main",
+      "title": "GAUDIO ANUNCIÓ QUE BUSCARÁ LOS REGRESOS DE TAGLIAFICO Y BARCO SI GANA LAS ELECCIONES",
+      "dueAt": "2026-12-05T02:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b136daf553e4aa09cda8b47",
+      "createdAt": "2026-12-05T01:49:35.716Z"
+    },
+    "https://ranasports.com.ar/futbol/el-kun-aguero-revelo-que-hablo-con-memphis-depay-para-llevarlo-a-independiente/": {
+      "account": "main",
+      "title": "EL KUN AGÜERO REVELÓ QUE HABLÓ CON MEMPHIS DEPAY PARA LLEVARLO A INDEPENDIENTE",
+      "dueAt": "2026-12-05T01:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b136dae553e4aa09cda8b1a",
+      "createdAt": "2026-12-05T01:49:34.666Z"
+    },
+    "https://ranasports.com.ar/f1/colapinto-explico-los-problemas-de-balance-del-alpine-y-apunto-a-mejorar-el-ultimo-sector/": {
+      "account": "f1",
+      "title": "COLAPINTO EXPLICÓ LOS PROBLEMAS DE BALANCE DEL ALPINE Y APUNTÓ A MEJORAR EL ÚLTIMO SECTOR",
+      "dueAt": "2026-12-05T02:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b136dada9e9f3efc0f0174f",
+      "createdAt": "2026-12-05T01:49:34.048Z"
+    },
+    "https://ranasports.com.ar/seleccion-argentina-sub-17/argentina-sub-17-se-medira-con-espana-el-lunes-en-los-cuartos-del-mundial/": {
+      "account": "sports",
+      "title": "ARGENTINA SUB-17 SE MEDIRÁ CON ESPAÑA EL LUNES EN LOS CUARTOS DEL MUNDIAL",
+      "dueAt": "2026-12-05T02:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b136dadeaa13026b62c6281",
+      "createdAt": "2026-12-05T01:49:33.466Z"
+    },
+    "https://ranasports.com.ar/futbol/facundo-medina-recibio-seis-fechas-de-suspension-por-su-cruce-con-gruda/": {
+      "account": "sports",
+      "title": "FACUNDO MEDINA RECIBIÓ SEIS FECHAS DE SUSPENSIÓN POR SU CRUCE CON GRUDA",
+      "dueAt": "2026-12-05T02:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b136dac440ea314294f49ec",
+      "createdAt": "2026-12-05T01:49:32.816Z"
+    },
+    "https://ranasports.com.ar/tenis/cuatro-argentinos-en-semifinales-y-campeon-asegurado-en-el-challenger-de-temuco/": {
+      "account": "sports",
+      "title": "CUATRO ARGENTINOS EN SEMIFINALES Y CAMPEÓN ASEGURADO EN EL CHALLENGER DE TEMUCO",
+      "dueAt": "2026-12-05T01:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b136dab440ea314294f49bb",
+      "createdAt": "2026-12-05T01:49:32.039Z"
+    },
+    "https://ranasports.com.ar/f1/verstappen-homenajeo-a-su-tio-fallecido-con-un-detalle-especial-en-el-casco/": {
+      "account": "f1",
+      "title": "VERSTAPPEN HOMENAJEÓ A SU TÍO FALLECIDO CON UN DETALLE ESPECIAL EN EL CASCO",
+      "dueAt": "2026-12-05T01:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b136daa7dfe7571aa1ad908",
+      "createdAt": "2026-12-05T01:49:31.011Z"
+    },
+    "https://ranasports.com.ar/seleccion-argentina-femenina/argentina-le-gano-2-1-a-uruguay-con-un-doblete-de-holzheier-y-cerro-el-ano/": {
+      "account": "sports",
+      "title": "ARGENTINA LE GANÓ 2-1 A URUGUAY CON UN DOBLETE DE HOLZHEIER Y CERRÓ EL AÑO",
+      "dueAt": "2026-12-05T01:49:28.483Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b136da8eaa13026b62c61bf",
+      "createdAt": "2026-12-05T01:49:29.593Z"
+    },
     "https://ranasports.com.ar/futbol/los-montiel-y-los-meza-dividiran-a-sus-familias-en-el-clasico-del-monumental/": {
       "account": "main",
       "title": "LOS MONTIEL Y LOS MEZA DIVIDIRÁN A SUS FAMILIAS EN EL CLÁSICO DEL MONUMENTAL",
@@ -4744,70 +4808,6 @@
       "mode": "shareNow",
       "bufferPostId": "6adc0ba70b5343d0705ce56d",
       "createdAt": "2026-10-24T01:36:41.559Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-abre-su-actividad-en-austin-con-dos-practicas-libres/": {
-      "account": "f1",
-      "title": "COLAPINTO ABRE SU ACTIVIDAD EN AUSTIN CON DOS PRÁCTICAS LIBRES",
-      "dueAt": "2026-10-24T00:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adbe9548b3d437ddc8d7541",
-      "createdAt": "2026-10-23T23:10:12.158Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-fue-17-en-la-primera-practica-de-austin-y-recibira-diez-puestos-de-penalizacion/": {
-      "account": "f1",
-      "title": "COLAPINTO FUE 17° EN LA PRIMERA PRÁCTICA DE AUSTIN Y RECIBIRÁ DIEZ PUESTOS DE PENALIZACIÓN",
-      "dueAt": "2026-10-23T23:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adbe9539acae620d820d3dd",
-      "createdAt": "2026-10-23T23:10:11.924Z"
-    },
-    "https://ranasports.com.ar/futbol/messi-recibio-el-premio-princesa-de-asturias-de-los-deportes-en-oviedo/": {
-      "account": "sports",
-      "title": "MESSI RECIBIÓ EL PREMIO PRINCESA DE ASTURIAS DE LOS DEPORTES EN OVIEDO",
-      "dueAt": "2026-10-24T00:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adbe9533d5b27036b570d4f",
-      "createdAt": "2026-10-23T23:10:11.175Z"
-    },
-    "https://ranasports.com.ar/polideportivo/suspendieron-provisionalmente-a-la-campeona-olimpica-peres-jepchirchir-por-un-control-de-epo/": {
-      "account": "sports",
-      "title": "SUSPENDIERON PROVISIONALMENTE A LA CAMPEONA OLÍMPICA PERES JEPCHIRCHIR POR UN CONTROL DE EPO",
-      "dueAt": "2026-10-23T23:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adbe9520b5343d07054a2d1",
-      "createdAt": "2026-10-23T23:10:10.322Z"
-    },
-    "https://ranasports.com.ar/boca/roskopf-conto-que-se-entero-por-twitter-de-su-venta-a-boca-y-hoy-busca-ser-campeon-en-bolivia/": {
-      "account": "sports",
-      "title": "ROSKOPF CONTÓ QUE SE ENTERÓ POR TWITTER DE SU VENTA A BOCA Y HOY BUSCA SER CAMPEÓN EN BOLIVIA",
-      "dueAt": "2026-10-23T23:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adbe9513d5b27036b570cfd",
-      "createdAt": "2026-10-23T23:10:09.657Z"
-    },
-    "https://ranasports.com.ar/futbol/argentina-goleo-5-1-a-marruecos-y-se-clasifico-a-octavos-del-mundial-sub-17-femenino/": {
-      "account": "sports",
-      "title": "ARGENTINA GOLEÓ 5-1 A MARRUECOS Y SE CLASIFICÓ A OCTAVOS DEL MUNDIAL SUB-17 FEMENINO",
-      "dueAt": "2026-10-23T23:10:07.173Z",
-      "mode": "shareNow",
-      "bufferPostId": "6adbe94fe4be8a4d862ceddf",
-      "createdAt": "2026-10-23T23:10:09.270Z"
-    },
-    "https://ranasports.com.ar/f1/los-27-puntos-de-colapinto-representan-casi-el-40-del-total-de-alpine/": {
-      "account": "f1",
-      "title": "LOS 27 PUNTOS DE COLAPINTO REPRESENTAN CASI EL 40% DEL TOTAL DE ALPINE",
-      "dueAt": "2026-10-23T20:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adbb26d0b5343d070487e43",
-      "createdAt": "2026-10-23T19:15:57.572Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-clasificara-el-sabado-a-las-18-en-el-gran-premio-de-estados-unidos/": {
-      "account": "f1",
-      "title": "COLAPINTO CLASIFICARÁ EL SÁBADO A LAS 18 EN EL GRAN PREMIO DE ESTADOS UNIDOS",
-      "dueAt": "2026-10-23T19:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adbb26d0b5343d070487e18",
-      "createdAt": "2026-10-23T19:15:57.106Z"
     }
   },
   "nextAt": {
