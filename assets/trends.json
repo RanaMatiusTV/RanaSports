@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-05T07:42:10.293Z",
+  "updatedAt": "2026-12-05T16:36:13.472Z",
   "trends": [
     {
-      "query": "ruth empoderada",
-      "startedAt": "2026-12-05T07:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "maxi lópez",
-      "startedAt": "2026-12-05T03:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "nueva variante covid",
-      "startedAt": "2026-12-05T02:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "lockheed martin f-16 fighting falcon",
-      "startedAt": "2026-12-05T02:20:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "lg boca",
-      "startedAt": "2026-12-05T02:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "haedo",
-      "startedAt": "2026-12-05T02:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "marcelo palacios",
-      "startedAt": "2026-12-05T02:10:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "alud",
-      "startedAt": "2026-12-05T02:00:00.000Z",
+      "query": "frosinone - inter",
+      "startedAt": "2026-12-05T16:10:00.000Z",
       "volume": 1000
     },
     {
-      "query": "mavericks - spurs",
-      "startedAt": "2026-12-05T01:50:00.000Z",
+      "query": "2026",
+      "startedAt": "2026-12-05T16:10:00.000Z",
       "volume": 2000
     },
     {
-      "query": "universitario - sport huancayo",
-      "startedAt": "2026-12-05T01:20:00.000Z",
-      "volume": 1000
+      "query": "clima puerto madryn",
+      "startedAt": "2026-12-05T16:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "bournemouth",
+      "startedAt": "2026-12-05T16:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "clima junin",
+      "startedAt": "2026-12-05T16:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "beca progresar diciembre",
+      "startedAt": "2026-12-05T15:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "rafaela",
+      "startedAt": "2026-12-05T15:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "javier mascherano",
+      "startedAt": "2026-12-05T15:40:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "united vs",
+      "startedAt": "2026-12-05T15:20:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "fortnite",
+      "startedAt": "2026-12-05T15:10:00.000Z",
+      "volume": 200
     }
   ]
 }
