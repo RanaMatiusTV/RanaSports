@@ -29,7 +29,7 @@
  async function renderBackup(url){
   if(!isXPost(url))return;
   const body=document.querySelector('#newsDetail .article-body');if(!body||body.querySelector('.x-backup-block'))return;
-  const id=xPostId(url);if(!id)return;
+  const id=xPostId(url);if(!id||Array.from(body.querySelectorAll('[data-tweet-id]')).some(node=>node.dataset.tweetId===id))return;
   const section=document.createElement('section');section.className='x-backup-block';
   const title=document.createElement('h3');title.textContent='PUBLICACIÓN EN X';title.style.margin='24px 0 10px';
   const wrap=document.createElement('div');wrap.className='x-embed';wrap.dataset.tweetId=id;
@@ -45,9 +45,10 @@
    const [head,...rows]=parseCSV(text);const keys=head.map(normalize);const ti=keys.indexOf('titulo'),xi=keys.indexOf('url x respaldo');
    if(ti<0||xi<0)return true;
    const wanted=normalize(h1.textContent);const row=rows.find(r=>normalize(r[ti])===wanted);const url=(row?.[xi]||'').trim();
-   if(url)await renderBackup(url);
+   if(url&&normalize(document.querySelector('#newsDetail h1')?.textContent)===wanted)await renderBackup(url);
   }catch{}
   return true;
  }
- let tries=0;const timer=setInterval(async()=>{tries++;if(await hydrate()||tries>30)clearInterval(timer);},250);
+ // Wait for the heading without launching overlapping CSV requests.
+ let tries=0;async function run(){if(await hydrate()||++tries>30)return;setTimeout(run,250);}run();
 })();
