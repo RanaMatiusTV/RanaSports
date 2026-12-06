@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-05T22:50:44.731Z",
+  "updatedAt": "2026-12-06T03:55:30.525Z",
   "trends": [
     {
-      "query": "marlyne barrett",
-      "startedAt": "2026-12-05T22:30:00.000Z",
-      "volume": 100
+      "query": "cruz azul - toluca",
+      "startedAt": "2026-12-06T03:00:00.000Z",
+      "volume": 500
     },
     {
-      "query": "posiciones de fc barcelona contra celta de vigo",
-      "startedAt": "2026-12-05T22:10:00.000Z",
-      "volume": 5000
-    },
-    {
-      "query": "rockstar gta vi pc",
-      "startedAt": "2026-12-05T22:10:00.000Z",
+      "query": "trail blazers - grizzlies",
+      "startedAt": "2026-12-06T03:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "cadena de supermercados",
-      "startedAt": "2026-12-05T22:00:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "pronostico corrientes",
-      "startedAt": "2026-12-05T22:00:00.000Z",
+      "query": "terapia intensiva rodrigo tapari",
+      "startedAt": "2026-12-06T03:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "cuándo juega river",
-      "startedAt": "2026-12-05T21:50:00.000Z",
+      "query": "terremoto",
+      "startedAt": "2026-12-06T02:10:00.000Z",
       "volume": 1000
     },
     {
-      "query": "roberto salvarezza",
-      "startedAt": "2026-12-05T21:30:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "pronostico la plata",
-      "startedAt": "2026-12-05T21:30:00.000Z",
+      "query": "dune",
+      "startedAt": "2026-12-06T02:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "teto medina",
-      "startedAt": "2026-12-05T21:20:00.000Z",
-      "volume": 500
+      "query": "máximo kirchner",
+      "startedAt": "2026-12-06T01:50:00.000Z",
+      "volume": 200
     },
     {
-      "query": "ldu quito - independiente del valle",
-      "startedAt": "2026-12-05T21:20:00.000Z",
-      "volume": 500
+      "query": "clima san luis",
+      "startedAt": "2026-12-06T01:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "cloud gaming",
+      "startedAt": "2026-12-06T01:40:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "talleres vs river plate",
+      "startedAt": "2026-12-06T01:40:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "nacional",
+      "startedAt": "2026-12-06T01:30:00.000Z",
+      "volume": 200
     }
   ]
 }
