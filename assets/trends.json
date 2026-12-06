@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-06T13:27:28.628Z",
+  "updatedAt": "2026-12-06T21:29:35.329Z",
   "trends": [
     {
-      "query": "etihad",
-      "startedAt": "2026-12-06T13:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "tiempo de hoy",
-      "startedAt": "2026-12-06T13:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "disney",
-      "startedAt": "2026-12-06T13:00:00.000Z",
+      "query": "atletico madrid",
+      "startedAt": "2026-12-06T21:10:00.000Z",
       "volume": 500
     },
     {
-      "query": "disney plus",
-      "startedAt": "2026-12-06T12:50:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "sorocayense",
-      "startedAt": "2026-12-06T12:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "hadjar",
-      "startedAt": "2026-12-06T12:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "agua",
-      "startedAt": "2026-12-06T12:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "abu dhabi",
-      "startedAt": "2026-12-06T12:40:00.000Z",
+      "query": "o'higgins - coquimbo unido",
+      "startedAt": "2026-12-06T21:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "alain prost",
-      "startedAt": "2026-12-06T12:40:00.000Z",
+      "query": "river plate - independiente",
+      "startedAt": "2026-12-06T21:00:00.000Z",
+      "volume": 20000
+    },
+    {
+      "query": "barcelona sc - macará",
+      "startedAt": "2026-12-06T21:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "el cronista",
-      "startedAt": "2026-12-06T12:40:00.000Z",
+      "query": "cobresal - colo-colo",
+      "startedAt": "2026-12-06T20:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "mclaren",
+      "startedAt": "2026-12-06T20:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "rockets - suns",
+      "startedAt": "2026-12-06T20:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "arsenal de sarandi",
+      "startedAt": "2026-12-06T20:00:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "milan vs",
+      "startedAt": "2026-12-06T20:00:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "posiciones de getafe cf contra valencia c. f.",
+      "startedAt": "2026-12-06T19:50:00.000Z",
       "volume": 200
     }
   ]
