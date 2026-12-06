@@ -342,7 +342,7 @@
  }
  function renderVideo(container,url){
   const embed=videoEmbedURL(url);if(!embed||container.querySelector('.video-embed,.x-embed'))return false;
-  const wrap=element('div','video-embed'),frame=element('iframe');frame.src=embed;frame.title='Contenido embebido de la noticia';frame.loading='lazy';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';wrap.append(frame);container.append(wrap);return true;
+  const wrap=element('div','video-embed'),frame=element('iframe');frame.src=embed;frame.title='Contenido embebido de la noticia';frame.loading='eager';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';wrap.append(frame);container.append(wrap);return true;
  }
  let xWidgetsPromise=null;
  function withXWidgets(){
@@ -377,7 +377,7 @@
    const params=new URLSearchParams({id,theme:'dark',dnt:'true',lang:'es'});
    frame.src='https://platform.twitter.com/embed/Tweet.html?'+params.toString();
    frame.title='Publicación de X relacionada con la noticia';
-   frame.loading='lazy';frame.referrerPolicy='strict-origin-when-cross-origin';
+    frame.loading='eager';frame.referrerPolicy='strict-origin-when-cross-origin';
    frame.setAttribute('scrolling','auto');frame.setAttribute('allow','fullscreen');
    host.replaceChildren(frame);
   }
@@ -485,7 +485,7 @@
   document.dispatchEvent(new CustomEvent('ranasports:football-navigation',{detail:menu}));
   return items;
  }
- function appendArticlePhoto(item){
+ function appendArticlePhoto(item,before=null){
   const candidates=fallbackVisualCandidates(item),primary=candidates.shift()||'';
   const figure=element('figure','article-photo');figure.style.display='none';const img=element('img','article-image');img.alt=item.title;img.width=800;img.height=450;img.decoding='async';img.referrerPolicy='no-referrer';
   const caption=element('figcaption','photo-credit',item.photoCredit?'Foto: '+item.photoCredit:'');
@@ -505,7 +505,7 @@
    }else showPanel();
   };
   img.addEventListener('load',()=>{syncCaption();figure.style.display='';});
-  figure.append(img,caption);detail.append(figure);
+  figure.append(img,caption);detail.insertBefore(figure,before);
   if(primary)imageWithFallback(img,primary,candidates,editorialFallback);else editorialFallback();
  }
  function requestedArticleId(){return new URL(location.href).searchParams.get('n')||window.RS_ARTICLE_ID||'';}
@@ -532,8 +532,16 @@
   const repeated=summary.length&&body.length>=summary.length&&summary.every((p,i)=>comparable(p)===comparable(body[i]));
   return [...summary,...(repeated?body.slice(summary.length):body)];
  }
+ let renderedDetailItem=null;
  function renderDetail(news){
-  const item=findRequested(news);detail.replaceChildren();
+  const item=findRequested(news),prior=renderedDetailItem;
+  const existingBody=detail.querySelector('.article-body');
+  const sameArticle=!!(item&&prior&&existingBody&&newsIdentity(item)===newsIdentity(prior));
+  if(sameArticle&&newsSignature(item)===newsSignature(prior)){
+   if(status){status.textContent='';status.hidden=true;}
+   return false;
+  }
+  if(!sameArticle){detail.replaceChildren();renderedDetailItem=null;}
   if(!item){
    if(!detailLookupSettled){if(status){status.hidden=false;status.textContent='Cargando noticia…';}return;}
    if(status){status.textContent='';status.hidden=true;}
@@ -547,17 +555,62 @@
   const ranaGolLink=link('https://www.youtube.com/@RanaMatiusTV','@RanaSports');
   ranaGolLink.title='Rana Gol en YouTube';ranaGolLink.setAttribute('aria-label','Rana Gol, canal de YouTube');
   authorInfo.append(document.createTextNode('Redacción '),ranaGolLink);
-  header.append(meta,heading,authorInfo);detail.append(header);appendArticlePhoto(item);
+  header.append(meta,heading,authorInfo);
+  if(sameArticle){
+   const oldHeader=detail.querySelector('.article-header');
+   if(!oldHeader||prior.sport!==item.sport){if(oldHeader)oldHeader.replaceWith(header);else detail.insertBefore(header,existingBody);}
+   const photoKey=x=>JSON.stringify([fallbackVisualCandidates(x),x.photoCredit,x.video,x.video2,x.sport,x.source]);
+   if(photoKey(prior)!==photoKey(item)||!detail.querySelector('.article-photo')){
+    detail.querySelector('.article-photo')?.remove();appendArticlePhoto(item,existingBody);
+   }
+  }else{detail.append(header);appendArticlePhoto(item);}
   document.querySelector('meta[name="author"]')?.setAttribute('content','Redacción RanaSports');
   const paragraphs=editorialParagraphs(item),articleText=paragraphs.join('\n\n');
-  const content=element('div','article-body');paragraphs.forEach((text,index)=>content.append(element('p',index===0?'article-summary':'article-paragraph',text)));
+  const content=sameArticle?existingBody:element('div','article-body');
+  if(!sameArticle||item.summary!==prior.summary||item.body!==prior.body){
+   for(const p of content.querySelectorAll(':scope > .article-summary,:scope > .article-paragraph'))p.remove();
+   const first=content.firstChild;
+   paragraphs.forEach((text,index)=>content.insertBefore(element('p',index===0?'article-summary':'article-paragraph',text),first));
+  }
   const embedURLs=[item.video,item.video2].filter((url,i,all)=>url&&url!==item.image&&all.indexOf(url)===i);
-  for(const url of embedURLs){const embedHost=element('div','article-embed-entry');if(renderEmbed(embedHost,url))content.append(embedHost);}
-  if(item.extraImage&&item.extraImage!==item.image&&item.extraImage!==item.video)renderSupplementalImage(content,item.extraImage);if(item.category==='f1'){const p=element('p');p.append(link('https://www.youtube.com/@RanaF1TV','🏎️ YouTube Rana F1','ghost-btn'));content.append(p);}detail.append(content);
+  // Keep existing player nodes connected across inline, daily and Sheets reconciliation.
+  const existing=new Map();
+  for(const host of content.querySelectorAll(':scope > .article-embed-entry')){
+   const url=host.dataset.embedUrl;
+   if(!url||!embedURLs.includes(url)||existing.has(url))host.remove();else existing.set(url,host);
+  }
+  const tail=()=>content.querySelector(':scope > .supplemental-image,:scope > .article-f1-link,:scope > .x-backup-block');
+  for(let i=0;i<embedURLs.length;i++){
+   const url=embedURLs[i];if(existing.has(url))continue;
+   const embedHost=element('div','article-embed-entry');embedHost.dataset.embedUrl=url;
+   if(renderEmbed(embedHost,url)){
+    const next=embedURLs.slice(i+1).map(key=>existing.get(key)).find(Boolean);
+    content.insertBefore(embedHost,next||tail()||null);existing.set(url,embedHost);
+   }
+  }
+  // Reorder existing players only when the DOM can preserve their playback state.
+  if(typeof content.moveBefore==='function'){
+   for(let i=embedURLs.length-2;i>=0;i--){
+    const host=existing.get(embedURLs[i]),next=existing.get(embedURLs[i+1]);
+    if(host&&next&&(host.compareDocumentPosition(next)&Node.DOCUMENT_POSITION_PRECEDING))content.moveBefore(host,next);
+   }
+  }
+  const extra=item.extraImage&&item.extraImage!==item.image&&item.extraImage!==item.video?item.extraImage:'';
+  const oldExtra=content.querySelector(':scope > .supplemental-image');
+  if(oldExtra&&oldExtra.querySelector('img')?.getAttribute('src')!==extra)oldExtra.remove();
+  if(extra&&!content.querySelector(':scope > .supplemental-image')){
+   if(renderSupplementalImage(content,extra)){
+    const added=content.querySelector(':scope > .supplemental-image');
+    const next=content.querySelector(':scope > .article-f1-link,:scope > .x-backup-block');if(next)content.insertBefore(added,next);
+   }
+  }
+  if(item.category==='f1'&&!content.querySelector(':scope > .article-f1-link')){const p=element('p','article-f1-link');p.append(link('https://www.youtube.com/@RanaF1TV','🏎️ YouTube Rana F1','ghost-btn'));content.append(p);}
+  if(!sameArticle)detail.append(content);
+  renderedDetailItem=item;
   const footer=element('footer','article-sources');
   if(item.source||item.sourceURL){const p=element('p','','Fuente: ');p.append(item.sourceURL?link(item.sourceURL,item.source||'Consultar fuente original'):document.createTextNode(item.source));footer.append(p);}
   if(item.note&&item.note!==articleURL(item)&&item.note!==item.sourceURL){const p=element('p');p.append(link(item.note,'Consultar la nota enlazada'));footer.append(p);}
-  const editorial=element('p');editorial.append(link(new URL('legal/politica-editorial.html',siteBase).href,'Política editorial'),' · ',link(new URL('legal/contacto.html',siteBase).href,'Solicitar una corrección'));footer.append(editorial);detail.append(footer);
+  const editorial=element('p');editorial.append(link(new URL('legal/politica-editorial.html',siteBase).href,'Política editorial'),' · ',link(new URL('legal/contacto.html',siteBase).href,'Solicitar una corrección'));footer.append(editorial);const oldFooter=detail.querySelector('.article-sources');if(oldFooter)oldFooter.replaceWith(footer);else detail.append(footer);
   document.title=item.title+' | RanaSports';const canonical=articleURL(item);if(new URL(location.href).searchParams.has('n')&&articleRoute(item)){try{history.replaceState(history.state,'',canonical+location.hash);window.RS_ARTICLE_ID=articleToken(item);}catch{}}const canon=document.querySelector('link[rel="canonical"]');if(canon)canon.href=canonical;document.querySelector('meta[name="robots"]')?.setAttribute('content','index,follow');
   const socialImage=fallbackVisualCandidates(item)[0]||new URL('assets/icon-512.png',siteBase).href;
   const values={'description':item.summary.slice(0,160),'og:title':document.title,'og:description':item.summary.slice(0,160),'og:url':canonical,'og:image':socialImage};for(const [k,v] of Object.entries(values)){const q=k.startsWith('og:')?`meta[property="${k}"]`:`meta[name="${k}"]`;const n=document.querySelector(q);if(n)n.content=v;}
@@ -605,7 +658,7 @@
   }
   news=news.filter(item=>!REVOKED_ARTICLE_IDS.has(articleToken(item))).sort((a,b)=>b.date-a.date);
   currentNews=news;
-  if(detail){renderDetail(news);document.dispatchEvent(new Event('ranasports:news-updated'));return;}if(!grid)return;const fragment=document.createDocumentFragment();
+  if(detail){if(renderDetail(news)!==false)document.dispatchEvent(new Event('ranasports:news-updated'));return;}if(!grid)return;const fragment=document.createDocumentFragment();
   const query=normalize(searchInput?.value||'');
   const eventOnly=decodeURIComponent(location.hash.slice(1))==='suramericanos-2026';
   let filtered=eventOnly?news.filter(item=>item.isSuramericanos):news;
@@ -836,6 +889,7 @@
   const inlineFound=typeof window.RS_ARTICLE_CSV==='string'&&showFastArticle(window.RS_ARTICLE_CSV);
   if(!inlineFound)try{const prior=localStorage.getItem(CACHE_KEY);if(prior)showFastArticle(prior);}catch{}
   (async()=>{
+   const livePromise=fetchRequestedFromSheet();
    { // Always reconcile the daily snapshot, even if inline CSV is present.
     const day=requestedLocalDay();
     if(day){
@@ -847,7 +901,7 @@
     }
    }
    // The inline snapshot is a speed optimization, never the editorial authority.
-   const live=await fetchRequestedFromSheet();
+   const live=await livePromise;
    const liveArticle=live?preserveArticleMedia(live,lastGoodNews):null;
    if(liveArticle){detailLookupSettled=true;if(!snapshot||!sameNewsFeed([liveArticle],lastGoodNews))render([liveArticle]);lastGoodNews=[liveArticle];snapshot=true;return;}
    await refresh();
