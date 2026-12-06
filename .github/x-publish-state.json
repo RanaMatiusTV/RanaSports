@@ -1,6 +1,54 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/automovilismo/santilli-pazos-y-pozner-ganaron-las-series-del-tc-pista-en-la-plata/": {
+      "account": "sports",
+      "title": "SANTILLI PAZOS Y POZNER GANARON LAS SERIES DEL TC PISTA EN LA PLATA",
+      "dueAt": "2026-12-06T20:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b15b4d0d2f760b73399f21b",
+      "createdAt": "2026-12-06T19:17:36.158Z"
+    },
+    "https://ranasports.com.ar/tenis/luciana-moyano-busca-el-titulo-del-w15-de-lima-ante-lizarazo/": {
+      "account": "sports",
+      "title": "LUCIANA MOYANO BUSCA EL TÍTULO DEL W15 DE LIMA ANTE LIZARAZO",
+      "dueAt": "2026-12-06T19:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b15b4cf0b3f568c37d2dca5",
+      "createdAt": "2026-12-06T19:17:35.628Z"
+    },
+    "https://ranasports.com.ar/futbol/la-sub-17-se-prepara-para-enfrentar-a-espana-en-los-cuartos-del-mundial/": {
+      "account": "sports",
+      "title": "LA SUB 17 SE PREPARA PARA ENFRENTAR A ESPAÑA EN LOS CUARTOS DEL MUNDIAL",
+      "dueAt": "2026-12-06T19:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b15b4ce53f3e69d92e30d89",
+      "createdAt": "2026-12-06T19:17:34.541Z"
+    },
+    "https://ranasports.com.ar/automovilismo/fritzler-gano-la-serie-mas-rapida-y-largara-adelante-en-la-final-del-tc/": {
+      "account": "sports",
+      "title": "FRITZLER GANÓ LA SERIE MÁS RÁPIDA Y LARGARÁ ADELANTE EN LA FINAL DEL TC",
+      "dueAt": "2026-12-06T19:17:32.516Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b15b4cc53f3e69d92e30d2e",
+      "createdAt": "2026-12-06T19:17:33.604Z"
+    },
+    "https://ranasports.com.ar/f1/verstappen-supero-a-piastri-en-la-penultima-vuelta-y-gano-en-abu-dhabi/": {
+      "account": "f1",
+      "title": "VERSTAPPEN SUPERÓ A PIASTRI EN LA PENÚLTIMA VUELTA Y GANÓ EN ABU DHABI",
+      "dueAt": "2026-12-06T20:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b15b4cbd2f760b73399ed89",
+      "createdAt": "2026-12-06T19:17:31.873Z"
+    },
+    "https://ranasports.com.ar/f2/alex-dunne-se-consagro-campeon-de-f2-y-ugochukwu-gano-la-ultima-carrera-en-abu-dhabi/": {
+      "account": "f1",
+      "title": "ALEX DUNNE SE CONSAGRÓ CAMPEÓN DE F2 Y UGOCHUKWU GANÓ LA ÚLTIMA CARRERA EN ABU DHABI",
+      "dueAt": "2026-12-06T19:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b15b4c9d2f760b73399ec88",
+      "createdAt": "2026-12-06T19:17:29.967Z"
+    },
     "https://ranasports.com.ar/f1/verstappen-bromeo-con-colapinto-sobre-jugar-con-messi-en-la-despedida-de-tevez/": {
       "account": "f1",
       "title": "VERSTAPPEN BROMEÓ CON COLAPINTO SOBRE JUGAR CON MESSI EN LA DESPEDIDA DE TEVEZ",
@@ -4760,54 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6add07306887a2efc1d13404",
       "createdAt": "2026-10-24T19:29:52.408Z"
-    },
-    "https://ranasports.com.ar/argentinos-en-el-exterior/taty-castellanos-busca-relanzarse-en-el-ascenso-ingles-con-west-ham/": {
-      "account": "sports",
-      "title": "TATY CASTELLANOS BUSCA RELANZARSE EN EL ASCENSO INGLÉS CON WEST HAM",
-      "dueAt": "2026-10-24T20:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add072f0b5343d0709c551f",
-      "createdAt": "2026-10-24T19:29:52.142Z"
-    },
-    "https://ranasports.com.ar/futbol/fabian-basualdo-recordo-como-se-convirtio-en-el-primer-representante-de-messi/": {
-      "account": "sports",
-      "title": "FABIÁN BASUALDO RECORDÓ CÓMO SE CONVIRTIÓ EN EL PRIMER REPRESENTANTE DE MESSI",
-      "dueAt": "2026-10-24T19:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add072fbd33ce99c33c198c",
-      "createdAt": "2026-10-24T19:29:51.645Z"
-    },
-    "https://ranasports.com.ar/futbol/argentina-cayo-1-0-ante-argelia-en-el-debut-del-mundial-sub-15/": {
-      "account": "sports",
-      "title": "ARGENTINA CAYÓ 1-0 ANTE ARGELIA EN EL DEBUT DEL MUNDIAL SUB-15",
-      "dueAt": "2026-10-24T19:29:49.132Z",
-      "mode": "shareNow",
-      "bufferPostId": "6add072d3d5b27036b9d6d1a",
-      "createdAt": "2026-10-24T19:29:51.227Z"
-    },
-    "https://ranasports.com.ar/f1/antonelli-quedo-a-42-milesimas-de-leclerc-pero-mercedes-aun-busca-equilibrio/": {
-      "account": "f1",
-      "title": "ANTONELLI QUEDÓ A 42 MILÉSIMAS DE LECLERC PERO MERCEDES AÚN BUSCA EQUILIBRIO",
-      "dueAt": "2026-10-24T17:40:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adcde948b3d437ddccc1acf",
-      "createdAt": "2026-10-24T16:36:36.446Z"
-    },
-    "https://ranasports.com.ar/f1/albon-perdio-20-vueltas-por-limites-de-pista-en-un-viernes-insolito-en-austin/": {
-      "account": "f1",
-      "title": "ALBON PERDIÓ 20 VUELTAS POR LÍMITES DE PISTA EN UN VIERNES INSÓLITO EN AUSTIN",
-      "dueAt": "2026-10-24T16:40:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adcde930b5343d070929348",
-      "createdAt": "2026-10-24T16:36:35.723Z"
-    },
-    "https://ranasports.com.ar/futbol/independiente-recibe-a-boca-en-un-partido-clave-para-los-dos-frentes/": {
-      "account": "main",
-      "title": "INDEPENDIENTE RECIBE A BOCA EN UN PARTIDO CLAVE PARA LOS DOS FRENTES",
-      "dueAt": "2026-10-24T12:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adca79d3d5b27036b84190d",
-      "createdAt": "2026-10-24T12:42:05.535Z"
     }
   },
   "nextAt": {
