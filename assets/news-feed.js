@@ -638,6 +638,13 @@
  const newsIdentity=item=>item.category+'\n'+item.date+'\n'+item.title;
  const newsSignature=item=>[newsIdentity(item),item.summary,item.body,item.source,item.sourceURL,item.note,item.image,item.video,item.video2,item.extraImage,item.candidateImage,item.featured?'1':'0',item.photoCredit,item.imageStatus].join('\n');
  const sameNewsFeed=(a,b)=>a.length===b.length&&a.every((item,index)=>newsSignature(item)===newsSignature(b[index]));
+ function preserveArticleMedia(item,previous){
+  const prior=previous.find(old=>newsIdentity(old)===newsIdentity(item));
+  if(!prior)return item;
+  const video=item.video||prior.video||'',video2=item.video2||prior.video2||'';
+  if(video===item.video&&video2===item.video2)return item;
+  return {...item,video,video2,hasYouTubeVideo:!!youtubeEmbedURL(video),hasFormula1Video:!!formula1EmbedURL(video),hasXPost:isXPost(video),hasVideo:!!video&&!isXPost(video),hasEmbed:!!(video||video2)};
+ }
  // Backfilled stories may be newly added while the maximum timestamp stays unchanged.
  function missingRecentNews(base,source){
   if(!base.length)return source;
@@ -778,11 +785,11 @@
      merged.hasFormula1Video=!!formula1EmbedURL(merged.video);
      merged.hasXPost=isXPost(merged.video);
      merged.hasVideo=!!merged.video&&!merged.hasXPost;
-     merged.hasEmbed=!!merged.video;
+     merged.hasEmbed=!!(merged.video||merged.video2);
      return merged;
     });
    };
-   const fresh=detail&&sheetArticle?authority.news.sort((a,b)=>b.date-a.date):enrichMedia(authority.news.sort((a,b)=>b.date-a.date));
+   const fresh=enrichMedia(authority.news.sort((a,b)=>b.date-a.date)).map(item=>detail?preserveArticleMedia(item,lastGoodNews):item);
    // Keep already-visible newer stories if any upstream source briefly lags.
    const protectedFeed=protectAgainstFeedRegression(fresh,lastGoodNews);
    let news=protectedFeed.news;
@@ -804,7 +811,8 @@
  // Enlaces antiguos: mostrar una copia local si existe y buscar solo las noticias del día.
  function showFastArticle(csvText){
   try{
-   const found=findRequested(readNews(csvText));
+   const raw=findRequested(readNews(csvText));
+   const found=raw?preserveArticleMedia(raw,lastGoodNews):null;
    if(!found)return false;
    if(!snapshot||!sameNewsFeed([found],lastGoodNews))render([found]);
    lastGoodNews=[found];snapshot=true;detailLookupSettled=true;
@@ -828,7 +836,7 @@
   const inlineFound=typeof window.RS_ARTICLE_CSV==='string'&&showFastArticle(window.RS_ARTICLE_CSV);
   if(!inlineFound)try{const prior=localStorage.getItem(CACHE_KEY);if(prior)showFastArticle(prior);}catch{}
   (async()=>{
-   if(!inlineFound){
+   { // Always reconcile the daily snapshot, even if inline CSV is present.
     const day=requestedLocalDay();
     if(day){
      try{
@@ -839,7 +847,8 @@
     }
    }
    // The inline snapshot is a speed optimization, never the editorial authority.
-   const liveArticle=await fetchRequestedFromSheet();
+   const live=await fetchRequestedFromSheet();
+   const liveArticle=live?preserveArticleMedia(live,lastGoodNews):null;
    if(liveArticle){detailLookupSettled=true;if(!snapshot||!sameNewsFeed([liveArticle],lastGoodNews))render([liveArticle]);lastGoodNews=[liveArticle];snapshot=true;return;}
    await refresh();
   })();
