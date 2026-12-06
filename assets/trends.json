@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-06T03:55:30.525Z",
+  "updatedAt": "2026-12-06T13:27:28.628Z",
   "trends": [
     {
-      "query": "cruz azul - toluca",
-      "startedAt": "2026-12-06T03:00:00.000Z",
+      "query": "etihad",
+      "startedAt": "2026-12-06T13:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "tiempo de hoy",
+      "startedAt": "2026-12-06T13:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "disney",
+      "startedAt": "2026-12-06T13:00:00.000Z",
       "volume": 500
     },
     {
-      "query": "trail blazers - grizzlies",
-      "startedAt": "2026-12-06T03:00:00.000Z",
+      "query": "disney plus",
+      "startedAt": "2026-12-06T12:50:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "sorocayense",
+      "startedAt": "2026-12-06T12:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "hadjar",
+      "startedAt": "2026-12-06T12:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "agua",
+      "startedAt": "2026-12-06T12:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "abu dhabi",
+      "startedAt": "2026-12-06T12:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "terapia intensiva rodrigo tapari",
-      "startedAt": "2026-12-06T03:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "terremoto",
-      "startedAt": "2026-12-06T02:10:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "dune",
-      "startedAt": "2026-12-06T02:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "máximo kirchner",
-      "startedAt": "2026-12-06T01:50:00.000Z",
+      "query": "alain prost",
+      "startedAt": "2026-12-06T12:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "clima san luis",
-      "startedAt": "2026-12-06T01:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "cloud gaming",
-      "startedAt": "2026-12-06T01:40:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "talleres vs river plate",
-      "startedAt": "2026-12-06T01:40:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "nacional",
-      "startedAt": "2026-12-06T01:30:00.000Z",
+      "query": "el cronista",
+      "startedAt": "2026-12-06T12:40:00.000Z",
       "volume": 200
     }
   ]
