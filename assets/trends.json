@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-06T21:29:35.329Z",
+  "updatedAt": "2026-12-07T02:53:29.414Z",
   "trends": [
     {
-      "query": "atletico madrid",
-      "startedAt": "2026-12-06T21:10:00.000Z",
+      "query": "enner valencia",
+      "startedAt": "2026-12-07T02:30:00.000Z",
       "volume": 500
     },
     {
-      "query": "o'higgins - coquimbo unido",
-      "startedAt": "2026-12-06T21:10:00.000Z",
+      "query": "voca",
+      "startedAt": "2026-12-07T02:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "7 de diciembre",
+      "startedAt": "2026-12-07T02:10:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "el litoral",
+      "startedAt": "2026-12-07T02:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "river plate - independiente",
-      "startedAt": "2026-12-06T21:00:00.000Z",
-      "volume": 20000
+      "query": "billie holiday",
+      "startedAt": "2026-12-07T02:10:00.000Z",
+      "volume": 100
     },
     {
-      "query": "barcelona sc - macará",
-      "startedAt": "2026-12-06T21:00:00.000Z",
+      "query": "porque no juega blanco en boca hoy",
+      "startedAt": "2026-12-07T02:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "posiciones de deportivo independiente medellín contra atlético nacional",
+      "startedAt": "2026-12-07T02:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "cobresal - colo-colo",
-      "startedAt": "2026-12-06T20:50:00.000Z",
+      "query": "nuggets - kings",
+      "startedAt": "2026-12-07T02:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "mclaren",
-      "startedAt": "2026-12-06T20:30:00.000Z",
+      "query": "bill gates",
+      "startedAt": "2026-12-07T02:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "rockets - suns",
-      "startedAt": "2026-12-06T20:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "arsenal de sarandi",
-      "startedAt": "2026-12-06T20:00:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "milan vs",
-      "startedAt": "2026-12-06T20:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "posiciones de getafe cf contra valencia c. f.",
-      "startedAt": "2026-12-06T19:50:00.000Z",
+      "query": "aire de santa fe",
+      "startedAt": "2026-12-07T02:00:00.000Z",
       "volume": 200
     }
   ]
