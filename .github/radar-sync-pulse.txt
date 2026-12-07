@@ -20,3 +20,18 @@ EXPECTED_TITLE|ARSENAL ELIMINÓ A DEPORTIVO ARMENIO POR PENALES Y JUGARÁ LA FIN
 Última fila insertada: ARSENAL — fila 5864.
 Imágenes: 12 URLs de fuente con crédito; 1 visualizada, 11 HTTP pendiente.
 Embeds: 1 oportunista; 11 pendientes.
+
+RADAR EMBEDS EXTRAORDINARIO — 06/12/2026 23:25 ART
+11 K nuevas verificadas; lote 5853–5864 completo: 12/12. Cuatro videos YouTube, un post de X, cinco imágenes complementarias/documentales, una gráfica propia; un video previo.
+EXPECTED_EMBED|5853|RIVER GOLEÓ 6-1 A INDEPENDIENTE Y ES FINALISTA CON CUATRO GOLES DE ÁNGEL CORREA|https://www.youtube.com/watch?v=bsWOWo0eHHo
+EXPECTED_EMBED|5854|BERAZATEGUI GANÓ EN SAN VICENTE Y SACÓ VENTAJA EN LA FINAL DEL REDUCIDO|https://alsurweb.ar/wp-content/uploads/2026/12/estr1.png
+EXPECTED_EMBED|5855|GORZELANY SUFRIÓ UNA FRACTURA Y SE PIERDE EL DEBUT DE LAS LEONAS EN LA PRO LEAGUE|https://ranasports.com.ar/assets/graphics/2026-12-06-5855-contexto.svg
+EXPECTED_EMBED|5856|COLAPINTO PALPITÓ LA DESPEDIDA DE TEVEZ Y BROMEÓ CON JUGAR AL LADO DE MESSI|https://x.com/SC_ESPN/status/2129554696918421980
+EXPECTED_EMBED|5857|RONALDO NAZÁRIO EXPRESÓ SU DESEO DE PARTICIPAR EN LA DESPEDIDA DE TEVEZ|https://www.youtube.com/watch?v=hO0uN-OkmQM
+EXPECTED_EMBED|5858|REAL MADRID RESCATÓ UN EMPATE CON DIEZ JUGADORES ANTE ATHLETIC CLUB|https://www.youtube.com/watch?v=4g9wAIiR9yk
+EXPECTED_EMBED|5859|VALERIO ABOIAN CONQUISTÓ EN BOGOTÁ SU PRIMER TÍTULO CHALLENGER|https://rtvc-informativo.s3.amazonaws.com/assets/public/styles/interna_articulo_desktop/public/2026-12/valerio-aboian.jpeg.webp?h=8436556a&itok=tcycek9o
+EXPECTED_EMBED|5860|LUCIANA MOYANO VENCIÓ A LIZARAZO Y SE QUEDÓ CON EL W15 DE LIMA|https://www.tenisalmaximo.pe/wp-content/uploads/2026/12/luciana_moyano_fpt-1.jpg
+EXPECTED_EMBED|5861|PALMEIRAS CAMPEÓN DE LA COPA DE BRASIL CON GOL DEL FLACO LÓPEZ|https://www.youtube.com/watch?v=5uHjubHdKGE
+EXPECTED_EMBED|5862|INDEPENDIENTE TAMBIÉN SUFRIÓ LAS MOLESTIAS POR LA PIROTECNIA DENUNCIADA POR DEPORTIVO MADRYN|https://jornada.us-sea-1.linodeobjects.com/imagenes/2026/12/6/428311_1_142527_lg.jpg
+EXPECTED_EMBED|5863|LEONEL PERNÍA ESTRENÓ EL BICAMPEONATO CON UN TRIUNFO EN EL PINAR|https://www.youtube.com/watch?v=dBL_ybLYd-Q
+EXPECTED_EMBED|5864|ARSENAL ELIMINÓ A DEPORTIVO ARMENIO POR PENALES Y JUGARÁ LA FINAL POR EL ASCENSO|https://deportv.gob.ar/thumbs/advf/imagenes/2026/12/6b160006a8742_1200.webp
