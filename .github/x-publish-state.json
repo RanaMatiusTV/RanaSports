@@ -1,6 +1,46 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/viera-pidio-disculpas-a-los-hinchas-de-independiente-tras-el-6-1/": {
+      "account": "main",
+      "title": "VIERA PIDIÓ DISCULPAS A LOS HINCHAS DE INDEPENDIENTE TRAS EL 6-1",
+      "dueAt": "2026-12-07T11:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b169a3784562ca6f2eec4af",
+      "createdAt": "2026-12-07T11:36:23.375Z"
+    },
+    "https://ranasports.com.ar/colon/colon-empato-con-tristan-suarez-y-definira-el-ascenso-ante-deportivo-madryn/": {
+      "account": "sports",
+      "title": "COLÓN EMPATÓ CON TRISTÁN SUÁREZ Y DEFINIRÁ EL ASCENSO ANTE DEPORTIVO MADRYN",
+      "dueAt": "2026-12-07T12:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b169a36e8cead1dff9f0f08",
+      "createdAt": "2026-12-07T11:36:22.900Z"
+    },
+    "https://ranasports.com.ar/futbol/arruabarrena-cuestiono-la-intervencion-del-var-tras-la-eliminacion-de-boca/": {
+      "account": "sports",
+      "title": "ARRUABARRENA CUESTIONÓ LA INTERVENCIÓN DEL VAR TRAS LA ELIMINACIÓN DE BOCA",
+      "dueAt": "2026-12-07T12:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b169a367efd394917f9af4f",
+      "createdAt": "2026-12-07T11:36:22.307Z"
+    },
+    "https://ranasports.com.ar/torneo-clausura/rosario-central-elimino-a-boca-por-2-0-y-se-metio-en-la-final-del-clausura/": {
+      "account": "sports",
+      "title": "ROSARIO CENTRAL ELIMINÓ A BOCA POR 2-0 Y SE METIÓ EN LA FINAL DEL CLAUSURA",
+      "dueAt": "2026-12-07T11:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b169a357efd394917f9aefd",
+      "createdAt": "2026-12-07T11:36:21.761Z"
+    },
+    "https://ranasports.com.ar/torneo-clausura/river-y-rosario-central-definiran-el-titulo-del-clausura-en-la-plata/": {
+      "account": "sports",
+      "title": "RIVER Y ROSARIO CENTRAL DEFINIRÁN EL TÍTULO DEL CLAUSURA EN LA PLATA",
+      "dueAt": "2026-12-07T11:36:19.734Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b169a337fdb9995a0872cfc",
+      "createdAt": "2026-12-07T11:36:20.821Z"
+    },
     "https://ranasports.com.ar/futbol/aguero-menciono-a-jorge-martinez-entre-los-posibles-colaboradores-de-nakis/": {
       "account": "main",
       "title": "AGÜERO MENCIONÓ A JORGE MARTÍNEZ ENTRE LOS POSIBLES COLABORADORES DE NAKIS",
@@ -4768,46 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6add57606887a2efc1e21866",
       "createdAt": "2026-10-25T01:12:00.728Z"
-    },
-    "https://ranasports.com.ar/boca/paredes-concentra-y-blanco-descansa/": {
-      "account": "sports",
-      "title": "PAREDES CONCENTRA Y BLANCO DESCANSA: LAS NOVEDADES DE BOCA PARA VISITAR A INDEPENDIENTE",
-      "dueAt": "2026-10-25T01:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add57606887a2efc1e21832",
-      "createdAt": "2026-10-25T01:12:00.413Z"
-    },
-    "https://ranasports.com.ar/futbol/independiente-tendria-a-abaldo-por-cabral-para-el-clasico-con-boca/": {
-      "account": "main",
-      "title": "INDEPENDIENTE TENDRÍA A ABALDO POR CABRAL PARA EL CLÁSICO CON BOCA",
-      "dueAt": "2026-10-24T22:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add31563d5b27036ba60d64",
-      "createdAt": "2026-10-24T22:29:42.843Z"
-    },
-    "https://ranasports.com.ar/f1/leclerc-sera-padre-y-aseguro-que-no-se-perdera-ningun-gran-premio/": {
-      "account": "f1",
-      "title": "LECLERC SERÁ PADRE Y ASEGURÓ QUE NO SE PERDERÁ NINGÚN GRAN PREMIO",
-      "dueAt": "2026-10-24T23:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add31556887a2efc1d9c481",
-      "createdAt": "2026-10-24T22:29:42.123Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-avanzo-a-q2-en-austin-quedo-15-y-largara-con-diez-puestos-de-penalizacion/": {
-      "account": "f1",
-      "title": "COLAPINTO AVANZÓ A Q2 EN AUSTIN, QUEDÓ 15° Y LARGARÁ CON DIEZ PUESTOS DE PENALIZACIÓN",
-      "dueAt": "2026-10-24T22:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add31558b3d437ddcde7cea",
-      "createdAt": "2026-10-24T22:29:41.693Z"
-    },
-    "https://ranasports.com.ar/boca/boca-podria-ser-multado-en-brasil-por-el-logo-de-betsson-en-el-maracana/": {
-      "account": "sports",
-      "title": "BOCA PODRÍA SER MULTADO EN BRASIL POR EL LOGO DE BETSSON EN EL MARACANÁ",
-      "dueAt": "2026-10-24T23:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add31546887a2efc1d9c458",
-      "createdAt": "2026-10-24T22:29:40.884Z"
     }
   },
   "nextAt": {
