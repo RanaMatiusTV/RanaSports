@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-07T02:53:29.414Z",
+  "updatedAt": "2026-12-07T13:18:57.592Z",
   "trends": [
     {
-      "query": "enner valencia",
-      "startedAt": "2026-12-07T02:30:00.000Z",
+      "query": "ultimátum",
+      "startedAt": "2026-12-07T13:00:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "aeronave",
+      "startedAt": "2026-12-07T12:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "lotería",
+      "startedAt": "2026-12-07T12:00:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "gaël monfils",
+      "startedAt": "2026-12-07T11:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "broma",
+      "startedAt": "2026-12-07T11:10:00.000Z",
+      "volume": 5000
+    },
+    {
+      "query": "loto",
+      "startedAt": "2026-12-07T10:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "mariano werner",
+      "startedAt": "2026-12-07T10:40:00.000Z",
       "volume": 500
     },
     {
-      "query": "voca",
-      "startedAt": "2026-12-07T02:20:00.000Z",
+      "query": "uca",
+      "startedAt": "2026-12-07T10:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "administración nacional de la seguridad social",
+      "startedAt": "2026-12-07T09:30:00.000Z",
+      "volume": 5000
+    },
+    {
+      "query": "charlene de mónaco",
+      "startedAt": "2026-12-07T09:10:00.000Z",
       "volume": 100
-    },
-    {
-      "query": "7 de diciembre",
-      "startedAt": "2026-12-07T02:10:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "el litoral",
-      "startedAt": "2026-12-07T02:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "billie holiday",
-      "startedAt": "2026-12-07T02:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "porque no juega blanco en boca hoy",
-      "startedAt": "2026-12-07T02:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "posiciones de deportivo independiente medellín contra atlético nacional",
-      "startedAt": "2026-12-07T02:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "nuggets - kings",
-      "startedAt": "2026-12-07T02:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "bill gates",
-      "startedAt": "2026-12-07T02:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "aire de santa fe",
-      "startedAt": "2026-12-07T02:00:00.000Z",
-      "volume": 200
     }
   ]
 }
