@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-08T03:11:06.776Z",
+  "updatedAt": "2026-12-08T14:22:11.492Z",
   "trends": [
     {
-      "query": "8 de diciembre que se celebra",
-      "startedAt": "2026-12-08T02:50:00.000Z",
-      "volume": 200
+      "query": "elon musk",
+      "startedAt": "2026-12-08T13:50:00.000Z",
+      "volume": 100
     },
     {
-      "query": "messi",
-      "startedAt": "2026-12-08T02:50:00.000Z",
-      "volume": 200
+      "query": "roberto cachanosky",
+      "startedAt": "2026-12-08T13:50:00.000Z",
+      "volume": 100
     },
     {
-      "query": "isack hadjar",
-      "startedAt": "2026-12-08T02:20:00.000Z",
-      "volume": 200
+      "query": "arnold schwarzenegger",
+      "startedAt": "2026-12-08T13:30:00.000Z",
+      "volume": 100
     },
     {
-      "query": "cascadia",
-      "startedAt": "2026-12-08T02:10:00.000Z",
-      "volume": 2000
+      "query": "clima salta",
+      "startedAt": "2026-12-08T13:30:00.000Z",
+      "volume": 100
     },
     {
-      "query": "nazareno casero",
-      "startedAt": "2026-12-08T02:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "gran mendoza",
-      "startedAt": "2026-12-08T01:50:00.000Z",
+      "query": "ruta 226",
+      "startedAt": "2026-12-08T13:20:00.000Z",
       "volume": 1000
     },
     {
-      "query": "rocio robles",
-      "startedAt": "2026-12-08T01:50:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "envejecimiento humano",
-      "startedAt": "2026-12-08T01:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "sergio berni",
-      "startedAt": "2026-12-08T01:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "presley gerber",
-      "startedAt": "2026-12-08T01:40:00.000Z",
+      "query": "dique de la viña",
+      "startedAt": "2026-12-08T13:20:00.000Z",
       "volume": 100
+    },
+    {
+      "query": "ucrania",
+      "startedAt": "2026-12-08T13:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "soledad alma misionera",
+      "startedAt": "2026-12-08T12:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "entradas final clausura 2026",
+      "startedAt": "2026-12-08T12:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "aerolíneas argentinas",
+      "startedAt": "2026-12-08T12:40:00.000Z",
+      "volume": 200
     }
   ]
 }
