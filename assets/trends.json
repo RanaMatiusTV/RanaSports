@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-07T13:18:57.592Z",
+  "updatedAt": "2026-12-08T03:11:06.776Z",
   "trends": [
     {
-      "query": "ultimátum",
-      "startedAt": "2026-12-07T13:00:00.000Z",
+      "query": "8 de diciembre que se celebra",
+      "startedAt": "2026-12-08T02:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "aeronave",
-      "startedAt": "2026-12-07T12:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "lotería",
-      "startedAt": "2026-12-07T12:00:00.000Z",
+      "query": "messi",
+      "startedAt": "2026-12-08T02:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "gaël monfils",
-      "startedAt": "2026-12-07T11:30:00.000Z",
+      "query": "isack hadjar",
+      "startedAt": "2026-12-08T02:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "broma",
-      "startedAt": "2026-12-07T11:10:00.000Z",
-      "volume": 5000
+      "query": "cascadia",
+      "startedAt": "2026-12-08T02:10:00.000Z",
+      "volume": 2000
     },
     {
-      "query": "loto",
-      "startedAt": "2026-12-07T10:50:00.000Z",
-      "volume": 100
+      "query": "nazareno casero",
+      "startedAt": "2026-12-08T02:10:00.000Z",
+      "volume": 200
     },
     {
-      "query": "mariano werner",
-      "startedAt": "2026-12-07T10:40:00.000Z",
+      "query": "gran mendoza",
+      "startedAt": "2026-12-08T01:50:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "rocio robles",
+      "startedAt": "2026-12-08T01:50:00.000Z",
       "volume": 500
     },
     {
-      "query": "uca",
-      "startedAt": "2026-12-07T10:40:00.000Z",
+      "query": "envejecimiento humano",
+      "startedAt": "2026-12-08T01:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "administración nacional de la seguridad social",
-      "startedAt": "2026-12-07T09:30:00.000Z",
-      "volume": 5000
+      "query": "sergio berni",
+      "startedAt": "2026-12-08T01:40:00.000Z",
+      "volume": 200
     },
     {
-      "query": "charlene de mónaco",
-      "startedAt": "2026-12-07T09:10:00.000Z",
+      "query": "presley gerber",
+      "startedAt": "2026-12-08T01:40:00.000Z",
       "volume": 100
     }
   ]
