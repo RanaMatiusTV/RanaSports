@@ -1,6 +1,70 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/hadjar-fue-el-mas-rapido-en-el-cierre-de-los-ensayos-de-abu-dabi/": {
+      "account": "f1",
+      "title": "HADJAR FUE EL MÁS RÁPIDO EN EL CIERRE DE LOS ENSAYOS DE ABU DABI",
+      "dueAt": "2026-12-09T00:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b188eaf9957367466414c38",
+      "createdAt": "2026-12-08T23:11:43.151Z"
+    },
+    "https://ranasports.com.ar/futbol/sacco-hablo-de-su-proyecto-para-independiente-y-del-deseo-de-repatriar-a-tagliafico/": {
+      "account": "main",
+      "title": "SACCO HABLÓ DE SU PROYECTO PARA INDEPENDIENTE Y DEL DESEO DE REPATRIAR A TAGLIAFICO",
+      "dueAt": "2026-12-09T00:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b188eae714dca048f7ed213",
+      "createdAt": "2026-12-08T23:11:42.298Z"
+    },
+    "https://ranasports.com.ar/futbol/viera-se-reunio-con-el-plantel-de-independiente-antes-del-receso/": {
+      "account": "main",
+      "title": "VIERA SE REUNIÓ CON EL PLANTEL DE INDEPENDIENTE ANTES DEL RECESO",
+      "dueAt": "2026-12-08T23:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b188ead57f83756bef264d2",
+      "createdAt": "2026-12-08T23:11:41.799Z"
+    },
+    "https://ranasports.com.ar/river/otamendi-no-necesito-estudios-y-river-evaluara-su-evolucion-antes-de-la-final/": {
+      "account": "sports",
+      "title": "OTAMENDI NO NECESITÓ ESTUDIOS Y RIVER EVALUARÁ SU EVOLUCIÓN ANTES DE LA FINAL",
+      "dueAt": "2026-12-09T00:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b188ead57f83756bef2648d",
+      "createdAt": "2026-12-08T23:11:41.233Z"
+    },
+    "https://ranasports.com.ar/f1/colapinto-completo-117-vueltas-en-el-ultimo-test-del-ano-en-abu-dabi/": {
+      "account": "f1",
+      "title": "COLAPINTO COMPLETÓ 117 VUELTAS EN EL ÚLTIMO TEST DEL AÑO EN ABU DABI",
+      "dueAt": "2026-12-08T23:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b188eaca1d1ece0f3d62a8b",
+      "createdAt": "2026-12-08T23:11:40.628Z"
+    },
+    "https://ranasports.com.ar/boca/la-hermana-de-paredes-revelo-sus-dudas-antes-del-regreso-del-volante-a-boca/": {
+      "account": "sports",
+      "title": "LA HERMANA DE PAREDES REVELÓ SUS DUDAS ANTES DEL REGRESO DEL VOLANTE A BOCA",
+      "dueAt": "2026-12-08T23:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b188eab99573674664144b0",
+      "createdAt": "2026-12-08T23:11:39.517Z"
+    },
+    "https://ranasports.com.ar/futbol/falcon-perez-dirigira-la-final-entre-river-y-rosario-central/": {
+      "account": "sports",
+      "title": "FALCÓN PÉREZ DIRIGIRÁ LA FINAL ENTRE RIVER Y ROSARIO CENTRAL",
+      "dueAt": "2026-12-08T23:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b188eaaa1d1ece0f3d627b5",
+      "createdAt": "2026-12-08T23:11:38.876Z"
+    },
+    "https://ranasports.com.ar/futbol/wayne-rooney-gano-un-reality-antes-de-la-despedida-de-carlos-tevez/": {
+      "account": "sports",
+      "title": "WAYNE ROONEY GANÓ UN REALITY ANTES DE LA DESPEDIDA DE CARLOS TEVEZ",
+      "dueAt": "2026-12-08T23:11:35.983Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b188ea71a78ad24fe794eab",
+      "createdAt": "2026-12-08T23:11:38.125Z"
+    },
     "https://ranasports.com.ar/futbol/angel-correa-es-el-sexto-jugador-de-river-en-marcar-cuatro-o-mas-goles-en-un-partido-en-este/": {
       "account": "sports",
       "title": "ÁNGEL CORREA ES EL SEXTO JUGADOR DE RIVER EN MARCAR CUATRO O MÁS GOLES EN UN PARTIDO EN ESTE SIGLO",
@@ -4744,70 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ade2d4f6887a2efc113f5eb",
       "createdAt": "2026-10-25T16:24:47.714Z"
-    },
-    "https://ranasports.com.ar/futbol/athletic-club-goleo-4-0-a-getafe-en-san-mames/": {
-      "account": "sports",
-      "title": "ATHLETIC CLUB GOLEÓ 4-0 A GETAFE EN SAN MAMÉS",
-      "dueAt": "2026-10-25T16:24:43.423Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ade2d4b8b3d437ddc17ea11",
-      "createdAt": "2026-10-25T16:24:45.595Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-definio-como-rara-su-clasificacion-en-austin-y-explico-los-problemas-del-alpine/": {
-      "account": "f1",
-      "title": "COLAPINTO DEFINIÓ COMO “RARA” SU CLASIFICACIÓN EN AUSTIN Y EXPLICÓ LOS PROBLEMAS DEL ALPINE",
-      "dueAt": "2026-10-25T12:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6addeacbbd33ce99c36c2c2c",
-      "createdAt": "2026-10-25T11:40:59.888Z"
-    },
-    "https://ranasports.com.ar/futbol/cipolletti-y-san-martin-de-formosa-definen-el-primer-ascenso-a-la-primera-nacional/": {
-      "account": "sports",
-      "title": "CIPOLLETTI Y SAN MARTÍN DE FORMOSA DEFINEN EL PRIMER ASCENSO A LA PRIMERA NACIONAL",
-      "dueAt": "2026-10-25T12:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6addeacb0b5343d070cccd1d",
-      "createdAt": "2026-10-25T11:40:59.582Z"
-    },
-    "https://ranasports.com.ar/f1/alpine-respaldo-a-colapinto-y-rechazo-los-dichos-de-clarkson/": {
-      "account": "f1",
-      "title": "ALPINE RESPALDÓ A COLAPINTO Y RECHAZÓ LOS DICHOS DE CLARKSON",
-      "dueAt": "2026-10-25T11:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6addeaca6887a2efc101b57f",
-      "createdAt": "2026-10-25T11:40:59.028Z"
-    },
-    "https://ranasports.com.ar/futbol/deportivo-madryn-goleo-4-1-a-san-telmo-en-la-primera-nacional/": {
-      "account": "sports",
-      "title": "DEPORTIVO MADRYN GOLEÓ 4-1 A SAN TELMO EN LA PRIMERA NACIONAL",
-      "dueAt": "2026-10-25T12:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6addeaca3d5b27036bcd95be",
-      "createdAt": "2026-10-25T11:40:58.790Z"
-    },
-    "https://ranasports.com.ar/futbol/rosario-central-vencio-2-0-a-huracan-se-clasifico-y-tomo-la-punta-de-la-tabla-anual/": {
-      "account": "sports",
-      "title": "ROSARIO CENTRAL VENCIÓ 2-0 A HURACÁN, SE CLASIFICÓ Y TOMÓ LA PUNTA DE LA TABLA ANUAL",
-      "dueAt": "2026-10-25T11:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6addeac8bd33ce99c36c2b2d",
-      "createdAt": "2026-10-25T11:40:57.134Z"
-    },
-    "https://ranasports.com.ar/messi/messi-entro-en-el-segundo-tiempo-pero-inter-miami-cayo-2-0-ante-new-york-red-bulls/": {
-      "account": "sports",
-      "title": "MESSI ENTRÓ EN EL SEGUNDO TIEMPO, PERO INTER MIAMI CAYÓ 2-0 ANTE NEW YORK RED BULLS",
-      "dueAt": "2026-10-25T11:40:54.417Z",
-      "mode": "shareNow",
-      "bufferPostId": "6addeac68b3d437ddc05a966",
-      "createdAt": "2026-10-25T11:40:56.540Z"
-    },
-    "https://ranasports.com.ar/f1/un-periodista-ingles-invitado-por-alpine-se-burlo-de-colapinto-y-genero-repudio/": {
-      "account": "f1",
-      "title": "UN PERIODISTA INGLÉS INVITADO POR ALPINE SE BURLÓ DE COLAPINTO Y GENERÓ REPUDIO",
-      "dueAt": "2026-10-25T07:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add9dd43d5b27036bbbda48",
-      "createdAt": "2026-10-25T06:12:36.959Z"
     }
   },
   "nextAt": {
