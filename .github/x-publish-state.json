@@ -1,6 +1,22 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/angel-correa-es-el-sexto-jugador-de-river-en-marcar-cuatro-o-mas-goles-en-un-partido-en-este/": {
+      "account": "sports",
+      "title": "ÁNGEL CORREA ES EL SEXTO JUGADOR DE RIVER EN MARCAR CUATRO O MÁS GOLES EN UN PARTIDO EN ESTE SIGLO",
+      "dueAt": "2026-12-08T13:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1802f38a30e5efa6cf598c",
+      "createdAt": "2026-12-08T13:15:31.590Z"
+    },
+    "https://ranasports.com.ar/futbol/river-presento-una-oferta-por-el-defensor-paraguayo-mauro-coronel/": {
+      "account": "sports",
+      "title": "RIVER PRESENTÓ UNA OFERTA POR EL DEFENSOR PARAGUAYO MAURO CORONEL",
+      "dueAt": "2026-12-08T13:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1802f28a30e5efa6cf592b",
+      "createdAt": "2026-12-08T13:15:31.046Z"
+    },
     "https://ranasports.com.ar/futbol/el-futuro-de-jadson-viera-quedo-comprometido-a-dias-de-las-elecciones/": {
       "account": "main",
       "title": "EL FUTURO DE JADSON VIERA QUEDÓ COMPROMETIDO A DÍAS DE LAS ELECCIONES",
@@ -4792,22 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6add9dd43d5b27036bbbda48",
       "createdAt": "2026-10-25T06:12:36.959Z"
-    },
-    "https://ranasports.com.ar/f1/la-grilla-definitiva-de-austin/": {
-      "account": "f1",
-      "title": "LA GRILLA DEFINITIVA DE AUSTIN: COLAPINTO LARGARÁ 21° Y ANTONELLI DESDE LA POLE",
-      "dueAt": "2026-10-25T06:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add9dd4bd33ce99c35a5e92",
-      "createdAt": "2026-10-25T06:12:36.453Z"
-    },
-    "https://ranasports.com.ar/futbol/franco-torres-se-ilusiono-con-gimnasia/": {
-      "account": "sports",
-      "title": "FRANCO TORRES SE ILUSIONÓ CON GIMNASIA: “ESTÁ PARA SALIR CAMPEÓN”",
-      "dueAt": "2026-10-25T07:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add9dd36887a2efc1ef438d",
-      "createdAt": "2026-10-25T06:12:36.033Z"
     }
   },
   "nextAt": {
