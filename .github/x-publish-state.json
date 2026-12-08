@@ -1,6 +1,54 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/el-futuro-de-jadson-viera-quedo-comprometido-a-dias-de-las-elecciones/": {
+      "account": "main",
+      "title": "EL FUTURO DE JADSON VIERA QUEDÓ COMPROMETIDO A DÍAS DE LAS ELECCIONES",
+      "dueAt": "2026-12-08T02:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b17656f633bd0885ba00c60",
+      "createdAt": "2026-12-08T02:03:27.554Z"
+    },
+    "https://ranasports.com.ar/f1/alpine-publico-su-analisis-del-ultimo-gran-premio-de-colapinto/": {
+      "account": "f1",
+      "title": "ALPINE PUBLICÓ SU ANÁLISIS DEL ÚLTIMO GRAN PREMIO DE COLAPINTO",
+      "dueAt": "2026-12-08T02:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b17656eb0e92e6cb1b14dde",
+      "createdAt": "2026-12-08T02:03:27.035Z"
+    },
+    "https://ranasports.com.ar/torneo-clausura/confirmaron-el-horario-de-la-final-entre-river-y-rosario-central/": {
+      "account": "sports",
+      "title": "CONFIRMARON EL HORARIO DE LA FINAL ENTRE RIVER Y ROSARIO CENTRAL",
+      "dueAt": "2026-12-08T03:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b17656efefd84487b303884",
+      "createdAt": "2026-12-08T02:03:26.457Z"
+    },
+    "https://ranasports.com.ar/futbol/paredes-hizo-su-balance-del-ano-y-les-dejo-un-mensaje-a-los-hinchas/": {
+      "account": "sports",
+      "title": "PAREDES HIZO SU BALANCE DEL AÑO Y LES DEJÓ UN MENSAJE A LOS HINCHAS",
+      "dueAt": "2026-12-08T02:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b17656dfefd84487b30382f",
+      "createdAt": "2026-12-08T02:03:25.935Z"
+    },
+    "https://ranasports.com.ar/futbol/dibu-martinez-volvio-a-cuestionar-el-descanso-previo-a-la-final-del-mundial/": {
+      "account": "sports",
+      "title": "DIBU MARTÍNEZ VOLVIÓ A CUESTIONAR EL DESCANSO PREVIO A LA FINAL DEL MUNDIAL",
+      "dueAt": "2026-12-08T02:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b17656db0e92e6cb1b14d69",
+      "createdAt": "2026-12-08T02:03:25.120Z"
+    },
+    "https://ranasports.com.ar/seleccion-argentina-sub-17/argentina-sub-17-perdio-por-penales-ante-espana-y-quedo-eliminada-del-mundial/": {
+      "account": "sports",
+      "title": "ARGENTINA SUB-17 PERDIÓ POR PENALES ANTE ESPAÑA Y QUEDÓ ELIMINADA DEL MUNDIAL",
+      "dueAt": "2026-12-08T02:03:22.413Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b17656a2b7208a761361b5e",
+      "createdAt": "2026-12-08T02:03:24.511Z"
+    },
     "https://ranasports.com.ar/futbol/viera-pidio-disculpas-a-los-hinchas-de-independiente-tras-el-6-1/": {
       "account": "main",
       "title": "VIERA PIDIÓ DISCULPAS A LOS HINCHAS DE INDEPENDIENTE TRAS EL 6-1",
@@ -4760,54 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6add9dd36887a2efc1ef438d",
       "createdAt": "2026-10-25T06:12:36.033Z"
-    },
-    "https://ranasports.com.ar/futbol/tristan-suarez-empato-1-1-con-almagro-tras-fallar-un-penal-polemico/": {
-      "account": "sports",
-      "title": "TRISTÁN SUÁREZ EMPATÓ 1-1 CON ALMAGRO TRAS FALLAR UN PENAL POLÉMICO",
-      "dueAt": "2026-10-25T06:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add9dd38b3d437ddcf3b4e5",
-      "createdAt": "2026-10-25T06:12:35.098Z"
-    },
-    "https://ranasports.com.ar/futbol/excursionistas-goleo-fue-campeon-y-volvio-a-la-primera-nacional-despues-de-54-anos/": {
-      "account": "sports",
-      "title": "EXCURSIONISTAS GOLEÓ, FUE CAMPEÓN Y VOLVIÓ A LA PRIMERA NACIONAL DESPUÉS DE 54 AÑOS",
-      "dueAt": "2026-10-25T06:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add9dd23d5b27036bbbd810",
-      "createdAt": "2026-10-25T06:12:34.621Z"
-    },
-    "https://ranasports.com.ar/futbol/san-lorenzo-empato-0-0-con-newell-s-y-sigue-fuera-de-los-playoffs/": {
-      "account": "sports",
-      "title": "SAN LORENZO EMPATÓ 0-0 CON NEWELL'S Y SIGUE FUERA DE LOS PLAYOFFS",
-      "dueAt": "2026-10-25T06:12:32.884Z",
-      "mode": "shareNow",
-      "bufferPostId": "6add9dd0bd33ce99c35a5c34",
-      "createdAt": "2026-10-25T06:12:33.980Z"
-    },
-    "https://ranasports.com.ar/argentinos-por-el-mundo/julian-alvarez-marco-el-gol-del-triunfo-del-atletico-de-madrid/": {
-      "account": "sports",
-      "title": "JULIÁN ÁLVAREZ MARCÓ EL GOL DEL TRIUNFO DEL ATLÉTICO DE MADRID",
-      "dueAt": "2026-10-25T02:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add5761bd33ce99c34cf27a",
-      "createdAt": "2026-10-25T01:12:01.963Z"
-    },
-    "https://ranasports.com.ar/f1/antonelli-hizo-la-pole-en-austin-con-verstappen-segundo-y-hadjar-tercero/": {
-      "account": "f1",
-      "title": "ANTONELLI HIZO LA POLE EN AUSTIN CON VERSTAPPEN SEGUNDO Y HADJAR TERCERO",
-      "dueAt": "2026-10-25T01:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add57606887a2efc1e2188f",
-      "createdAt": "2026-10-25T01:12:00.993Z"
-    },
-    "https://ranasports.com.ar/futbol/fifa-revivio-desde-el-aire-el-gol-de-lautaro-martinez-a-inglaterra/": {
-      "account": "sports",
-      "title": "FIFA REVIVIÓ DESDE EL AIRE EL GOL DE LAUTARO MARTÍNEZ A INGLATERRA",
-      "dueAt": "2026-10-25T01:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6add57606887a2efc1e21866",
-      "createdAt": "2026-10-25T01:12:00.728Z"
     }
   },
   "nextAt": {
