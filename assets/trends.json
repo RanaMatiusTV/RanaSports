@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-08T14:22:11.492Z",
+  "updatedAt": "2026-12-09T00:58:40.143Z",
   "trends": [
     {
-      "query": "elon musk",
-      "startedAt": "2026-12-08T13:50:00.000Z",
+      "query": "américa - bucaramanga",
+      "startedAt": "2026-12-09T00:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "emiliano martínez",
+      "startedAt": "2026-12-09T00:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "roberto cachanosky",
-      "startedAt": "2026-12-08T13:50:00.000Z",
+      "query": "jamie lee curtis",
+      "startedAt": "2026-12-09T00:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "fósil",
+      "startedAt": "2026-12-09T00:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "arnold schwarzenegger",
-      "startedAt": "2026-12-08T13:30:00.000Z",
-      "volume": 100
+      "query": "premio",
+      "startedAt": "2026-12-09T00:00:00.000Z",
+      "volume": 200
     },
     {
-      "query": "clima salta",
-      "startedAt": "2026-12-08T13:30:00.000Z",
-      "volume": 100
+      "query": "clima para amanhã",
+      "startedAt": "2026-12-09T00:00:00.000Z",
+      "volume": 200
     },
     {
-      "query": "ruta 226",
-      "startedAt": "2026-12-08T13:20:00.000Z",
+      "query": "vitico",
+      "startedAt": "2026-12-08T23:50:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "entrenador",
+      "startedAt": "2026-12-08T23:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "hawks - celtics",
+      "startedAt": "2026-12-08T23:30:00.000Z",
       "volume": 1000
     },
     {
-      "query": "dique de la viña",
-      "startedAt": "2026-12-08T13:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "ucrania",
-      "startedAt": "2026-12-08T13:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "soledad alma misionera",
-      "startedAt": "2026-12-08T12:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "entradas final clausura 2026",
-      "startedAt": "2026-12-08T12:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "aerolíneas argentinas",
-      "startedAt": "2026-12-08T12:40:00.000Z",
-      "volume": 200
+      "query": "weather tomorrow",
+      "startedAt": "2026-12-08T23:30:00.000Z",
+      "volume": 1000
     }
   ]
 }
