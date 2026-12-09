@@ -1,6 +1,22 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/mari-boya-completo-122-vueltas-en-los-tests-de-abu-dabi/": {
+      "account": "f1",
+      "title": "MARI BOYA COMPLETÓ 122 VUELTAS EN LOS TESTS DE ABU DABI",
+      "dueAt": "2026-12-09T02:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b18a4403fe2dc4fb4a54df7",
+      "createdAt": "2026-12-09T00:43:44.213Z"
+    },
+    "https://ranasports.com.ar/f1/ferrari-sufrio-contratiempos-mecanicos-en-los-tests-de-postemporada/": {
+      "account": "f1",
+      "title": "FERRARI SUFRIÓ CONTRATIEMPOS MECÁNICOS EN LOS TESTS DE POSTEMPORADA",
+      "dueAt": "2026-12-09T01:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b18a43e3fe2dc4fb4a54c3a",
+      "createdAt": "2026-12-09T00:43:42.599Z"
+    },
     "https://ranasports.com.ar/f1/hadjar-fue-el-mas-rapido-en-el-cierre-de-los-ensayos-de-abu-dabi/": {
       "account": "f1",
       "title": "HADJAR FUE EL MÁS RÁPIDO EN EL CIERRE DE LOS ENSAYOS DE ABU DABI",
@@ -4792,22 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ade2d51bd33ce99c37e41fe",
       "createdAt": "2026-10-25T16:24:49.978Z"
-    },
-    "https://ranasports.com.ar/futbol/newcastle-gano-2-0-en-su-visita-a-crystal-palace/": {
-      "account": "sports",
-      "title": "NEWCASTLE GANÓ 2-0 EN SU VISITA A CRYSTAL PALACE",
-      "dueAt": "2026-10-25T17:30:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ade2d516887a2efc113f666",
-      "createdAt": "2026-10-25T16:24:49.135Z"
-    },
-    "https://ranasports.com.ar/futbol/bournemouth-goleo-3-0-al-manchester-united-en-old-trafford/": {
-      "account": "sports",
-      "title": "BOURNEMOUTH GOLEÓ 3-0 AL MANCHESTER UNITED EN OLD TRAFFORD",
-      "dueAt": "2026-10-25T17:00:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ade2d4f6887a2efc113f5eb",
-      "createdAt": "2026-10-25T16:24:47.714Z"
     }
   },
   "nextAt": {
