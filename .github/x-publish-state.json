@@ -1,6 +1,38 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/tenis/rafael-nadal-puso-en-duda-que-djokovic-alcance-los-25-grand-slam/": {
+      "account": "sports",
+      "title": "RAFAEL NADAL PUSO EN DUDA QUE DJOKOVIC ALCANCE LOS 25 GRAND SLAM",
+      "dueAt": "2026-12-09T13:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b194e2e458ff35f2f6946fc",
+      "createdAt": "2026-12-09T12:48:46.750Z"
+    },
+    "https://ranasports.com.ar/torneo-clausura/confirmaron-los-precios-y-la-venta-de-entradas-para-la-final-entre-river-y-rosario-central/": {
+      "account": "sports",
+      "title": "CONFIRMARON LOS PRECIOS Y LA VENTA DE ENTRADAS PARA LA FINAL ENTRE RIVER Y ROSARIO CENTRAL",
+      "dueAt": "2026-12-09T13:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b194e2da65acd08fe71a59f",
+      "createdAt": "2026-12-09T12:48:45.973Z"
+    },
+    "https://ranasports.com.ar/godoy-cruz/pablo-de-muner-acordo-su-continuidad-en-godoy-cruz/": {
+      "account": "sports",
+      "title": "PABLO DE MUNER ACORDÓ SU CONTINUIDAD EN GODOY CRUZ",
+      "dueAt": "2026-12-09T12:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b194e2c41252ed6d1fe07ed",
+      "createdAt": "2026-12-09T12:48:45.028Z"
+    },
+    "https://ranasports.com.ar/tenis/filip-pieczonka-gano-en-25-minutos-e-igualo-un-record-del-circuito-atp/": {
+      "account": "sports",
+      "title": "FILIP PIECZONKA GANÓ EN 25 MINUTOS E IGUALÓ UN RÉCORD DEL CIRCUITO ATP",
+      "dueAt": "2026-12-09T12:48:41.732Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b194e29a65acd08fe71a489",
+      "createdAt": "2026-12-09T12:48:43.884Z"
+    },
     "https://ranasports.com.ar/f1/mari-boya-completo-122-vueltas-en-los-tests-de-abu-dabi/": {
       "account": "f1",
       "title": "MARI BOYA COMPLETÓ 122 VUELTAS EN LOS TESTS DE ABU DABI",
@@ -4776,38 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ade5aed8b3d437ddc24a1b9",
       "createdAt": "2026-10-25T19:39:25.203Z"
-    },
-    "https://ranasports.com.ar/futbol/temperley-mantiene-viva-la-pelea-por-un-lugar-en-la-final/": {
-      "account": "sports",
-      "title": "TEMPERLEY MANTIENE VIVA LA PELEA POR UN LUGAR EN LA FINAL",
-      "dueAt": "2026-10-25T20:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ade5aec6887a2efc1200172",
-      "createdAt": "2026-10-25T19:39:24.678Z"
-    },
-    "https://ranasports.com.ar/futbol/celta-y-betis-empataron-sin-goles-en-balaidos-y-repartieron-puntos/": {
-      "account": "sports",
-      "title": "CELTA Y BETIS EMPATARON SIN GOLES EN BALAÍDOS Y REPARTIERON PUNTOS",
-      "dueAt": "2026-10-25T20:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ade5aebbd33ce99c38a5a3e",
-      "createdAt": "2026-10-25T19:39:23.761Z"
-    },
-    "https://ranasports.com.ar/futbol/sunderland-y-leeds-empataron-0-0-bajo-fuertes-vientos-y-los-locales-siguen-ultimos/": {
-      "account": "sports",
-      "title": "SUNDERLAND Y LEEDS EMPATARON 0-0 BAJO FUERTES VIENTOS Y LOS LOCALES SIGUEN ÚLTIMOS",
-      "dueAt": "2026-10-25T19:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ade5aeae4be8a4d86c32c45",
-      "createdAt": "2026-10-25T19:39:22.311Z"
-    },
-    "https://ranasports.com.ar/tenis/rybakina-retuvo-el-titulo-de-ningbo-y-afianzo-su-numero-uno/": {
-      "account": "sports",
-      "title": "RYBAKINA RETUVO EL TÍTULO DE NINGBO Y AFIANZÓ SU NÚMERO UNO",
-      "dueAt": "2026-10-25T18:00:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ade2d51bd33ce99c37e41fe",
-      "createdAt": "2026-10-25T16:24:49.978Z"
     }
   },
   "nextAt": {
