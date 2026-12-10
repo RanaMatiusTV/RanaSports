@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-10T03:43:03.091Z",
+  "updatedAt": "2026-12-10T18:56:36.980Z",
   "trends": [
     {
-      "query": "sebastian presta",
-      "startedAt": "2026-12-10T03:20:00.000Z",
+      "query": "frío",
+      "startedAt": "2026-12-10T18:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "gonzalo plata",
-      "startedAt": "2026-12-10T03:00:00.000Z",
+      "query": "gemma triay",
+      "startedAt": "2026-12-10T18:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "beto cesar",
-      "startedAt": "2026-12-10T02:50:00.000Z",
+      "query": "romina uhrig",
+      "startedAt": "2026-12-10T18:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "lucas blondel",
-      "startedAt": "2026-12-10T02:40:00.000Z",
+      "query": "duki entradas",
+      "startedAt": "2026-12-10T18:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "otro dia perdido",
-      "startedAt": "2026-12-10T02:30:00.000Z",
+      "query": "gaston gaudio",
+      "startedAt": "2026-12-10T18:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "mike amigorena",
-      "startedAt": "2026-12-10T02:10:00.000Z",
+      "query": "plaza mitre",
+      "startedAt": "2026-12-10T18:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "maru botana",
-      "startedAt": "2026-12-10T02:10:00.000Z",
+      "query": "europa league",
+      "startedAt": "2026-12-10T17:50:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "conference league",
+      "startedAt": "2026-12-10T17:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "goty",
+      "startedAt": "2026-12-10T17:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "agustín canapino",
-      "startedAt": "2026-12-10T02:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "two strangers",
-      "startedAt": "2026-12-10T01:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "florencia kirchner",
-      "startedAt": "2026-12-10T01:20:00.000Z",
-      "volume": 500
+      "query": "jagiellonia białystok - crystal palace",
+      "startedAt": "2026-12-10T17:00:00.000Z",
+      "volume": 1000
     }
   ]
 }
