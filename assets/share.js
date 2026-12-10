@@ -1,9 +1,9 @@
 (() => {
-  const detail=document.querySelector('#newsDetail');
+  const detail=document.querySelector('[data-rs-share]')||document.querySelector('#newsDetail');
   if(!detail)return;
 
   const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const current=()=>({title:(detail.querySelector('h1')?.textContent||document.title||'RanaSports').trim(),url:location.href});
+  const current=()=>({title:(detail.querySelector('h1')?.textContent||document.title||'RanaSports').trim(),url:detail.dataset.rsShareUrl||location.href});
 
   function shareURL(base,title,url){
     const t=encodeURIComponent(title),u=encodeURIComponent(url);
