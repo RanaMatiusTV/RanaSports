@@ -4,6 +4,22 @@ const search = document.querySelector('#searchInput');
 const empty = document.querySelector('#emptyState');
 const sections = {ultimas:'Últimas noticias', independiente:'Rana Rojo', futbol:'Fútbol', f1:'F1', seleccion:'Selección Argentina masculina', 'seleccion-mayor':'Selección Argentina masculina — Mayor', 'seleccion-femenina':'Selección Argentina femenina', 'suramericanos-2026':'Juegos Suramericanos 2026', otros:'Más deportes', agenda:'Agenda'};
 let active = 'todas';
+const rrSections=[['','Todas'],['primera','Primera'],['mercado','Mercado de pases'],['inferiores','Inferiores'],['reserva','Reserva'],['copas','Copas'],['partidos','Partidos'],['plantel','Plantel y entrenamientos'],['institucional','Institucional'],['socios','Socios e hinchas'],['historia','Historia'],['notas','Notas y entrevistas'],['femenino','Fútbol femenino'],['futsal','Futsal'],['senior','Senior'],['deportes','Otros deportes']];
+const isRR=()=>active==='independiente'||active.startsWith('independiente:');
+function renderRanaRojoMenu(){
+ const feed=document.querySelector('#ultimas');if(!feed)return;
+ let menu=document.querySelector('#rrTopics');
+ if(!menu){menu=document.createElement('nav');menu.id='rrTopics';menu.className='rr-topics';menu.setAttribute('aria-label','Secciones de Rana Rojo');menu.hidden=true;
+ const title=document.createElement('p');title.className='rr-intro';title.textContent='Toda la actualidad del Club Atlético Independiente. Elegí qué querés leer.';
+ const links=document.createElement('div');links.className='rr-topic-links';
+ for(const [slug,label] of rrSections){const a=document.createElement('a');a.href='#independiente'+(slug?':'+slug:'');a.textContent=label;a.dataset.rrTopic=slug;links.append(a);}
+ menu.append(title,links);feed.querySelector('.section-heading')?.after(menu);}
+ menu.hidden=!isRR();
+ feed.classList.toggle('rana-rojo-view',isRR());
+ const topic=isRR()?active.split(':')[1]||'':'';
+ for(const a of menu.querySelectorAll('a')){const selected=a.dataset.rrTopic===topic;a.classList.toggle('active',selected);if(selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
+}
+
 let liveModule=document.querySelector('#en-vivo');
 if(!liveModule){liveModule=document.createElement('section');liveModule.id='en-vivo';liveModule.className='dashboard-module live-module';}
 const standingsModule=document.querySelector('#posiciones');
@@ -44,7 +60,7 @@ function layoutNews() {
  // Priorizar noticias recientes marcadas editorialmente Destacada=SI, sin fijarlas permanentemente.
  const recentFeatured=visible.find(card=>card.dataset.featured==='1' && publishedAt(card)>Date.now()-24*60*60*1000);
  const lead=(recentFeatured||replacement||rona||visible[0]);
- const featured=active==='todas'&&!search?.value.trim()&&lead?[lead]:[];
+ const featured=(active==='todas'||active==='independiente')&&!search?.value.trim()&&lead?[lead]:[];
  newsGrid.classList.toggle('no-featured',featured.length===0);newsGrid.classList.toggle('single-featured',featured.length===1);
  const selected=new Set(featured);const latest=visible.filter(card=>!selected.has(card));
  cards.forEach(card=>{card.classList.remove('lead-story','secondary-story','more-story');card.dataset.section=selected.has(card)?'featured':'latest';});
@@ -52,7 +68,7 @@ function layoutNews() {
  latest.forEach((card,index)=>{card.classList.add('more-story');card.style.setProperty('--more-row',Math.floor(index/3)+(featured.length?5:3));card.style.setProperty('--more-col',index%3+1);card.style.setProperty('--mobile-row',Math.floor(index/2)+(featured.length?6:4));card.style.setProperty('--mobile-col',(index%2)*3+1);});
  const notice=document.querySelector('#featuredNotice');if(notice)notice.hidden=featured.length>0||active!=='todas'||Boolean(search?.value.trim());
  moreTitle.hidden=false;moreTitle.textContent='ÚLTIMAS NOTICIAS';
- const modules=[standingsModule].filter(Boolean);
+ const modules=isRR()?[]:[standingsModule].filter(Boolean);
  const desktop=matchMedia('(min-width:1050px)').matches;
  const heroSide=(desktop&&featured.length===1)?latest.slice(0,2):[];
  const feedLatest=(desktop&&featured.length===1)?latest.slice(2):latest;
@@ -131,10 +147,12 @@ function apply() {
   if(agendaView&&frame&&!frame.getAttribute('src'))frame.src=frame.dataset.src;
  }
  if(agendaView&&agenda){
+  renderRanaRojoMenu();
   document.querySelectorAll('.desktop-nav a, .mobile-nav a, .drawer-nav a').forEach(link=>{const selected=link.getAttribute('href')==='#agenda';link.classList.toggle('active',selected);if(selected)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');});
   return;
  }
  const liveView=location.hash==='#en-vivo';
+ renderRanaRojoMenu();
  const q = normalize(search?.value.trim() || '');
  let count = 0;
  cards.forEach(card => {
@@ -142,7 +160,7 @@ function apply() {
   const tag=(csv,key)=>(','+(csv||'')+',').includes(','+key+',');
   let matchesSection=active==='todas'||matchesSpecial;
   if(active==='futbol')matchesSection=card.dataset.football==='1';
-  else if(active==='independiente')matchesSection=tag(card.dataset.clubs,'independiente');
+  else if(isRR()){const topic=active.split(':')[1];matchesSection=(card.dataset.rrClub==='1'||tag(card.dataset.clubs,'independiente'))&&(!topic||tag(card.dataset.rrTopics,topic));}
   else if(active.startsWith('club:'))matchesSection=tag(card.dataset.clubs,active.slice(5));
   else if(active.startsWith('torneo:'))matchesSection=tag(card.dataset.tournaments,active.slice(7));
   else if(active==='seleccion'||active==='seleccion-mayor')matchesSection=card.dataset.selection==='mayor';
@@ -158,8 +176,8 @@ function apply() {
  layoutNews();
  const key = liveView ? 'en-vivo' : active === 'todas' ? 'ultimas' : active;
  const heading = document.querySelector('#feedTitle');
- if (heading) heading.textContent = liveView?'EN VIVO':(active==='todas'&&!search?.value.trim()?'DESTACADAS':key==='independiente'?'Rana Rojo':sections[key] || (active.startsWith('club:')?'Club':active.startsWith('torneo:')?'Torneo':active.startsWith('seleccion-sub-')?'Selección Argentina '+active.slice(10).toUpperCase():sections.ultimas));
- document.querySelectorAll('.desktop-nav a, .mobile-nav a, .drawer-nav a').forEach(link => {const selected = link.hash && decodeURIComponent(link.hash.slice(1)) === key || (key === 'ultimas' && link.getAttribute('href') === './');link.classList.toggle('active',selected); if(selected) link.setAttribute('aria-current','true');else link.removeAttribute('aria-current');});
+ if (heading) heading.textContent = liveView?'EN VIVO':(active==='todas'&&!search?.value.trim()?'DESTACADAS':isRR()?'Rana Rojo'+(active.includes(':')?' · '+(rrSections.find(([slug])=>slug===active.split(':')[1])?.[1]||'Todas'):''):sections[key] || (active.startsWith('club:')?'Club':active.startsWith('torneo:')?'Torneo':active.startsWith('seleccion-sub-')?'Selección Argentina '+active.slice(10).toUpperCase():sections.ultimas));
+ document.querySelectorAll('.desktop-nav a, .mobile-nav a, .drawer-nav a').forEach(link => {const selected = link.hash && decodeURIComponent(link.hash.slice(1)) === (isRR()?'independiente':key) || (key === 'ultimas' && link.getAttribute('href') === './');link.classList.toggle('active',selected); if(selected) link.setAttribute('aria-current','true');else link.removeAttribute('aria-current');});
  const f1Channel = document.querySelector('#f1Channel');
  if (f1Channel) f1Channel.hidden = liveView || active !== 'f1';
  const presentations = document.querySelector('#presentations');
@@ -174,7 +192,7 @@ function applyHashFilter() {
  const key = decodeURIComponent(location.hash.slice(1)) || 'ultimas';
  if(key==='agenda'&&document.querySelector('#rsAgendaView')){active='todas';apply();document.querySelector('#rsAgendaView').scrollIntoView({behavior:'instant'});return;}
  if(key==='en-vivo'){active='todas';apply();liveModule?.scrollIntoView({behavior:'instant'});return;}
- if (!Object.hasOwn(sections, key)&&!key.startsWith('club:')&&!key.startsWith('torneo:')&&!key.startsWith('seleccion-sub-')&&!key.startsWith('deporte:')) return;
+ if (!Object.hasOwn(sections, key)&&!key.startsWith('independiente:')&&!key.startsWith('club:')&&!key.startsWith('torneo:')&&!key.startsWith('seleccion-sub-')&&!key.startsWith('deporte:')) return;
  active = key === 'ultimas' ? 'todas' : key;
  apply();
  if (location.hash) document.querySelector(key==='agenda'?'#agendaModule':'#ultimas')?.scrollIntoView({behavior: 'instant'});
