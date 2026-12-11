@@ -1,6 +1,70 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/lawson-conto-como-vivio-la-incertidumbre-sobre-su-continuidad-en-racing-bulls/": {
+      "account": "f1",
+      "title": "LAWSON CONTÓ CÓMO VIVIÓ LA INCERTIDUMBRE SOBRE SU CONTINUIDAD EN RACING BULLS",
+      "dueAt": "2026-12-11T11:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1bcd979ec8fcea655e9149",
+      "createdAt": "2026-12-11T10:16:55.506Z"
+    },
+    "https://ranasports.com.ar/f1/colapinto-a-los-mandos-de-un-avion-privado/": {
+      "account": "f1",
+      "title": "COLAPINTO, A LOS MANDOS DE UN AVIÓN PRIVADO: EL VIDEO QUE CIRCULA EN REDES",
+      "dueAt": "2026-12-11T10:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1bcd963075f3a7d02769d4",
+      "createdAt": "2026-12-11T10:16:54.814Z"
+    },
+    "https://ranasports.com.ar/futbol/las-encuestas-anticipan-una-eleccion-abierta-entre-las-agrupaciones-de-independiente/": {
+      "account": "main",
+      "title": "LAS ENCUESTAS ANTICIPAN UNA ELECCIÓN ABIERTA ENTRE LAS AGRUPACIONES DE INDEPENDIENTE",
+      "dueAt": "2026-12-11T11:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1bcd96e8ba298c78b5f708",
+      "createdAt": "2026-12-11T10:16:54.130Z"
+    },
+    "https://ranasports.com.ar/futbol/dibu-martinez-conto-como-atraveso-las-lesiones-de-los-ultimos-meses/": {
+      "account": "sports",
+      "title": "DIBU MARTÍNEZ CONTÓ CÓMO ATRAVESÓ LAS LESIONES DE LOS ÚLTIMOS MESES",
+      "dueAt": "2026-12-11T11:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1bcd953075f3a7d02769d0",
+      "createdAt": "2026-12-11T10:16:53.124Z"
+    },
+    "https://ranasports.com.ar/futbol/nahuel-banegas-se-disculpo-con-los-hinchas-tras-la-goleada-ante-river/": {
+      "account": "main",
+      "title": "NAHUEL BANEGAS SE DISCULPÓ CON LOS HINCHAS TRAS LA GOLEADA ANTE RIVER",
+      "dueAt": "2026-12-11T10:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1bcd9471b62b5b575fb4f3",
+      "createdAt": "2026-12-11T10:16:52.688Z"
+    },
+    "https://ranasports.com.ar/boca/marchesin-y-angel-romero-no-continuarian-en-boca-en-2027/": {
+      "account": "sports",
+      "title": "MARCHESÍN Y ÁNGEL ROMERO NO CONTINUARÍAN EN BOCA EN 2027",
+      "dueAt": "2026-12-11T10:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1bcd9453133fb5cc3e8564",
+      "createdAt": "2026-12-11T10:16:52.179Z"
+    },
+    "https://ranasports.com.ar/velez-sarsfield/gustavo-quinteros-gano-terreno-para-volver-a-dirigir-a-velez/": {
+      "account": "sports",
+      "title": "GUSTAVO QUINTEROS GANÓ TERRENO PARA VOLVER A DIRIGIR A VÉLEZ",
+      "dueAt": "2026-12-11T10:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1bcd9353133fb5cc3e8563",
+      "createdAt": "2026-12-11T10:16:51.644Z"
+    },
+    "https://ranasports.com.ar/ajedrez/historico/": {
+      "account": "sports",
+      "title": "HISTÓRICO: FAUSTINO ORO ES EL CAMPEÓN ARGENTINO MÁS JOVEN DE LA HISTORIA",
+      "dueAt": "2026-12-11T10:16:48.763Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b1bcd909ec8fcea655e8d8e",
+      "createdAt": "2026-12-11T10:16:50.843Z"
+    },
     "https://ranasports.com.ar/f1/la-fia-confirmo-el-regreso-de-los-motores-v8-a-la-formula-1-para-2030/": {
       "account": "f1",
       "title": "LA FIA CONFIRMÓ EL REGRESO DE LOS MOTORES V8 A LA FÓRMULA 1 PARA 2030",
@@ -4744,70 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6adf6112c19bb19045b0d9b1",
       "createdAt": "2026-10-26T14:17:55.069Z"
-    },
-    "https://ranasports.com.ar/futbol/velez-goleo-5-0-a-central-cordoba-con-un-triplete-de-ronaldo-martinez/": {
-      "account": "sports",
-      "title": "VÉLEZ GOLEÓ 5-0 A CENTRAL CÓRDOBA CON UN TRIPLETE DE RONALDO MARTÍNEZ",
-      "dueAt": "2026-10-26T14:17:52.497Z",
-      "mode": "shareNow",
-      "bufferPostId": "6adf6110c19bb19045b0d8cd",
-      "createdAt": "2026-10-26T14:17:54.629Z"
-    },
-    "https://ranasports.com.ar/f1/antonelli-puede-ser-campeon-de-la-formula-1-en-mexico/": {
-      "account": "f1",
-      "title": "ANTONELLI PUEDE SER CAMPEÓN DE LA FÓRMULA 1 EN MÉXICO",
-      "dueAt": "2026-10-26T14:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adf610f13bbb91ebaf2bd41",
-      "createdAt": "2026-10-26T14:17:51.895Z"
-    },
-    "https://ranasports.com.ar/f1/un-cambio-en-la-parrilla-de-austin-beneficio-a-colapinto-antes-de-la-largada/": {
-      "account": "f1",
-      "title": "UN CAMBIO EN LA PARRILLA DE AUSTIN BENEFICIÓ A COLAPINTO ANTES DE LA LARGADA",
-      "dueAt": "2026-10-26T06:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adef17fd62a2f4f0043b6c0",
-      "createdAt": "2026-10-26T06:21:51.919Z"
-    },
-    "https://ranasports.com.ar/futbol/boca-no-podra-ser-campeon-de-la-tabla-anual-en-el-superclasico/": {
-      "account": "sports",
-      "title": "BOCA NO PODRÁ SER CAMPEÓN DE LA TABLA ANUAL EN EL SUPERCLÁSICO",
-      "dueAt": "2026-10-26T07:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adef17ecacf63ab0ac22423",
-      "createdAt": "2026-10-26T06:21:51.024Z"
-    },
-    "https://ranasports.com.ar/futbol/arruabarrena-rechazo-la-suerte-de-campeon-de-boca/": {
-      "account": "sports",
-      "title": "ARRUABARRENA RECHAZÓ LA “SUERTE DE CAMPEÓN” DE BOCA: “ACÁ CON EL CULO NO SE GANA”",
-      "dueAt": "2026-10-26T06:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adef17ed62a2f4f0043b67d",
-      "createdAt": "2026-10-26T06:21:50.625Z"
-    },
-    "https://ranasports.com.ar/messi/mateo-messi-marco-un-golazo-y-fue-campeon-con-inter-miami-sub-12/": {
-      "account": "sports",
-      "title": "MATEO MESSI MARCÓ UN GOLAZO Y FUE CAMPEÓN CON INTER MIAMI SUB 12",
-      "dueAt": "2026-10-26T06:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adef17debc709901afc0863",
-      "createdAt": "2026-10-26T06:21:49.748Z"
-    },
-    "https://ranasports.com.ar/futbol/boca-goleo-al-city-newell-s-vencio-al-arsenal-y-river-empato-en-la-messi-cup/": {
-      "account": "sports",
-      "title": "BOCA GOLEÓ AL CITY, NEWELL'S VENCIÓ AL ARSENAL Y RIVER EMPATÓ EN LA MESSI CUP",
-      "dueAt": "2026-10-26T06:21:47.281Z",
-      "mode": "shareNow",
-      "bufferPostId": "6adef17bebc709901afc0829",
-      "createdAt": "2026-10-26T06:21:49.412Z"
-    },
-    "https://ranasports.com.ar/futbol/viera-explico-la-suplencia-de-rey-y-cuestiono-al-arbitraje-tras-caer-ante-boca/": {
-      "account": "main",
-      "title": "VIERA EXPLICÓ LA SUPLENCIA DE REY Y CUESTIONÓ AL ARBITRAJE TRAS CAER ANTE BOCA",
-      "dueAt": "2026-10-26T02:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adea90e8b3d437ddc39f406",
-      "createdAt": "2026-10-26T01:12:46.903Z"
     }
   },
   "nextAt": {
