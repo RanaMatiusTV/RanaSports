@@ -656,7 +656,7 @@
   if(!tags.length)tags.push('primera');
   return tags;
  }
- function isRanaRojo(item){return item.category==='independiente'||item.footballInfo.clubs.includes('independiente');}
+ function isRanaRojo(item){return item.category==='independiente';}
  function footballArchiveRoute(){
   const section=decodeURIComponent(location.hash.slice(1));
   return section==='futbol'||section==='seleccion'||section==='seleccion-mayor'||section==='seleccion-femenina'||(section==='independiente'||section.startsWith('independiente:'))||section.startsWith('club:')||section.startsWith('torneo:')||section.startsWith('seleccion-sub-');
