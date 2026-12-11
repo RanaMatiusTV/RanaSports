@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-10T18:56:36.980Z",
+  "updatedAt": "2026-12-11T09:42:43.427Z",
   "trends": [
     {
-      "query": "frío",
-      "startedAt": "2026-12-10T18:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "gemma triay",
-      "startedAt": "2026-12-10T18:40:00.000Z",
+      "query": "pronostico parana",
+      "startedAt": "2026-12-11T09:10:00.000Z",
       "volume": 100
     },
     {
-      "query": "romina uhrig",
-      "startedAt": "2026-12-10T18:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "duki entradas",
-      "startedAt": "2026-12-10T18:20:00.000Z",
+      "query": "pronostico rosario",
+      "startedAt": "2026-12-11T09:10:00.000Z",
       "volume": 100
     },
     {
-      "query": "gaston gaudio",
-      "startedAt": "2026-12-10T18:20:00.000Z",
-      "volume": 100
+      "query": "vehículo",
+      "startedAt": "2026-12-11T08:30:00.000Z",
+      "volume": 500
     },
     {
-      "query": "plaza mitre",
-      "startedAt": "2026-12-10T18:10:00.000Z",
+      "query": "ace attorney",
+      "startedAt": "2026-12-11T04:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "europa league",
-      "startedAt": "2026-12-10T17:50:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "conference league",
-      "startedAt": "2026-12-10T17:50:00.000Z",
+      "query": "metacritic",
+      "startedAt": "2026-12-11T04:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "goty",
-      "startedAt": "2026-12-10T17:40:00.000Z",
+      "query": "clippers - rockets",
+      "startedAt": "2026-12-11T04:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "injustice 3",
+      "startedAt": "2026-12-11T03:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "jagiellonia białystok - crystal palace",
-      "startedAt": "2026-12-10T17:00:00.000Z",
-      "volume": 1000
+      "query": "persona 6",
+      "startedAt": "2026-12-11T03:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "tim sweeney",
+      "startedAt": "2026-12-11T03:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "armored core",
+      "startedAt": "2026-12-11T03:20:00.000Z",
+      "volume": 200
     }
   ]
 }
