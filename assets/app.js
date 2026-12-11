@@ -4,7 +4,7 @@ const search = document.querySelector('#searchInput');
 const empty = document.querySelector('#emptyState');
 const sections = {ultimas:'Últimas noticias', independiente:'Rana Rojo', futbol:'Fútbol', f1:'F1', seleccion:'Selección Argentina masculina', 'seleccion-mayor':'Selección Argentina masculina — Mayor', 'seleccion-femenina':'Selección Argentina femenina', 'suramericanos-2026':'Juegos Suramericanos 2026', otros:'Más deportes', agenda:'Agenda'};
 let active = 'todas';
-const rrSections=[['','Todas'],['primera','Primera'],['mercado','Mercado de pases'],['inferiores','Inferiores'],['reserva','Reserva'],['copas','Copas'],['partidos','Partidos'],['plantel','Plantel y entrenamientos'],['institucional','Institucional'],['socios','Socios e hinchas'],['historia','Historia'],['notas','Notas y entrevistas'],['femenino','Fútbol femenino'],['futsal','Futsal'],['senior','Senior'],['deportes','Otros deportes']];
+const rrSections=[['','Todas'],['primera','Primera'],['mercado','Mercado de pases'],['inferiores','Inferiores'],['reserva','Reserva'],['copas','Copas'],['partidos','Partidos'],['plantel','Plantel y entrenamientos'],['institucional','Institucional'],['socios','Socios e hinchas'],['historia','Historia'],['notas','Notas y entrevistas'],['femenino','Fútbol femenino'],['futsal','Futsal'],['senior','Senior'],['deportes','Deportes del club']];
 const isRR=()=>active==='independiente'||active.startsWith('independiente:');
 function renderRanaRojoMenu(){
  const feed=document.querySelector('#ultimas');if(!feed)return;
