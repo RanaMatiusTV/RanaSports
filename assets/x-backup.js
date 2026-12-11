@@ -38,17 +38,26 @@
   if(!window.twttr?.widgets?.createTweet){section.remove();return;}
   try{const rendered=await window.twttr.widgets.createTweet(id,wrap,{theme:'dark',dnt:true,align:'center'});if(!rendered)section.remove();}catch{section.remove();}
  }
- async function hydrate(){
-  const h1=document.querySelector('#newsDetail h1');if(!h1)return false;
-  try{
-   const text=await fetch(CSV_URL,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('CSV');return r.text();});
-   const [head,...rows]=parseCSV(text);const keys=head.map(normalize);const ti=keys.indexOf('titulo'),xi=keys.indexOf('url x respaldo');
-   if(ti<0||xi<0)return true;
-   const wanted=normalize(h1.textContent);const row=rows.find(r=>normalize(r[ti])===wanted);const url=(row?.[xi]||'').trim();
-   if(url&&normalize(document.querySelector('#newsDetail h1')?.textContent)===wanted)await renderBackup(url);
-  }catch{}
-  return true;
+ // The article feed already contains the backup URL, including live Sheets updates.
+ // Avoid a second full-sheet download and defer the widget until needed.
+ let scheduled='';
+ function hydrate(){
+  const item=window.RS_ARTICLE_DATA;
+  const url=item?.backupX;
+  if(!isXPost(url)||scheduled===url)return;
+  const body=document.querySelector('#newsDetail .article-body');
+  if(!body)return;
+  scheduled=url;
+  if(!('IntersectionObserver' in window)){renderBackup(url);return;}
+  const observer=new IntersectionObserver(entries=>{
+   if(entries.some(entry=>entry.isIntersecting)){
+    observer.disconnect();
+    if(body.isConnected&&window.RS_ARTICLE_DATA?.backupX===url)renderBackup(url);
+   }
+  },{rootMargin:'350px 0px'});
+  const target=body.lastElementChild||body;
+  observer.observe(target);
  }
- // Wait for the heading without launching overlapping CSV requests.
- let tries=0;async function run(){if(await hydrate()||++tries>30)return;setTimeout(run,250);}run();
+ document.addEventListener('ranasports:news-updated',hydrate);
+ hydrate();
 })();
