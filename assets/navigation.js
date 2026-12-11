@@ -9,6 +9,7 @@
 })();
 (() => {
  const nav=document.querySelector('.dynamic-nav');if(!nav)return;
+ document.querySelectorAll('.site-header .rs-live-btn').forEach(el=>el.remove());
  nav.closest('.header-inner')?.classList.add('rs-responsive-header');
  const navScript=document.querySelector('script[src*="assets/navigation.js"]');
  const base=new URL('../',navScript?.src||location.href);
@@ -106,13 +107,17 @@
     .site-header .header-inner.rs-responsive-header>.brand .brand-copy b{font-size:16px!important}
     .site-header .header-inner.rs-responsive-header>.mobile-menu-button{min-width:66px!important;padding:0 6px!important}
    }
+   .site-header .dynamic-nav>a[href$="#en-vivo"]{gap:7px!important}
+   .rs-nav-live-dot{display:inline-block;flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:#ff244d;box-shadow:0 0 0 0 rgba(255,36,77,.65);animation:rsNavLivePulse 1.8s infinite}
+   @keyframes rsNavLivePulse{70%{box-shadow:0 0 0 6px rgba(255,36,77,0)}100%{box-shadow:0 0 0 0 rgba(255,36,77,0)}}
+   @media(prefers-reduced-motion:reduce){.rs-nav-live-dot{animation:none}}
    @media(prefers-reduced-motion:reduce){#navDrawer *{scroll-behavior:auto!important;transition:none!important}}
   `;
   document.head.append(style);
  }
  toggle.addEventListener('click',()=>{if(!drawer.open){drawerNav.querySelectorAll('details[open]').forEach(group=>group.open=false);drawer.scrollTop=0;drawer.showModal();toggle.setAttribute('aria-expanded','true');close.focus();}});close.addEventListener('click',()=>drawer.close());drawer.addEventListener('close',()=>{toggle.setAttribute('aria-expanded','false');toggle.focus({preventScroll:true});});
  drawer.addEventListener('click',event=>{if(event.target===drawer){const r=drawer.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)drawer.close();}});
- function anchor(key,label,mobile){const a=document.createElement('a');a.textContent=mobile?label:label.toUpperCase();a.href=home?'#'+encodeURIComponent(key):new URL('#'+encodeURIComponent(key),base).href;return a;}
+ function anchor(key,label,mobile){const a=document.createElement('a');a.textContent=mobile?label:label.toUpperCase();a.href=home?'#'+encodeURIComponent(key):new URL('#'+encodeURIComponent(key),base).href;if(key==='en-vivo'){const dot=document.createElement('span');dot.className='rs-nav-live-dot';dot.setAttribute('aria-hidden','true');a.prepend(dot);a.setAttribute('aria-label','Partidos en vivo');}return a;}
  function prettyName(value){
   const original=String(value||'').trim();
   if(original!==original.toLocaleUpperCase('es-AR'))return original;
@@ -165,7 +170,7 @@
   const sports=new Map();
   for(const [key] of entries){const sport=window.RanaSportsSportCategory(key);if(sport)sports.set(sport.key,sport.label);}
   const extras=[...sports].sort((a,b)=>a[1].localeCompare(b[1],'es',{sensitivity:'base'}));
-  nav.replaceChildren(...[['ultimas','Noticias'],['independiente','Rana Rojo'],['futbol','Fútbol'],['f1','F1'],['otros','Más deportes'],['agenda','Agenda'],['en-vivo','En vivo']].map(([key,label])=>anchor(key,label,true)));
+  nav.replaceChildren(...[['ultimas','Noticias'],['independiente','Rana Rojo'],['futbol','Fútbol'],['f1','F1'],['otros','Más deportes'],['en-vivo','En vivo']].map(([key,label])=>anchor(key,label,true)));
   nav.hidden=false;
   for(const [parent,mobile] of [[drawerNav,true]]){
    const openGroups=new Set([...parent.querySelectorAll('details[open] > summary')].map(el=>el.textContent));
@@ -183,7 +188,7 @@
    more.append(summary,list);parent.append(more);
    if(mobile){
     const utilities=document.createElement('div');utilities.className='nav-utility-links';
-    utilities.append(withIcon(anchor('agenda','Agenda y resultados',true),'agenda'),withIcon(anchor('en-vivo','En vivo',true),'en-vivo'));parent.append(utilities);
+    utilities.append(anchor('en-vivo','En vivo',true));parent.append(utilities);
    }
    for(const summary of parent.querySelectorAll('details > summary'))if(openGroups.has(summary.textContent))summary.parentElement.open=true;
   }
