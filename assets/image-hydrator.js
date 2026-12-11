@@ -101,6 +101,17 @@
     return [...new Set(out)];
   }
   async function mediaCandidatesForTitle(title){
+    const item=window.RS_ARTICLE_DATA;
+    if(document.querySelector('#newsDetail')){
+      if(!item||clean(item.title).toLowerCase()!==clean(title).toLowerCase())return [];
+      const candidates=[item.candidateImage,item.image].filter(Boolean);
+      for(const url of [item.video,item.video2,item.backupX].filter(Boolean)){
+        const yid=youtubeId(url);
+        if(yid)candidates.push('https://i.ytimg.com/vi/'+yid+'/hqdefault.jpg','https://i.ytimg.com/vi/'+yid+'/maxresdefault.jpg');
+        else if(isXPost(url)){const thumb=await xThumbnail(url);if(thumb)candidates.push(thumb);}
+      }
+      return [...new Set(candidates)];
+    }
     const {rows,headers}=await sheetRows();
     const ti=headers.indexOf('título'),vi=headers.indexOf('url video'),ni=headers.indexOf('url x respaldo'),qi=headers.indexOf('url imagen candidata');
     if(ti<0)return [];
@@ -224,7 +235,7 @@
     await new Promise(resolve => setTimeout(resolve, 100)); queued = false;
     const cards = [...document.querySelectorAll('#newsGrid .news-card')];
     for (const card of cards) await hydrateCard(card);
-    const article = document.querySelector('#newsDetail'); if (article) await hydrateArticle(article);
+    const article = document.querySelector('#newsDetail'); if (article && window.RS_ARTICLE_DATA) await hydrateArticle(article);
   }
   document.addEventListener('ranasports:news-updated', scan);
   new MutationObserver(scan).observe(document.body, { childList: true, subtree: true });
