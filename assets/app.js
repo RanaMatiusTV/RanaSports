@@ -34,6 +34,7 @@ function renderRanaRojoMenu(){
  menu.append(title,links);feed.querySelector('.section-heading')?.after(menu);}
  menu.hidden=!isRR();
  feed.classList.toggle('rana-rojo-view',isRR());
+ document.documentElement.classList.toggle('rana-rojo-theme',isRR());
  placeRanaRojoElectionBanner(feed);
  const topic=isRR()?active.split(':')[1]||'':'';
  for(const a of menu.querySelectorAll('a')){const selected=a.dataset.rrTopic===topic;a.classList.toggle('active',selected);if(selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
