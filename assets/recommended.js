@@ -4,7 +4,7 @@
  if(!detail)return;
  const script=document.querySelector('script[src*="assets/recommended.js"]');
  const siteBase=new URL('../',script?.src||location.href);
- const CSV_URL='https://docs.google.com/spreadsheets/d/e/2PACX-1vRmbZPf_uxPdpS-phGua9U3PccA2z7Uls3G8r49CLfi37qkMJkpRPDUU7VdAZg_IMI7Ynegy-yxyAhr/pub?output=csv';
+ const CSV_URL=new URL('assets/news-live.csv',siteBase).href;
  const normalize=value=>(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
  const STOP=new Set('a al algo ante bajo con contra como de del desde donde durante e el ella ellas ellos en entre era es esa ese eso esta este esto fue ha hay la las le les lo los mas me mi muy ni no o para pero por que se sin sobre su sus te tu un una unas uno unos y ya hoy ayer manana tras ante cada este esta estos estas ese esa esos esas aquel aquella aquellos aquellas ser son fue fueron sera partido partidos fecha juego equipo equipos futbol noticia noticias'.split(' '));
 
@@ -80,9 +80,9 @@
   `;document.head.append(style);
  }
  function render(news){
-  const requested=new URL(location.href).searchParams.get('n');if(!requested)return;
-  const current=news.find(item=>articleId(item)===requested);if(!current)return;
-  const picks=news.filter(item=>articleId(item)!==requested).map(item=>({item,score:score(current,item)})).sort((a,b)=>b.score-a.score||b.item.date-a.item.date).slice(0,3).map(x=>x.item);
+  const requested=new URL(location.href).searchParams.get('n')||window.RS_ARTICLE_ID;
+  const current=window.RS_ARTICLE_DATA||news.find(item=>articleId(item)===requested);if(!current)return;
+  const picks=news.filter(item=>!(item.title===current.title&&item.date===current.date)).map(item=>({item,score:score(current,item)})).sort((a,b)=>b.score-a.score||b.item.date-a.item.date).slice(0,3).map(x=>x.item);
   if(!picks.length)return;
   document.querySelector('.recommended-news')?.remove();addStyles();
   const section=document.createElement('section');section.className='recommended-news';section.setAttribute('aria-labelledby','recommendedTitle');
@@ -100,5 +100,25 @@
   section.append(heading,grid);
   const cta=document.querySelector('.article-cta');if(cta)cta.before(section);else detail.after(section);
  }
- fetch(CSV_URL+'&_recommended='+Date.now(),{cache:'no-store',credentials:'omit'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text();}).then(readNews).then(render).catch(()=>{});
+ // Recommendations use the bounded live snapshot and start near the article footer.
+ let started=false;
+ function load(){
+  if(started)return;started=true;
+  fetch(CSV_URL,{cache:'default',credentials:'omit'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text();}).then(readNews).then(news=>{
+   const run=()=>render(news);
+   if('requestIdleCallback' in window)requestIdleCallback(run,{timeout:1500});else setTimeout(run,0);
+  }).catch(()=>{started=false;});
+ }
+ let observer;
+ function schedule(){
+  if(started||observer||!window.RS_ARTICLE_DATA)return;
+  const target=document.querySelector('.article-cta')||detail;
+  if(!('IntersectionObserver' in window)){load();return;}
+  observer=new IntersectionObserver(entries=>{
+   if(entries.some(e=>e.isIntersecting)){observer.disconnect();observer=null;load();}
+  },{rootMargin:'500px 0px'});
+  observer.observe(target);
+ }
+ document.addEventListener('ranasports:news-updated',schedule);
+ schedule();
 })();
