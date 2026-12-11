@@ -340,9 +340,17 @@
   const path=articleRoute(item);if(path)return new URL(path.slice(1),siteBase).href;
   const u=new URL('noticia.html',siteBase);u.searchParams.set('n',articleToken(item));return u.href;
  }
+ // Defer expensive third-party widgets until their reserved slot approaches the viewport.
+ function nearArticleViewport(node,load){
+  if(!('IntersectionObserver' in window)){load();return;}
+  const observer=new IntersectionObserver(entries=>{
+   if(entries.some(entry=>entry.isIntersecting)){observer.disconnect();if(node.isConnected)load();}
+  },{rootMargin:'450px 0px'});
+  observer.observe(node);
+ }
  function renderVideo(container,url){
   const embed=videoEmbedURL(url);if(!embed||container.querySelector('.video-embed,.x-embed'))return false;
-  const wrap=element('div','video-embed'),frame=element('iframe');frame.src=embed;frame.title='Contenido embebido de la noticia';frame.loading='eager';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';wrap.append(frame);container.append(wrap);return true;
+  const wrap=element('div','video-embed'),frame=element('iframe');frame.title='Contenido embebido de la noticia';frame.loading='lazy';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';wrap.append(frame);container.append(wrap);nearArticleViewport(wrap,()=>{frame.src=embed;});return true;
  }
  let xWidgetsPromise=null;
  function withXWidgets(){
@@ -377,11 +385,11 @@
    const params=new URLSearchParams({id,theme:'dark',dnt:'true',lang:'es'});
    frame.src='https://platform.twitter.com/embed/Tweet.html?'+params.toString();
    frame.title='Publicación de X relacionada con la noticia';
-    frame.loading='eager';frame.referrerPolicy='strict-origin-when-cross-origin';
+    frame.loading='lazy';frame.referrerPolicy='strict-origin-when-cross-origin';
    frame.setAttribute('scrolling','auto');frame.setAttribute('allow','fullscreen');
    host.replaceChildren(frame);
   }
-  withXWidgets().then(async widgets=>{
+  nearArticleViewport(wrap,()=>{withXWidgets().then(async widgets=>{
    if(!wrap.isConnected)return;
    if(!widgets){fallback();return;}
    host.replaceChildren();
@@ -389,7 +397,7 @@
     const rendered=await widgets.createTweet(id,host,{theme:'dark',dnt:true,lang:'es',align:'center'});
     if(!rendered)fallback();
    }catch{fallback();}
-  }).catch(fallback);
+  }).catch(fallback);});
   return true;
  }
  function renderImageEmbed(container,url){
@@ -429,7 +437,7 @@
    .embed-fallback{display:inline-block;margin:0 0 22px;font-size:.9rem}
    .external-embed-card{display:flex;flex-direction:column;gap:5px;width:100%;margin:22px 0;padding:16px 18px;border:1px solid rgba(255,255,255,.14);border-radius:10px;background:#111820;color:#fff;text-decoration:none}
    .external-embed-card strong{font-size:15px}.external-embed-card span{font-size:12px;opacity:.75}
-   .x-embed{width:100%;max-width:600px;margin:22px auto;overflow:visible;min-width:0}.x-widget-host{width:100%;min-width:0}.x-embed iframe{display:block;max-width:100%;border:0;background:transparent}.x-embed .x-embed-fallback-frame{width:100%;height:900px;max-height:none}.x-embed-status{padding:12px 0}.x-original-link{display:block;margin:8px 0;text-align:center}@media(max-width:600px){.x-embed .x-embed-fallback-frame{height:1000px}}
+   .x-embed{width:100%;max-width:600px;margin:22px auto;overflow:visible;min-width:0}.x-widget-host{width:100%;min-width:0;min-height:320px;overflow-anchor:none}.x-embed iframe{display:block;max-width:100%;border:0;background:transparent}.x-embed .x-embed-fallback-frame{width:100%;height:900px;max-height:none}.x-embed-status{padding:12px 0}.x-original-link{display:block;margin:8px 0;text-align:center}@media(max-width:600px){.x-embed .x-embed-fallback-frame{height:1000px}}
    .x-embed .twitter-tweet{margin-left:auto!important;margin-right:auto!important}
    .image-embed{width:min(100%,460px);margin:22px auto}
    .image-embed img{display:block;width:100%;height:auto;max-height:78vh;object-fit:contain;border-radius:10px;background:#000}
@@ -464,7 +472,7 @@
    const sportLabel=femaleLabel||youthLabel||categoryLabel[category]||row.categoria;
    const video=imageDataURL(row['url video'])||safeURL(row['url video']);const video2=imageDataURL(row['url video 2'])||safeURL(row['url video 2']);const hasYouTubeVideo=!!youtubeEmbedURL(video),hasFormula1Video=!!formula1EmbedURL(video),hasXPost=isXPost(video),hasVideo=!!video&&!hasXPost,hasEmbed=!!video;
    const eventText=normalize([row.categoria,row.titulo,row.resumen,row.fuente,row['url fuente']].filter(Boolean).join(' '));const isSuramericanos=/(juegos suramericanos|santa fe 2026|santafe2026)/.test(eventText);
-   return [{category,group:Object.hasOwn(categories,category)?category:(footballInfo.football?'futbol':'otros'),sport:sportLabel,sportGroup,footballInfo,isSuramericanos,photoCredit:row['credito foto']||'',imageStatus:normalize(row['estado imagen']||''),date,title:row.titulo,summary:row.resumen,body:row.cuerpo||row.contenido||row['texto completo']||'',note:safeURL(row['url nota']),image:imageURL(row['url imagen']),source:row.fuente,sourceURL:safeURL(row['url fuente']),video,video2,extraImage:imageDataURL(row['url imagen candidata']),candidateImage:imageEmbedURL(row['url imagen candidata']),featured:normalize(row.destacada)==='si',hasYouTubeVideo,hasFormula1Video,hasVideo,hasXPost,hasEmbed}];
+   return [{category,group:Object.hasOwn(categories,category)?category:(footballInfo.football?'futbol':'otros'),sport:sportLabel,sportGroup,footballInfo,isSuramericanos,photoCredit:row['credito foto']||'',imageStatus:normalize(row['estado imagen']||''),date,title:row.titulo,summary:row.resumen,body:row.cuerpo||row.contenido||row['texto completo']||'',note:safeURL(row['url nota']),image:imageURL(row['url imagen']),source:row.fuente,sourceURL:safeURL(row['url fuente']),video,video2,extraImage:imageDataURL(row['url imagen candidata']),candidateImage:imageEmbedURL(row['url imagen candidata']),backupX:safeURL(row['url x respaldo']),featured:normalize(row.destacada)==='si',hasYouTubeVideo,hasFormula1Video,hasVideo,hasXPost,hasEmbed}];
   }).sort((a,b)=>b.date-a.date);
   const available=new Map();
   const clubs=new Set(),tournaments=new Set(),youth=new Set(),footballCategories=new Set();
@@ -489,7 +497,7 @@
  }
  function appendArticlePhoto(item,before=null){
   const candidates=fallbackVisualCandidates(item),primary=candidates.shift()||'';
-  const figure=element('figure','article-photo');figure.style.display='none';const img=element('img','article-image');img.alt=item.title;img.width=800;img.height=450;img.decoding='async';img.referrerPolicy='no-referrer';
+  const figure=element('figure','article-photo');const img=element('img','article-image');img.alt=item.title;img.width=800;img.height=450;img.decoding='async';img.fetchPriority='high';img.referrerPolicy='no-referrer';img.style.background='var(--panel,#171d24)';
   const caption=element('figcaption','photo-credit',item.photoCredit?'Foto: '+item.photoCredit:'');
   const syncCaption=()=>{const src=img.currentSrc||img.src||'';caption.hidden=!item.photoCredit||src===mediaFallbackImage(item.video);};
   const editorialFallback=()=>{
@@ -609,6 +617,7 @@
   if(item.category==='f1'&&!content.querySelector(':scope > .article-f1-link')){const p=element('p','article-f1-link');p.append(link('https://www.youtube.com/@RanaF1TV','🏎️ YouTube Rana F1','ghost-btn'));content.append(p);}
   if(!sameArticle)detail.append(content);
   renderedDetailItem=item;
+  window.RS_ARTICLE_DATA=item;
   const footer=element('footer','article-sources');
   if(item.source||item.sourceURL){const p=element('p','','Fuente: ');p.append(item.sourceURL?link(item.sourceURL,item.source||'Consultar fuente original'):document.createTextNode(item.source));footer.append(p);}
   if(item.note&&item.note!==articleURL(item)&&item.note!==item.sourceURL){const p=element('p');p.append(link(item.note,'Consultar la nota enlazada'));footer.append(p);}
@@ -773,10 +782,22 @@
  // El refresco de hash se realiza en el listener común junto al buscador.
  let snapshot=false,busy=false;
  let lastFeedScroll=0;
- if(grid)window.addEventListener('scroll',()=>{lastFeedScroll=performance.now();},{passive:true});
+ if(grid||detail)window.addEventListener('scroll',()=>{lastFeedScroll=performance.now();},{passive:true});
+ let detailReconcileTimer=0;
+ function reconcileDetail(item){
+  clearTimeout(detailReconcileTimer);
+  const apply=()=>{
+   if(performance.now()-lastFeedScroll<450){detailReconcileTimer=setTimeout(apply,500);return;}
+   const next=preserveArticleMedia(item,lastGoodNews);detailLookupSettled=true;
+   if(!snapshot||!sameNewsFeed([next],lastGoodNews))render([next]);
+   lastGoodNews=[next];snapshot=true;
+  };
+  if(!snapshot){apply();return;}
+  detailReconcileTimer=setTimeout(apply,0);
+ }
  let lastGoodNews=[];
  const newsIdentity=item=>item.category+'\n'+item.date+'\n'+item.title;
- const newsSignature=item=>[newsIdentity(item),item.summary,item.body,item.source,item.sourceURL,item.note,item.image,item.video,item.video2,item.extraImage,item.candidateImage,item.featured?'1':'0',item.photoCredit,item.imageStatus].join('\n');
+ const newsSignature=item=>[newsIdentity(item),item.summary,item.body,item.source,item.sourceURL,item.note,item.image,item.video,item.video2,item.extraImage,item.candidateImage,item.featured?'1':'0',item.photoCredit,item.imageStatus,item.backupX].join('\n');
  const sameNewsFeed=(a,b)=>a.length===b.length&&a.every((item,index)=>newsSignature(item)===newsSignature(b[index]));
  function preserveArticleMedia(item,previous){
   const prior=previous.find(old=>newsIdentity(old)===newsIdentity(item));
@@ -984,7 +1005,7 @@
    const livePromise=fetchRequestedFromSheet();
    { // Always reconcile the daily snapshot, even if inline CSV is present.
     const day=requestedLocalDay();
-    if(day){
+    if(day&&!inlineFound){
      try{
       const oneDay=new URL('assets/news-days/'+day+'.csv',siteBase);
       const response=await fetch(oneDay.href,{cache:'no-store',credentials:'omit'});
@@ -995,10 +1016,11 @@
    // The inline snapshot is a speed optimization, never the editorial authority.
    const live=await livePromise;
    const liveArticle=live?preserveArticleMedia(live,lastGoodNews):null;
-   if(liveArticle){detailLookupSettled=true;if(!snapshot||!sameNewsFeed([liveArticle],lastGoodNews))render([liveArticle]);lastGoodNews=[liveArticle];snapshot=true;return;}
-   await refresh();
+   if(liveArticle){reconcileDetail(liveArticle);return;}
+   // If a valid article is already visible, avoid downloading the entire historical feed.
+   if(!snapshot)await refresh();
   })();
-  window.addEventListener('online',refresh);
+  window.addEventListener('online',async()=>{const fresh=await fetchRequestedFromSheet();if(fresh)reconcileDetail(fresh);else if(!snapshot)refresh();});
  }else{
   refresh();window.addEventListener('online',refresh);
   setInterval(()=>{if(document.visibilityState==='visible')refresh();},60*1000);
