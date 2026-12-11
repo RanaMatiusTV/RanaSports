@@ -212,50 +212,51 @@
  notice.innerHTML='<p style="margin:0 0 7px"><strong>Aviso legal y revisión de contenido.</strong> RanaSports es un proyecto personal e informativo de recopilación y organización de actualidad deportiva. Su acceso es gratuito. Las contribuciones voluntarias, si las hubiera, están destinadas al mantenimiento del proyecto. Las imágenes, videos y otros contenidos de terceros pertenecen a sus respectivos titulares.</p><p style="margin:0">Si sos titular de algún contenido publicado y querés solicitar su revisión, acreditá la titularidad y escribí a <a href="mailto:ranamatius@gmail.com?subject=Solicitud%20de%20revisi%C3%B3n%20de%20contenido%20-%20RanaSports">ranamatius@gmail.com</a>. Cuando corresponda, el material será revisado o retirado.</p>';
 })();
 
-// En celulares, el bloque de apoyo aparece antes del listado largo de noticias y en formato compacto.
+// Barra de colaboración global: fuera de cualquier sección o grilla de noticias.
 (() => {
- const supportCard=document.querySelector('.support-card');
- const sidebar=supportCard?.parentElement;
- const supportNext=supportCard?.nextSibling;
- const newsGrid=document.querySelector('#newsGrid');
- if(!supportCard||!sidebar||!newsGrid)return;
- const title=supportCard.querySelector('h3');
- const description=supportCard.querySelector('p');
- const eyebrow=supportCard.querySelector('.eyebrow');
- const alias=supportCard.querySelector('.support-alias');
- const button=supportCard.querySelector('.support-copy');
- const mobile=matchMedia('(max-width:699px)');
- function placeSupport(){
-  if(mobile.matches){
-   supportCard.style.margin='0 0 14px';
-   supportCard.style.padding='12px 14px';
-   supportCard.style.display='grid';
-   supportCard.style.gridTemplateColumns='1fr auto';
-   supportCard.style.alignItems='center';
-   supportCard.style.gap='6px 10px';
-   if(title)title.style.display='none';
-   if(description)description.style.display='none';
-   if(eyebrow){eyebrow.style.gridColumn='1/-1';eyebrow.style.margin='0';}
-   if(alias){alias.style.margin='0';alias.style.fontSize='15px';alias.style.lineHeight='1.2';}
-   if(button){button.style.width='auto';button.style.minHeight='38px';button.style.padding='8px 14px';button.style.fontSize='12px';}
-   newsGrid.before(supportCard);
-  }else{
-   supportCard.style.margin='';
-   supportCard.style.padding='';
-   supportCard.style.display='';
-   supportCard.style.gridTemplateColumns='';
-   supportCard.style.alignItems='';
-   supportCard.style.gap='';
-   if(title)title.style.display='';
-   if(description)description.style.display='';
-   if(eyebrow){eyebrow.style.gridColumn='';eyebrow.style.margin='';}
-   if(alias){alias.style.margin='';alias.style.fontSize='';alias.style.lineHeight='';}
-   if(button){button.style.width='';button.style.minHeight='';button.style.padding='';button.style.fontSize='';}
-   if(supportNext&&supportNext.parentNode===sidebar)sidebar.insertBefore(supportCard,supportNext);else sidebar.append(supportCard);
-  }
+ const header=document.querySelector('.site-header');
+ if(!header)return;
+ let bar=document.querySelector('#rs-support-bar');
+ if(!bar){
+  bar=document.createElement('aside');bar.id='rs-support-bar';
+  bar.setAttribute('aria-label','Colaboración voluntaria con RanaSports');
+  bar.innerHTML='<div class="rs-support-inner shell"><span class="rs-support-label">☕ Apoyá RanaSports <span class="rs-support-extra">· Colaboración voluntaria</span></span><span class="rs-support-alias">Alias: <strong>ranita.mp</strong></span><button class="rs-support-copy" type="button" aria-label="Copiar alias de donación ranita.mp">Copiar alias</button><span class="rs-support-feedback" role="status" aria-live="polite"></span></div>';
  }
- placeSupport();
- mobile.addEventListener('change',placeSupport);
+ if(bar.parentElement!==header)header.append(bar);
+ bar.hidden=false;
+ const button=bar.querySelector('.rs-support-copy');
+ const feedback=bar.querySelector('.rs-support-feedback');
+ let timer;
+ if(button&&!button.dataset.bound){button.dataset.bound='1';button.addEventListener('click',async()=>{
+  try{if(navigator.clipboard?.writeText)await navigator.clipboard.writeText('ranita.mp');else{const input=document.createElement('textarea');input.value='ranita.mp';input.style.position='fixed';input.style.opacity='0';document.body.append(input);input.select();const copied=document.execCommand('copy');input.remove();if(!copied)throw Error('copy unavailable');}
+   button.textContent='✓ Copiado';if(feedback)feedback.textContent='Alias copiado';
+  }catch{if(feedback)feedback.textContent='Copiá manualmente ranita.mp';button.textContent='ranita.mp';}
+  clearTimeout(timer);timer=setTimeout(()=>{button.textContent='Copiar alias';if(feedback)feedback.textContent='';},2200);
+ });}
+ if(!document.querySelector('#rs-support-global-style')){
+  const style=document.createElement('style');style.id='rs-support-global-style';
+  style.textContent=`
+   #rs-support-bar{display:block!important;position:relative!important;width:100%;margin:0!important;padding:0!important;background:rgba(18,21,28,.96)!important;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--text)}
+   #rs-support-bar .rs-support-inner{display:flex;align-items:center;justify-content:center;gap:12px;min-height:38px;padding-block:4px;font-size:12px;line-height:1.25}
+   #rs-support-bar .rs-support-label{font-weight:700;color:var(--text)}
+   #rs-support-bar .rs-support-extra{color:var(--muted);font-weight:400}
+   #rs-support-bar .rs-support-alias{color:var(--muted);white-space:nowrap}
+   #rs-support-bar .rs-support-alias strong{color:var(--text);font-weight:800;user-select:all}
+   #rs-support-bar .rs-support-copy{border:1px solid #d7193c;border-radius:6px;padding:6px 10px;background:#b70b2c;color:#fff;font:inherit;font-weight:700;white-space:nowrap;cursor:pointer;min-height:30px}
+   #rs-support-bar .rs-support-copy:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+   #rs-support-bar .rs-support-feedback{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+   html[data-theme="light"] #rs-support-bar{background:#fff!important}
+   html.rana-rojo-theme:not([data-theme="light"]) #rs-support-bar{background:#3c1020!important;border-color:#8d2944}
+   html.rana-rojo-theme[data-theme="light"] #rs-support-bar{background:#fff1f4!important;border-color:#e6a1af}
+   body:has(#rs-support-bar) .support-card{display:none!important}
+   body:has(#rs-support-bar) #ultimas,body:has(#rs-support-bar) #rsAgendaView,body:has(#rs-support-bar) #en-vivo{scroll-margin-top:calc(var(--rs-header-height,145px) + 10px)!important}
+   @media(max-width:699px){#rs-support-bar .rs-support-inner{justify-content:space-between;gap:6px;font-size:11px;min-height:38px;padding-block:3px}#rs-support-bar .rs-support-extra{display:none}#rs-support-bar .rs-support-copy{padding:5px 7px;font-size:11px}}
+   @media(max-width:340px){#rs-support-bar .rs-support-inner{gap:4px;font-size:10px}#rs-support-bar .rs-support-copy{font-size:10px;padding-inline:5px}}
+  `;
+  document.head.append(style);
+ }
+ const measure=()=>document.documentElement.style.setProperty('--rs-header-height',Math.ceil(header.getBoundingClientRect().height)+'px');
+ measure();if('ResizeObserver' in window)new ResizeObserver(measure).observe(header);else window.addEventListener('resize',measure);
 })();
 
 // Tema claro/oscuro global. Guarda la elección de cada visitante en su navegador.
