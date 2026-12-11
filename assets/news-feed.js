@@ -61,7 +61,7 @@
   for(const club of footballClubDefs){
    // Priorizar la categoría, luego el título: no sumar clubes nombrados incidentalmente en el cuerpo.
    if(club.aliases.some(alias=>footballHas(combined,alias))){
-    if(club.key==='independiente'&&!/\bindependiente(?! rivadavia)\b/.test(combined))continue;
+    if(club.key==='independiente'&&!/\bindependiente(?! rivadavia| de chivilcoy| de oliva| de neuquen| de tandil| del valle| de general pico)\b/.test(combined))continue;
     if(club.key==='racing-club'&&!/\bracing(?! de cordoba| cordoba| de olavarria)\b/.test(combined))continue;
     if(club.key==='estudiantes-de-la-plata'&&!/\bestudiantes(?! de rio cuarto| rio cuarto| de caseros| caseros)\b/.test(combined))continue;
     if(club.key==='ferro-carril-oeste'&&!/\bferro(?! de general pico| general pico)\b/.test(combined))continue;
