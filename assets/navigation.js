@@ -270,7 +270,9 @@
    html[data-theme="light"]{color-scheme:light;--bg:#f4f6f8;--panel:#ffffff;--panel2:#eef2f6;--text:#171b21;--muted:#64707d;--line:#d8dee6;--shadow:0 12px 36px rgba(18,29,43,.10)}
    html[data-theme="dark"]{color-scheme:dark}
    html[data-theme="light"],html[data-theme="light"] body{background:#f4f6f8;color:#171b21}
-   html[data-theme="light"] body{background:radial-gradient(900px 520px at 0 0,rgba(255,18,59,.055),transparent 60%),#f4f6f8}
+   /* Fondo editorial general: el degradado anterior de Rana Rojo, sin alterar el tema de lectura. */
+   html[data-theme="dark"]:not(.rana-rojo-theme) body{background:radial-gradient(ellipse 1000px 700px at 0% 0%,rgba(189,10,44,.35),transparent 80%),radial-gradient(ellipse 900px 650px at 100% 25%,rgba(145,0,31,.25),transparent 82%),linear-gradient(160deg,#240b14 0%,#110d14 48%,#0c0e12 100%)!important;background-attachment:fixed!important}
+   html[data-theme="light"]:not(.rana-rojo-theme) body{background:radial-gradient(ellipse 1000px 670px at 0% 0%,rgba(221,20,55,.23),transparent 80%),radial-gradient(ellipse 850px 600px at 100% 25%,rgba(230,50,75,.15),transparent 83%),linear-gradient(160deg,#ffe3e7 0%,#fff4f5 47%,#f4f6f8 100%)!important;background-attachment:fixed!important}
    html[data-theme="light"] .site-header{background:rgba(255,255,255,.94)!important;border-bottom-color:#d9dee5!important}
    html[data-theme="light"] .brand,html[data-theme="light"] .brand-copy b,html[data-theme="light"] h1,html[data-theme="light"] h2,html[data-theme="light"] h3,html[data-theme="light"] h4{color:#171b21}
    html[data-theme="light"] .brand-copy small,html[data-theme="light"] .meta,html[data-theme="light"] .article-meta,html[data-theme="light"] .panel-kicker{color:#66717e!important}
