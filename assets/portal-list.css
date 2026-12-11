@@ -232,3 +232,26 @@ html[data-theme="light"] #newsGrid .news-card:has(>.news-image) h3 a:hover{
  #newsGrid.editorial-grid{display:flex!important;flex-direction:column!important;gap:14px!important;}
  #newsGrid.editorial-grid>.news-card{margin:0!important;}
 }
+
+/* Rana Rojo: navegación temática y portada propia, con los colores del tema del portal. */
+#rrTopics[hidden]{display:none!important}
+#rrTopics{margin:0 0 22px;padding:0 0 16px;border-bottom:1px solid var(--line)}
+#rrTopics .rr-intro{margin:0 0 12px;color:var(--muted);font-size:14px;line-height:1.4}
+#rrTopics .rr-topic-links{display:flex;flex-wrap:wrap;gap:7px}
+#rrTopics a{display:inline-flex;align-items:center;min-height:42px;padding:8px 13px;border:1px solid var(--line);border-radius:7px;color:var(--text);background:var(--panel);font-size:13px;font-weight:700;line-height:1.2;text-decoration:none}
+#rrTopics a:hover{border-color:#d7193c}
+#rrTopics a.active{background:#b80f30;border-color:#b80f30;color:white}
+#rrTopics a:focus-visible{outline:2px solid #e51438;outline-offset:2px}
+#ultimas.rana-rojo-view #feedTitle{color:var(--text);font-size:clamp(1.7rem,3vw,2.4rem);border-left:5px solid #e51438;padding-left:12px}
+#ultimas.rana-rojo-view .category-tabs{display:none!important}
+#ultimas.rana-rojo-view #newsGrid .standings-module{display:none!important}
+@media(max-width:1049px){
+ #ultimas.rana-rojo-view #newsGrid .lead-story:has(>.news-image){aspect-ratio:4/3!important;min-height:310px!important}
+ #ultimas.rana-rojo-view #newsGrid .lead-story h3{font-size:clamp(1.55rem,4vw,2.25rem)!important;line-height:1.08!important}
+}
+@media(max-width:699px){
+ #rrTopics .rr-topic-links{flex-wrap:nowrap;overflow-x:auto;padding:2px 2px 9px;scrollbar-width:thin;scroll-snap-type:x proximity}
+ #rrTopics a{flex:0 0 auto;white-space:nowrap;scroll-snap-align:start}
+ #rrTopics .rr-intro{font-size:13px}
+ #ultimas.rana-rojo-view #newsGrid .lead-story:has(>.news-image){min-height:290px!important}
+}
