@@ -256,19 +256,31 @@ html[data-theme="light"] #newsGrid .news-card:has(>.news-image) h3 a:hover{
  #ultimas.rana-rojo-view #newsGrid .lead-story:has(>.news-image){min-height:290px!important}
 }
 
-/* Identidad de Rana Rojo: degradado escarlata adaptado al tema elegido. */
+/* Rana Rojo: contraste escarlata, profundidad y superficies legibles en ambos temas. */
 html.rana-rojo-theme body{
- background:radial-gradient(ellipse 1000px 700px at 0% 0%,rgba(189,10,44,.35),transparent 80%),radial-gradient(ellipse 900px 650px at 100% 25%,rgba(145,0,31,.25),transparent 82%),linear-gradient(160deg,#240b14 0%,#110d14 48%,#0c0e12 100%)!important;
+ background:radial-gradient(ellipse 95vw 85vh at 0% 0%,rgba(242,17,57,.58),transparent 80%),radial-gradient(ellipse 82vw 90vh at 100% 28%,rgba(191,0,39,.58),transparent 83%),linear-gradient(145deg,#780b25 0%,#450a1d 38%,#1c101a 73%,#101014 100%)!important;
  background-attachment:fixed!important
 }
 html[data-theme="light"].rana-rojo-theme body{
- background:radial-gradient(ellipse 1000px 670px at 0% 0%,rgba(221,20,55,.23),transparent 80%),radial-gradient(ellipse 850px 600px at 100% 25%,rgba(230,50,75,.15),transparent 83%),linear-gradient(160deg,#ffe3e7 0%,#fff4f5 47%,#f4f6f8 100%)!important;
+ background:radial-gradient(ellipse 95vw 85vh at 0% 0%,rgba(221,12,48,.42),transparent 80%),radial-gradient(ellipse 82vw 90vh at 100% 28%,rgba(242,39,73,.34),transparent 83%),linear-gradient(145deg,#f3a8b6 0%,#f9c8d1 38%,#fff0f2 73%,#fff 100%)!important;
  background-attachment:fixed!important
 }
-html.rana-rojo-theme .site-header{background:linear-gradient(110deg,#410b1a,#151017 75%)!important;border-bottom-color:#8a1830!important}
-html[data-theme="light"].rana-rojo-theme .site-header{background:linear-gradient(110deg,#ffe1e6,#fff 82%)!important;border-bottom-color:#e6a1af!important}
-html.rana-rojo-theme #rrTopics{border-bottom-color:rgba(217,20,57,.42)}
-html.rana-rojo-theme #rrTopics a:not(.active){background:color-mix(in srgb,var(--panel) 88%,#cc1238 12%);border-color:color-mix(in srgb,var(--line) 70%,#cc1238 30%)}
-html.rana-rojo-theme #ultimas #feedTitle{color:#ff5472}
-html[data-theme="light"].rana-rojo-theme #ultimas #feedTitle{color:#a40a29}
+html.rana-rojo-theme .site-header{background:linear-gradient(110deg,#920c2c 0%,#640c22 40%,#1f1018 100%)!important;border-bottom:1px solid #e14c68!important}
+html[data-theme="light"].rana-rojo-theme .site-header{background:linear-gradient(110deg,#f2a0b0 0%,#ffd6dd 48%,#fff 100%)!important;border-bottom-color:#d46d84!important}
+html.rana-rojo-theme .site-header .dynamic-nav>a[href$="#independiente"]{border:1px solid #ff6b86!important;box-shadow:0 0 16px rgba(255,37,75,.32)}
+html.rana-rojo-theme #rrTopics{padding:16px 18px 18px;border:1px solid rgba(255,125,147,.42);border-radius:12px;background:linear-gradient(115deg,rgba(111,8,31,.82),rgba(52,11,29,.87));box-shadow:0 12px 28px rgba(35,0,12,.22)}
+html.rana-rojo-theme #rrTopics .rr-intro{color:#ffe3e9}
+html.rana-rojo-theme #rrTopics a:not(.active){background:#3e1022;color:#fff;border-color:#99405a}
+html.rana-rojo-theme #rrTopics a.active{background:#d9133c;border-color:#ff748e;color:#fff}
+html.rana-rojo-theme #rrTopics a:hover{border-color:#ff8ca2}
+html[data-theme="light"].rana-rojo-theme #rrTopics{background:linear-gradient(115deg,#fff0f3,#fff9fa);border-color:#d8889a;box-shadow:0 12px 28px rgba(115,7,32,.10)}
+html[data-theme="light"].rana-rojo-theme #rrTopics .rr-intro{color:#72263b}
+html[data-theme="light"].rana-rojo-theme #rrTopics a:not(.active){background:#fff;color:#681b31;border-color:#e6b6c1}
+html[data-theme="light"].rana-rojo-theme #rrTopics a.active{background:#b70b2c;color:#fff;border-color:#b70b2c}
+html.rana-rojo-theme #ultimas #feedTitle{color:#fff!important;border-left-color:#ff4369}
+html[data-theme="light"].rana-rojo-theme #ultimas #feedTitle{color:#860722!important;border-left-color:#b70b2c}
+html.rana-rojo-theme #newsGrid .lead-story:has(>.news-image){outline:1px solid #e14b69;box-shadow:0 14px 35px rgba(43,0,14,.28)!important}
+html.rana-rojo-theme #ultimas .section-heading{border-bottom-color:rgba(255,133,157,.46)!important}
+html[data-theme="light"].rana-rojo-theme #ultimas .section-heading{border-bottom-color:#d98b9c!important}
 html.rana-rojo-theme .site-footer{border-top-color:#95223b}
+@media(max-width:699px){html.rana-rojo-theme #rrTopics{padding:12px 10px}}
