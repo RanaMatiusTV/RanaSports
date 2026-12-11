@@ -63,6 +63,12 @@
    #navDrawer .drawer-nav .nav-utility-links>a{border-bottom:1px solid var(--line)}
    #navDrawer .rs-nav-icon{flex:0 0 20px;width:20px;height:20px;color:var(--muted)}
    #navDrawer a.active .rs-nav-icon,#navDrawer a[href$="#en-vivo"] .rs-nav-icon{color:var(--red)}
+   /* El acceso partidario conserva su identidad roja en ambos temas. */
+   .site-header .dynamic-nav>a[href$="#independiente"],.site-header .dynamic-nav>a[href$="#independiente"].active,html[data-theme="light"] .site-header .dynamic-nav>a[href$="#independiente"]{background:#b70b2c!important;color:#fff!important;border-color:#e51438!important;border-radius:7px 7px 0 0!important}
+   .site-header .dynamic-nav>a[href$="#independiente"]:hover,.site-header .dynamic-nav>a[href$="#independiente"].active{background:#d31337!important;color:#fff!important}
+   html[data-theme="light"] .site-header .dynamic-nav>a[href$="#independiente"]:hover,html[data-theme="light"] .site-header .dynamic-nav>a[href$="#independiente"].active{background:#d31337!important;color:#fff!important}
+   #navDrawer .drawer-nav>a[href$="#independiente"],html[data-theme="light"] #navDrawer .drawer-nav>a[href$="#independiente"]{background:#b70b2c!important;color:#fff!important;border-radius:7px;margin:5px 0;padding-inline:12px}
+   #navDrawer .drawer-nav>a[href$="#independiente"]:hover,#navDrawer .drawer-nav>a[href$="#independiente"].active{background:#d31337!important;color:#fff!important}
    @media(max-width:320px){#navDrawer .drawer-nav .rs-sports-grid{grid-template-columns:1fr}}
    @media(max-width:1049px){
     .site-header .header-inner{padding-bottom:0!important;gap:8px!important}
