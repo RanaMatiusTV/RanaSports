@@ -6,6 +6,24 @@ const sections = {ultimas:'Últimas noticias', independiente:'Rana Rojo', futbol
 let active = 'todas';
 const rrSections=[['','Todas'],['primera','Primera'],['mercado','Mercado de pases'],['inferiores','Inferiores'],['reserva','Reserva'],['copas','Copas'],['partidos','Partidos'],['plantel','Plantel y entrenamientos'],['institucional','Institucional'],['socios','Socios e hinchas'],['historia','Historia'],['notas','Notas y entrevistas'],['femenino','Fútbol femenino'],['futsal','Futsal'],['senior','Senior'],['deportes','Deportes del club']];
 const isRR=()=>active==='independiente'||active.startsWith('independiente:');
+const rrElectionBanner=document.querySelector('#especial-elecciones-independiente');
+const rrElectionHome=document.createComment('Ubicación original del informe electoral');
+if(rrElectionBanner)rrElectionBanner.before(rrElectionHome);
+function placeRanaRojoElectionBanner(feed){
+ if(!rrElectionBanner)return;
+ const target=feed.querySelector('.main-feed');
+ if(isRR()&&target){
+  if(rrElectionBanner.parentElement!==target)target.prepend(rrElectionBanner);
+  rrElectionBanner.style.width='100%';
+  rrElectionBanner.style.maxWidth='none';
+  rrElectionBanner.style.paddingInline='0';
+ }else{
+  if(rrElectionHome.parentNode&&rrElectionHome.nextSibling!==rrElectionBanner)rrElectionHome.after(rrElectionBanner);
+  rrElectionBanner.style.removeProperty('width');
+  rrElectionBanner.style.removeProperty('max-width');
+  rrElectionBanner.style.removeProperty('padding-inline');
+ }
+}
 function renderRanaRojoMenu(){
  const feed=document.querySelector('#ultimas');if(!feed)return;
  let menu=document.querySelector('#rrTopics');
@@ -16,6 +34,7 @@ function renderRanaRojoMenu(){
  menu.append(title,links);feed.querySelector('.section-heading')?.after(menu);}
  menu.hidden=!isRR();
  feed.classList.toggle('rana-rojo-view',isRR());
+ placeRanaRojoElectionBanner(feed);
  const topic=isRR()?active.split(':')[1]||'':'';
  for(const a of menu.querySelectorAll('a')){const selected=a.dataset.rrTopic===topic;a.classList.toggle('active',selected);if(selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
 }
