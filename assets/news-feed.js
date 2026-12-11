@@ -24,7 +24,7 @@
  const INITIAL_RENDER_LIMIT=30,RENDER_PAGE_SIZE=10;
  let renderLimit=INITIAL_RENDER_LIMIT,loadMoreObserver=null;
  const categories={independiente:'Independiente',futbol:'Fútbol',f1:'F1',seleccion:'Selección Argentina',agenda:'Agenda'};
- const normalize=v=>(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
+ const normalize=v=>(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
  const categoryAlias={'otros deportes':'otros','formula 1':'f1','formula uno':'f1','futbol argentino':'futbol','seleccion argentina':'seleccion','boca juniors':'boca','river plate':'river','racing club':'racing','velez sarsfield':'velez'};
  const categoryLabel={boca:'Boca',river:'River',racing:'Racing',velez:'Vélez',f1:'F1',seleccion:'Selección Argentina',futbol:'Fútbol'};
  const FOOTBALL_CLUBS=[["Independiente","independiente"],["Boca Juniors","boca|boca juniors|xeneize|xeneizes"],["River Plate","river|river plate|millonario|millonarios"],["Racing Club","racing|racing club|academia"],["San Lorenzo","san lorenzo|ciclon"],["Huracán","huracan|globo"],["Vélez Sarsfield","velez|velez sarsfield|fortin"],["Estudiantes de La Plata","estudiantes|estudiantes de la plata|pincha"],["Gimnasia y Esgrima La Plata","gimnasia la plata|gimnasia y esgrima la plata|lobo platense"],["Argentinos Juniors","argentinos juniors|bicho"],["Rosario Central","rosario central|canalla"],["Newell's Old Boys","newell|newells|newell s old boys|lepra rosarina"],["Talleres de Córdoba","talleres|talleres de cordoba|talleres cordoba"],["Belgrano","belgrano|belgrano de cordoba|pirata"],["Instituto","instituto|instituto de cordoba|gloria"],["Unión de Santa Fe","union|union de santa fe|tatengue"],["Colón de Santa Fe","colon de santa fe|colon|sabalero"],["Atlético Tucumán","atletico tucuman|decano"],["Lanús","lanus|granate"],["Banfield","banfield|taladro"],["Defensa y Justicia","defensa y justicia|halcon de varela"],["Platense","platense|calamar"],["Tigre","tigre|matador de victoria"],["Godoy Cruz","godoy cruz|tomba"],["Central Córdoba (SdE)","central cordoba|central cordoba de santiago"],["Independiente Rivadavia","independiente rivadavia|lepra mendocina"],["Deportivo Riestra","riestra|deportivo riestra"],["Sarmiento de Junín","sarmiento de junin|sarmiento junin"],["Aldosivi","aldosivi|tiburon"],["Barracas Central","barracas central|guapo"],["Gimnasia de Mendoza","gimnasia de mendoza|gimnasia mendoza"],["Estudiantes de Río Cuarto","estudiantes de rio cuarto|estudiantes rio cuarto"],["San Martín de San Juan","san martin de san juan|san martin san juan"],["San Martín de Tucumán","san martin de tucuman|san martin tucuman"],["Chacarita Juniors","chacarita|chacarita juniors|funebrero"],["Ferro Carril Oeste","ferro|ferro carril oeste"],["Quilmes","quilmes|cervecero"],["Temperley","temperley|gasolero"],["Almirante Brown","almirante brown|fragata"],["Atlanta","atlanta|bohemio"],["Nueva Chicago","nueva chicago|torito de mataderos"],["Los Andes","los andes|milrayitas"],["All Boys","all boys|albo"],["San Telmo","san telmo|candombero"],["Tristán Suárez","tristan suarez"],["Deportivo Morón","deportivo moron|moron|gallito"],["Almagro","almagro|tricolor"],["Racing de Córdoba","racing de cordoba|racing cordoba"],["Güemes (SdE)","guemes de santiago|guemes santiago|guemes"],["Mitre (SdE)","mitre de santiago|mitre santiago"],["Agropecuario","agropecuario|agropecuario argentino"],["Patronato","patronato|patron"],["Estudiantes de Caseros","estudiantes de caseros|estudiantes caseros"],["Arsenal de Sarandí","arsenal de sarandi|arsenal sarandi"],["Defensores de Belgrano","defensores de belgrano|dragon"],["Deportivo Maipú","deportivo maipu|maipu"],["Gimnasia de Jujuy","gimnasia de jujuy|gimnasia jujuy"],["Gimnasia y Tiro","gimnasia y tiro"],["Alvarado","alvarado"],["Guillermo Brown","guillermo brown"],["Chaco For Ever","chaco for ever|chaco forever"],["Deportivo Madryn","deportivo madryn"],["San Martín de Formosa","san martin de formosa|san martin formosa"],["Ferro de General Pico","ferro de general pico|ferro general pico"],["Olimpo","olimpo"],["Villa Dálmine","villa dalmine"],["Dock Sud","dock sud"],["Excursionistas","excursionistas"],["Comunicaciones","comunicaciones"],["Argentino de Quilmes","argentino de quilmes"],["Argentino de Merlo","argentino de merlo"],["Deportivo Armenio","deportivo armenio"],["Acassuso","acassuso"],["Colegiales","colegiales"],["Flandria","flandria"],["Brown de Adrogué","brown de adrogue"],["Defensores Unidos","defensores unidos"],["Midland","midland"],["Sacachispas","sacachispas"],["Ituzaingó","ituzaingo"],["Berazategui","berazategui"],["Laferrere","laferrere|deportivo laferrere"],["Liniers","liniers"],["General Lamadrid","general lamadrid"],["Sportivo Italiano","sportivo italiano"],["Sportivo Belgrano","sportivo belgrano"],["Douglas Haig","douglas haig"],["Crucero del Norte","crucero del norte"],["Juventud Antoniana","juventud antoniana"],["Cipolletti","cipolletti"],["Sol de América","sol de america de formosa"],["9 de Julio (Rafaela)","9 de julio de rafaela"],["Atlético de Rafaela","atletico de rafaela|atletico rafaela"],["Gimnasia de Concepción","gimnasia de concepcion"],["Ciudad de Bolívar","ciudad de bolivar"],["Independiente de Chivilcoy","independiente de chivilcoy"],["Deportivo Rincón","deportivo rincon"],["Círculo Deportivo","circulo deportivo"]];
@@ -449,7 +449,7 @@
  }
  injectMediaStyles();
 
- function readNews(text){
+ function readNews(text,publishNavigation=true){
   const [first,...rows]=parseCSV(text);if(!first)throw new Error('CSV sin encabezados');
   const keys=first.map(normalize);if(!required.every(k=>keys.includes(k)))throw new Error('Encabezados inválidos');
   const items=rows.flatMap(values=>{
@@ -481,8 +481,10 @@
    tournaments:[...tournaments].map(key=>{const found=footballTournamentDefs.find(x=>x.key===key);const category=items.find(x=>x.footballInfo.tournaments.includes(key));return [key,found?.label||category?.sport||key];}).sort((a,b)=>a[1].localeCompare(b[1],'es')),
    youth:[...youth].map(key=>[key,'Sub-'+key.slice(4)]).sort((a,b)=>Number(a[0].slice(4))-Number(b[0].slice(4)))
   };
-  document.dispatchEvent(new CustomEvent('ranasports:categories',{detail:[...available]}));
-  document.dispatchEvent(new CustomEvent('ranasports:football-navigation',{detail:menu}));
+  if(publishNavigation){
+   document.dispatchEvent(new CustomEvent('ranasports:categories',{detail:[...new Map([...archiveNavigationCategories,...available])]}));
+   document.dispatchEvent(new CustomEvent('ranasports:football-navigation',{detail:menu}));
+  }
   return items;
  }
  function appendArticlePhoto(item,before=null){
@@ -622,9 +624,13 @@
  }
  function mountLoadMore(total){
   document.querySelector('#newsLoadMore')?.remove();loadMoreObserver?.disconnect();loadMoreObserver=null;
-  if(!grid||renderLimit>=total)return;
+  const history=archiveState();
+  if(!grid||(renderLimit>=total&&(!history||history.done)))return;
   const more=element('button','ghost-btn news-load-more','Cargar más noticias');more.id='newsLoadMore';more.type='button';
-  const load=()=>{renderLimit=Math.min(total,renderLimit+RENDER_PAGE_SIZE);render(currentNews,true);};
+  const load=()=>{
+   if(renderLimit<total){renderLimit=Math.min(total,renderLimit+RENDER_PAGE_SIZE);render(lastGoodNews.length?lastGoodNews:currentNews,true);}
+   else if(history&&!history.loading&&!history.done){renderLimit+=RENDER_PAGE_SIZE;loadArchiveChunk();}
+  };
   more.addEventListener('click',load);
   grid.insertAdjacentElement('afterend',more);
   if('IntersectionObserver' in window){
@@ -632,7 +638,68 @@
    loadMoreObserver.observe(more);
   }
  }
- let historicalFootballNews=null,footballArchiveRequest=null,footballArchiveUnavailable=false;
+ let archiveNavigationCategories=[];
+ let archiveManifestPromise=null,fullArchivePromise=null;
+ const archiveStates=new Map();
+ function archiveRoute(){
+  const section=decodeURIComponent(location.hash.slice(1));
+  if(section==='independiente'||section.startsWith('independiente:'))return 'independiente';
+  if(section==='seleccion')return 'seleccion-mayor';
+  if(['futbol','seleccion-mayor','seleccion-femenina','f1','otros'].includes(section)||section.startsWith('club:')||section.startsWith('torneo:')||section.startsWith('seleccion-sub-')||section.startsWith('deporte:'))return section;
+  return '';
+ }
+ function archiveState(key=archiveRoute()){
+  if(!key)return null;
+  if(!archiveStates.has(key))archiveStates.set(key,{items:[],files:null,next:0,loading:false,done:false});
+  return archiveStates.get(key);
+ }
+ function getArchiveManifest(){
+  if(!archiveManifestPromise)archiveManifestPromise=fetch(new URL('assets/news-history/index.json',siteBase),{cache:'no-cache',credentials:'omit'})
+   .then(r=>{if(!r.ok)throw Error('Índice histórico no disponible');return r.json();})
+   .then(data=>{
+    if(data.version!==1||!data.routes||typeof data.routes!=='object')throw Error('Índice histórico inválido');
+    archiveNavigationCategories=Array.isArray(data.categories)?data.categories:[];
+    const live=lastGoodNews.length?lastGoodNews:currentNews;
+    const categories=new Map([...archiveNavigationCategories,...live.map(x=>[x.category,x.sport])]);
+    document.dispatchEvent(new CustomEvent('ranasports:categories',{detail:[...categories]}));
+    return data;
+   });
+  return archiveManifestPromise;
+ }
+ function getFullArchive(){
+  if(!fullArchivePromise)fullArchivePromise=fetch(ARCHIVE_URL,{cache:'no-cache',credentials:'omit'})
+   .then(r=>{if(!r.ok)throw Error('Archivo no disponible');return r.text();})
+   .then(t=>readNews(t,false));
+  return fullArchivePromise;
+ }
+ async function loadArchiveChunk(key=archiveRoute()){
+  const state=archiveState(key);
+  if(!state||state.done||state.loading)return;
+  state.loading=true;
+  try{
+   if(!state.files){
+    const manifest=await getArchiveManifest();
+    state.files=Object.hasOwn(manifest.routes,key)?manifest.routes[key]:[];
+    if(!Array.isArray(state.files))throw Error('Ruta histórica inválida');
+   }
+   if(state.next<state.files.length){
+    const file=state.files[state.next];
+    if(typeof file!=='string'||!/^[a-z0-9-]+\.csv$/.test(file))throw Error('Archivo histórico inválido');
+    const response=await fetch(new URL('assets/news-history/'+file,siteBase),{cache:'force-cache',credentials:'omit'});
+    if(!response.ok)throw Error('Tramo histórico no disponible');
+    state.items.push(...readNews(await response.text(),false));
+    state.next++;
+   }
+   state.done=state.next>=state.files.length;
+  }catch{
+   // The complete archive remains a safe fallback if index or shard is unavailable.
+   try{state.items=await getFullArchive();}catch{}
+   state.done=true;
+  }finally{
+   state.loading=false;
+   if(!detail&&archiveRoute()===key)render(lastGoodNews.length?lastGoodNews:currentNews);
+  }
+ }
  function ranaRojoTopics(item){
   const t=normalize(item.title||''); const lead=normalize((item.summary||'').slice(0,400)); const c=normalize(item.category||'');
   const rules={
@@ -657,28 +724,13 @@
   return tags;
  }
  function isRanaRojo(item){return item.category==='independiente';}
- function footballArchiveRoute(){
-  const section=decodeURIComponent(location.hash.slice(1));
-  return section==='futbol'||section==='seleccion'||section==='seleccion-mayor'||section==='seleccion-femenina'||(section==='independiente'||section.startsWith('independiente:'))||section.startsWith('club:')||section.startsWith('torneo:')||section.startsWith('seleccion-sub-');
- }
- function fetchFootballArchive(){
-  if(historicalFootballNews||footballArchiveRequest||footballArchiveUnavailable)return;
-  footballArchiveRequest=fetch(ARCHIVE_URL,{cache:'no-cache',credentials:'omit'})
-   .then(response=>{if(!response.ok)throw Error('Archivo no disponible');return response.text();})
-   .then(text=>{
-    const all=readNews(text);
-    if(!all.length)throw Error('Archivo sin noticias');
-    historicalFootballNews=all;
-    if(!detail&&footballArchiveRoute())render(lastGoodNews.length?lastGoodNews:currentNews);
-   })
-   .catch(()=>{footballArchiveUnavailable=true;})
-   .finally(()=>{footballArchiveRequest=null;});
- }
  function render(news,appendPage=false){
-  if(!detail&&footballArchiveRoute()&&historicalFootballNews){
+  const history=!detail?archiveState():null;
+  if(history?.items.length){
    const identity=item=>item.category+'|'+item.date+'|'+item.title;
    const seen=new Set(news.map(identity));
-   news=[...news,...historicalFootballNews.filter(item=>!seen.has(identity(item)))];
+   const older=history.items.filter(item=>{const id=identity(item);if(seen.has(id))return false;seen.add(id);return true;});
+   news=[...news,...older];
   }
   news=news.filter(item=>!REVOKED_ARTICLE_IDS.has(articleToken(item))).sort((a,b)=>b.date-a.date);
   currentNews=news;
@@ -707,7 +759,7 @@
    const card=element('article','news-card');card.dataset.category=item.group;card.dataset.sport=item.category;card.dataset.sportgroup=item.sportGroup||'';card.dataset.football=item.footballInfo.football?'1':'0';card.dataset.clubs=item.footballInfo.clubs.join(',');card.dataset.tournaments=item.footballInfo.tournaments.join(',');card.dataset.selection=item.footballInfo.selection;card.dataset.suramericanos=item.isSuramericanos?'1':'0';card.dataset.featured=item.featured?'1':'0';card.dataset.rrClub=isRanaRojo(item)?'1':'0';card.dataset.rrTopics=isRanaRojo(item)?ranaRojoTopics(item).join(','):'';const body=element('div','card-body');
    {const candidates=fallbackVisualCandidates(item),primary=candidates.shift()||'';if(primary){const visual=link(articleURL(item),'','card-visual news-image'),img=element('img');img.alt=item.title;img.width=800;img.height=450;img.loading=index<4?'eager':'lazy';if(index<2)img.fetchPriority='high';img.decoding='async';img.referrerPolicy='no-referrer';imageWithFallback(img,primary,candidates,()=>{visual.remove();queueMicrotask(()=>document.dispatchEvent(new Event('ranasports:news-updated')));});visual.append(img);card.append(visual);}else{queueMicrotask(()=>document.dispatchEvent(new Event('ranasports:news-updated')));}}
    const meta=element('div','meta');meta.append(element('span','badge '+(item.category==='f1'?'badge-f1':item.category==='agenda'?'badge-agenda':'badge-site'),item.sport));const time=element('time','',dateFormat.format(item.date)+' (ARG)');time.dateTime=new Date(item.date).toISOString();meta.append(time);body.append(meta);const heading=element('h3');heading.append(link(articleURL(item),item.title));body.append(heading,element('p','news-excerpt',item.summary));const actions=element('div','hero-actions');actions.append(link(articleURL(item),'Leer →','read-more'));body.append(actions);card.append(body);fragment.append(card);});
-  if(canAppend)grid.append(fragment);else grid.replaceChildren(fragment);mountLoadMore(filtered.length);document.dispatchEvent(new Event('ranasports:news-updated'));if(footballArchiveRoute()&&!historicalFootballNews)fetchFootballArchive();
+  if(canAppend)grid.append(fragment);else grid.replaceChildren(fragment);mountLoadMore(filtered.length);document.dispatchEvent(new Event('ranasports:news-updated'));if(history&&!history.files&&!history.done&&!history.loading)loadArchiveChunk();
  }
  // El refresco de hash se realiza en el listener común junto al buscador.
  let snapshot=false,busy=false;
@@ -885,7 +937,7 @@
    if(status&&snapshot)status.hidden=true;
   }finally{clearTimeout(timeout);busy=false;}
  }
- searchInput?.addEventListener('input',()=>{renderLimit=INITIAL_RENDER_LIMIT;if(currentNews.length)render(currentNews);});
+ searchInput?.addEventListener('input',()=>{renderLimit=INITIAL_RENDER_LIMIT;if(currentNews.length)render(lastGoodNews.length?lastGoodNews:currentNews);});
  window.addEventListener('hashchange',()=>{renderLimit=INITIAL_RENDER_LIMIT;if(lastGoodNews.length||currentNews.length)render(lastGoodNews.length?lastGoodNews:currentNews);});
  // Enlaces cortos: la nota está incluida en su HTML, sin descargar el feed completo.
  // Enlaces antiguos: mostrar una copia local si existe y buscar solo las noticias del día.

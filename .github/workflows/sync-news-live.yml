@@ -17,6 +17,7 @@ on:
       - 'noticia.html'
       - 'assets/news-feed.js'
       - 'scripts/build_football_directory.js'
+      - 'scripts/build_news_history.js'
 
 permissions:
   contents: write
@@ -279,6 +280,12 @@ jobs:
               git add assets/football-directory.json
             else
               echo "::warning::Football directory refresh failed; preserving the last good index."
+            fi
+            # Monthly immutable archives for selective section browsing.
+            if node --check assets/news-feed.js && node scripts/build_news_history.js; then
+              git add -A -- assets/news-history
+            else
+              echo "::warning::History index refresh failed; complete archive remains available."
             fi
             # Legacy links need only the date's lightweight feed, not 600+ articles.
             if python3 scripts/build_news_days.py; then
