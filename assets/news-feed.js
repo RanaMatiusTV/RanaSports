@@ -740,8 +740,9 @@
  }
  // Keep localStorage only as an emergency fallback. Do not paint it on startup:
  // the first visible homepage must already be the stable live feed.
- let cachedFallback=[];
- try{const cached=localStorage.getItem(CACHE_KEY);if(cached!==null&&!detail)cachedFallback=readNews(cached);}catch{}
+ function readCachedFallback(){
+  try{const cached=localStorage.getItem(CACHE_KEY);return cached!==null&&!detail?readNews(cached):[];}catch{return [];}
+ }
  async function fetchFeed(baseURL,index,signal){
   try{
    const requestURL=baseURL+(baseURL.includes('?')?'&':'?')+'_='+Date.now();
@@ -791,15 +792,16 @@
     try{
      primaryEarly=await Promise.race([
       primaryPromise,
-      new Promise(resolve=>setTimeout(()=>resolve(null),900))
+      new Promise(resolve=>setTimeout(()=>resolve(null),200))
      ]);
     }catch{}
     const firstAuthority=(primaryEarly&&(primaryEarly.max>fastAttempt.max||(primaryEarly.max===fastAttempt.max&&missingRecentNews(fastAttempt.news,primaryEarly.news).length)))?primaryEarly:fastAttempt;
-    const firstNews=firstAuthority.news.sort((a,b)=>b.date-a.date);
+    const firstProtected=protectAgainstFeedRegression(firstAuthority.news.sort((a,b)=>b.date-a.date),lastGoodNews);
+    const firstNews=firstProtected.news;
     const changed=!snapshot||!sameNewsFeed(firstNews,lastGoodNews);
     if(changed)render(firstNews);
     lastGoodNews=firstNews;snapshot=true;
-    try{localStorage.setItem(CACHE_KEY,firstAuthority.text);}catch{}
+    if(!firstProtected.regressed){try{localStorage.setItem(CACHE_KEY,firstAuthority.text);}catch{}}
     if(status){status.textContent='';status.hidden=true;}
 
     const reconcilePrimary=primaryAttempt=>{
@@ -827,7 +829,7 @@
      }
     };
     if(primaryEarly)reconcilePrimary(primaryEarly);
-    else primaryPromise.then(reconcilePrimary).catch(()=>{});
+    else {try{reconcilePrimary(await primaryPromise);}catch{}}
     return;
    }
    const primaryAttempt=await primaryPromise;
@@ -840,6 +842,7 @@
    const sheetArticle=detail?attempts.filter(a=>a.index!==0&&findRequested(a.news)).sort((a,b)=>preferred.indexOf(a.index)-preferred.indexOf(b.index))[0]:null;
    const authority=sheetArticle||attempts.sort((a,b)=>(b.max-a.max)||(preferred.indexOf(a.index)-preferred.indexOf(b.index)))[0];
    if(!authority){
+    const cachedFallback=!detail&&!snapshot?readCachedFallback():[];
     if(!detail&&cachedFallback.length){render(cachedFallback);lastGoodNews=cachedFallback;snapshot=true;if(status){status.textContent='';status.hidden=true;}return;}
     if(detail&&!findRequested(lastGoodNews)){const archived=await fetchArchivedRequested();if(archived){detailLookupSettled=true;render([archived]);lastGoodNews=[archived];snapshot=true;return;}}
     if(!snapshot)throw new Error('CSV no disponible');detailLookupSettled=true;if(detail)render(lastGoodNews);return;
