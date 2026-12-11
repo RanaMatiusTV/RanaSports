@@ -160,7 +160,7 @@ function apply() {
   const tag=(csv,key)=>(','+(csv||'')+',').includes(','+key+',');
   let matchesSection=active==='todas'||matchesSpecial;
   if(active==='futbol')matchesSection=card.dataset.football==='1';
-  else if(isRR()){const topic=active.split(':')[1];matchesSection=(card.dataset.rrClub==='1'||tag(card.dataset.clubs,'independiente'))&&(!topic||tag(card.dataset.rrTopics,topic));}
+  else if(isRR()){const topic=active.split(':')[1];matchesSection=card.dataset.rrClub==='1'&&(!topic||tag(card.dataset.rrTopics,topic));}
   else if(active.startsWith('club:'))matchesSection=tag(card.dataset.clubs,active.slice(5));
   else if(active.startsWith('torneo:'))matchesSection=tag(card.dataset.tournaments,active.slice(7));
   else if(active==='seleccion'||active==='seleccion-mayor')matchesSection=card.dataset.selection==='mayor';
