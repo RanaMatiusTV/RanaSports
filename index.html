@@ -17,11 +17,11 @@
   <link rel="stylesheet" href="assets/styles.css?v=20261003-2023">
   <link rel="stylesheet" href="assets/redesign.css?v=20261008-install-popup">
   <link rel="stylesheet" href="assets/install-banner.css?v=20261011-browser-banner">
-  <link rel="stylesheet" href="assets/portal-list.css?v=20261211-rana-rojo-v7">
+  <link rel="stylesheet" href="assets/portal-list.css?v=20261211-scroll-v1">
   <script defer src="assets/install-banner.js?v=20261011-browser-banner"></script>
   <script defer src="assets/navigation.js?v=20261211-support-v9"></script>
-  <script defer src="assets/article-routes.js?v=20261014"></script><script defer src="assets/news-feed.js?v=20261211-rana-rojo-v7"></script>
-  <script defer src="assets/app.js?v=20261211-rana-rojo-v7"></script>
+  <script defer src="assets/article-routes.js?v=20261014"></script><script defer src="assets/news-feed.js?v=20261211-scroll-v1"></script>
+  <script defer src="assets/app.js?v=20261211-scroll-v1"></script>
   <script defer src="assets/image-hydrator.js?v=20261006-2135"></script>
   <link rel="canonical" href="https://ranasports.com.ar/">
   <meta name="author" content="Damián Matías Verdasco">
@@ -35,7 +35,7 @@
   <script defer src="assets/highlights.js?v=20260913-0152"></script>
   <script defer src="assets/breaking.js"></script>
   <script defer src="assets/hot-topics-v2.js?v=20260917-2046"></script>
-  <script>if('serviceWorker' in navigator){navigator.serviceWorker.addEventListener('controllerchange',()=>{try{const k='rs-sw-competitions-layout-20261201';if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');}catch{}location.reload();});addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{}));}</script>
+  <script>if('serviceWorker' in navigator){navigator.serviceWorker.addEventListener('controllerchange',()=>{try{const k='rs-sw-scroll-20261211';if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');}catch{}location.reload();});addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{}));}</script>
 <style>
   #newsGrid .news-card{position:relative}
   #newsGrid .news-card::before{content:attr(data-sport);display:inline-flex;position:absolute;z-index:6;top:10px;left:10px;max-width:calc(100% - 20px);padding:5px 8px;border-radius:4px;background:#111820e8;border:1px solid #ffffff2b;color:#fff;font-size:10px;line-height:1;font-weight:900;letter-spacing:.55px;text-transform:uppercase;box-shadow:0 2px 8px #0008;pointer-events:none}

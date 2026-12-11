@@ -284,3 +284,10 @@ html.rana-rojo-theme #ultimas .section-heading{border-bottom-color:rgba(255,133,
 html[data-theme="light"].rana-rojo-theme #ultimas .section-heading{border-bottom-color:#d98b9c!important}
 html.rana-rojo-theme .site-footer{border-top-color:#95223b}
 @media(max-width:699px){html.rana-rojo-theme #rrTopics{padding:12px 10px}}
+
+/* Avoid expensive viewport repaint effects on mobile; preserve the red palette. */
+@media(max-width:1049px){
+ .site-header{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+ html.rana-rojo-theme body{background-attachment:scroll!important;background-size:100% 100vh!important;background-repeat:no-repeat!important;background-color:#101014!important}
+ html[data-theme="light"].rana-rojo-theme body{background-color:#fff!important}
+}

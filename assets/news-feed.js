@@ -634,7 +634,7 @@
   more.addEventListener('click',load);
   grid.insertAdjacentElement('afterend',more);
   if('IntersectionObserver' in window){
-   loadMoreObserver=new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting))load();},{rootMargin:'300px 0px'});
+   loadMoreObserver=new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting))load();},{rootMargin:'900px 0px'});
    loadMoreObserver.observe(more);
   }
  }
@@ -752,17 +752,28 @@
   // No adelantar destacadas antiguas: la portada se recorre solo por fecha y hora.
   const visibleNews=filtered.slice(0,renderLimit);
   // Al hacer scroll, conservar las tarjetas y sus imágenes ya renderizadas.
-  const alreadyLoaded=appendPage?grid.querySelectorAll('.news-card').length:0;
-  const canAppend=appendPage&&alreadyLoaded>0&&alreadyLoaded<visibleNews.length;
-  (canAppend?visibleNews.slice(alreadyLoaded):visibleNews).forEach((item,offset)=>{
-   const index=offset+(canAppend?alreadyLoaded:0);
-   const card=element('article','news-card');card.dataset.category=item.group;card.dataset.sport=item.category;card.dataset.sportgroup=item.sportGroup||'';card.dataset.football=item.footballInfo.football?'1':'0';card.dataset.clubs=item.footballInfo.clubs.join(',');card.dataset.tournaments=item.footballInfo.tournaments.join(',');card.dataset.selection=item.footballInfo.selection;card.dataset.suramericanos=item.isSuramericanos?'1':'0';card.dataset.featured=item.featured?'1':'0';card.dataset.rrClub=isRanaRojo(item)?'1':'0';card.dataset.rrTopics=isRanaRojo(item)?ranaRojoTopics(item).join(','):'';const body=element('div','card-body');
-   {const candidates=fallbackVisualCandidates(item),primary=candidates.shift()||'';if(primary){const visual=link(articleURL(item),'','card-visual news-image'),img=element('img');img.alt=item.title;img.width=800;img.height=450;img.loading=index<4?'eager':'lazy';if(index<2)img.fetchPriority='high';img.decoding='async';img.referrerPolicy='no-referrer';imageWithFallback(img,primary,candidates,()=>{visual.remove();queueMicrotask(()=>document.dispatchEvent(new Event('ranasports:news-updated')));});visual.append(img);card.append(visual);}else{queueMicrotask(()=>document.dispatchEvent(new Event('ranasports:news-updated')));}}
+  const existingCards=new Map([...grid.querySelectorAll('.news-card')].map(card=>[card.querySelector('h3 a')?.href,card]));
+  const keep=new Set();
+  visibleNews.forEach((item,index)=>{
+   const url=articleURL(item);
+   // Media-only updates should not replace a card unless its cover changes.
+   const signature=JSON.stringify([item.title,item.summary,item.sport,item.group,item.featured,fallbackVisualCandidates(item)]);
+   const existing=existingCards.get(url);
+   if(existing&&existing.dataset.rsCardSignature===signature){keep.add(existing);return;}
+   const card=element('article','news-card');card.dataset.rsCardSignature=signature;keep.add(card);card.dataset.category=item.group;card.dataset.sport=item.category;card.dataset.sportgroup=item.sportGroup||'';card.dataset.football=item.footballInfo.football?'1':'0';card.dataset.clubs=item.footballInfo.clubs.join(',');card.dataset.tournaments=item.footballInfo.tournaments.join(',');card.dataset.selection=item.footballInfo.selection;card.dataset.suramericanos=item.isSuramericanos?'1':'0';card.dataset.featured=item.featured?'1':'0';card.dataset.rrClub=isRanaRojo(item)?'1':'0';card.dataset.rrTopics=isRanaRojo(item)?ranaRojoTopics(item).join(','):'';const body=element('div','card-body');
+   {const candidates=fallbackVisualCandidates(item),primary=candidates.shift()||'';if(primary){const visual=link(articleURL(item),'','card-visual news-image'),img=element('img');img.alt=item.title;img.width=800;img.height=450;img.loading=index<4?'eager':'lazy';if(index<2)img.fetchPriority='high';img.decoding='async';img.referrerPolicy='no-referrer';imageWithFallback(img,primary,candidates,()=>{visual.remove();});visual.append(img);card.append(visual);}}
    const meta=element('div','meta');meta.append(element('span','badge '+(item.category==='f1'?'badge-f1':item.category==='agenda'?'badge-agenda':'badge-site'),item.sport));const time=element('time','',dateFormat.format(item.date)+' (ARG)');time.dateTime=new Date(item.date).toISOString();meta.append(time);body.append(meta);const heading=element('h3');heading.append(link(articleURL(item),item.title));body.append(heading,element('p','news-excerpt',item.summary));const actions=element('div','hero-actions');actions.append(link(articleURL(item),'Leer →','read-more'));body.append(actions);card.append(body);fragment.append(card);});
-  if(canAppend)grid.append(fragment);else grid.replaceChildren(fragment);mountLoadMore(filtered.length);document.dispatchEvent(new Event('ranasports:news-updated'));if(history&&!history.files&&!history.done&&!history.loading)loadArchiveChunk();
+  let changed=fragment.childElementCount>0;
+  for(const old of existingCards.values()){if(!keep.has(old)){old.remove();changed=true;}}
+  if(fragment.childElementCount)grid.append(fragment);
+  mountLoadMore(filtered.length);
+  if(changed)document.dispatchEvent(new Event('ranasports:news-updated'));
+  if(history&&!history.files&&!history.done&&!history.loading)loadArchiveChunk();
  }
  // El refresco de hash se realiza en el listener común junto al buscador.
  let snapshot=false,busy=false;
+ let lastFeedScroll=0;
+ if(grid)window.addEventListener('scroll',()=>{lastFeedScroll=performance.now();},{passive:true});
  let lastGoodNews=[];
  const newsIdentity=item=>item.category+'\n'+item.date+'\n'+item.title;
  const newsSignature=item=>[newsIdentity(item),item.summary,item.body,item.source,item.sourceURL,item.note,item.image,item.video,item.video2,item.extraImage,item.candidateImage,item.featured?'1':'0',item.photoCredit,item.imageStatus].join('\n');
@@ -822,7 +833,9 @@
   }catch{return null;}
  }
  async function refresh(){
-  if(busy)return;busy=true;
+  if(busy)return;
+  if(grid&&snapshot&&performance.now()-lastFeedScroll<500)return;
+  busy=true;
   if(status){
    if(detail&&!detailLookupSettled){status.hidden=false;status.textContent='Cargando noticia…';}
    else if(!snapshot){status.hidden=false;status.textContent=detail?'Cargando noticia…':'Cargando noticias…';}

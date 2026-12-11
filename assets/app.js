@@ -44,17 +44,25 @@ let liveModule=document.querySelector('#en-vivo');
 if(!liveModule){liveModule=document.createElement('section');liveModule.id='en-vivo';liveModule.className='dashboard-module live-module';}
 const standingsModule=document.querySelector('#posiciones');
 const moreTitle=document.querySelector('#moreNewsTitle');
+// Keep connected cards in place. Moving every card on every update interrupts
+// scroll anchoring and can restart image decoding on mobile browsers.
+function arrangeChildren(parent,nodes){
+ let cursor=parent.firstElementChild;
+ for(const node of nodes){
+  if(node===cursor){cursor=cursor.nextElementSibling;continue;}
+  parent.insertBefore(node,cursor);
+ }
+}
+let lastLayout=null;
 function buildLatestColumns(latestCards){
  if(!newsGrid||!matchMedia('(min-width:1050px)').matches)return null;
- const wrapper=document.createElement('div');
- wrapper.className='latest-columns';
- const columns=Array.from({length:3},()=>{
-  const column=document.createElement('div');
-  column.className='latest-column';
-  wrapper.append(column);
-  return column;
- });
- latestCards.forEach((card,index)=>columns[index%3].append(card));
+ let wrapper=newsGrid.querySelector(':scope > .latest-columns');
+ if(!wrapper){
+  wrapper=document.createElement('div');wrapper.className='latest-columns';
+  for(let i=0;i<3;i++){const column=document.createElement('div');column.className='latest-column';wrapper.append(column);}
+ }
+ const columns=[...wrapper.children];
+ columns.forEach((column,i)=>arrangeChildren(column,latestCards.filter((_,j)=>j%3===i)));
  return wrapper;
 }
 function layoutNews() {
@@ -63,7 +71,7 @@ function layoutNews() {
  if(liveOnly){
   const notice=document.querySelector('#featuredNotice');if(notice)notice.hidden=true;
   moreTitle.hidden=true;
-  newsGrid.append(liveModule,...cards,moreTitle);
+  lastLayout=null;arrangeChildren(newsGrid,[liveModule,...cards,moreTitle]);newsGrid.querySelector('.latest-columns')?.remove();
   return;
  }
  if(liveModule.isConnected)liveModule.remove();
@@ -83,19 +91,22 @@ function layoutNews() {
  const featured=(active==='todas'||active==='independiente')&&!search?.value.trim()&&lead?[lead]:[];
  newsGrid.classList.toggle('no-featured',featured.length===0);newsGrid.classList.toggle('single-featured',featured.length===1);
  const selected=new Set(featured);const latest=visible.filter(card=>!selected.has(card));
+ const desktop=matchMedia('(min-width:1050px)').matches;
+ const hidden=cards.filter(card=>card.hidden);
+ const layoutKey=[active,desktop,featured[0]||null,...latest,null,...hidden];
+ if(lastLayout&&lastLayout.length===layoutKey.length&&layoutKey.every((v,i)=>v===lastLayout[i]))return;
+ lastLayout=layoutKey;
  cards.forEach(card=>{card.classList.remove('lead-story','secondary-story','more-story');card.dataset.section=selected.has(card)?'featured':'latest';});
  featured.forEach((card,index)=>{card.classList.add(index===0?'lead-story':'secondary-story');card.style.setProperty('--rank',index);const image=card.querySelector('img');if(image){image.loading=index===0?'eager':'lazy';image.fetchPriority=index===0?'high':'auto';}});
  latest.forEach((card,index)=>{card.classList.add('more-story');card.style.setProperty('--more-row',Math.floor(index/3)+(featured.length?5:3));card.style.setProperty('--more-col',index%3+1);card.style.setProperty('--mobile-row',Math.floor(index/2)+(featured.length?6:4));card.style.setProperty('--mobile-col',(index%2)*3+1);});
  const notice=document.querySelector('#featuredNotice');if(notice)notice.hidden=featured.length>0||active!=='todas'||Boolean(search?.value.trim());
  moreTitle.hidden=false;moreTitle.textContent='ÚLTIMAS NOTICIAS';
  const modules=isRR()?[]:[standingsModule].filter(Boolean);
- const desktop=matchMedia('(min-width:1050px)').matches;
  const heroSide=(desktop&&featured.length===1)?latest.slice(0,2):[];
  const feedLatest=(desktop&&featured.length===1)?latest.slice(2):latest;
  const latestColumns=desktop?buildLatestColumns(feedLatest):null;
- newsGrid.querySelector('.latest-columns')?.remove();
- if(latestColumns)newsGrid.append(...featured,...modules,moreTitle,...heroSide,latestColumns,...cards.filter(card=>card.hidden));
- else newsGrid.append(...featured,...modules,moreTitle,...latest,...cards.filter(card=>card.hidden));
+ if(latestColumns)arrangeChildren(newsGrid,[...featured,...modules,moreTitle,...heroSide,latestColumns,...hidden]);
+ else {arrangeChildren(newsGrid,[...featured,...modules,moreTitle,...latest,...hidden]);newsGrid.querySelector('.latest-columns')?.remove();}
 }
 const publishedAt = card => Date.parse(card.querySelector('time')?.dateTime || '') || 0;
 cards.sort((a, b) => publishedAt(b) - publishedAt(a));
@@ -147,6 +158,9 @@ function refreshMomentTags(){
   if(badge&&!generic.has(normalize(badge).trim()))add(badge,badge,recency,time);
  });
  const chosen=[...topics.values()].sort((x,y)=>y.score-x.score||y.last-x.last).slice(0,10);
+ const tagKey=JSON.stringify(chosen.map(topic=>[topic.label,topic.query]));
+ if(momentTopics.dataset.rsTagKey===tagKey)return;
+ momentTopics.dataset.rsTagKey=tagKey;
  momentTopics.replaceChildren();
  chosen.forEach(topic=>{
   const button=document.createElement('button');
@@ -188,7 +202,7 @@ function apply() {
   else if(active.startsWith('seleccion-sub-'))matchesSection=card.dataset.selection==='sub-'+active.slice(14);
   else if(active.startsWith('deporte:'))matchesSection=card.dataset.sportgroup===active.slice(8);
   else if(!matchesSection&&active!=='suramericanos-2026')matchesSection=card.dataset.sport===active||(active==='otros'&&card.dataset.category==='otros')||(!card.dataset.sport&&card.dataset.category===active);
-  const matches=!liveView&&matchesSection&&normalize((card.dataset.search || '') + ' ' + card.textContent).includes(q);
+  const matches=!liveView&&matchesSection&&(!q||normalize((card.dataset.search || '') + ' ' + card.textContent).includes(q));
   card.hidden = !matches;
   if (matches) count++;
  });
@@ -207,15 +221,15 @@ function apply() {
   else{empty.hidden = count > 0; empty.textContent = q ? 'No encontramos noticias para esa búsqueda.' : (active === 'todas' ? 'Todavía no hay noticias deportivas publicadas. Próximamente sumaremos información verificada.' : 'Todavía no hay noticias publicadas en ' + (sections[key]||'esta sección') + '. Podés consultar la Agenda Deportiva.');}
  }
 }
-function applyHashFilter() {
+function applyHashFilter(scrollToSection=true) {
  if (!newsGrid) return;
  const key = decodeURIComponent(location.hash.slice(1)) || 'ultimas';
- if(key==='agenda'&&document.querySelector('#rsAgendaView')){active='todas';apply();document.querySelector('#rsAgendaView').scrollIntoView({behavior:'instant'});return;}
- if(key==='en-vivo'){active='todas';apply();liveModule?.scrollIntoView({behavior:'instant'});return;}
+ if(key==='agenda'&&document.querySelector('#rsAgendaView')){active='todas';apply();if(scrollToSection)document.querySelector('#rsAgendaView').scrollIntoView({behavior:'instant'});return;}
+ if(key==='en-vivo'){active='todas';apply();if(scrollToSection)liveModule?.scrollIntoView({behavior:'instant'});return;}
  if (!Object.hasOwn(sections, key)&&!key.startsWith('independiente:')&&!key.startsWith('club:')&&!key.startsWith('torneo:')&&!key.startsWith('seleccion-sub-')&&!key.startsWith('deporte:')) return;
  active = key === 'ultimas' ? 'todas' : key;
  apply();
- if (location.hash) document.querySelector(key==='agenda'?'#agendaModule':'#ultimas')?.scrollIntoView({behavior: 'instant'});
+ if (scrollToSection&&location.hash) document.querySelector(key==='agenda'?'#agendaModule':'#ultimas')?.scrollIntoView({behavior: 'instant'});
 }
 document.querySelector('.category-tabs')?.addEventListener('click',event=>{
  const topic=event.target.closest('[data-topic]');
@@ -231,31 +245,35 @@ document.querySelector('.category-tabs')?.addEventListener('click',event=>{
  const key=tab.dataset.filter==='todas'?'ultimas':tab.dataset.filter;
  if(decodeURIComponent(location.hash.slice(1))===key)applyHashFilter();else location.hash=encodeURIComponent(key);
 });
-document.addEventListener('ranasports:navigation-ready',()=>{tabs=[...document.querySelectorAll('.tab')];applyHashFilter();});
+document.addEventListener('ranasports:navigation-ready',()=>{tabs=[...document.querySelectorAll('.tab')];applyHashFilter(false);});
 document.addEventListener('ranasports:categories',event=>{
  for(const [key,label] of event.detail){if(!['ultimas','en-vivo'].includes(key))sections[key]=label;const sport=window.RanaSportsSportCategory?.(key);if(sport)sections['deporte:'+sport.key]=sport.label;}
  tabs=[...document.querySelectorAll('.tab')];
- applyHashFilter();
+ applyHashFilter(false);
 });
 document.addEventListener('ranasports:football-navigation',event=>{
  for(const [key,label] of event.detail.clubs||[])sections['club:'+key]=label;
  for(const [key,label] of event.detail.tournaments||[])sections['torneo:'+key]=label;
  for(const [key,label] of event.detail.youth||[])sections['seleccion-'+key]='Selección Argentina '+label;
- applyHashFilter();
+ applyHashFilter(false);
 });
 document.addEventListener('ranasports:trends',apply);
 search?.addEventListener('input', apply);
 window.addEventListener('hashchange', applyHashFilter);
-let layoutResizeTimer=0;
-window.addEventListener('resize',()=>{
- clearTimeout(layoutResizeTimer);
- layoutResizeTimer=setTimeout(apply,120);
-});
+// Mobile browser toolbars change viewport height while scrolling, not layout width.
+const desktopLayout=matchMedia('(min-width:1050px)');
+desktopLayout.addEventListener('change',()=>{lastLayout=null;apply();});
 applyHashFilter();
+let newsUpdateFrame=0;
 document.addEventListener('ranasports:news-updated', () => {
- cards = [...document.querySelectorAll('#newsGrid .news-card')];
- refreshMomentTags();
- apply();
+ if(newsUpdateFrame)return;
+ newsUpdateFrame=requestAnimationFrame(()=>{
+  newsUpdateFrame=0;
+  const next=[...document.querySelectorAll('#newsGrid .news-card')];
+  const oldSet=new Set(cards);
+  if(next.length===cards.length&&next.every(card=>oldSet.has(card)))return;
+  cards=next;refreshMomentTags();apply();
+ });
 });
 setInterval(refreshMomentTags,60000);
 let deferredPrompt = null;
