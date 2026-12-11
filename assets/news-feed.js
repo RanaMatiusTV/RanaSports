@@ -633,9 +633,33 @@
   }
  }
  let historicalFootballNews=null,footballArchiveRequest=null,footballArchiveUnavailable=false;
+ function ranaRojoTopics(item){
+  const t=normalize(item.title||''); const lead=normalize((item.summary||'').slice(0,400)); const c=normalize(item.category||'');
+  const rules={
+   mercado:/\b(refuerz\w*|fichaj\w*|prestamo\w*|contrat\w*|renov\w*|transfer\w*|mercado de pases|incorpor\w*|regreso\w*|salida\w*|rescisi\w*|libre\w*|inhibicion\w*)\b/,
+   inferiores:/\b(inferiores|juvenil\w*|sub[- ]?\d+|infantiles|cantera|cuarta|quinta|sexta|septima|octava|novena|formativas)\b/,
+   reserva:/\b(reserva|matheu|proyeccion)\b/,
+   copas:/\b(copa\w*|libertadores|sudamericana|intercontinental|recopa)\b/,
+   historia:/\b(historia|historico\w*|aniversario|cumple\w*|efemeride\w*|leyenda\w*|homenaje\w*|recuerdo\w*|gloria\w*)\b/,
+   notas:/\b(entrevista\w*|declar\w*|hablo|dijo|explico|conto|revelo|opinion|analisis|balance|critico|cuestiono|lamento|mensaje|palabra\w*|pidio|respondio)\b/,
+   partidos:/\b(partido\w*|fecha\w*|gole\w*|derrot\w*|triunfo\w*|vencio|empato|semifinal\w*|final\w*|clasifico|elimin\w*|formacion\w*|previa|resultado\w*|fixture|racha|invicto)\b/,
+   institucional:/\b(eleccion\w*|comicio\w*|candidat\w*|agrupacion\w*|dirig\w*|presiden\w*|gestion|fiscal\w*|asamblea|estatut\w*|lista roja|campana|proyecto\w*|deuda\w*|econom\w*|auditor\w*)\b/,
+   socios:/\b(socio\w*|hincha\w*|abono\w*|entrada\w*|cuota\w*|padron|estadio|sede\w*|acceso\w*|obras|predio\w*|horario\w*)\b/,
+   femenino:/\b(femenin\w*|las diablas|las pibas)\b/,
+   futsal:/\b(futsal|futbol sala)\b/,
+   senior:/\b(senior|veteran\w*|leyendas)\b/,
+   deportes:/\b(basquet\w*|hockey|voley|handball|natacion|tenis|patin\w*|gimnasia|ajedrez|boxeo|atletismo|deportes amateur\w*)\b/,
+   plantel:/\b(entren\w*|lesion\w*|recuper\w*|parte medico|practic\w*|pretemporada|convoc\w*|suspend\w*|plantel|concentr\w*|alta medica)\b/
+  };
+  const tags=Object.entries(rules).filter(([key,re])=>re.test(t+' '+c)||(['femenino','futsal','senior','deportes','reserva','inferiores'].includes(key)&&re.test(lead))).map(([key])=>key);
+  if(!tags.some(k=>['inferiores','reserva','femenino','futsal','senior','deportes'].includes(k)) && (!tags.some(k=>['institucional','socios','historia'].includes(k))||tags.some(k=>['mercado','partidos','plantel','copas'].includes(k))))tags.push('primera');
+  if(!tags.length)tags.push('primera');
+  return tags;
+ }
+ function isRanaRojo(item){return item.category==='independiente'||item.footballInfo.clubs.includes('independiente');}
  function footballArchiveRoute(){
   const section=decodeURIComponent(location.hash.slice(1));
-  return section==='futbol'||section==='seleccion'||section==='seleccion-mayor'||section==='seleccion-femenina'||section==='independiente'||section.startsWith('club:')||section.startsWith('torneo:')||section.startsWith('seleccion-sub-');
+  return section==='futbol'||section==='seleccion'||section==='seleccion-mayor'||section==='seleccion-femenina'||(section==='independiente'||section.startsWith('independiente:'))||section.startsWith('club:')||section.startsWith('torneo:')||section.startsWith('seleccion-sub-');
  }
  function fetchFootballArchive(){
   if(historicalFootballNews||footballArchiveRequest||footballArchiveUnavailable)return;
@@ -668,10 +692,10 @@
   else if(section.startsWith('torneo:'))filtered=filtered.filter(item=>item.footballInfo.tournaments.includes(section.slice(7)));
   else if(section==='seleccion'||section==='seleccion-mayor')filtered=filtered.filter(item=>item.footballInfo.selection==='mayor');
   else if(section==='seleccion-femenina')filtered=filtered.filter(item=>item.footballInfo.selection.startsWith('femenina'));
-  else if(section==='independiente')filtered=filtered.filter(item=>item.footballInfo.clubs.includes('independiente'));
+  else if(section==='independiente'||section.startsWith('independiente:')){filtered=filtered.filter(isRanaRojo);const topic=section.split(':')[1];if(topic)filtered=filtered.filter(item=>ranaRojoTopics(item).includes(topic));}
   else if(section.startsWith('seleccion-sub-'))filtered=filtered.filter(item=>item.footballInfo.selection==='sub-'+section.slice(14));
   else if(section.startsWith('deporte:'))filtered=filtered.filter(item=>item.sportGroup===section.slice(8));
-  if(!['','ultimas','agenda','en-vivo','futbol','seleccion','seleccion-mayor','seleccion-femenina','independiente','suramericanos-2026'].includes(section)&&!section.startsWith('club:')&&!section.startsWith('torneo:')&&!section.startsWith('seleccion-sub-')&&!section.startsWith('deporte:'))filtered=filtered.filter(item=>item.category===section||item.group===section);
+  if(!['','ultimas','agenda','en-vivo','futbol','seleccion','seleccion-mayor','seleccion-femenina','independiente','suramericanos-2026'].includes(section)&&!section.startsWith('independiente:')&&!section.startsWith('club:')&&!section.startsWith('torneo:')&&!section.startsWith('seleccion-sub-')&&!section.startsWith('deporte:'))filtered=filtered.filter(item=>item.category===section||item.group===section);
   if(query)filtered=filtered.filter(item=>matchesSearch(item,query));
   // No adelantar destacadas antiguas: la portada se recorre solo por fecha y hora.
   const visibleNews=filtered.slice(0,renderLimit);
@@ -680,7 +704,7 @@
   const canAppend=appendPage&&alreadyLoaded>0&&alreadyLoaded<visibleNews.length;
   (canAppend?visibleNews.slice(alreadyLoaded):visibleNews).forEach((item,offset)=>{
    const index=offset+(canAppend?alreadyLoaded:0);
-   const card=element('article','news-card');card.dataset.category=item.group;card.dataset.sport=item.category;card.dataset.sportgroup=item.sportGroup||'';card.dataset.football=item.footballInfo.football?'1':'0';card.dataset.clubs=item.footballInfo.clubs.join(',');card.dataset.tournaments=item.footballInfo.tournaments.join(',');card.dataset.selection=item.footballInfo.selection;card.dataset.suramericanos=item.isSuramericanos?'1':'0';card.dataset.featured=item.featured?'1':'0';const body=element('div','card-body');
+   const card=element('article','news-card');card.dataset.category=item.group;card.dataset.sport=item.category;card.dataset.sportgroup=item.sportGroup||'';card.dataset.football=item.footballInfo.football?'1':'0';card.dataset.clubs=item.footballInfo.clubs.join(',');card.dataset.tournaments=item.footballInfo.tournaments.join(',');card.dataset.selection=item.footballInfo.selection;card.dataset.suramericanos=item.isSuramericanos?'1':'0';card.dataset.featured=item.featured?'1':'0';card.dataset.rrClub=isRanaRojo(item)?'1':'0';card.dataset.rrTopics=isRanaRojo(item)?ranaRojoTopics(item).join(','):'';const body=element('div','card-body');
    {const candidates=fallbackVisualCandidates(item),primary=candidates.shift()||'';if(primary){const visual=link(articleURL(item),'','card-visual news-image'),img=element('img');img.alt=item.title;img.width=800;img.height=450;img.loading=index<4?'eager':'lazy';if(index<2)img.fetchPriority='high';img.decoding='async';img.referrerPolicy='no-referrer';imageWithFallback(img,primary,candidates,()=>{visual.remove();queueMicrotask(()=>document.dispatchEvent(new Event('ranasports:news-updated')));});visual.append(img);card.append(visual);}else{queueMicrotask(()=>document.dispatchEvent(new Event('ranasports:news-updated')));}}
    const meta=element('div','meta');meta.append(element('span','badge '+(item.category==='f1'?'badge-f1':item.category==='agenda'?'badge-agenda':'badge-site'),item.sport));const time=element('time','',dateFormat.format(item.date)+' (ARG)');time.dateTime=new Date(item.date).toISOString();meta.append(time);body.append(meta);const heading=element('h3');heading.append(link(articleURL(item),item.title));body.append(heading,element('p','news-excerpt',item.summary));const actions=element('div','hero-actions');actions.append(link(articleURL(item),'Leer →','read-more'));body.append(actions);card.append(body);fragment.append(card);});
   if(canAppend)grid.append(fragment);else grid.replaceChildren(fragment);mountLoadMore(filtered.length);document.dispatchEvent(new Event('ranasports:news-updated'));if(footballArchiveRoute()&&!historicalFootballNews)fetchFootballArchive();
