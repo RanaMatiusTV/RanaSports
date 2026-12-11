@@ -648,10 +648,10 @@
    femenino:/\b(femenin\w*|las diablas|las pibas)\b/,
    futsal:/\b(futsal|futbol sala)\b/,
    senior:/\b(senior|veteran\w*|leyendas)\b/,
-   deportes:/\b(basquet\w*|hockey|voley|handball|natacion|tenis|patin\w*|gimnasia|ajedrez|boxeo|atletismo|deportes amateur\w*)\b/,
+   deportes:/\b(basquet(?:bol)?|hockey|voley(?:bol)?|handball|natacion|tenis(?: de mesa)?|patin(?:aje| artistico)?|gimnasia (?:artistica|ritmica|deportiva|acrobatica)|ajedrez|boxeo|atletismo|deportes amateur\w*|judo|taekwondo|karate|padel|pelota paleta|bochas)\b/,
    plantel:/\b(entren\w*|lesion\w*|recuper\w*|parte medico|practic\w*|pretemporada|convoc\w*|suspend\w*|plantel|concentr\w*|alta medica)\b/
   };
-  const tags=Object.entries(rules).filter(([key,re])=>re.test(t+' '+c)||(['femenino','futsal','senior','deportes','reserva','inferiores'].includes(key)&&re.test(lead))).map(([key])=>key);
+  const tags=Object.entries(rules).filter(([key,re])=>re.test(t+' '+c)||(['femenino','futsal','senior','reserva','inferiores'].includes(key)&&re.test(lead))).map(([key])=>key);
   if(!tags.some(k=>['inferiores','reserva','femenino','futsal','senior','deportes'].includes(k)) && (!tags.some(k=>['institucional','socios','historia'].includes(k))||tags.some(k=>['mercado','partidos','plantel','copas'].includes(k))))tags.push('primera');
   if(!tags.length)tags.push('primera');
   return tags;
