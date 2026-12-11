@@ -2,7 +2,7 @@ let cards = [...document.querySelectorAll('#newsGrid .news-card')];
 let tabs = [...document.querySelectorAll('.tab')];
 const search = document.querySelector('#searchInput');
 const empty = document.querySelector('#emptyState');
-const sections = {ultimas:'Últimas noticias', independiente:'Independiente', futbol:'Fútbol', f1:'F1', seleccion:'Selección Argentina masculina', 'seleccion-mayor':'Selección Argentina masculina — Mayor', 'seleccion-femenina':'Selección Argentina femenina', 'suramericanos-2026':'Juegos Suramericanos 2026', otros:'Más deportes', agenda:'Agenda'};
+const sections = {ultimas:'Últimas noticias', independiente:'Rana Rojo', futbol:'Fútbol', f1:'F1', seleccion:'Selección Argentina masculina', 'seleccion-mayor':'Selección Argentina masculina — Mayor', 'seleccion-femenina':'Selección Argentina femenina', 'suramericanos-2026':'Juegos Suramericanos 2026', otros:'Más deportes', agenda:'Agenda'};
 let active = 'todas';
 let liveModule=document.querySelector('#en-vivo');
 if(!liveModule){liveModule=document.createElement('section');liveModule.id='en-vivo';liveModule.className='dashboard-module live-module';}
@@ -158,7 +158,7 @@ function apply() {
  layoutNews();
  const key = liveView ? 'en-vivo' : active === 'todas' ? 'ultimas' : active;
  const heading = document.querySelector('#feedTitle');
- if (heading) heading.textContent = liveView?'EN VIVO':(active==='todas'&&!search?.value.trim()?'DESTACADAS':sections[key] || (active.startsWith('club:')?'Club':active.startsWith('torneo:')?'Torneo':active.startsWith('seleccion-sub-')?'Selección Argentina '+active.slice(10).toUpperCase():sections.ultimas));
+ if (heading) heading.textContent = liveView?'EN VIVO':(active==='todas'&&!search?.value.trim()?'DESTACADAS':key==='independiente'?'Rana Rojo':sections[key] || (active.startsWith('club:')?'Club':active.startsWith('torneo:')?'Torneo':active.startsWith('seleccion-sub-')?'Selección Argentina '+active.slice(10).toUpperCase():sections.ultimas));
  document.querySelectorAll('.desktop-nav a, .mobile-nav a, .drawer-nav a').forEach(link => {const selected = link.hash && decodeURIComponent(link.hash.slice(1)) === key || (key === 'ultimas' && link.getAttribute('href') === './');link.classList.toggle('active',selected); if(selected) link.setAttribute('aria-current','true');else link.removeAttribute('aria-current');});
  const f1Channel = document.querySelector('#f1Channel');
  if (f1Channel) f1Channel.hidden = liveView || active !== 'f1';
