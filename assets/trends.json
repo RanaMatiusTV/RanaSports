@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-11T09:42:43.427Z",
+  "updatedAt": "2026-12-12T02:51:16.442Z",
   "trends": [
     {
-      "query": "pronostico parana",
-      "startedAt": "2026-12-11T09:10:00.000Z",
+      "query": "agencia de noticias san luis",
+      "startedAt": "2026-12-12T02:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "pronostico rosario",
-      "startedAt": "2026-12-11T09:10:00.000Z",
+      "query": "alec baldwin",
+      "startedAt": "2026-12-12T02:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "vehículo",
-      "startedAt": "2026-12-11T08:30:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "ace attorney",
-      "startedAt": "2026-12-11T04:30:00.000Z",
+      "query": "otro dia perdido",
+      "startedAt": "2026-12-12T02:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "metacritic",
-      "startedAt": "2026-12-11T04:20:00.000Z",
+      "query": "rubius",
+      "startedAt": "2026-12-12T02:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "clippers - rockets",
-      "startedAt": "2026-12-11T04:10:00.000Z",
+      "query": "danstar",
+      "startedAt": "2026-12-12T01:50:00.000Z",
       "volume": 100
     },
     {
-      "query": "injustice 3",
-      "startedAt": "2026-12-11T03:40:00.000Z",
+      "query": "cipolletti",
+      "startedAt": "2026-12-12T01:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "persona 6",
-      "startedAt": "2026-12-11T03:40:00.000Z",
+      "query": "jorge almirón",
+      "startedAt": "2026-12-12T01:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "tim sweeney",
-      "startedAt": "2026-12-11T03:30:00.000Z",
+      "query": "charles oliveira",
+      "startedAt": "2026-12-12T01:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "cameron diaz",
+      "startedAt": "2026-12-12T01:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "armored core",
-      "startedAt": "2026-12-11T03:20:00.000Z",
+      "query": "daniel ortega",
+      "startedAt": "2026-12-12T01:10:00.000Z",
       "volume": 200
     }
   ]
