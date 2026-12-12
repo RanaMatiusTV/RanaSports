@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-12T02:51:16.442Z",
+  "updatedAt": "2026-12-12T18:07:10.593Z",
   "trends": [
     {
-      "query": "agencia de noticias san luis",
-      "startedAt": "2026-12-12T02:20:00.000Z",
+      "query": "copa intercontinental de la fifa",
+      "startedAt": "2026-12-12T17:50:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "mönchengladbach - frankfurt",
+      "startedAt": "2026-12-12T17:50:00.000Z",
       "volume": 100
     },
     {
-      "query": "alec baldwin",
-      "startedAt": "2026-12-12T02:20:00.000Z",
+      "query": "palmeiras vs mamelodi sundowns",
+      "startedAt": "2026-12-12T17:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "otro dia perdido",
-      "startedAt": "2026-12-12T02:10:00.000Z",
+      "query": "tiempo en rosario",
+      "startedAt": "2026-12-12T17:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "rubius",
-      "startedAt": "2026-12-12T02:00:00.000Z",
+      "query": "clima junin",
+      "startedAt": "2026-12-12T17:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "danstar",
-      "startedAt": "2026-12-12T01:50:00.000Z",
-      "volume": 100
+      "query": "club atlético boca juniors",
+      "startedAt": "2026-12-12T17:10:00.000Z",
+      "volume": 5000
     },
     {
-      "query": "cipolletti",
-      "startedAt": "2026-12-12T01:40:00.000Z",
+      "query": "dazn",
+      "startedAt": "2026-12-12T17:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "jorge almirón",
-      "startedAt": "2026-12-12T01:30:00.000Z",
+      "query": "lecce - sassuolo",
+      "startedAt": "2026-12-12T17:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "charles oliveira",
-      "startedAt": "2026-12-12T01:30:00.000Z",
-      "volume": 100
+      "query": "embajador de argentina en chile",
+      "startedAt": "2026-12-12T17:00:00.000Z",
+      "volume": 500
     },
     {
-      "query": "cameron diaz",
-      "startedAt": "2026-12-12T01:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "daniel ortega",
-      "startedAt": "2026-12-12T01:10:00.000Z",
-      "volume": 200
+      "query": "clima santa fe",
+      "startedAt": "2026-12-12T17:00:00.000Z",
+      "volume": 500
     }
   ]
 }
