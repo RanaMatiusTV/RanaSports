@@ -1,6 +1,46 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/doble-amarilla-informo-un-acuerdo-de-gaudio-con-maldonado-para-fiscalizar-los-comicios/": {
+      "account": "main",
+      "title": "DOBLE AMARILLA INFORMÓ UN ACUERDO DE GAUDIO CON MALDONADO PARA FISCALIZAR LOS COMICIOS",
+      "dueAt": "2026-12-12T04:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1cc9f4bc9ba00e3246ef85",
+      "createdAt": "2026-12-12T04:13:40.942Z"
+    },
+    "https://ranasports.com.ar/f1/verstappen-reconocio-la-bombonera-en-un-desafio-de-red-bull/": {
+      "account": "f1",
+      "title": "VERSTAPPEN RECONOCIÓ LA BOMBONERA EN UN DESAFÍO DE RED BULL",
+      "dueAt": "2026-12-12T04:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1cc9f4f30f22d706a6370b",
+      "createdAt": "2026-12-12T04:13:40.516Z"
+    },
+    "https://ranasports.com.ar/futbol/argentina-compartira-grupo-con-espana-australia-y-malaui-en-el-mundial-femenino/": {
+      "account": "sports",
+      "title": "ARGENTINA COMPARTIRÁ GRUPO CON ESPAÑA, AUSTRALIA Y MALAUI EN EL MUNDIAL FEMENINO",
+      "dueAt": "2026-12-12T05:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1cc9f16424bceeb2f7fb4e",
+      "createdAt": "2026-12-12T04:13:37.308Z"
+    },
+    "https://ranasports.com.ar/futbol/kempes-pidio-cautela-para-definir-al-sucesor-de-messi-con-la-camiseta-10/": {
+      "account": "sports",
+      "title": "KEMPES PIDIÓ CAUTELA PARA DEFINIR AL SUCESOR DE MESSI CON LA CAMISETA 10",
+      "dueAt": "2026-12-12T04:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1cc9f0f30f22d706a632d1",
+      "createdAt": "2026-12-12T04:13:36.250Z"
+    },
+    "https://ranasports.com.ar/futbol/boca-empato-sobre-el-final-ante-talleres-y-se-consagro-campeon-del-clausura-femenino/": {
+      "account": "sports",
+      "title": "BOCA EMPATÓ SOBRE EL FINAL ANTE TALLERES Y SE CONSAGRÓ CAMPEÓN DEL CLAUSURA FEMENINO",
+      "dueAt": "2026-12-12T04:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1cc9ef6424bceeb2f7fb4b",
+      "createdAt": "2026-12-12T04:13:35.542Z"
+    },
     "https://ranasports.com.ar/futbol/almiron-espera-por-los-lesionados-para-definir-el-equipo-de-rosario-central/": {
       "account": "sports",
       "title": "ALMIRÓN ESPERA POR LOS LESIONADOS PARA DEFINIR EL EQUIPO DE ROSARIO CENTRAL",
@@ -4768,46 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6adfb8643ffda7dd058e70a6",
       "createdAt": "2026-10-26T20:30:28.372Z"
-    },
-    "https://ranasports.com.ar/f1/lindblad-acuso-a-alpine-de-ordenarle-a-colapinto-que-lo-frenara-en-austin/": {
-      "account": "f1",
-      "title": "LINDBLAD ACUSÓ A ALPINE DE ORDENARLE A COLAPINTO QUE LO FRENARA EN AUSTIN",
-      "dueAt": "2026-10-26T20:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adfb863a72c078abdb6ad9d",
-      "createdAt": "2026-10-26T20:30:27.455Z"
-    },
-    "https://ranasports.com.ar/futbol/guillermo-barros-schelotto-no-descarto-volver-a-boca-y-explico-su-salida/": {
-      "account": "sports",
-      "title": "GUILLERMO BARROS SCHELOTTO NO DESCARTÓ VOLVER A BOCA Y EXPLICÓ SU SALIDA",
-      "dueAt": "2026-10-26T20:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adfb862ca308c8a23230985",
-      "createdAt": "2026-10-26T20:30:26.471Z"
-    },
-    "https://ranasports.com.ar/f1/briatore-explico-por-que-colapinto-no-pudo-terminar-el-gp-de-estados-unidos/": {
-      "account": "f1",
-      "title": "BRIATORE EXPLICÓ POR QUÉ COLAPINTO NO PUDO TERMINAR EL GP DE ESTADOS UNIDOS",
-      "dueAt": "2026-10-26T15:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adf611413bbb91ebaf2bed1",
-      "createdAt": "2026-10-26T14:17:56.990Z"
-    },
-    "https://ranasports.com.ar/futbol/racing-quedo-sin-copas-internacionales-en-2027-despues-de-doce-participaciones-seguidas/": {
-      "account": "sports",
-      "title": "RACING QUEDÓ SIN COPAS INTERNACIONALES EN 2027 DESPUÉS DE DOCE PARTICIPACIONES SEGUIDAS",
-      "dueAt": "2026-10-26T15:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adf61148e6c1ef513efcd52",
-      "createdAt": "2026-10-26T14:17:56.131Z"
-    },
-    "https://ranasports.com.ar/futbol/el-var-anulo-el-2-0-de-river-por-interferencia-de-montiel-sobre-cambeses/": {
-      "account": "sports",
-      "title": "EL VAR ANULÓ EL 2-0 DE RIVER POR INTERFERENCIA DE MONTIEL SOBRE CAMBESES",
-      "dueAt": "2026-10-26T14:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adf6113c19bb19045b0da23",
-      "createdAt": "2026-10-26T14:17:55.559Z"
     }
   },
   "nextAt": {
