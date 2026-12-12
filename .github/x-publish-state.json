@@ -1,6 +1,14 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/almiron-espera-por-los-lesionados-para-definir-el-equipo-de-rosario-central/": {
+      "account": "sports",
+      "title": "ALMIRÓN ESPERA POR LOS LESIONADOS PARA DEFINIR EL EQUIPO DE ROSARIO CENTRAL",
+      "dueAt": "2026-12-12T03:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1cc2eee4127730e13c756a",
+      "createdAt": "2026-12-12T03:43:43.068Z"
+    },
     "https://ranasports.com.ar/f1/lawson-conto-como-vivio-la-incertidumbre-sobre-su-continuidad-en-racing-bulls/": {
       "account": "f1",
       "title": "LAWSON CONTÓ CÓMO VIVIÓ LA INCERTIDUMBRE SOBRE SU CONTINUIDAD EN RACING BULLS",
@@ -4800,14 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6adf6113c19bb19045b0da23",
       "createdAt": "2026-10-26T14:17:55.559Z"
-    },
-    "https://ranasports.com.ar/futbol/chirola-romero-expreso-su-bronca-tras-la-derrota-de-racing-ante-river/": {
-      "account": "sports",
-      "title": "CHIROLA ROMERO EXPRESÓ SU BRONCA TRAS LA DERROTA DE RACING ANTE RIVER",
-      "dueAt": "2026-10-26T14:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adf6112c19bb19045b0d9b1",
-      "createdAt": "2026-10-26T14:17:55.069Z"
     }
   },
   "nextAt": {
