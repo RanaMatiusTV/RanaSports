@@ -1,6 +1,54 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/la-fia-rechazo-el-reclamo-de-mclaren-y-confirmo-la-sancion-a-norris/": {
+      "account": "f1",
+      "title": "LA FIA RECHAZÓ EL RECLAMO DE MCLAREN Y CONFIRMÓ LA SANCIÓN A NORRIS",
+      "dueAt": "2026-12-12T19:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1da4b6669944ad5ff213fc",
+      "createdAt": "2026-12-12T19:47:02.545Z"
+    },
+    "https://ranasports.com.ar/seleccion-argentina-sub-20/conmebol-confirmo-el-fixture-de-argentina-para-el-sudamericano-sub-20-de-2027/": {
+      "account": "sports",
+      "title": "CONMEBOL CONFIRMÓ EL FIXTURE DE ARGENTINA PARA EL SUDAMERICANO SUB-20 DE 2027",
+      "dueAt": "2026-12-12T20:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1da4b5e4127730e17d714e",
+      "createdAt": "2026-12-12T19:47:01.812Z"
+    },
+    "https://ranasports.com.ar/futbol/tenaglia-termino-como-arquero-y-alaves-remonto-un-0-3-ante-levante/": {
+      "account": "sports",
+      "title": "TENAGLIA TERMINÓ COMO ARQUERO Y ALAVÉS REMONTÓ UN 0-3 ANTE LEVANTE",
+      "dueAt": "2026-12-12T20:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1da4b5466ad54a07892aa3",
+      "createdAt": "2026-12-12T19:47:01.175Z"
+    },
+    "https://ranasports.com.ar/futbol/la-autopista-rosario-buenos-aires-colapso-por-el-viaje-de-hinchas-de-central/": {
+      "account": "sports",
+      "title": "LA AUTOPISTA ROSARIO-BUENOS AIRES COLAPSÓ POR EL VIAJE DE HINCHAS DE CENTRAL",
+      "dueAt": "2026-12-12T19:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1da4b46424bceeb235dae7",
+      "createdAt": "2026-12-12T19:47:00.647Z"
+    },
+    "https://ranasports.com.ar/futbol/tocalli-presento-el-informe-de-cuatro-anos-de-trabajo-en-las-inferiores-del-rojo/": {
+      "account": "main",
+      "title": "TOCALLI PRESENTÓ EL INFORME DE CUATRO AÑOS DE TRABAJO EN LAS INFERIORES DEL ROJO",
+      "dueAt": "2026-12-12T20:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1da4b3bc9ba00e32854362",
+      "createdAt": "2026-12-12T19:46:59.824Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-se-prepara-para-una-eleccion-que-podria-superar-su-record-de-participacion/": {
+      "account": "main",
+      "title": "INDEPENDIENTE SE PREPARA PARA UNA ELECCIÓN QUE PODRÍA SUPERAR SU RÉCORD DE PARTICIPACIÓN",
+      "dueAt": "2026-12-12T19:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1da4b2e4127730e17d7146",
+      "createdAt": "2026-12-12T19:46:58.743Z"
+    },
     "https://ranasports.com.ar/futbol/doble-amarilla-informo-un-acuerdo-de-gaudio-con-maldonado-para-fiscalizar-los-comicios/": {
       "account": "main",
       "title": "DOBLE AMARILLA INFORMÓ UN ACUERDO DE GAUDIO CON MALDONADO PARA FISCALIZAR LOS COMICIOS",
@@ -4760,54 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6adfeff33bff354cec69bb39",
       "createdAt": "2026-10-27T00:27:31.849Z"
-    },
-    "https://ranasports.com.ar/futbol/unai-simon-gano-el-trofeo-yashin-2026-y-dibu-martinez-termino-quinto/": {
-      "account": "sports",
-      "title": "UNAI SIMÓN GANÓ EL TROFEO YASHIN 2026 Y DIBU MARTÍNEZ TERMINÓ QUINTO",
-      "dueAt": "2026-10-27T00:27:29.199Z",
-      "mode": "shareNow",
-      "bufferPostId": "6adfeff1f266a5f7e1063f51",
-      "createdAt": "2026-10-27T00:27:31.321Z"
-    },
-    "https://ranasports.com.ar/futbol/viera-dio-dos-dias-libres-y-el-rojo-volvera-a-trabajar-el-miercoles/": {
-      "account": "main",
-      "title": "VIERA DIO DOS DÍAS LIBRES Y EL ROJO VOLVERÁ A TRABAJAR EL MIÉRCOLES",
-      "dueAt": "2026-10-26T21:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adfb866465475d28772d006",
-      "createdAt": "2026-10-26T20:30:30.441Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-evito-escalar-la-polemica-con-clarkson-y-pidio-concentrarse-en-alpine/": {
-      "account": "f1",
-      "title": "COLAPINTO EVITÓ ESCALAR LA POLÉMICA CON CLARKSON Y PIDIÓ CONCENTRARSE EN ALPINE",
-      "dueAt": "2026-10-26T21:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adfb865a72c078abdb6aecb",
-      "createdAt": "2026-10-26T20:30:30.010Z"
-    },
-    "https://ranasports.com.ar/futbol/el-hincha-del-united-que-lleva-751-dias-sin-cortarse-el-pelo-duda-de-su-reto/": {
-      "account": "sports",
-      "title": "EL HINCHA DEL UNITED QUE LLEVA 751 DÍAS SIN CORTARSE EL PELO DUDA DE SU RETO",
-      "dueAt": "2026-10-26T21:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adfb865a72c078abdb6ae7b",
-      "createdAt": "2026-10-26T20:30:29.251Z"
-    },
-    "https://ranasports.com.ar/futbol/messi-no-viajo-a-londres-para-la-gala-del-balon-de-oro/": {
-      "account": "sports",
-      "title": "MESSI NO VIAJÓ A LONDRES PARA LA GALA DEL BALÓN DE ORO",
-      "dueAt": "2026-10-26T21:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adfb864a72c078abdb6ae45",
-      "createdAt": "2026-10-26T20:30:28.838Z"
-    },
-    "https://ranasports.com.ar/futbol/gimnasia-vuelve-a-sonar-con-rodrigo-rey-para-2027/": {
-      "account": "main",
-      "title": "GIMNASIA VUELVE A SOÑAR CON RODRIGO REY PARA 2027",
-      "dueAt": "2026-10-26T20:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6adfb8643ffda7dd058e70a6",
-      "createdAt": "2026-10-26T20:30:28.372Z"
     }
   },
   "nextAt": {
