@@ -39,3 +39,30 @@ body{background:radial-gradient(ellipse at 0 0,rgba(140,0,28,.14),transparent 50
 #installPopup .rs-install-secondary{display:block;width:100%;margin:10px auto 0;padding:8px 12px;color:#c4cbd6;background:transparent;border:0;cursor:pointer;font-size:13px}
 #installPopup .rs-install-already{font-size:12px;color:#969fae;margin-top:0;text-decoration:underline;text-underline-offset:3px}
 #installPopup .dialog-close{min-width:36px;min-height:36px;top:5px;right:6px}
+
+/* RanaSports — identidad dorada. Los colores editoriales de categorías, EN VIVO y RanaRojo se conservan. */
+html:not(.rana-rojo-theme){--red:#d4af37;--blue:#edcf80}
+html[data-theme="light"]:not(.rana-rojo-theme){--red:#946b13;--blue:#805a10}
+html:not(.rana-rojo-theme) .brand-copy b span,html:not(.rana-rojo-theme) #navDrawer .rs-drawer-brand span{color:#e2bd58!important}
+html[data-theme="light"]:not(.rana-rojo-theme) .brand-copy b span,html[data-theme="light"]:not(.rana-rojo-theme) #navDrawer .rs-drawer-brand span{color:#946b13!important}
+html:not(.rana-rojo-theme) .top-accent{background:linear-gradient(90deg,#80601c,#f0d58b,#ad8629)!important}
+html:not(.rana-rojo-theme) .primary-btn,html:not(.rana-rojo-theme) .install-btn,html:not(.rana-rojo-theme) #rs-support-bar .rs-support-copy{background:linear-gradient(135deg,#efd081,#c39a32)!important;color:#1c170b!important;border-color:#c39a32!important;box-shadow:none}
+html:not(.rana-rojo-theme) .tab.active{background:#3c311b!important;border-color:#bf983f!important;color:#f5d98b!important}
+html[data-theme="light"]:not(.rana-rojo-theme) .tab.active{background:#fbf1d9!important;color:#73510a!important;border-color:#c3a359!important}
+html:not(.rana-rojo-theme) .read-more,html:not(.rana-rojo-theme) .kicker-link{color:#e3c476!important}
+html[data-theme="light"]:not(.rana-rojo-theme) .read-more,html[data-theme="light"]:not(.rana-rojo-theme) .kicker-link{color:#76540e!important}
+html:not(.rana-rojo-theme) .section-heading h2{border-left-color:var(--red)}
+html:not(.rana-rojo-theme) .site-header .dynamic-nav>a.active:not([href="https://rojo.ranasports.com.ar/"]){border-bottom-color:var(--red)!important}
+html:not(.rana-rojo-theme) .site-header .dynamic-nav>a[href="https://rojo.ranasports.com.ar/"]{order:99!important;background:#85253c!important;color:#fff!important;border-color:#b74a60!important}
+html:not(.rana-rojo-theme) .site-header .dynamic-nav>a[href="https://rojo.ranasports.com.ar/"]:hover{background:#a3324a!important}
+html[data-theme="dark"]:not(.rana-rojo-theme) body,html:not([data-theme]):not(.rana-rojo-theme) body{background:radial-gradient(ellipse 1000px 700px at 0 0,rgba(179,136,45,.22),transparent 80%),radial-gradient(ellipse 900px 650px at 100% 25%,rgba(139,103,35,.16),transparent 82%),linear-gradient(160deg,#211c13 0%,#141311 48%,#0c0e12 100%)!important;background-attachment:fixed!important}
+html[data-theme="light"]:not(.rana-rojo-theme) body{background:radial-gradient(ellipse 1000px 670px at 0 0,rgba(203,159,59,.19),transparent 80%),radial-gradient(ellipse 850px 600px at 100% 25%,rgba(221,185,104,.14),transparent 83%),linear-gradient(160deg,#f7edda 0%,#fffaf0 47%,#f4f6f8 100%)!important;background-attachment:fixed!important}
+html[data-theme="dark"]:not(.rana-rojo-theme) .site-header{background:linear-gradient(110deg,#211c13f5,#111217f5)!important;border-bottom-color:#68532c!important}
+html[data-theme="light"]:not(.rana-rojo-theme) .site-header{background:linear-gradient(110deg,#fff7e7f5,#fffffff5)!important;border-bottom-color:#dbcaa7!important}
+html:not(.rana-rojo-theme) #rs-support-bar{background:#211d16!important;border-color:#56472c!important}
+html[data-theme="light"]:not(.rana-rojo-theme) #rs-support-bar{background:#fffaf0!important;border-color:#dfcfad!important}
+html:not(.rana-rojo-theme) #installPopup .rs-install-eyebrow{color:#d4af37!important}
+html:not(.rana-rojo-theme) .rs-browser-install{background:#2c261b;border-color:#6f5932}
+html:not(.rana-rojo-theme) .rs-browser-install-action{color:#f1d58c}
+html:not(.rana-rojo-theme) .rs-browser-install-copy span{color:#d4c6a5}
+html:not(.rana-rojo-theme) .rs-browser-install-help{border-top-color:#6c5a37}

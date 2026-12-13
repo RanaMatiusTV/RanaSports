@@ -19,7 +19,7 @@
  const close=document.createElement('button');close.type='button';close.className='drawer-close ghost-btn';close.setAttribute('aria-label','Cerrar menú');close.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
  const drawerNav=document.createElement('nav');drawerNav.className='drawer-nav';drawerNav.setAttribute('aria-label','Secciones');const drawerHeader=document.createElement('div');drawerHeader.className='rs-drawer-header';
  const drawerTitle=document.createElement('a');drawerTitle.className='rs-drawer-brand';drawerTitle.href=base.href;drawerTitle.setAttribute('aria-label','RanaSports inicio');
- const logo=document.createElement('img');logo.src=new URL('assets/icon.svg',base).href;logo.alt='';logo.width=36;logo.height=36;
+ const logo=document.createElement('img');logo.src=new URL('assets/icon.svg?v=20261213-gold-v1',base).href;logo.alt='';logo.width=36;logo.height=36;
  const wordmark=document.createElement('strong');wordmark.innerHTML='Rana<span>Sports</span>';drawerTitle.append(logo,wordmark);
  drawerHeader.append(drawerTitle,close);drawer.append(drawerHeader,drawerNav);document.body.append(drawer);
  const toggle=document.createElement('button');toggle.type='button';toggle.className='mobile-menu-button ghost-btn';toggle.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span>Menú</span>';toggle.setAttribute('aria-label','Abrir menú');toggle.setAttribute('aria-controls','navDrawer');toggle.setAttribute('aria-expanded','false');document.querySelector('.header-inner')?.append(toggle);
@@ -277,8 +277,8 @@
    html[data-theme="dark"]{color-scheme:dark}
    html[data-theme="light"],html[data-theme="light"] body{background:#f4f6f8;color:#171b21}
    /* Fondo editorial general: el degradado anterior de RanaRojo, sin alterar el tema de lectura. */
-   html[data-theme="dark"]:not(.rana-rojo-theme) body{background:radial-gradient(ellipse 1000px 700px at 0% 0%,rgba(189,10,44,.35),transparent 80%),radial-gradient(ellipse 900px 650px at 100% 25%,rgba(145,0,31,.25),transparent 82%),linear-gradient(160deg,#240b14 0%,#110d14 48%,#0c0e12 100%)!important;background-attachment:fixed!important}
-   html[data-theme="light"]:not(.rana-rojo-theme) body{background:radial-gradient(ellipse 1000px 670px at 0% 0%,rgba(221,20,55,.23),transparent 80%),radial-gradient(ellipse 850px 600px at 100% 25%,rgba(230,50,75,.15),transparent 83%),linear-gradient(160deg,#ffe3e7 0%,#fff4f5 47%,#f4f6f8 100%)!important;background-attachment:fixed!important}
+   html[data-theme="dark"]:not(.rana-rojo-theme) body{background:radial-gradient(ellipse 1000px 700px at 0% 0%,rgba(179,136,45,.22),transparent 80%),radial-gradient(ellipse 900px 650px at 100% 25%,rgba(139,103,35,.16),transparent 82%),linear-gradient(160deg,#211c13 0%,#141311 48%,#0c0e12 100%)!important;background-attachment:fixed!important}
+   html[data-theme="light"]:not(.rana-rojo-theme) body{background:radial-gradient(ellipse 1000px 670px at 0% 0%,rgba(203,159,59,.19),transparent 80%),radial-gradient(ellipse 850px 600px at 100% 25%,rgba(221,185,104,.14),transparent 83%),linear-gradient(160deg,#f7edda 0%,#fffaf0 47%,#f4f6f8 100%)!important;background-attachment:fixed!important}
    html[data-theme="light"] .site-header{background:rgba(255,255,255,.94)!important;border-bottom-color:#d9dee5!important}
    html[data-theme="light"] .brand,html[data-theme="light"] .brand-copy b,html[data-theme="light"] h1,html[data-theme="light"] h2,html[data-theme="light"] h3,html[data-theme="light"] h4{color:#171b21}
    html[data-theme="light"] .brand-copy small,html[data-theme="light"] .meta,html[data-theme="light"] .article-meta,html[data-theme="light"] .panel-kicker{color:#66717e!important}
