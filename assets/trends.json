@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-13T07:32:50.130Z",
+  "updatedAt": "2026-12-13T23:08:10.836Z",
   "trends": [
     {
-      "query": "loto plus hoy",
-      "startedAt": "2026-12-13T05:00:00.000Z",
+      "query": "graciela alfano",
+      "startedAt": "2026-12-13T22:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "pacers - pistons",
+      "startedAt": "2026-12-13T22:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "macará - aucas",
+      "startedAt": "2026-12-13T22:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "clima rosario",
-      "startedAt": "2026-12-13T04:30:00.000Z",
-      "volume": 1000
+      "query": "colón - deportivo madryn",
+      "startedAt": "2026-12-13T22:10:00.000Z",
+      "volume": 10000
     },
     {
-      "query": "trail blazers - hawks",
-      "startedAt": "2026-12-13T04:30:00.000Z",
-      "volume": 200
+      "query": "posiciones de ssc napoli contra ac milan",
+      "startedAt": "2026-12-13T22:10:00.000Z",
+      "volume": 2000
     },
     {
-      "query": "hola",
-      "startedAt": "2026-12-13T03:20:00.000Z",
-      "volume": 1000
+      "query": "alianza lima",
+      "startedAt": "2026-12-13T22:00:00.000Z",
+      "volume": 500
     },
     {
-      "query": "privatización",
-      "startedAt": "2026-12-13T03:10:00.000Z",
+      "query": "liga de quito",
+      "startedAt": "2026-12-13T22:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "taylor swift",
-      "startedAt": "2026-12-13T02:50:00.000Z",
+      "query": "gaston gaudio",
+      "startedAt": "2026-12-13T22:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "kylian mbappé",
+      "startedAt": "2026-12-13T21:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "king green",
-      "startedAt": "2026-12-13T02:30:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "pablo longoria",
-      "startedAt": "2026-12-13T02:30:00.000Z",
+      "query": "facundo chapur",
+      "startedAt": "2026-12-13T21:40:00.000Z",
       "volume": 200
-    },
-    {
-      "query": "jazz - nuggets",
-      "startedAt": "2026-12-13T02:20:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "suns - timberwolves",
-      "startedAt": "2026-12-13T02:20:00.000Z",
-      "volume": 500
     }
   ]
 }
