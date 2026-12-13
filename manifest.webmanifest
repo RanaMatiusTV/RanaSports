@@ -1,36 +1,25 @@
 {
-  "name": "RanaSports",
-  "short_name": "RanaSports",
-  "description": "RanaSports: noticias y agenda deportiva. Creado por @RanaMatiusTV",
+  "name": "Rana Rojo | Independiente",
+  "short_name": "Rana Rojo",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#07090f",
-  "theme_color": "#07090f",
-  "orientation": "any",
+  "lang": "es-AR",
+  "theme_color": "#ab1029",
+  "background_color": "#110b10",
   "icons": [
     {
-      "src": "assets/icon-192.png",
+      "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "assets/icon-512.png",
+      "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
-    }
-  ],
-  "id": "./",
-  "lang": "es-AR",
-  "categories": [
-    "sports",
-    "news"
-  ],
-  "related_applications": [
-    {
-      "platform": "webapp",
-      "url": "./manifest.webmanifest",
-      "id": "https://ranasports.com.ar/"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
