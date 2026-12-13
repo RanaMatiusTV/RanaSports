@@ -1,6 +1,22 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/river/el-ganador-del-trofeo-de-campeones-jugara-dos-finales-contra-boca/": {
+      "account": "sports",
+      "title": "EL GANADOR DEL TROFEO DE CAMPEONES JUGARÁ DOS FINALES CONTRA BOCA",
+      "dueAt": "2026-12-13T19:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1ede42409ff95798861bc8",
+      "createdAt": "2026-12-13T18:04:50.140Z"
+    },
+    "https://ranasports.com.ar/futbol/mas-de-tres-cuadras-de-fila-para-votar-en-independiente/": {
+      "account": "main",
+      "title": "MÁS DE TRES CUADRAS DE FILA PARA VOTAR EN INDEPENDIENTE",
+      "dueAt": "2026-12-13T20:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1ede41bee0e9daaef6c121",
+      "createdAt": "2026-12-13T18:04:49.468Z"
+    },
     "https://ranasports.com.ar/futbol/el-gesto-de-copetti-tras-perder-la-final-genero-polemica/": {
       "account": "sports",
       "title": "EL GESTO DE COPETTI TRAS PERDER LA FINAL GENERÓ POLÉMICA",
@@ -4795,22 +4811,6 @@
       "mode": "shareNow",
       "bufferPostId": "6ae0f15f9886bd6ed21d46f1",
       "createdAt": "2026-10-27T18:45:54.149Z"
-    },
-    "https://ranasports.com.ar/futbol/union-dio-vuelta-el-partido-y-vencio-3-1-a-estudiantes-en-santa-fe/": {
-      "account": "sports",
-      "title": "UNIÓN DIO VUELTA EL PARTIDO Y VENCIÓ 3-1 A ESTUDIANTES EN SANTA FE",
-      "dueAt": "2026-10-27T14:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae0a39a58fd3c2079ece3c9",
-      "createdAt": "2026-10-27T13:14:03.045Z"
-    },
-    "https://ranasports.com.ar/futbol/river-renovo-a-lautaro-pereyra-hasta-2029-y-mantuvo-su-clausula-de-100-millones/": {
-      "account": "sports",
-      "title": "RIVER RENOVÓ A LAUTARO PEREYRA HASTA 2029 Y MANTUVO SU CLÁUSULA DE 100 MILLONES",
-      "dueAt": "2026-10-27T13:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae0a39a6cd613c4832aeb41",
-      "createdAt": "2026-10-27T13:14:02.261Z"
     }
   },
   "nextAt": {
