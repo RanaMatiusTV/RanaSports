@@ -43,8 +43,8 @@ body{background:radial-gradient(ellipse at 0 0,rgba(140,0,28,.14),transparent 50
 /* RanaSports — identidad azul marino y plateada. Los colores editoriales de categorías, EN VIVO y RanaRojo se conservan. */
 html:not(.rana-rojo-theme){--red:#9db6d1;--blue:#aabed7}
 html[data-theme="light"]:not(.rana-rojo-theme){--red:#415c7c;--blue:#345474}
-html:not(.rana-rojo-theme) .brand-copy b span,html:not(.rana-rojo-theme) #navDrawer .rs-drawer-brand span{color:#d5dfeb!important}
-html[data-theme="light"]:not(.rana-rojo-theme) .brand-copy b span,html[data-theme="light"]:not(.rana-rojo-theme) #navDrawer .rs-drawer-brand span{color:#415c7c!important}
+html:not(.rana-rojo-theme) .brand-copy b span,html:not(.rana-rojo-theme) #navDrawer .rs-drawer-brand span{color:#5a83ca!important}
+html[data-theme="light"]:not(.rana-rojo-theme) .brand-copy b span,html[data-theme="light"]:not(.rana-rojo-theme) #navDrawer .rs-drawer-brand span{color:#244a8b!important}
 html:not(.rana-rojo-theme) .top-accent{background:linear-gradient(90deg,#192e48,#57769b,#7a9bbb)!important}
 html:not(.rana-rojo-theme) .primary-btn,html:not(.rana-rojo-theme) .install-btn,html:not(.rana-rojo-theme) #rs-support-bar .rs-support-copy{background:linear-gradient(135deg,#e0e8f2,#91aac5)!important;color:#142437!important;border-color:#91aac5!important;box-shadow:none}
 html:not(.rana-rojo-theme) .tab.active{background:#1c3049!important;border-color:#647f9d!important;color:#dce7f4!important}
