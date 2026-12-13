@@ -1,6 +1,30 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/oficial-20261213-1523/": {
+      "account": "main",
+      "title": "OFICIAL: LAS ELECCIONES DE INDEPENDIENTE SE EXTIENDEN HASTA LAS 19",
+      "dueAt": "2026-12-13T21:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1ef4a4cc218f1d97c4df05",
+      "createdAt": "2026-12-13T19:40:20.511Z"
+    },
+    "https://ranasports.com.ar/automovilismo/ponce-de-leon-gano-la-ultima-final-del-tc2000-y-vivian-fue-subcampeon/": {
+      "account": "sports",
+      "title": "PONCE DE LEÓN GANÓ LA ÚLTIMA FINAL DEL TC2000 Y VIVIAN FUE SUBCAMPEÓN",
+      "dueAt": "2026-12-13T21:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1ef4a3cc218f1d97c4deff",
+      "createdAt": "2026-12-13T19:40:19.860Z"
+    },
+    "https://ranasports.com.ar/river/la-broma-de-las-hijas-de-otamendi-en-los-festejos-de-river-campeon/": {
+      "account": "sports",
+      "title": "LA BROMA DE LAS HIJAS DE OTAMENDI EN LOS FESTEJOS DE RIVER CAMPEÓN",
+      "dueAt": "2026-12-13T20:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1ef4a24e5641fbcce049ab",
+      "createdAt": "2026-12-13T19:40:19.107Z"
+    },
     "https://ranasports.com.ar/river/el-accidental-golpe-de-beltran-a-rivero-con-la-copa-en-los-festejos-de-river/": {
       "account": "sports",
       "title": "EL ACCIDENTAL GOLPE DE BELTRÁN A RIVERO CON LA COPA EN LOS FESTEJOS DE RIVER",
@@ -4790,30 +4814,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae0f1630df7e3b215961da1",
       "createdAt": "2026-10-27T18:45:55.851Z"
-    },
-    "https://ranasports.com.ar/futbol/barcelona-fue-multado-con-602-euros-por-contactar-a-julian-alvarez/": {
-      "account": "sports",
-      "title": "BARCELONA FUE MULTADO CON 602 EUROS POR CONTACTAR A JULIÁN ÁLVAREZ",
-      "dueAt": "2026-10-27T19:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae0f163327423179f369971",
-      "createdAt": "2026-10-27T18:45:55.352Z"
-    },
-    "https://ranasports.com.ar/futbol/river-descanso-antes-del-superclasico-y-ponzio-evalua-tres-cambios/": {
-      "account": "sports",
-      "title": "RIVER DESCANSÓ ANTES DEL SUPERCLÁSICO Y PONZIO EVALÚA TRES CAMBIOS",
-      "dueAt": "2026-10-27T19:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae0f1629886bd6ed21d47ad",
-      "createdAt": "2026-10-27T18:45:54.923Z"
-    },
-    "https://ranasports.com.ar/futbol/cuti-romero-eligio-a-julian-alvarez-para-heredar-la-10-de-messi/": {
-      "account": "sports",
-      "title": "CUTI ROMERO ELIGIÓ A JULIÁN ÁLVAREZ PARA HEREDAR LA 10 DE MESSI",
-      "dueAt": "2026-10-27T18:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae0f162ffe45e9612e60848",
-      "createdAt": "2026-10-27T18:45:54.445Z"
     }
   },
   "nextAt": {
