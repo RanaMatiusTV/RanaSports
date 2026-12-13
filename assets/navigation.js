@@ -18,7 +18,7 @@
  const drawer=document.createElement('dialog');drawer.id='navDrawer';drawer.className='nav-drawer';drawer.setAttribute('aria-label','Menú de navegación');
  const close=document.createElement('button');close.type='button';close.className='drawer-close ghost-btn';close.setAttribute('aria-label','Cerrar menú');close.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
  const drawerNav=document.createElement('nav');drawerNav.className='drawer-nav';drawerNav.setAttribute('aria-label','Secciones');const drawerHeader=document.createElement('div');drawerHeader.className='rs-drawer-header';
- const drawerTitle=document.createElement('a');drawerTitle.className='rs-drawer-brand';drawerTitle.href=base.href;drawerTitle.setAttribute('aria-label','Rana Rojo inicio');
+ const drawerTitle=document.createElement('a');drawerTitle.className='rs-drawer-brand';drawerTitle.href=base.href;drawerTitle.setAttribute('aria-label','RanaRojo inicio');
  const logo=document.createElement('img');logo.src=new URL('assets/icon-192.png',base).href;logo.alt='';logo.width=36;logo.height=36;
  const wordmark=document.createElement('strong');wordmark.innerHTML='Rana<span>Rojo</span>';drawerTitle.append(logo,wordmark);
  drawerHeader.append(drawerTitle,close);drawer.append(drawerHeader,drawerNav);document.body.append(drawer);
@@ -201,8 +201,8 @@
  let bar=document.querySelector('#rs-support-bar');
  if(!bar){
   bar=document.createElement('aside');bar.id='rs-support-bar';
-  bar.setAttribute('aria-label','Colaboración voluntaria con Rana Rojo');
-  bar.innerHTML='<div class="rs-support-inner shell"><span class="rs-support-label">☕ Apoyá Rana Rojo <span class="rs-support-extra">· Colaboración voluntaria</span></span><span class="rs-support-alias">Alias: <strong>ranita.mp</strong></span><button class="rs-support-copy" type="button" aria-label="Copiar alias de donación ranita.mp">Copiar alias</button><span class="rs-support-feedback" role="status" aria-live="polite"></span></div>';
+  bar.setAttribute('aria-label','Colaboración voluntaria con RanaRojo');
+  bar.innerHTML='<div class="rs-support-inner shell"><span class="rs-support-label">☕ Apoyá RanaRojo <span class="rs-support-extra">· Colaboración voluntaria</span></span><span class="rs-support-alias">Alias: <strong>ranita.mp</strong></span><button class="rs-support-copy" type="button" aria-label="Copiar alias de donación ranita.mp">Copiar alias</button><span class="rs-support-feedback" role="status" aria-live="polite"></span></div>';
  }
  if(bar.parentElement!==header)header.append(bar);
  bar.hidden=false;
@@ -258,7 +258,7 @@
    html[data-theme="light"]{color-scheme:light;--bg:#f4f6f8;--panel:#ffffff;--panel2:#eef2f6;--text:#171b21;--muted:#64707d;--line:#d8dee6;--shadow:0 12px 36px rgba(18,29,43,.10)}
    html[data-theme="dark"]{color-scheme:dark}
    html[data-theme="light"],html[data-theme="light"] body{background:#f4f6f8;color:#171b21}
-   /* Fondo editorial general: el degradado anterior de Rana Rojo, sin alterar el tema de lectura. */
+   /* Fondo editorial general: el degradado anterior de RanaRojo, sin alterar el tema de lectura. */
    html[data-theme="dark"]:not(.rana-rojo-theme) body{background:radial-gradient(ellipse 1000px 700px at 0% 0%,rgba(189,10,44,.35),transparent 80%),radial-gradient(ellipse 900px 650px at 100% 25%,rgba(145,0,31,.25),transparent 82%),linear-gradient(160deg,#240b14 0%,#110d14 48%,#0c0e12 100%)!important;background-attachment:fixed!important}
    html[data-theme="light"]:not(.rana-rojo-theme) body{background:radial-gradient(ellipse 1000px 670px at 0% 0%,rgba(221,20,55,.23),transparent 80%),radial-gradient(ellipse 850px 600px at 100% 25%,rgba(230,50,75,.15),transparent 83%),linear-gradient(160deg,#ffe3e7 0%,#fff4f5 47%,#f4f6f8 100%)!important;background-attachment:fixed!important}
    html[data-theme="light"] .site-header{background:rgba(255,255,255,.94)!important;border-bottom-color:#d9dee5!important}

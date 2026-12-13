@@ -2,7 +2,7 @@ let cards = [...document.querySelectorAll('#newsGrid .news-card')];
 let tabs = [...document.querySelectorAll('.tab')];
 const search = document.querySelector('#searchInput');
 const empty = document.querySelector('#emptyState');
-const sections = {ultimas:'Últimas noticias', independiente:'Rana Rojo', futbol:'Fútbol', f1:'F1', seleccion:'Selección Argentina masculina', 'seleccion-mayor':'Selección Argentina masculina — Mayor', 'seleccion-femenina':'Selección Argentina femenina', 'suramericanos-2026':'Juegos Suramericanos 2026', otros:'Más deportes', agenda:'Agenda'};
+const sections = {ultimas:'Últimas noticias', independiente:'RanaRojo', futbol:'Fútbol', f1:'F1', seleccion:'Selección Argentina masculina', 'seleccion-mayor':'Selección Argentina masculina — Mayor', 'seleccion-femenina':'Selección Argentina femenina', 'suramericanos-2026':'Juegos Suramericanos 2026', otros:'Más deportes', agenda:'Agenda'};
 let active = 'independiente';
 const rrSections=[['','Todas'],['primera','Primera'],['mercado','Mercado de pases'],['inferiores','Inferiores'],['reserva','Reserva'],['copas','Copas'],['partidos','Partidos'],['plantel','Plantel y entrenamientos'],['institucional','Institucional'],['socios','Socios e hinchas'],['historia','Historia'],['notas','Notas y entrevistas'],['femenino','Fútbol femenino'],['futsal','Futsal'],['senior','Senior'],['deportes','Deportes del club']];
 const isRR=()=>active==='independiente'||active.startsWith('independiente:');
@@ -27,7 +27,7 @@ function placeRanaRojoElectionBanner(feed){
 function renderRanaRojoMenu(){
  const feed=document.querySelector('#ultimas');if(!feed)return;
  let menu=document.querySelector('#rrTopics');
- if(!menu){menu=document.createElement('nav');menu.id='rrTopics';menu.className='rr-topics';menu.setAttribute('aria-label','Secciones de Rana Rojo');menu.hidden=true;
+ if(!menu){menu=document.createElement('nav');menu.id='rrTopics';menu.className='rr-topics';menu.setAttribute('aria-label','Secciones de RanaRojo');menu.hidden=true;
  const title=document.createElement('p');title.className='rr-intro';title.textContent='Toda la actualidad del Club Atlético Independiente. Elegí qué querés leer.';
  const links=document.createElement('div');links.className='rr-topic-links';
  for(const [slug,label] of rrSections){const a=document.createElement('a');a.href='#independiente'+(slug?':'+slug:'');a.textContent=label;a.dataset.rrTopic=slug;links.append(a);}
@@ -210,7 +210,7 @@ function apply() {
  layoutNews();
  const key = liveView ? 'en-vivo' : active === 'todas' ? 'ultimas' : active;
  const heading = document.querySelector('#feedTitle');
- if (heading) heading.textContent = liveView?'EN VIVO':(active==='todas'&&!search?.value.trim()?'DESTACADAS':isRR()?(active==='independiente'&&!search?.value.trim()?'DESTACADAS':'Rana Rojo')+(active.includes(':')?' · '+(rrSections.find(([slug])=>slug===active.split(':')[1])?.[1]||'Todas'):''):sections[key] || (active.startsWith('club:')?'Club':active.startsWith('torneo:')?'Torneo':active.startsWith('seleccion-sub-')?'Selección Argentina '+active.slice(10).toUpperCase():sections.ultimas));
+ if (heading) heading.textContent = liveView?'EN VIVO':(active==='todas'&&!search?.value.trim()?'DESTACADAS':isRR()?(active==='independiente'&&!search?.value.trim()?'DESTACADAS':'RanaRojo')+(active.includes(':')?' · '+(rrSections.find(([slug])=>slug===active.split(':')[1])?.[1]||'Todas'):''):sections[key] || (active.startsWith('club:')?'Club':active.startsWith('torneo:')?'Torneo':active.startsWith('seleccion-sub-')?'Selección Argentina '+active.slice(10).toUpperCase():sections.ultimas));
  document.querySelectorAll('.desktop-nav a, .mobile-nav a, .drawer-nav a').forEach(link => {const selected = link.hash && decodeURIComponent(link.hash.slice(1)) === key || (key === 'ultimas' && link.getAttribute('href') === './');link.classList.toggle('active',selected); if(selected) link.setAttribute('aria-current','true');else link.removeAttribute('aria-current');});
  const f1Channel = document.querySelector('#f1Channel');
  if (f1Channel) f1Channel.hidden = liveView || active !== 'f1';
@@ -277,7 +277,7 @@ document.addEventListener('ranasports:news-updated', () => {
  });
 });
 setInterval(refreshMomentTags,60000);
-// Rana Rojo installation is handled exclusively by install-banner.js.
+// RanaRojo installation is handled exclusively by install-banner.js.
 if ('serviceWorker' in navigator) {
  const script=document.querySelector('script[src$="assets/app.js"]');
  if(script) window.addEventListener('load',()=>navigator.serviceWorker.register(new URL('../sw.js',script.src)).catch(error=>console.warn('No se pudo activar el modo sin conexión.',error)));
@@ -342,7 +342,7 @@ if (liveModule) {
  const notice = document.createElement('div');
  notice.className = 'shell rights-notice';
  notice.style.cssText = 'margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12px;line-height:1.55;color:#aeb7c2';
- notice.innerHTML = '<p style="margin:0 0 7px"><strong style="color:#fff">Aviso legal y revisión de contenido.</strong> Rana Rojo es un medio del universo RanaSports, un proyecto personal, informativo y no comercial dedicado a recopilar y organizar actualidad deportiva. Las imágenes, videos y otros contenidos de terceros pertenecen a sus respectivos titulares.</p><p style="margin:0">Si sos titular de algún contenido publicado y querés solicitar su revisión, acreditá la titularidad y escribí a <a href="mailto:ranamatius@gmail.com?subject=Solicitud%20de%20revisi%C3%B3n%20de%20contenido%20-%20RanaSports" style="color:#fff;font-weight:700">ranamatius@gmail.com</a>. Cuando corresponda, el material será revisado o retirado.</p>';
+ notice.innerHTML = '<p style="margin:0 0 7px"><strong style="color:#fff">Aviso legal y revisión de contenido.</strong> RanaRojo es un medio del universo RanaSports, un proyecto personal, informativo y no comercial dedicado a recopilar y organizar actualidad deportiva. Las imágenes, videos y otros contenidos de terceros pertenecen a sus respectivos titulares.</p><p style="margin:0">Si sos titular de algún contenido publicado y querés solicitar su revisión, acreditá la titularidad y escribí a <a href="mailto:ranamatius@gmail.com?subject=Solicitud%20de%20revisi%C3%B3n%20de%20contenido%20-%20RanaSports" style="color:#fff;font-weight:700">ranamatius@gmail.com</a>. Cuando corresponda, el material será revisado o retirado.</p>';
  const bottom = footer.querySelector('.footer-bottom');
  if (bottom) bottom.before(notice); else footer.append(notice);
 })();

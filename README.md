@@ -1,4 +1,4 @@
-# Rana Rojo — versión inicial independiente
+# RanaRojo — versión inicial independiente
 
 Sitio estático PWA. Fuente editorial compartida con RanaSports (CSV público; fallback Google Sheets). Solo Categoría INDEPENDIENTE, Publicar SI y fechas no futuras. Incluye portada, búsqueda, categorías, notas, fuentes al pie e instalación. No modifica el portal original.
 
