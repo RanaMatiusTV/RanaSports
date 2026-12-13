@@ -48,7 +48,7 @@
     banner.className = 'rs-browser-install';
     banner.setAttribute('aria-label', 'Instalar RanaSports como aplicación');
     banner.innerHTML = `
-      <img class="rs-browser-install-logo" src="/assets/icon.svg?v=20261213-navy-silver-v2" alt="" width="52" height="52">
+      <img class="rs-browser-install-logo" src="/assets/icon.svg?v=20261213-navy-silver-v3" alt="" width="52" height="52">
       <div class="rs-browser-install-copy">
         <strong>Instalar RanaSports en tu celular</strong>
         <span>ranasports.com.ar</span>
