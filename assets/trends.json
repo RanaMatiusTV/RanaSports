@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-12T18:07:10.593Z",
+  "updatedAt": "2026-12-13T07:32:50.130Z",
   "trends": [
     {
-      "query": "copa intercontinental de la fifa",
-      "startedAt": "2026-12-12T17:50:00.000Z",
+      "query": "loto plus hoy",
+      "startedAt": "2026-12-13T05:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "clima rosario",
+      "startedAt": "2026-12-13T04:30:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "trail blazers - hawks",
+      "startedAt": "2026-12-13T04:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "hola",
+      "startedAt": "2026-12-13T03:20:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "privatización",
+      "startedAt": "2026-12-13T03:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "taylor swift",
+      "startedAt": "2026-12-13T02:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "king green",
+      "startedAt": "2026-12-13T02:30:00.000Z",
       "volume": 500
     },
     {
-      "query": "mönchengladbach - frankfurt",
-      "startedAt": "2026-12-12T17:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "palmeiras vs mamelodi sundowns",
-      "startedAt": "2026-12-12T17:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "tiempo en rosario",
-      "startedAt": "2026-12-12T17:30:00.000Z",
+      "query": "pablo longoria",
+      "startedAt": "2026-12-13T02:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "clima junin",
-      "startedAt": "2026-12-12T17:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "club atlético boca juniors",
-      "startedAt": "2026-12-12T17:10:00.000Z",
-      "volume": 5000
-    },
-    {
-      "query": "dazn",
-      "startedAt": "2026-12-12T17:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "lecce - sassuolo",
-      "startedAt": "2026-12-12T17:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "embajador de argentina en chile",
-      "startedAt": "2026-12-12T17:00:00.000Z",
+      "query": "jazz - nuggets",
+      "startedAt": "2026-12-13T02:20:00.000Z",
       "volume": 500
     },
     {
-      "query": "clima santa fe",
-      "startedAt": "2026-12-12T17:00:00.000Z",
+      "query": "suns - timberwolves",
+      "startedAt": "2026-12-13T02:20:00.000Z",
       "volume": 500
     }
   ]
