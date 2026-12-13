@@ -1,6 +1,54 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/el-gesto-de-copetti-tras-perder-la-final-genero-polemica/": {
+      "account": "sports",
+      "title": "EL GESTO DE COPETTI TRAS PERDER LA FINAL GENERÓ POLÉMICA",
+      "dueAt": "2026-12-13T19:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1edca2409ff95798855d6b",
+      "createdAt": "2026-12-13T17:57:54.857Z"
+    },
+    "https://ranasports.com.ar/futbol/los-cinco-candidatos-a-presidente-de-independiente-ya-emitieron-su-voto/": {
+      "account": "main",
+      "title": "LOS CINCO CANDIDATOS A PRESIDENTE DE INDEPENDIENTE YA EMITIERON SU VOTO",
+      "dueAt": "2026-12-13T19:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1edca2cc218f1d97bd8751",
+      "createdAt": "2026-12-13T17:57:54.373Z"
+    },
+    "https://ranasports.com.ar/automovilismo/sancionaron-a-werner-y-santero-heredo-la-victoria-en-la-serie-del-tc-pick-up/": {
+      "account": "sports",
+      "title": "SANCIONARON A WERNER Y SANTERO HEREDÓ LA VICTORIA EN LA SERIE DEL TC PICK UP",
+      "dueAt": "2026-12-13T18:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1edca14e5641fbccd90cda",
+      "createdAt": "2026-12-13T17:57:53.576Z"
+    },
+    "https://ranasports.com.ar/futbol/marcone-y-rodrigo-rey-dos-contratos-que-debera-resolver-la-nueva-dirigencia-de-independiente/": {
+      "account": "main",
+      "title": "MARCONE Y RODRIGO REY, DOS CONTRATOS QUE DEBERÁ RESOLVER LA NUEVA DIRIGENCIA DE INDEPENDIENTE",
+      "dueAt": "2026-12-13T18:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1edca0409ff95798855d3c",
+      "createdAt": "2026-12-13T17:57:52.511Z"
+    },
+    "https://ranasports.com.ar/automovilismo/tomas-pellandino-se-consagro-campeon-del-tc-pista-pick-up/": {
+      "account": "sports",
+      "title": "TOMÁS PELLANDINO SE CONSAGRÓ CAMPEÓN DEL TC PISTA PICK UP",
+      "dueAt": "2026-12-13T18:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1edc9fbee0e9daaef6259c",
+      "createdAt": "2026-12-13T17:57:51.313Z"
+    },
+    "https://ranasports.com.ar/automovilismo/agustin-canapino-es-bicampeon-del-tc-pick-up-y-fritzler-gano-la-final/": {
+      "account": "sports",
+      "title": "AGUSTÍN CANAPINO ES BICAMPEÓN DEL TC PICK UP Y FRITZLER GANÓ LA FINAL",
+      "dueAt": "2026-12-13T17:57:45.243Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b1edc994e5641fbccd906f6",
+      "createdAt": "2026-12-13T17:57:47.349Z"
+    },
     "https://ranasports.com.ar/polo/la-natividad-la-dolfina-gano-palermo-y-completo-otra-triple-corona/": {
       "account": "sports",
       "title": "LA NATIVIDAD-LA DOLFINA GANÓ PALERMO Y COMPLETÓ OTRA TRIPLE CORONA",
@@ -4760,54 +4808,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae0a39a6cd613c4832aeb41",
       "createdAt": "2026-10-27T13:14:02.261Z"
-    },
-    "https://ranasports.com.ar/beisbol/milwaukee-goleo-10-1-a-tampa-bay-y-quedo-a-un-triunfo-de-ganar-su-primera-serie-mundial/": {
-      "account": "sports",
-      "title": "MILWAUKEE GOLEÓ 10-1 A TAMPA BAY Y QUEDÓ A UN TRIUNFO DE GANAR SU PRIMERA SERIE MUNDIAL",
-      "dueAt": "2026-10-27T13:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae0a39958fd3c2079ece103",
-      "createdAt": "2026-10-27T13:14:01.543Z"
-    },
-    "https://ranasports.com.ar/futbol/atletico-mineiro-perdio-3-2-con-flamengo-y-sumo-su-segunda-caida-antes-de-la-final-con-boca/": {
-      "account": "sports",
-      "title": "ATLÉTICO MINEIRO PERDIÓ 3-2 CON FLAMENGO Y SUMÓ SU SEGUNDA CAÍDA ANTES DE LA FINAL CON BOCA",
-      "dueAt": "2026-10-27T13:13:58.539Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae0a3966cd613c4832aea8d",
-      "createdAt": "2026-10-27T13:14:00.653Z"
-    },
-    "https://ranasports.com.ar/f1/un-medio-ingles-ubico-a-colapinto-en-el-nivel-mas-bajo-tras-el-gp-de-estados-unidos/": {
-      "account": "f1",
-      "title": "UN MEDIO INGLÉS UBICÓ A COLAPINTO EN EL NIVEL MÁS BAJO TRAS EL GP DE ESTADOS UNIDOS",
-      "dueAt": "2026-10-27T06:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae042369fe568d6c877dbb6",
-      "createdAt": "2026-10-27T06:18:30.962Z"
-    },
-    "https://ranasports.com.ar/futbol/lamine-yamal-gano-su-tercer-trofeo-kopa-consecutivo-en-el-balon-de-oro-2026/": {
-      "account": "sports",
-      "title": "LAMINE YAMAL GANÓ SU TERCER TROFEO KOPA CONSECUTIVO EN EL BALÓN DE ORO 2026",
-      "dueAt": "2026-10-27T07:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae04236565470de1c6663cd",
-      "createdAt": "2026-10-27T06:18:30.361Z"
-    },
-    "https://ranasports.com.ar/futbol/pere-romeu-gano-el-premio-al-mejor-entrenador-del-futbol-femenino/": {
-      "account": "sports",
-      "title": "PERE ROMEU GANÓ EL PREMIO AL MEJOR ENTRENADOR DEL FÚTBOL FEMENINO",
-      "dueAt": "2026-10-27T06:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae042353e883895e59b7829",
-      "createdAt": "2026-10-27T06:18:29.883Z"
-    },
-    "https://ranasports.com.ar/futbol/vicky-lopez-gano-el-trofeo-kopa-femenino-por-segundo-ano-consecutivo/": {
-      "account": "sports",
-      "title": "VICKY LÓPEZ GANÓ EL TROFEO KOPA FEMENINO POR SEGUNDO AÑO CONSECUTIVO",
-      "dueAt": "2026-10-27T06:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae042344e63fd9dc638a5a0",
-      "createdAt": "2026-10-27T06:18:28.818Z"
     }
   },
   "nextAt": {
