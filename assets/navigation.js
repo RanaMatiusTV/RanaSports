@@ -170,13 +170,12 @@
   const sports=new Map();
   for(const [key] of entries){const sport=window.RanaSportsSportCategory(key);if(sport)sports.set(sport.key,sport.label);}
   const extras=[...sports].sort((a,b)=>a[1].localeCompare(b[1],'es',{sensitivity:'base'}));
-  nav.replaceChildren(...[['ultimas','Noticias'],['independiente','Rana Rojo'],['futbol','Fútbol'],['f1','F1'],['otros','Más deportes'],['en-vivo','En vivo']].map(([key,label])=>anchor(key,label,true)));
+  nav.replaceChildren(...[['ultimas','Noticias'],['futbol','Fútbol'],['f1','F1'],['otros','Más deportes'],['en-vivo','En vivo'],['independiente','Rana Rojo']].map(([key,label])=>anchor(key,label,true)));
   nav.hidden=false;
   for(const [parent,mobile] of [[drawerNav,true]]){
    const openGroups=new Set([...parent.querySelectorAll('details[open] > summary')].map(el=>el.textContent));
    parent.replaceChildren();
    parent.append(withIcon(anchor('ultimas','Últimas noticias',mobile),'ultimas'));
-   parent.append(anchor('independiente','Rana Rojo',mobile));
    parent.append(footballSection(mobile));
    parent.append(withIcon(anchor('f1','Fórmula 1',mobile),'f1'));
    const more=document.createElement('details');more.className='nav-more';
@@ -190,6 +189,7 @@
     const utilities=document.createElement('div');utilities.className='nav-utility-links';
     utilities.append(anchor('en-vivo','En vivo',true));parent.append(utilities);
    }
+   parent.append(anchor('independiente','Rana Rojo',mobile));
    for(const summary of parent.querySelectorAll('details > summary'))if(openGroups.has(summary.textContent))summary.parentElement.open=true;
   }
   document.dispatchEvent(new Event('ranasports:navigation-ready'));
