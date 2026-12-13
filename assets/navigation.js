@@ -258,8 +258,8 @@
    html[data-theme="light"]{color-scheme:light;--bg:#f4f6f8;--panel:#ffffff;--panel2:#eef2f6;--text:#171b21;--muted:#64707d;--line:#d8dee6;--shadow:0 12px 36px rgba(18,29,43,.10)}
    html[data-theme="dark"]{color-scheme:dark}
    html[data-theme="light"],html[data-theme="light"] body{background:#f4f6f8;color:#171b21}
-    .site-header .dynamic-nav>a[href="https://ranasports.com.ar/"],html[data-theme="light"] .site-header .dynamic-nav>a[href="https://ranasports.com.ar/"]{order:99!important;background:linear-gradient(135deg,#efd081,#c39a32)!important;color:#20170a!important;border-color:#c39a32!important;border-radius:7px 7px 0 0!important}
- #navDrawer .drawer-nav>a[href="https://ranasports.com.ar/"]{background:#d4af37!important;color:#20170a!important;border-radius:7px;margin-top:5px}
+    .site-header .dynamic-nav>a[href="https://ranasports.com.ar/"],html[data-theme="light"] .site-header .dynamic-nav>a[href="https://ranasports.com.ar/"]{order:99!important;background:linear-gradient(135deg,#29496d,#7190b4)!important;color:#f3f6fa!important;border-color:#7190b4!important;border-radius:7px 7px 0 0!important}
+ #navDrawer .drawer-nav>a[href="https://ranasports.com.ar/"]{background:#29496d!important;color:#f3f6fa!important;border-radius:7px;margin-top:5px}
  /* Fondo editorial general: el degradado anterior de RanaRojo, sin alterar el tema de lectura. */
    html[data-theme="dark"]:not(.rana-rojo-theme) body{background:radial-gradient(ellipse 1000px 700px at 0% 0%,rgba(189,10,44,.35),transparent 80%),radial-gradient(ellipse 900px 650px at 100% 25%,rgba(145,0,31,.25),transparent 82%),linear-gradient(160deg,#240b14 0%,#110d14 48%,#0c0e12 100%)!important;background-attachment:fixed!important}
    html[data-theme="light"]:not(.rana-rojo-theme) body{background:radial-gradient(ellipse 1000px 670px at 0% 0%,rgba(221,20,55,.23),transparent 80%),radial-gradient(ellipse 850px 600px at 100% 25%,rgba(230,50,75,.15),transparent 83%),linear-gradient(160deg,#ffe3e7 0%,#fff4f5 47%,#f4f6f8 100%)!important;background-attachment:fixed!important}
