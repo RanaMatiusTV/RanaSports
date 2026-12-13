@@ -65,11 +65,11 @@
    #navDrawer .rs-nav-icon{flex:0 0 20px;width:20px;height:20px;color:var(--muted)}
    #navDrawer a.active .rs-nav-icon,#navDrawer a[href$="#en-vivo"] .rs-nav-icon{color:var(--red)}
    /* El acceso partidario conserva su identidad roja en ambos temas. */
-   .site-header .dynamic-nav>a[href$="#independiente"],.site-header .dynamic-nav>a[href$="#independiente"].active,html[data-theme="light"] .site-header .dynamic-nav>a[href$="#independiente"]{background:#85253c!important;color:#fff!important;border-color:#b74a60!important;border-radius:7px 7px 0 0!important}
-   .site-header .dynamic-nav>a[href$="#independiente"]:hover,.site-header .dynamic-nav>a[href$="#independiente"].active{background:#a3324a!important;color:#fff!important}
-   html[data-theme="light"] .site-header .dynamic-nav>a[href$="#independiente"]:hover,html[data-theme="light"] .site-header .dynamic-nav>a[href$="#independiente"].active{background:#a3324a!important;color:#fff!important}
-   #navDrawer .drawer-nav>a[href$="#independiente"],html[data-theme="light"] #navDrawer .drawer-nav>a[href$="#independiente"]{background:#b70b2c!important;color:#fff!important;border-radius:7px;margin:5px 0;padding-inline:12px}
-   #navDrawer .drawer-nav>a[href$="#independiente"]:hover,#navDrawer .drawer-nav>a[href$="#independiente"].active{background:#d31337!important;color:#fff!important}
+   .site-header .dynamic-nav>a[href="https://rojo.ranasports.com.ar/"],.site-header .dynamic-nav>a[href="https://rojo.ranasports.com.ar/"].active,html[data-theme="light"] .site-header .dynamic-nav>a[href="https://rojo.ranasports.com.ar/"]{background:#85253c!important;color:#fff!important;border-color:#b74a60!important;border-radius:7px 7px 0 0!important}
+   .site-header .dynamic-nav>a[href="https://rojo.ranasports.com.ar/"]:hover,.site-header .dynamic-nav>a[href="https://rojo.ranasports.com.ar/"].active{background:#a3324a!important;color:#fff!important}
+   html[data-theme="light"] .site-header .dynamic-nav>a[href="https://rojo.ranasports.com.ar/"]:hover,html[data-theme="light"] .site-header .dynamic-nav>a[href="https://rojo.ranasports.com.ar/"].active{background:#a3324a!important;color:#fff!important}
+   #navDrawer .drawer-nav>a[href="https://rojo.ranasports.com.ar/"],html[data-theme="light"] #navDrawer .drawer-nav>a[href="https://rojo.ranasports.com.ar/"]{background:#b70b2c!important;color:#fff!important;border-radius:7px;margin:5px 0;padding-inline:12px}
+   #navDrawer .drawer-nav>a[href="https://rojo.ranasports.com.ar/"]:hover,#navDrawer .drawer-nav>a[href="https://rojo.ranasports.com.ar/"].active{background:#d31337!important;color:#fff!important}
    @media(max-width:320px){#navDrawer .drawer-nav .rs-sports-grid{grid-template-columns:1fr}}
    @media(max-width:1049px){
     .site-header .header-inner{padding-bottom:0!important;gap:8px!important}
@@ -117,7 +117,7 @@
  }
  toggle.addEventListener('click',()=>{if(!drawer.open){drawerNav.querySelectorAll('details[open]').forEach(group=>group.open=false);drawer.scrollTop=0;drawer.showModal();toggle.setAttribute('aria-expanded','true');close.focus();}});close.addEventListener('click',()=>drawer.close());drawer.addEventListener('close',()=>{toggle.setAttribute('aria-expanded','false');toggle.focus({preventScroll:true});});
  drawer.addEventListener('click',event=>{if(event.target===drawer){const r=drawer.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)drawer.close();}});
- function anchor(key,label,mobile){const a=document.createElement('a');a.textContent=mobile?label:label.toUpperCase();a.href=home?'#'+encodeURIComponent(key):new URL('#'+encodeURIComponent(key),base).href;if(key==='en-vivo'){const dot=document.createElement('span');dot.className='rs-nav-live-dot';dot.setAttribute('aria-hidden','true');a.prepend(dot);a.setAttribute('aria-label','Partidos en vivo');}return a;}
+ function anchor(key,label,mobile){const a=document.createElement('a');a.textContent=mobile?label:label.toUpperCase();a.href=key==='independiente'?'https://rojo.ranasports.com.ar/':home?'#'+encodeURIComponent(key):new URL('#'+encodeURIComponent(key),base).href;if(key==='en-vivo'){const dot=document.createElement('span');dot.className='rs-nav-live-dot';dot.setAttribute('aria-hidden','true');a.prepend(dot);a.setAttribute('aria-label','Partidos en vivo');}return a;}
  function prettyName(value){
   const original=String(value||'').trim();
   if(original!==original.toLocaleUpperCase('es-AR'))return original;
