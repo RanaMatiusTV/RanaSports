@@ -1100,3 +1100,7 @@ S6294|https://www.infobae.com/resizer/v2/TOWHO3W5ZBGT7GGOOD5YTBEYAI.jpg?auth=e4e
 2026-12-13 ART | Corrección editorial semanal 07–13/12/2026 | 414 notas revisadas; 84 cuerpos corregidos y releídos | conservar fuentes al pie y atribuciones necesarias | I/J y K/S intactas
 
 2026-12-13 14:02 ART | Segunda revisión editorial semanal | 15 cuerpos adicionales corregidos y verificados | fuentes al pie; conservar atribución necesaria | I/J y K/S intactas
+
+2026-12-13 14:08 ART | Publicación manual Rana Rojo | fila 6297
+EXPECTED_TITLE|GAUDIO REPARTIÓ BOTELLAS DE AGUA ENTRE LOS SOCIOS DE INDEPENDIENTE
+K6297|https://x.com/nicorubinetti/status/2132145576762614175
