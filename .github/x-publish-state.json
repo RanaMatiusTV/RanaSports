@@ -1,13 +1,22 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/river/el-accidental-golpe-de-beltran-a-rivero-con-la-copa-en-los-festejos-de-river/": {
+      "account": "sports",
+      "title": "EL ACCIDENTAL GOLPE DE BELTRÁN A RIVERO CON LA COPA EN LOS FESTEJOS DE RIVER",
+      "dueAt": "2026-12-13T20:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1ee5b5bee0e9daaef965ed",
+      "createdAt": "2026-12-13T18:36:38.036Z"
+    },
     "https://ranasports.com.ar/river/el-ganador-del-trofeo-de-campeones-jugara-dos-finales-contra-boca/": {
       "account": "sports",
       "title": "EL GANADOR DEL TROFEO DE CAMPEONES JUGARÁ DOS FINALES CONTRA BOCA",
       "dueAt": "2026-12-13T19:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b1ede42409ff95798861bc8",
-      "createdAt": "2026-12-13T18:04:50.140Z"
+      "createdAt": "2026-12-13T18:04:50.140Z",
+      "formattedFor": "https://ranasports.com.ar/river/el-ganador-del-trofeo-de-campeones-jugara-dos-finales-contra-boca/"
     },
     "https://ranasports.com.ar/futbol/mas-de-tres-cuadras-de-fila-para-votar-en-independiente/": {
       "account": "main",
@@ -15,7 +24,8 @@
       "dueAt": "2026-12-13T20:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b1ede41bee0e9daaef6c121",
-      "createdAt": "2026-12-13T18:04:49.468Z"
+      "createdAt": "2026-12-13T18:04:49.468Z",
+      "formattedFor": "https://ranasports.com.ar/futbol/mas-de-tres-cuadras-de-fila-para-votar-en-independiente/"
     },
     "https://ranasports.com.ar/futbol/el-gesto-de-copetti-tras-perder-la-final-genero-polemica/": {
       "account": "sports",
@@ -4803,14 +4813,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae0f162ffe45e9612e60848",
       "createdAt": "2026-10-27T18:45:54.445Z"
-    },
-    "https://ranasports.com.ar/basquet/lanus-remonto-ante-regatas-y-gano-72-63-por-la-liga-nacional/": {
-      "account": "sports",
-      "title": "LANÚS REMONTÓ ANTE REGATAS Y GANÓ 72-63 POR LA LIGA NACIONAL",
-      "dueAt": "2026-10-27T18:45:52.034Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae0f15f9886bd6ed21d46f1",
-      "createdAt": "2026-10-27T18:45:54.149Z"
     }
   },
   "nextAt": {
