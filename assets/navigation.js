@@ -170,7 +170,7 @@
   const sports=new Map();
   for(const [key] of entries){const sport=window.RanaSportsSportCategory(key);if(sport)sports.set(sport.key,sport.label);}
   const extras=[...sports].sort((a,b)=>a[1].localeCompare(b[1],'es',{sensitivity:'base'}));
-  nav.replaceChildren(...[['ultimas','Noticias'],['futbol','Fútbol'],['f1','F1'],['otros','Más deportes'],['en-vivo','En vivo'],['independiente','Rana Rojo']].map(([key,label])=>anchor(key,label,true)));
+  nav.replaceChildren(...[['ultimas','Noticias'],['futbol','Fútbol'],['f1','F1'],['otros','Más deportes'],['en-vivo','En vivo'],['independiente','RanaRojo']].map(([key,label])=>anchor(key,label,true)));
   nav.hidden=false;
   for(const [parent,mobile] of [[drawerNav,true]]){
    const openGroups=new Set([...parent.querySelectorAll('details[open] > summary')].map(el=>el.textContent));
@@ -189,7 +189,7 @@
     const utilities=document.createElement('div');utilities.className='nav-utility-links';
     utilities.append(anchor('en-vivo','En vivo',true));parent.append(utilities);
    }
-   parent.append(anchor('independiente','Rana Rojo',mobile));
+   parent.append(anchor('independiente','RanaRojo',mobile));
    for(const summary of parent.querySelectorAll('details > summary'))if(openGroups.has(summary.textContent))summary.parentElement.open=true;
   }
   document.dispatchEvent(new Event('ranasports:navigation-ready'));
@@ -276,7 +276,7 @@
    html[data-theme="light"]{color-scheme:light;--bg:#f4f6f8;--panel:#ffffff;--panel2:#eef2f6;--text:#171b21;--muted:#64707d;--line:#d8dee6;--shadow:0 12px 36px rgba(18,29,43,.10)}
    html[data-theme="dark"]{color-scheme:dark}
    html[data-theme="light"],html[data-theme="light"] body{background:#f4f6f8;color:#171b21}
-   /* Fondo editorial general: el degradado anterior de Rana Rojo, sin alterar el tema de lectura. */
+   /* Fondo editorial general: el degradado anterior de RanaRojo, sin alterar el tema de lectura. */
    html[data-theme="dark"]:not(.rana-rojo-theme) body{background:radial-gradient(ellipse 1000px 700px at 0% 0%,rgba(189,10,44,.35),transparent 80%),radial-gradient(ellipse 900px 650px at 100% 25%,rgba(145,0,31,.25),transparent 82%),linear-gradient(160deg,#240b14 0%,#110d14 48%,#0c0e12 100%)!important;background-attachment:fixed!important}
    html[data-theme="light"]:not(.rana-rojo-theme) body{background:radial-gradient(ellipse 1000px 670px at 0% 0%,rgba(221,20,55,.23),transparent 80%),radial-gradient(ellipse 850px 600px at 100% 25%,rgba(230,50,75,.15),transparent 83%),linear-gradient(160deg,#ffe3e7 0%,#fff4f5 47%,#f4f6f8 100%)!important;background-attachment:fixed!important}
    html[data-theme="light"] .site-header{background:rgba(255,255,255,.94)!important;border-bottom-color:#d9dee5!important}
