@@ -10,17 +10,19 @@
   "orientation": "any",
   "icons": [
     {
-      "src": "assets/icon-192.png?v=20261213-navy-silver-v3",
+      "src": "assets/icon-192.png?v=20261213-solid-icon-v1",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
-      "src": "assets/icon-512.png?v=20261213-navy-silver-v3",
+      "src": "assets/icon-512.png?v=20261213-solid-icon-v1",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
-      "src": "assets/icon.svg?v=20261213-navy-silver-v3",
+      "src": "assets/icon.svg?v=20261213-solid-icon-v1",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
