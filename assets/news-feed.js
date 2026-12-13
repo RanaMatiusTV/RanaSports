@@ -337,6 +337,7 @@
   return '';
  }
  function articleURL(item){
+  if(item.title==='ELECCIONES EN INDEPENDIENTE 2026: INFORME ESPECIAL'&&item.note)return item.note;
   const path=articleRoute(item);if(path)return new URL(path.slice(1),siteBase).href;
   const u=new URL('noticia.html',siteBase);u.searchParams.set('n',articleToken(item));return u.href;
  }
@@ -740,6 +741,14 @@
    const seen=new Set(news.map(identity));
    const older=history.items.filter(item=>{const id=identity(item);if(seen.has(id))return false;seen.add(id);return true;});
    news=[...news,...older];
+  }
+  // Permanent editorial report, ordered by its original publication date.
+  const electionTitle='ELECCIONES EN INDEPENDIENTE 2026: INFORME ESPECIAL';
+  if(!news.some(item=>item.title===electionTitle)){
+   const reportRow=['SI','10/12/2026','00:00','INDEPENDIENTE',electionTitle,'Las cinco listas y las 160 postulaciones iniciales: antecedentes, propuestas, fuentes y entrevistas de las elecciones de Independiente del 13 de diciembre de 2026.', 'https://rojo.ranasports.com.ar/especiales/elecciones-independiente-2026.html','https://ranasports.com.ar/assets/sede-mitre-elecciones-2026.webp','Redacción RanaSports','','','','NO','','','','','',''];
+   const header='Publicar,Fecha,Hora,Categoría,Título,Resumen,URL nota,URL imagen,Fuente,URL fuente,URL video,Crédito foto,Destacada,URL X respaldo,Estado imagen,Criterio imagen,URL imagen candidata,🔒 BLOQUEO MANUAL,URL video 2';
+   const csv=header+'\n'+reportRow.map(v=>'"'+v.replaceAll('"','""')+'"').join(',');
+   news=[...news,...readNews(csv,false)];
   }
   news=news.filter(item=>!REVOKED_ARTICLE_IDS.has(articleToken(item))).sort((a,b)=>b.date-a.date);
   currentNews=news;
