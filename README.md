@@ -1,8 +1,2 @@
-# RanaRojo — versión inicial independiente
-
-Sitio estático PWA. Fuente editorial compartida con RanaSports (CSV público; fallback Google Sheets). Solo Categoría INDEPENDIENTE, Publicar SI y fechas no futuras. Incluye portada, búsqueda, categorías, notas, fuentes al pie e instalación. No modifica el portal original.
-
-## Publicación
-Crear un repositorio público separado RanaRojo y copiar los archivos de esta rama. Activar GitHub Pages en main / root y configurar dominio personalizado rojo.ranasports.com.ar. Una vez asociado en Pages, agregar CNAME rojo → ranamatiustv.github.io en el DNS del dominio, conservar los registros actuales y activar HTTPS. Verificar el sitio, CORS del feed, noticias, enlaces, embeds e instalación en Android/iOS antes de cambiar el acceso desde RanaSports. No copiar CNAME de RanaSports.
-
-Pendientes de validación: conexión al feed desde el nuevo origen, cobertura electoral destacada permanente, resultados/plantel, navegación histórica y logo definitivo. Las notas usan URL de consulta y canonical de RanaSports.
+RanaF1 — sitio independiente, rama ranaf1-pwa.
+Cloudflare Pages: framework None, sin build, raíz /, dominio f1.ranasports.com.ar. Consume noticias F1 publicadas del feed compartido, sin modificar las ramas existentes. Las noticias generales de F2/F3 quedan excluidas. No utiliza servicios pagos nuevos.
