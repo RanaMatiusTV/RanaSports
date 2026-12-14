@@ -1,13 +1,22 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/doblete-de-lautaro-y-gol-de-simeone-en-el-3-3-entre-inter-y-torino/": {
+      "account": "sports",
+      "title": "DOBLETE DE LAUTARO Y GOL DE SIMEONE EN EL 3-3 ENTRE INTER Y TORINO",
+      "dueAt": "2026-12-14T02:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1f3eedcc218f1d97da4a1b",
+      "createdAt": "2026-12-14T00:57:17.353Z"
+    },
     "https://ranasports.com.ar/padel/josemaria-y-gonzalez-ganaron-las-premier-padel-finals-en-barcelona/": {
       "account": "sports",
       "title": "JOSEMARÍA Y GONZÁLEZ GANARON LAS PREMIER PADEL FINALS EN BARCELONA",
       "dueAt": "2026-12-14T01:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b1f3d815f81751efe3c8fc4",
-      "createdAt": "2026-12-14T00:51:13.392Z"
+      "createdAt": "2026-12-14T00:51:13.392Z",
+      "formattedFor": "https://ranasports.com.ar/padel/josemaria-y-gonzalez-ganaron-las-premier-padel-finals-en-barcelona/"
     },
     "https://ranasports.com.ar/padel/leo-augsburger-y-juan-lebron-destronaron-a-tapia-y-coello-en-las-premier-padel-finals/": {
       "account": "sports",
@@ -15,7 +24,8 @@
       "dueAt": "2026-12-14T01:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b1f3d7f409ff95798a1ab98",
-      "createdAt": "2026-12-14T00:51:11.972Z"
+      "createdAt": "2026-12-14T00:51:11.972Z",
+      "formattedFor": "https://ranasports.com.ar/padel/leo-augsburger-y-juan-lebron-destronaron-a-tapia-y-coello-en-las-premier-padel-finals/"
     },
     "https://ranasports.com.ar/river/river-cargo-a-boca-en-las-redes-tras-consagrarse-campeon-del-clausura/": {
       "account": "sports",
@@ -4806,14 +4816,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae12c5e34ac815e693abb6c",
       "createdAt": "2026-10-27T22:57:34.638Z"
-    },
-    "https://ranasports.com.ar/futbol/galindez-replanteo-su-futuro-en-huracan-pese-a-tener-contrato-hasta-2027/": {
-      "account": "sports",
-      "title": "GALÍNDEZ REPLANTEÓ SU FUTURO EN HURACÁN PESE A TENER CONTRATO HASTA 2027",
-      "dueAt": "2026-10-27T23:30:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae12c5e34ac815e693abb25",
-      "createdAt": "2026-10-27T22:57:34.181Z"
     }
   },
   "nextAt": {
