@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rojo.ranasports.com.ar/sitemap.xml
