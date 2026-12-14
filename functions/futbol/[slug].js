@@ -8,7 +8,7 @@ export async function onRequestGet({request,env,params}){
  const base=await env.ASSETS.fetch(new Request(new URL('/noticia',url),{method:'GET'}));
  if(!base.ok)return base;
  let html=await base.text();
- html=html.replace('<head>','<head><base href="/">');
+ if(!html.includes('<base href="/">'))html=html.replace('<head>','<head><base href="/">');
  const localCompact=/^.+-s\d{8}-[a-f0-9]{16}$/.test(slug);
  if(!localCompact){
   try{
@@ -25,9 +25,9 @@ export async function onRequestGet({request,env,params}){
      const csvMatch=body.match(new RegExp('window\\.RS_ARTICLE_CSV=('+jsonString+')'));
      const csv=csvMatch?JSON.stringify(JSON.parse(csvMatch[1])).replace(/</g,'\\u003c'):'""';
      const title=escaped(identity[2]+' | RanaRojo');
-     html=html.replace('<head>','<head><script>window.RS_ARTICLE_ID='+safe+';window.RS_ARTICLE_CSV='+csv+';</script>');
-     html=html.replace('<title>Noticia | RanaRojo</title>','<title>'+title+'</title>');
-     html=html.replace('property="og:title" content="Noticia | RanaRojo"','property="og:title" content="'+title+'"');
+     html=html.replace('<head>',()=>'<head><script>window.RS_ARTICLE_ID='+safe+';window.RS_ARTICLE_CSV='+csv+';</script>');
+     html=html.replace('<title>Noticia | RanaRojo</title>',()=>'<title>'+title+'</title>');
+     html=html.replace('property="og:title" content="Noticia | RanaRojo"',()=> 'property="og:title" content="'+title+'"');
      for(const property of ['og:description','og:image']){
       const upstream=body.match(new RegExp('<meta property="'+property+'" content="([^"]*)"'));
       if(upstream)html=html.replace(new RegExp('(property="'+property+'" content=")[^"]*"'),(_,prefix)=>prefix+upstream[1]+'"');
