@@ -157,7 +157,7 @@ function readNews(text) {
       title,
       summary,
       image: imageURL(get('URL imagen')),
-      featured: normalize(get('Destacada')) === 'si'
+      featured: ['si','alta'].includes(normalize(get('Destacada')))
     }];
   }).sort((a, b) => a.date - b.date);
 }
@@ -448,7 +448,8 @@ function score(item) {
 function isBreakingNews(item) {
   // Prioritize confirmed deaths, major results and eliminations without flagging every preview.
   const title = normalize(item.title);
-  return /\b(murio|fallecio|fallecimiento|muerte|murieron)\b/.test(title)
+  return /\b(renuncio|renuncia|destituido|destitucion|asumira|oficial|confirmado|confirmada)\b/.test(title)
+    || /\b(murio|fallecio|fallecimiento|muerte|murieron)\b/.test(title)
     || /\b(gano|perdio|cayo|goleo|empato|elimino|clasifico|consagro|campeon|campeona)\b/.test(title)
     || /\b(derrota|victoria|titulo|eliminacion)\b/.test(title) && /\b(confirmada|sufrio|historica|final|boca|river|racing|independiente|argentina)\b/.test(title);
 }
@@ -466,7 +467,7 @@ function canShareNow(state, account, now, policy) {
 
 function targets(config,now) {
  const result={};
- const horizon=now+3*3600000;
+ const horizon=now+65*60000; // Reserve only the nearest safe slots; do not fill a multi-hour queue.
  for(const [account,policy] of Object.entries(config.accounts)){
   const existing=Object.values(config._state.processed||{})
     .filter(x=>x.account===account && x.bufferPostId && Number.isFinite(Date.parse(x.dueAt||'')))
@@ -602,7 +603,8 @@ async function main() {
  // Preserve all prior links and deduplication state.
  const candidates=[];
  for(const item of news){
-  if(item.date<activation || item.date>now || now-item.date>cfg.selection.maxAgeHours*3600000)continue;
+  const maxAge=Math.min(cfg.selection.maxAgeHours,6)*3600000;
+  if(item.date<activation || item.date>now || now-item.date>maxAge)continue;
   const account=accountFor(item);
   const accountActivation=Date.parse(cfg.accounts[account]?.activationAt || cfg.activationAt);
   if(!Number.isFinite(accountActivation) || now < accountActivation || item.date < accountActivation)continue;
@@ -611,20 +613,24 @@ async function main() {
    if(state.processed[url]||state.processed[legacy]||state.processed[previous])continue;
   candidates.push({item,url,account,score:score(item)});
  }
- candidates.sort((a,b)=>
-   (isBreakingNews(b.item)?30:0)+b.score - ((isBreakingNews(a.item)?30:0)+a.score)
-   || b.item.date-a.item.date
- );
- const slots=targets({...cfg,_state:state},now);
+ // A fresh high-impact event outranks old backlog, including in F1 and Independiente.
+ const freshPriority=x=>now-x.item.date<=90*60000 && (x.item.featured||isBreakingNews(x.item)) ? 1 : 0;
+ candidates.sort((a,b)=>freshPriority(b)-freshPriority(a) || b.item.date-a.item.date || b.score-a.score);
  const errors=await recentBufferErrors(key,state,activation);
  state.lockedUntil ||= {};
  const scheduled={main:0,f1:0,sports:0};
  const failed=new Set();
  for (const x of candidates) {
   const account=x.account,pol=cfg.accounts[account];
-  const sendNow=account==='sports' && isBreakingNews(x.item) && canShareNow(state,account,now,pol);
-  const slot=sendNow ? now : slots[account]?.shift();
+  // Respect the existing shareNow policy (including the existing sports exception).
+  const sendNow=(cfg.safety.shareNow===true||account==='sports') && isBreakingNews(x.item) && canShareNow(state,account,now,pol);
+  // Recompute after every accepted Buffer post: a shareNow must consume its gap too.
+  const slot=sendNow ? now : targets({...cfg,_state:state},now)[account]?.[0];
   if(!slot || failed.has(account) || errors.has(account) || Date.parse(state.lockedUntil[account]||0)>now)continue;
+  if(slot-x.item.date>Math.min(cfg.selection.maxAgeHours,6)*3600000)continue;
+  // Catch changed article routes for the same recent headline without another API call.
+  const repeated=Object.values(state.processed).some(e=>e.account===account && e.bufferPostId && normalize(e.title||'')===normalize(x.item.title) && Math.abs(Date.parse(e.articleDate||e.createdAt||'')-x.item.date)<=24*3600000);
+  if(repeated){console.log('SKIP_DUPLICATE_RECENT_HEADLINE '+account+' '+x.item.title);continue;}
   const day=localParts(slot).day;
   if(pol.dailyMax!=null && sameDayPublishedCount(state,account,day)>=pol.dailyMax)continue;
   if(!sendNow && futureCount(state,account,now)>=(account==='sports' ? 3 : MAX_FUTURE_PER_CHANNEL))continue;
@@ -637,7 +643,7 @@ async function main() {
   }
   try{
    const post=await createBufferPost(key,ids[account],postText(x.item,account,x.url),image,new Date(slot).toISOString(),sendNow);
-   state.processed[x.url]={account,title:x.item.title,dueAt:post.dueAt||new Date(slot).toISOString(),mode:sendNow?'shareNow':'customScheduled',bufferPostId:post.id,createdAt:new Date().toISOString()};
+   state.processed[x.url]={account,title:x.item.title,articleDate:new Date(x.item.date).toISOString(),dueAt:post.dueAt||new Date(slot).toISOString(),mode:sendNow?'shareNow':'customScheduled',bufferPostId:post.id,createdAt:new Date().toISOString()};
    console.log((sendNow?'SHARE_NOW ':'QUEUED ')+account+' '+x.item.title);
    scheduled[account]++;writeState(state);
   }catch(err){ console.error('HALT '+account+' '+err.message);failed.add(account);state.lockedUntil[account]=new Date(now+12*3600000).toISOString();writeState(state); }
