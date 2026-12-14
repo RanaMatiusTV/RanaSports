@@ -319,3 +319,22 @@ EXPECTED_TITLE|BAREIRO DESPIDIÓ EL AÑO CON UN MENSAJE PARA LOS HINCHAS DE BOCA
 EXPECTED_TITLE|LA FIRMA DE ANTONELLI YA FORMA PARTE DEL HISTÓRICO TROFEO DE LA FÓRMULA 1
 EXPECTED_TITLE|RAÚL FERNÁNDEZ TIENE UN ACUERDO PARA REEMPLAZAR A MARC MÁRQUEZ EN DUCATI
 EXPECTED_TITLE|CARLOS SAINZ PRESENTÓ SU PROYECTO PARA BUSCAR SU QUINTO DAKAR
+
+2026-12-14 17:53 ART — Radar extraordinario: 6 K nuevas, 3 S nuevas
+EXPECTED_TITLE|DI CARLO UBICÓ AL TORNEO LOCAL POR ENCIMA DE LA COPA SUDAMERICANA
+K6410|https://x.com/SC_ESPN/status/2132510999869640748
+EXPECTED_TITLE|MARCONE, REY Y BLÁZQUEZ: LOS TRES CONTRATOS QUE DEBERÁ RESOLVER INDEPENDIENTE
+K6411|https://www.youtube.com/watch?v=hBhyQK_TuEw&t=1108s
+EXPECTED_TITLE|ARGENTINA VOLVERÁ A NEUQUÉN PARA RECIBIR A ESLOVAQUIA POR LA COPA DAVIS
+K6412|https://x.com/Rolo_Figueroa/status/2132246142515556727
+EXPECTED_TITLE|BAREIRO DESPIDIÓ EL AÑO CON UN MENSAJE PARA LOS HINCHAS DE BOCA
+K6413|https://www.youtube.com/watch?v=fdQ9SfVuvIg
+EXPECTED_TITLE|LA FIRMA DE ANTONELLI YA FORMA PARTE DEL HISTÓRICO TROFEO DE LA FÓRMULA 1
+K6414|https://www.youtube.com/watch?v=M1waNs-Cz-A
+S6414|https://www.youtube.com/watch?v=CTqVSvFCos4
+EXPECTED_TITLE|RAÚL FERNÁNDEZ TIENE UN ACUERDO PARA REEMPLAZAR A MARC MÁRQUEZ EN DUCATI
+K6415|https://cdn-1.motorsport.com/images/mgl/0qgKGWwY/s1000/raul-fernandez-trackhouse-raci.jpg
+S6415|https://cdn-1.motorsport.com/images/mgl/0kZA3vy6/s1000/pedro-acosta-red-bull-ktm-fact.jpg
+EXPECTED_TITLE|CARLOS SAINZ PRESENTÓ SU PROYECTO PARA BUSCAR SU QUINTO DAKAR
+K6416|https://www.fromtheroad.ford.com/content/dam/fordmediasite/es/es/social-media/articulos-imagenes/2026/carlos-sainz-aspira-a-lo-m%C3%A1ximo-en-su-20%C2%AA-participaci%C3%B3n-en-el-dakar/IMG_2918.JPG
+S6416|https://www.fromtheroad.ford.com/content/dam/fordmediasite/es/es/social-media/articulos-imagenes/2026/carlos-sainz-aspira-a-lo-m%C3%A1ximo-en-su-20%C2%AA-participaci%C3%B3n-en-el-dakar/Carlos%20and%20Dani.jpg
