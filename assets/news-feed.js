@@ -331,6 +331,25 @@
   const identity=JSON.stringify([category,item.date,item.title]);const bytes=new TextEncoder().encode(identity);
   return btoa(Array.from(bytes,b=>String.fromCharCode(b)).join('')).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'');
  }
+ // Compact fallback for articles awaiting their static URL.
+ const compactPattern=/^s(\d{8})-([a-f0-9]{16})$/;
+ function compactHash(token){
+  let h=0xcbf29ce484222325n;
+  for(let i=0;i<token.length;i++)h=BigInt.asUintN(64,(h^BigInt(token.charCodeAt(i)))*0x100000001b3n);
+  return h.toString(16).padStart(16,'0');
+ }
+ function compactArticleId(item){
+  const day=new Date(item.date-3*60*60*1000).toISOString().slice(0,10).replaceAll('-','');
+  return 's'+day+'-'+compactHash(articleToken(item));
+ }
+ let compactLookupId='',compactLookupToken='';
+ function expandCompactId(id){
+  const match=compactPattern.exec(id);if(!match)return id;
+  if(compactLookupId===id&&compactLookupToken)return compactLookupToken;
+  const matches=Object.keys(window.RS_ARTICLE_ROUTES||{}).filter(token=>compactHash(token)===match[2]);
+  if(matches.length===1){compactLookupId=id;compactLookupToken=matches[0];return matches[0];}
+  return id;
+ }
  function articleRoute(item){
   const routes=window.RS_ARTICLE_ROUTES||{},categories=[item.category,...Object.keys(categoryAlias).filter(key=>categoryAlias[key]===item.category)];
   for(const category of categories){const path=routes[articleToken(item,category)];if(path&&/^\/[a-z0-9-]+\/[a-z0-9-]+\/$/.test(path))return path;}
@@ -339,7 +358,7 @@
  function articleURL(item){
   if(item.title==='ELECCIONES EN INDEPENDIENTE 2026: INFORME ESPECIAL'&&item.note)return item.note;
   const path=articleRoute(item);if(path)return new URL(path.slice(1),siteBase).href;
-  const u=new URL('noticia.html',siteBase);u.searchParams.set('n',articleToken(item));return u.href;
+  const u=new URL('noticia.html',siteBase);u.searchParams.set('n',compactArticleId(item));return u.href;
  }
  // Defer expensive third-party widgets until their reserved slot approaches the viewport.
  function nearArticleViewport(node,load){
@@ -520,10 +539,11 @@
   figure.append(img,caption);detail.insertBefore(figure,before);
   if(primary)imageWithFallback(img,primary,candidates,editorialFallback);else editorialFallback();
  }
- function requestedArticleId(){return new URL(location.href).searchParams.get('n')||window.RS_ARTICLE_ID||'';}
+ function requestedArticleId(){return expandCompactId(new URL(location.href).searchParams.get('n')||window.RS_ARTICLE_ID||'');}
  function findRequested(news){
   const requested=requestedArticleId();if(!requested)return null;
-  const exact=news.find(x=>articleToken(x)===requested);if(exact)return exact;
+  if(compactPattern.test(requested)){const matches=news.filter(x=>compactArticleId(x)===requested);return matches.length===1?matches[0]:null;}
+   const exact=news.find(x=>articleToken(x)===requested);if(exact)return exact;
   try{const raw=atob(requested.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-requested.length%4)%4));const [category,date,title]=JSON.parse(new TextDecoder().decode(Uint8Array.from(raw,ch=>ch.charCodeAt(0))));const normalized=categoryAlias[category]||category;return news.find(x=>x.category===normalized&&x.date===date&&x.title===title)||null;}catch{return null;}
  }
  async function fetchArchivedRequested(){
@@ -624,7 +644,7 @@
   if(item.source||item.sourceURL){const p=element('p','','Fuente: ');p.append(item.sourceURL?link(item.sourceURL,item.source||'Consultar fuente original'):document.createTextNode(item.source));footer.append(p);}
   if(item.note&&item.note!==articleURL(item)&&item.note!==item.sourceURL){const p=element('p');p.append(link(item.note,'Consultar la nota enlazada'));footer.append(p);}
   const editorial=element('p');editorial.append(link(new URL('legal/politica-editorial.html',siteBase).href,'Política editorial'),' · ',link(new URL('legal/contacto.html',siteBase).href,'Solicitar una corrección'));footer.append(editorial);const oldFooter=detail.querySelector('.article-sources');if(oldFooter)oldFooter.replaceWith(footer);else detail.append(footer);
-  document.title=item.title+' | RanaSports';const canonical=articleURL(item);if(new URL(location.href).searchParams.has('n')&&articleRoute(item)){try{history.replaceState(history.state,'',canonical+location.hash);window.RS_ARTICLE_ID=articleToken(item);}catch{}}const canon=document.querySelector('link[rel="canonical"]');if(canon)canon.href=canonical;document.querySelector('meta[name="robots"]')?.setAttribute('content','index,follow');
+  document.title=item.title+' | RanaSports';const canonical=articleURL(item);detail.dataset.rsShareUrl=canonical;if(new URL(location.href).searchParams.has('n')&&articleRoute(item)){try{history.replaceState(history.state,'',canonical+location.hash);window.RS_ARTICLE_ID=articleToken(item);}catch{}}const canon=document.querySelector('link[rel="canonical"]');if(canon)canon.href=canonical;document.querySelector('meta[name="robots"]')?.setAttribute('content','index,follow');
   const socialImage=fallbackVisualCandidates(item)[0]||new URL('assets/icon-512.png',siteBase).href;
   const values={'description':item.summary.slice(0,160),'og:title':document.title,'og:description':item.summary.slice(0,160),'og:url':canonical,'og:image':socialImage};for(const [k,v] of Object.entries(values)){const q=k.startsWith('og:')?`meta[property="${k}"]`:`meta[name="${k}"]`;const n=document.querySelector(q);if(n)n.content=v;}
   let schema=document.querySelector('#articleSchema');if(!schema){schema=element('script');schema.id='articleSchema';schema.type='application/ld+json';document.head.append(schema);}schema.textContent=JSON.stringify({'@context':'https://schema.org','@type':'NewsArticle',headline:item.title,description:item.summary.slice(0,160),datePublished:new Date(item.date).toISOString(),articleBody:articleText,articleSection:item.sport,inLanguage:'es-AR',mainEntityOfPage:{'@type':'WebPage','@id':canonical},url:canonical,author:{'@type':'Organization',name:'RanaSports',url:new URL('legal/acerca-de.html',siteBase).href},publisher:{'@type':'Organization',name:'RanaSports'},image:socialImage,...(item.sourceURL?{citation:item.sourceURL}:{})});
@@ -852,7 +872,11 @@
   if(!detail)return null;
   try{
    const token=requestedArticleId();
-   const raw=atob(token.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-token.length%4)%4));
+    if(compactPattern.test(token)){
+     const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
+     try{const result=await fetchFeed(CSV_URLS[1],1,controller.signal);return result?findRequested(result.news):null;}finally{clearTimeout(timer);}
+    }
+    const raw=atob(token.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-token.length%4)%4));
    const identity=JSON.parse(new TextDecoder().decode(Uint8Array.from(raw,ch=>ch.charCodeAt(0))));
    const title=String(identity?.[2]||'');
    if(!title||title.length>500)return null;
@@ -1000,7 +1024,9 @@
  function requestedLocalDay(){
   try{
    const token=requestedArticleId();
-   const plain=atob(token.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-token.length%4)%4));
+    const compact=compactPattern.exec(token);
+    if(compact){const day=compact[1];return day.slice(0,4)+'-'+day.slice(4,6)+'-'+day.slice(6,8);}
+    const plain=atob(token.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-token.length%4)%4));
    const bytes=Uint8Array.from(plain,c=>c.charCodeAt(0));
    const identity=JSON.parse(new TextDecoder().decode(bytes));
    const when=Number(identity?.[1]);
