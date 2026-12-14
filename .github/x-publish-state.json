@@ -1,6 +1,38 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/padel/josemaria-y-gonzalez-ganaron-las-premier-padel-finals-en-barcelona/": {
+      "account": "sports",
+      "title": "JOSEMARÍA Y GONZÁLEZ GANARON LAS PREMIER PADEL FINALS EN BARCELONA",
+      "dueAt": "2026-12-14T01:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1f3d815f81751efe3c8fc4",
+      "createdAt": "2026-12-14T00:51:13.392Z"
+    },
+    "https://ranasports.com.ar/padel/leo-augsburger-y-juan-lebron-destronaron-a-tapia-y-coello-en-las-premier-padel-finals/": {
+      "account": "sports",
+      "title": "LEO AUGSBURGER Y JUAN LEBRÓN DESTRONARON A TAPIA Y COELLO EN LAS PREMIER PADEL FINALS",
+      "dueAt": "2026-12-14T01:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1f3d7f409ff95798a1ab98",
+      "createdAt": "2026-12-14T00:51:11.972Z"
+    },
+    "https://ranasports.com.ar/river/river-cargo-a-boca-en-las-redes-tras-consagrarse-campeon-del-clausura/": {
+      "account": "sports",
+      "title": "RIVER CARGÓ A BOCA EN LAS REDES TRAS CONSAGRARSE CAMPEÓN DEL CLAUSURA",
+      "dueAt": "2026-12-14T00:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1f3d7e4e5641fbccf53b0f",
+      "createdAt": "2026-12-14T00:51:11.028Z"
+    },
+    "https://ranasports.com.ar/automovilismo/marcelo-ciarrocchi-se-consagro-campeon-del-top-race-por-un-punto/": {
+      "account": "sports",
+      "title": "MARCELO CIARROCCHI SE CONSAGRÓ CAMPEÓN DEL TOP RACE POR UN PUNTO",
+      "dueAt": "2026-12-14T00:51:07.756Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b1f3d7b4e5641fbccf53a8c",
+      "createdAt": "2026-12-14T00:51:09.868Z"
+    },
     "https://ranasports.com.ar/futbol/oficial-20261213-1523/": {
       "account": "main",
       "title": "OFICIAL: LAS ELECCIONES DE INDEPENDIENTE SE EXTIENDEN HASTA LAS 19",
@@ -4782,38 +4814,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae12c5e34ac815e693abb25",
       "createdAt": "2026-10-27T22:57:34.181Z"
-    },
-    "https://ranasports.com.ar/futbol/cuti-romero-revelo-que-jugo-infiltrado-la-final-del-mundial-2026/": {
-      "account": "sports",
-      "title": "CUTI ROMERO REVELÓ QUE JUGÓ INFILTRADO LA FINAL DEL MUNDIAL 2026",
-      "dueAt": "2026-10-27T23:00:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae12c5de774525088d52287",
-      "createdAt": "2026-10-27T22:57:33.713Z"
-    },
-    "https://ranasports.com.ar/boxeo/nicolas-peralta-hizo-historia-y-es-campeon-mundial-juvenil/": {
-      "account": "sports",
-      "title": "NICOLÁS PERALTA HIZO HISTORIA Y ES CAMPEÓN MUNDIAL JUVENIL",
-      "dueAt": "2026-10-27T22:57:29.923Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae12c59ea4e38da72fe872d",
-      "createdAt": "2026-10-27T22:57:32.159Z"
-    },
-    "https://ranasports.com.ar/f1/alpine-freno-el-desarrollo-del-a526-y-colapinto-terminara-el-ano-sin-nuevas-mejoras/": {
-      "account": "f1",
-      "title": "ALPINE FRENÓ EL DESARROLLO DEL A526 Y COLAPINTO TERMINARÁ EL AÑO SIN NUEVAS MEJORAS",
-      "dueAt": "2026-10-27T19:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae0f1649886bd6ed21d47fc",
-      "createdAt": "2026-10-27T18:45:56.384Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-no-correra-la-fp1-en-mexico/": {
-      "account": "f1",
-      "title": "COLAPINTO NO CORRERÁ LA FP1 EN MÉXICO: MINÌ TOMARÁ SU ALPINE",
-      "dueAt": "2026-10-27T18:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae0f1630df7e3b215961da1",
-      "createdAt": "2026-10-27T18:45:55.851Z"
     }
   },
   "nextAt": {
