@@ -1,13 +1,30 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/cerraron-las-urnas-en-c50e1bef/": {
+      "account": "main",
+      "title": "CERRARON LAS URNAS EN INDEPENDIENTE Y COMENZÓ EL ESCRUTINIO",
+      "dueAt": "2026-12-14T05:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1f62484e5641fbccff6aa4",
+      "createdAt": "2026-12-14T03:28:08.287Z"
+    },
+    "https://ranasports.com.ar/automovilismo/marcelo-ciarrocchi-se-consagro-54431939/": {
+      "account": "sports",
+      "title": "MARCELO CIARROCCHI SE CONSAGRÓ CAMPEÓN DEL TOP RACE POR UN PUNTO",
+      "dueAt": "2026-12-14T04:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1f6246409ff95798ab5d01",
+      "createdAt": "2026-12-14T03:28:06.952Z"
+    },
     "https://ranasports.com.ar/futbol/record-historico-en-independiente/": {
       "account": "main",
       "title": "RÉCORD HISTÓRICO EN INDEPENDIENTE: MÁS DE 20.000 SOCIOS VOTARON EN LAS ELECCIONES",
       "dueAt": "2026-12-14T04:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b1f5f5d4e5641fbccfeadf7",
-      "createdAt": "2026-12-14T03:15:41.590Z"
+      "createdAt": "2026-12-14T03:15:41.590Z",
+      "formattedFor": "https://ranasports.com.ar/futbol/record-historico-en-independiente/"
     },
     "https://ranasports.com.ar/automovilismo/tomas-pellandino-se-consagro-901639eb/": {
       "account": "sports",
@@ -15,7 +32,8 @@
       "dueAt": "2026-12-14T04:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b1f5f58cc218f1d97e37220",
-      "createdAt": "2026-12-14T03:15:36.924Z"
+      "createdAt": "2026-12-14T03:15:36.924Z",
+      "formattedFor": "https://ranasports.com.ar/automovilismo/tomas-pellandino-se-consagro-901639eb/"
     },
     "https://ranasports.com.ar/automovilismo/agustin-canapino-es-bicampeon-914f40d8/": {
       "account": "sports",
@@ -23,7 +41,8 @@
       "dueAt": "2026-12-14T03:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b1f5f57bee0e9daae1bd7ab",
-      "createdAt": "2026-12-14T03:15:35.755Z"
+      "createdAt": "2026-12-14T03:15:35.755Z",
+      "formattedFor": "https://ranasports.com.ar/automovilismo/agustin-canapino-es-bicampeon-914f40d8/"
     },
     "https://ranasports.com.ar/automovilismo/ponce-de-leon-gano-la-ultima-0a604ab1/": {
       "account": "sports",
@@ -4801,22 +4820,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae1c3705719a3c4c80dd981",
       "createdAt": "2026-10-28T09:42:08.248Z"
-    },
-    "https://ranasports.com.ar/futbol/zoey-kuhn-cambio-california-por-rosario-central-y-fue-campeona-con-ascenso/": {
-      "account": "sports",
-      "title": "ZOEY KUHN CAMBIÓ CALIFORNIA POR ROSARIO CENTRAL Y FUE CAMPEONA CON ASCENSO",
-      "dueAt": "2026-10-28T09:42:05.715Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae1c36d26cf140c4c838c78",
-      "createdAt": "2026-10-28T09:42:07.833Z"
-    },
-    "https://ranasports.com.ar/futbol/fleetwood-elimino-al-arsenal-por-penales-en-un-batacazo-de-la-copa-de-la-liga/": {
-      "account": "sports",
-      "title": "FLEETWOOD ELIMINÓ AL ARSENAL POR PENALES EN UN BATACAZO DE LA COPA DE LA LIGA",
-      "dueAt": "2026-10-28T03:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae15b4df6d6782c59a40b5b",
-      "createdAt": "2026-10-28T02:17:49.294Z"
     }
   },
   "nextAt": {
