@@ -1,6 +1,14 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/padel/leo-augsburger-y-juan-lebron-05b6bbd4/": {
+      "account": "sports",
+      "title": "LEO AUGSBURGER Y JUAN LEBRÓN DESTRONARON A TAPIA Y COELLO EN LAS PREMIER PADEL FINALS",
+      "dueAt": "2026-12-14T05:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1f680c4e5641fbcc009888",
+      "createdAt": "2026-12-14T03:52:44.323Z"
+    },
     "https://ranasports.com.ar/futbol/cerraron-las-urnas-en-c50e1bef/": {
       "account": "main",
       "title": "CERRARON LAS URNAS EN INDEPENDIENTE Y COMENZÓ EL ESCRUTINIO",
@@ -4814,14 +4822,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae1c370b66c6234913c4988",
       "createdAt": "2026-10-28T09:42:08.617Z"
-    },
-    "https://ranasports.com.ar/futbol/boca-y-river-avanzaron-a-cuartos-como-lideres-de-grupo-en-la-messi-cup/": {
-      "account": "sports",
-      "title": "BOCA Y RIVER AVANZARON A CUARTOS COMO LÍDERES DE GRUPO EN LA MESSI CUP",
-      "dueAt": "2026-10-28T09:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae1c3705719a3c4c80dd981",
-      "createdAt": "2026-10-28T09:42:08.248Z"
     }
   },
   "nextAt": {
