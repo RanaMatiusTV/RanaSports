@@ -1,6 +1,33 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/las-deudas-y-las-inhibiciones-4038c6b3/": {
+      "account": "main",
+      "title": "LAS DEUDAS Y LAS INHIBICIONES, LOS PRIMEROS DESAFÍOS ECONÓMICOS DE NAKIS",
+      "articleDate": "2026-12-14T08:00:00.000Z",
+      "dueAt": "2026-12-14T13:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1fea69aefa242d337db05e",
+      "createdAt": "2026-12-14T13:08:57.188Z"
+    },
+    "https://ranasports.com.ar/futbol/asi-quedaron-los-clasificados-befa2cd1/": {
+      "account": "sports",
+      "title": "ASÍ QUEDARON LOS CLASIFICADOS ARGENTINOS A LA LIBERTADORES Y LA SUDAMERICANA 2027",
+      "articleDate": "2026-12-14T10:09:00.000Z",
+      "dueAt": "2026-12-14T13:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1fea688175ddacce2cd6ca",
+      "createdAt": "2026-12-14T13:08:56.560Z"
+    },
+    "https://ranasports.com.ar/f1/fred-vasseur-renuncio-a-ferrari-5ad51192/": {
+      "account": "f1",
+      "title": "FRED VASSEUR RENUNCIÓ A FERRARI Y BENEDETTO VIGNA ASUMIRÁ DE MANERA INTERINA",
+      "articleDate": "2026-12-14T12:47:00.000Z",
+      "dueAt": "2026-12-14T13:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1fea678175ddacce2cd575",
+      "createdAt": "2026-12-14T13:08:55.913Z"
+    },
     "https://ranasports.com.ar/padel/leo-augsburger-y-juan-lebron-05b6bbd4/": {
       "account": "sports",
       "title": "LEO AUGSBURGER Y JUAN LEBRÓN DESTRONARON A TAPIA Y COELLO EN LAS PREMIER PADEL FINALS",
@@ -4798,30 +4825,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae2253ebf52775abae136f6",
       "createdAt": "2026-10-28T16:39:26.829Z"
-    },
-    "https://ranasports.com.ar/futbol/murio-eulalia-marzetti-la-madre-de-lionel-scaloni/": {
-      "account": "sports",
-      "title": "MURIÓ EULALIA MARZETTI, LA MADRE DE LIONEL SCALONI, A LOS 74 AÑOS",
-      "dueAt": "2026-10-28T16:39:22.809Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae2253aac0d79d7033e694f",
-      "createdAt": "2026-10-28T16:39:25.968Z"
-    },
-    "https://ranasports.com.ar/futbol/river-tambien-mostro-malestar-por-el-arbitraje-elegido-para-el-superclasico/": {
-      "account": "sports",
-      "title": "RIVER TAMBIÉN MOSTRÓ MALESTAR POR EL ARBITRAJE ELEGIDO PARA EL SUPERCLÁSICO",
-      "dueAt": "2026-10-28T10:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae1c370979a56d9e57a3cc2",
-      "createdAt": "2026-10-28T09:42:08.888Z"
-    },
-    "https://ranasports.com.ar/futbol/thiago-almada-afronta-en-la-bombonera-su-primer-gran-superclasico-con-river/": {
-      "account": "sports",
-      "title": "THIAGO ALMADA AFRONTA EN LA BOMBONERA SU PRIMER GRAN SUPERCLÁSICO CON RIVER",
-      "dueAt": "2026-10-28T10:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae1c370b66c6234913c4988",
-      "createdAt": "2026-10-28T09:42:08.617Z"
     }
   },
   "nextAt": {
