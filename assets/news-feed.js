@@ -472,8 +472,9 @@
    const femaleLabel=footballInfo.selection.startsWith('femenina')?'Selección Argentina Femenina'+(footballInfo.selection.startsWith('femenina-sub-')?' Sub-'+footballInfo.selection.slice(13):''):'';
    const sportLabel=femaleLabel||youthLabel||categoryLabel[category]||row.categoria;
    const video=imageDataURL(row['url video'])||safeURL(row['url video']);const video2=imageDataURL(row['url video 2'])||safeURL(row['url video 2']);const hasYouTubeVideo=!!youtubeEmbedURL(video),hasFormula1Video=!!formula1EmbedURL(video),hasXPost=isXPost(video),hasVideo=!!video&&!hasXPost,hasEmbed=!!video;
+   const backupPosts=(row['url x respaldo']||'').split(/\s+/).map(safeURL).filter(isXPost);
    const eventText=normalize([row.categoria,row.titulo,row.resumen,row.fuente,row['url fuente']].filter(Boolean).join(' '));const isSuramericanos=/(juegos suramericanos|santa fe 2026|santafe2026)/.test(eventText);
-   return [{category,group:Object.hasOwn(categories,category)?category:(footballInfo.football?'futbol':'otros'),sport:sportLabel,sportGroup,footballInfo,isSuramericanos,photoCredit:row['credito foto']||'',imageStatus:normalize(row['estado imagen']||''),date,title:row.titulo,summary:row.resumen,body:row.cuerpo||row.contenido||row['texto completo']||'',note:safeURL(row['url nota']),image:imageURL(row['url imagen']),source:row.fuente,sourceURL:safeURL(row['url fuente']),video,video2,extraImage:imageDataURL(row['url imagen candidata']),candidateImage:imageEmbedURL(row['url imagen candidata']),backupX:safeURL(row['url x respaldo']),featured:normalize(row.destacada)==='si',hasYouTubeVideo,hasFormula1Video,hasVideo,hasXPost,hasEmbed}];
+   return [{category,group:Object.hasOwn(categories,category)?category:(footballInfo.football?'futbol':'otros'),sport:sportLabel,sportGroup,footballInfo,isSuramericanos,photoCredit:row['credito foto']||'',imageStatus:normalize(row['estado imagen']||''),date,title:row.titulo,summary:row.resumen,body:row.cuerpo||row.contenido||row['texto completo']||'',note:safeURL(row['url nota']),image:imageURL(row['url imagen']),source:row.fuente,sourceURL:safeURL(row['url fuente']),video,video2,extraImage:imageDataURL(row['url imagen candidata']),candidateImage:imageEmbedURL(row['url imagen candidata']),backupX:backupPosts[0]||'',extraEmbeds:backupPosts.slice(1),featured:normalize(row.destacada)==='si',hasYouTubeVideo,hasFormula1Video,hasVideo,hasXPost,hasEmbed}];
   }).sort((a,b)=>b.date-a.date);
   const available=new Map();
   const clubs=new Set(),tournaments=new Set(),youth=new Set(),footballCategories=new Set();
@@ -583,7 +584,7 @@
    const first=content.firstChild;
    paragraphs.forEach((text,index)=>content.insertBefore(element('p',index===0?'article-summary':'article-paragraph',text),first));
   }
-  const embedURLs=[item.video,item.video2].filter((url,i,all)=>url&&url!==item.image&&all.indexOf(url)===i);
+  const embedURLs=[item.video,item.video2,...(item.extraEmbeds||[])].filter((url,i,all)=>url&&url!==item.image&&all.indexOf(url)===i);
   // Keep existing player nodes connected across inline, daily and Sheets reconciliation.
   const existing=new Map();
   for(const host of content.querySelectorAll(':scope > .article-embed-entry')){
@@ -806,14 +807,15 @@
  }
  let lastGoodNews=[];
  const newsIdentity=item=>item.category+'\n'+item.date+'\n'+item.title;
- const newsSignature=item=>[newsIdentity(item),item.summary,item.body,item.source,item.sourceURL,item.note,item.image,item.video,item.video2,item.extraImage,item.candidateImage,item.featured?'1':'0',item.photoCredit,item.imageStatus,item.backupX].join('\n');
+ const newsSignature=item=>[newsIdentity(item),item.summary,item.body,item.source,item.sourceURL,item.note,item.image,item.video,item.video2,item.extraImage,item.candidateImage,item.featured?'1':'0',item.photoCredit,item.imageStatus,item.backupX,...(item.extraEmbeds||[])].join('\n');
  const sameNewsFeed=(a,b)=>a.length===b.length&&a.every((item,index)=>newsSignature(item)===newsSignature(b[index]));
  function preserveArticleMedia(item,previous){
   const prior=previous.find(old=>newsIdentity(old)===newsIdentity(item));
   if(!prior)return item;
   const video=item.video||prior.video||'',video2=item.video2||prior.video2||'';
-  if(video===item.video&&video2===item.video2)return item;
-  return {...item,video,video2,hasYouTubeVideo:!!youtubeEmbedURL(video),hasFormula1Video:!!formula1EmbedURL(video),hasXPost:isXPost(video),hasVideo:!!video&&!isXPost(video),hasEmbed:!!(video||video2)};
+  const extraEmbeds=[...new Set([...(item.extraEmbeds||[]),...(prior.extraEmbeds||[])])];
+  if(video===item.video&&video2===item.video2&&extraEmbeds.length===(item.extraEmbeds||[]).length)return item;
+  return {...item,video,video2,extraEmbeds,hasYouTubeVideo:!!youtubeEmbedURL(video),hasFormula1Video:!!formula1EmbedURL(video),hasXPost:isXPost(video),hasVideo:!!video&&!isXPost(video),hasEmbed:!!(video||video2)};
  }
  // Backfilled stories may be newly added while the maximum timestamp stays unchanged.
  function missingRecentNews(base,source){
@@ -955,6 +957,7 @@
       if(!merged.extraImage&&alt.extraImage)merged.extraImage=alt.extraImage;
        if(!merged.candidateImage&&alt.candidateImage)merged.candidateImage=alt.candidateImage;
        if(!merged.video2&&alt.video2)merged.video2=alt.video2;
+       merged.extraEmbeds=[...new Set([...(merged.extraEmbeds||[]),...(alt.extraEmbeds||[])])];
      }
      merged.hasYouTubeVideo=!!youtubeEmbedURL(merged.video);
      merged.hasFormula1Video=!!formula1EmbedURL(merged.video);
