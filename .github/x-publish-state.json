@@ -1,6 +1,54 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/record-historico-en-independiente/": {
+      "account": "main",
+      "title": "RÉCORD HISTÓRICO EN INDEPENDIENTE: MÁS DE 20.000 SOCIOS VOTARON EN LAS ELECCIONES",
+      "dueAt": "2026-12-14T04:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1f5f5d4e5641fbccfeadf7",
+      "createdAt": "2026-12-14T03:15:41.590Z"
+    },
+    "https://ranasports.com.ar/automovilismo/tomas-pellandino-se-consagro-901639eb/": {
+      "account": "sports",
+      "title": "TOMÁS PELLANDINO SE CONSAGRÓ CAMPEÓN DEL TC PISTA PICK UP",
+      "dueAt": "2026-12-14T04:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1f5f58cc218f1d97e37220",
+      "createdAt": "2026-12-14T03:15:36.924Z"
+    },
+    "https://ranasports.com.ar/automovilismo/agustin-canapino-es-bicampeon-914f40d8/": {
+      "account": "sports",
+      "title": "AGUSTÍN CANAPINO ES BICAMPEÓN DEL TC PICK UP Y FRITZLER GANÓ LA FINAL",
+      "dueAt": "2026-12-14T03:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1f5f57bee0e9daae1bd7ab",
+      "createdAt": "2026-12-14T03:15:35.755Z"
+    },
+    "https://ranasports.com.ar/automovilismo/ponce-de-leon-gano-la-ultima-0a604ab1/": {
+      "account": "sports",
+      "title": "PONCE DE LEÓN GANÓ LA ÚLTIMA FINAL DEL TC2000 Y VIVIAN FUE SUBCAMPEÓN",
+      "dueAt": "2026-12-14T03:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1f5f57cc218f1d97e3721a",
+      "createdAt": "2026-12-14T03:15:35.173Z"
+    },
+    "https://ranasports.com.ar/river/la-broma-de-las-hijas-de-2e2ce903/": {
+      "account": "sports",
+      "title": "LA BROMA DE LAS HIJAS DE OTAMENDI EN LOS FESTEJOS DE RIVER CAMPEÓN",
+      "dueAt": "2026-12-14T03:15:32.586Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b1f5f54409ff95798aa7853",
+      "createdAt": "2026-12-14T03:15:34.691Z"
+    },
+    "https://ranasports.com.ar/futbol/luciano-nakis-gano-las-99ed3042/": {
+      "account": "main",
+      "title": "LUCIANO NAKIS GANÓ LAS ELECCIONES Y ES EL NUEVO PRESIDENTE DE INDEPENDIENTE",
+      "dueAt": "2026-12-14T03:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b1f5f545764005428b7b80b",
+      "createdAt": "2026-12-14T03:15:32.262Z"
+    },
     "https://ranasports.com.ar/futbol/doblete-de-lautaro-y-gol-de-simeone-en-el-3-3-entre-inter-y-torino/": {
       "account": "sports",
       "title": "DOBLETE DE LAUTARO Y GOL DE SIMEONE EN EL 3-3 ENTRE INTER Y TORINO",
@@ -4769,54 +4817,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae15b4df6d6782c59a40b5b",
       "createdAt": "2026-10-28T02:17:49.294Z"
-    },
-    "https://ranasports.com.ar/futbol/el-llanto-de-bolcato-tras-el-error-que-marco-la-derrota-de-independiente-rivadavia/": {
-      "account": "sports",
-      "title": "EL LLANTO DE BOLCATO TRAS EL ERROR QUE MARCÓ LA DERROTA DE INDEPENDIENTE RIVADAVIA",
-      "dueAt": "2026-10-28T02:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae15b4cf6d6782c59a40b27",
-      "createdAt": "2026-10-28T02:17:48.582Z"
-    },
-    "https://ranasports.com.ar/futbol/en-boca-cayo-mal-la-designacion-de-nicolas-ramirez-para-el-superclasico/": {
-      "account": "sports",
-      "title": "EN BOCA CAYÓ MAL LA DESIGNACIÓN DE NICOLÁS RAMÍREZ PARA EL SUPERCLÁSICO",
-      "dueAt": "2026-10-28T02:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae15b4c21e984edd69ee021",
-      "createdAt": "2026-10-28T02:17:48.231Z"
-    },
-    "https://ranasports.com.ar/futbol/argentinos-le-gano-1-0-a-independiente-rivadavia-e-igualo-a-boca-en-la-tabla-anual/": {
-      "account": "sports",
-      "title": "ARGENTINOS LE GANÓ 1-0 A INDEPENDIENTE RIVADAVIA E IGUALÓ A BOCA EN LA TABLA ANUAL",
-      "dueAt": "2026-10-28T02:17:45.179Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae15b49d689807dda1ab984",
-      "createdAt": "2026-10-28T02:17:47.304Z"
-    },
-    "https://ranasports.com.ar/f1/alpine-terminara-2026-sin-nuevas-mejoras-para-colapinto-y-gasly/": {
-      "account": "f1",
-      "title": "ALPINE TERMINARÁ 2026 SIN NUEVAS MEJORAS PARA COLAPINTO Y GASLY",
-      "dueAt": "2026-10-28T00:00:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae12c5fe774525088d522bc",
-      "createdAt": "2026-10-27T22:57:35.766Z"
-    },
-    "https://ranasports.com.ar/f1/wolff-respondio-a-quienes-dudaron-de-antonelli-en-la-formula-1/": {
-      "account": "f1",
-      "title": "WOLFF RESPONDIÓ A QUIENES DUDARON DE ANTONELLI EN LA FÓRMULA 1",
-      "dueAt": "2026-10-27T23:00:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae12c5eea4e38da72fe8821",
-      "createdAt": "2026-10-27T22:57:35.064Z"
-    },
-    "https://ranasports.com.ar/futbol/ronaldo-martinez-quedo-a-un-gol-de-activar-la-compra-obligatoria-de-velez/": {
-      "account": "sports",
-      "title": "RONALDO MARTÍNEZ QUEDÓ A UN GOL DE ACTIVAR LA COMPRA OBLIGATORIA DE VÉLEZ",
-      "dueAt": "2026-10-28T00:00:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae12c5e34ac815e693abb6c",
-      "createdAt": "2026-10-27T22:57:34.638Z"
     }
   },
   "nextAt": {
