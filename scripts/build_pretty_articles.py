@@ -4,6 +4,7 @@ import base64
 import csv
 import datetime as dt
 import html
+import hashlib
 import io
 import json
 from pathlib import Path
@@ -56,7 +57,7 @@ def slugify(title):
     first = normalized(title).split(":", 1)[0].split(" | ", 1)[0]
     first = re.sub(r"\s+a\s+los\s+\d+\s+anos\b.*$", "", first)
     slug = re.sub(r"[^a-z0-9]+", "-", first).strip("-") or "noticia"
-    return slug[:95].rsplit("-", 1)[0] if len(slug) > 95 else slug
+    return (slug[:32].rsplit("-", 1)[0] or slug[:32]) if len(slug) > 32 else slug
 
 def articles():
     with Path("assets/news-archive.csv").open(encoding="utf-8-sig", newline="") as f:
@@ -130,13 +131,17 @@ def main():
     for when, token, row, category in sorted(articles(), key=lambda item: (item[0], item[1])):
         sport = folder_for(category)
         old_path = mapping.get(token)
-        if not old_path or old_path.split("/")[1] != sport:
-            slug = old_path.strip("/").split("/", 1)[1] if old_path else slugify(row["titulo"])
-            path = f"/{sport}/{slug}/"
-            if path in used:
-                path = f"/{sport}/{slug}-{when.strftime('%Y%m%d-%H%M')}/"
-            if path in used:
-                path = f"/{sport}/{slug}-{token[:9]}/"
+        if not old_path or old_path.split("/")[1] != sport or len(old_path.strip("/").split("/", 1)[1]) > 41:
+            slug = slugify(row["titulo"])
+            digest = hashlib.sha256(token.encode("ascii")).hexdigest()
+            # Avoid recycling even older paths that now contain redirects.
+            path = f"/{sport}/{slug}-{digest[:8]}/"
+            width = 8
+            while path in used or (Path(path.lstrip("/")) / "index.html").exists():
+                width += 2
+                if width > len(digest):
+                    raise RuntimeError("Unable to allocate a unique article path")
+                path = f"/{sport}/{slug}-{digest[:width]}/"
             mapping[token] = path
             used.add(path)
             if old_path:
