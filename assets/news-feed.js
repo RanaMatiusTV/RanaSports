@@ -368,7 +368,9 @@
  function articleURL(item){
   if(item.title==='ELECCIONES EN INDEPENDIENTE 2026: INFORME ESPECIAL'&&item.note)return item.note;
   // Local article URL on RanaRojo.
-  const u=new URL('noticia.html',siteBase);u.searchParams.set('n',readableArticleId(item));return u.href;
+  const route=articleRoute(item);
+  if(/^\/futbol\/[a-z0-9-]{1,41}\/$/.test(route))return new URL(route.slice(1),siteBase).href;
+  return new URL('futbol/'+readableArticleId(item)+'/',siteBase).href;
  }
  // Defer expensive third-party widgets until their reserved slot approaches the viewport.
  function nearArticleViewport(node,load){
@@ -549,7 +551,17 @@
   figure.append(img,caption);detail.insertBefore(figure,before);
   if(primary)imageWithFallback(img,primary,candidates,editorialFallback);else editorialFallback();
  }
- function requestedArticleId(){return expandCompactId(stripReadableId(new URL(location.href).searchParams.get('n')||window.RS_ARTICLE_ID||''));}
+ function requestedArticleId(){
+  const query=new URL(location.href).searchParams.get('n');
+  if(query||window.RS_ARTICLE_ID)return expandCompactId(stripReadableId(query||window.RS_ARTICLE_ID));
+  const route=location.pathname.replace(/\/?$/,'/');
+  const slug=/^\/futbol\/([a-z0-9-]+)\/$/.exec(route)?.[1]||'';
+  if(!slug)return '';
+  const compact=stripReadableId(slug);
+  if(compactPattern.test(compact))return expandCompactId(compact);
+  const matches=Object.keys(window.RS_ARTICLE_ROUTES||{}).filter(token=>window.RS_ARTICLE_ROUTES[token]===route);
+  return matches.length===1?matches[0]:'';
+ }
  function findRequested(news){
   const requested=requestedArticleId();if(!requested)return null;
   if(compactPattern.test(requested)){const matches=news.filter(x=>compactArticleId(x)===requested&&!REVOKED_ARTICLE_IDS.has(articleToken(x)));return matches.length===1?matches[0]:null;}
@@ -654,7 +666,7 @@
   if(item.source||item.sourceURL){const p=element('p','','Fuente: ');p.append(item.sourceURL?link(item.sourceURL,item.source||'Consultar fuente original'):document.createTextNode(item.source));footer.append(p);}
   if(item.note&&item.note!==articleURL(item)&&item.note!==item.sourceURL){const p=element('p');p.append(link(item.note,'Consultar la nota enlazada'));footer.append(p);}
   const editorial=element('p');editorial.append(link(new URL('legal/politica-editorial.html','https://ranasports.com.ar/').href,'Política editorial'),' · ',link(new URL('legal/contacto.html','https://ranasports.com.ar/').href,'Solicitar una corrección'));footer.append(editorial);const oldFooter=detail.querySelector('.article-sources');if(oldFooter)oldFooter.replaceWith(footer);else detail.append(footer);
-  document.title=item.title+' | RanaRojo';const shareURL=articleURL(item);detail.dataset.rsShareUrl=shareURL;try{if(new URL(location.href).searchParams.has('n')&&new URL(shareURL).origin===location.origin)history.replaceState(history.state,'',shareURL+location.hash);}catch{}const canonical=new URL((articleRoute(item)||('noticia.html?n='+encodeURIComponent(articleToken(item)))).replace(/^\//,''),'https://ranasports.com.ar/').href;const canon=document.querySelector('link[rel="canonical"]');if(canon)canon.href=canonical;document.querySelector('meta[name="robots"]')?.setAttribute('content','index,follow');
+  document.title=item.title+' | RanaRojo';const shareURL=articleURL(item);detail.dataset.rsShareUrl=shareURL;try{if(new URL(shareURL).origin===location.origin&&new URL(shareURL).pathname!==location.pathname){window.RS_ARTICLE_ID=articleToken(item);history.replaceState(history.state,'',shareURL+location.hash);}}catch{}const canonical=new URL((articleRoute(item)||('noticia.html?n='+encodeURIComponent(articleToken(item)))).replace(/^\//,''),'https://ranasports.com.ar/').href;const canon=document.querySelector('link[rel="canonical"]');if(canon)canon.href=canonical;document.querySelector('meta[name="robots"]')?.setAttribute('content','index,follow');
   const socialImage=fallbackVisualCandidates(item)[0]||new URL('assets/icon-512.png',siteBase).href;
   const values={'description':item.summary.slice(0,160),'og:title':document.title,'og:description':item.summary.slice(0,160),'og:url':canonical,'og:image':socialImage};for(const [k,v] of Object.entries(values)){const q=k.startsWith('og:')?`meta[property="${k}"]`:`meta[name="${k}"]`;const n=document.querySelector(q);if(n)n.content=v;}
   let schema=document.querySelector('#articleSchema');if(!schema){schema=element('script');schema.id='articleSchema';schema.type='application/ld+json';document.head.append(schema);}schema.textContent=JSON.stringify({'@context':'https://schema.org','@type':'NewsArticle',headline:item.title,description:item.summary.slice(0,160),datePublished:new Date(item.date).toISOString(),articleBody:articleText,articleSection:item.sport,inLanguage:'es-AR',mainEntityOfPage:{'@type':'WebPage','@id':canonical},url:canonical,author:{'@type':'Organization',name:'RanaRojo',url:siteBase.href},publisher:{'@type':'Organization',name:'RanaSports'},image:socialImage,...(item.sourceURL?{citation:item.sourceURL}:{})});
