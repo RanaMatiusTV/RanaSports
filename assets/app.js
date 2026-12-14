@@ -96,13 +96,14 @@ function layoutNews() {
  const layoutKey=[active,desktop,featured[0]||null,...latest,null,...hidden];
  if(lastLayout&&lastLayout.length===layoutKey.length&&layoutKey.every((v,i)=>v===lastLayout[i]))return;
  lastLayout=layoutKey;
- cards.forEach(card=>{card.classList.remove('lead-story','secondary-story','more-story');card.dataset.section=selected.has(card)?'featured':'latest';});
+ cards.forEach(card=>{card.classList.remove('lead-story','secondary-story','more-story','hero-side-first','hero-side-second');card.dataset.section=selected.has(card)?'featured':'latest';});
  featured.forEach((card,index)=>{card.classList.add(index===0?'lead-story':'secondary-story');card.style.setProperty('--rank',index);const image=card.querySelector('img');if(image){image.loading=index===0?'eager':'lazy';image.fetchPriority=index===0?'high':'auto';}});
  latest.forEach((card,index)=>{card.classList.add('more-story');card.style.setProperty('--more-row',Math.floor(index/3)+(featured.length?5:3));card.style.setProperty('--more-col',index%3+1);card.style.setProperty('--mobile-row',Math.floor(index/2)+(featured.length?6:4));card.style.setProperty('--mobile-col',(index%2)*3+1);});
  const notice=document.querySelector('#featuredNotice');if(notice)notice.hidden=featured.length>0||active!=='todas'||Boolean(search?.value.trim());
  moreTitle.hidden=false;moreTitle.textContent='ÚLTIMAS NOTICIAS';
  const modules=isRR()?[]:[standingsModule].filter(Boolean);
  const heroSide=(desktop&&featured.length===1)?latest.slice(0,2):[];
+ heroSide.forEach((card,index)=>card.classList.add(index===0?'hero-side-first':'hero-side-second'));
  const feedLatest=(desktop&&featured.length===1)?latest.slice(2):latest;
  const latestColumns=desktop?buildLatestColumns(feedLatest):null;
  if(latestColumns)arrangeChildren(newsGrid,[...featured,...modules,moreTitle,...heroSide,latestColumns,...hidden]);
@@ -272,8 +273,9 @@ document.addEventListener('ranasports:news-updated', () => {
   newsUpdateFrame=0;
   const next=[...document.querySelectorAll('#newsGrid .news-card')];
   const oldSet=new Set(cards);
-  if(next.length===cards.length&&next.every(card=>oldSet.has(card)))return;
-  cards=next;refreshMomentTags();apply();
+  const sameSet=next.length===cards.length&&next.every(card=>oldSet.has(card));
+  // Feed updates can change DOM placement even when the card identities are unchanged.
+  lastLayout=null;cards=next;if(!sameSet)refreshMomentTags();apply();
  });
 });
 setInterval(refreshMomentTags,60000);

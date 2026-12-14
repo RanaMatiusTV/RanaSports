@@ -827,7 +827,9 @@
   let changed=fragment.childElementCount>0;
   for(const old of existingCards.values()){if(!keep.has(old)){old.remove();changed=true;}}
   if(fragment.childElementCount)grid.append(fragment);
-  ordered.forEach((card,index)=>{const current=grid.children[index];if(current!==card){grid.insertBefore(card,current||null);changed=true;}});
+  // app.js owns the visual layout and chronological sorting. Never pull existing
+  // cards out of the desktop columns during a feed refresh.
+  // New cards are appended above, then the layout event places them in order.
   mountLoadMore(filtered.length);
   if(changed)document.dispatchEvent(new Event('ranasports:news-updated'));
   if(history&&!history.files&&!history.done&&!history.loading)loadArchiveChunk();
