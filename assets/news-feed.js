@@ -16,7 +16,7 @@
   'https://docs.google.com/spreadsheets/d/e/2PACX-1vRmbZPf_uxPdpS-phGua9U3PccA2z7Uls3G8r49CLfi37qkMJkpRPDUU7VdAZg_IMI7Ynegy-yxyAhr/pub?gid=663081286&single=true&output=csv',
   'https://docs.google.com/spreadsheets/d/e/2PACX-1vRmbZPf_uxPdpS-phGua9U3PccA2z7Uls3G8r49CLfi37qkMJkpRPDUU7VdAZg_IMI7Ynegy-yxyAhr/pub?output=csv'
  ];
- const CACHE_KEY='ranasports-news-csv-v112:'+siteBase.pathname;
+ const CACHE_KEY='ranasports-news-csv-v113:'+siteBase.pathname;
  const REVOKED_ARTICLE_IDS=new Set(['WyJpbmRlcGVuZGllbnRlIiwxNzkwMzY0OTAwMDAwLCJEVVJPIEdPTFBFIFBBUkEgSU5ERVBFTkRJRU5URTogRkVSUk8gTEUgR0FOw5MgRU4gVklMTEEgRE9Nw41OSUNPIFBPUiBFTCBDTEFVU1VSQSBGRU1FTklOTyJd']);
  const status=document.querySelector('#newsStatus');
  const searchInput=document.querySelector('#searchInput');
@@ -772,19 +772,20 @@
   const visibleNews=filtered.slice(0,renderLimit);
   // Al hacer scroll, conservar las tarjetas y sus imágenes ya renderizadas.
   const existingCards=new Map([...grid.querySelectorAll('.news-card')].map(card=>[card.querySelector('h3 a')?.href,card]));
-  const keep=new Set();
+  const keep=new Set(),ordered=[];
   visibleNews.forEach((item,index)=>{
    const url=articleURL(item);
    // Media-only updates should not replace a card unless its cover changes.
    const signature=JSON.stringify([item.title,item.summary,item.sport,item.group,item.featured,fallbackVisualCandidates(item)]);
    const existing=existingCards.get(url);
-   if(existing&&existing.dataset.rsCardSignature===signature){keep.add(existing);return;}
+   if(existing&&existing.dataset.rsCardSignature===signature){keep.add(existing);ordered.push(existing);return;}
    const card=element('article','news-card');card.dataset.rsCardSignature=signature;keep.add(card);card.dataset.category=item.group;card.dataset.sport=item.category;card.dataset.sportgroup=item.sportGroup||'';card.dataset.football=item.footballInfo.football?'1':'0';card.dataset.clubs=item.footballInfo.clubs.join(',');card.dataset.tournaments=item.footballInfo.tournaments.join(',');card.dataset.selection=item.footballInfo.selection;card.dataset.suramericanos=item.isSuramericanos?'1':'0';card.dataset.featured=item.featured?'1':'0';card.dataset.rrClub=isRanaRojo(item)?'1':'0';card.dataset.rrTopics=isRanaRojo(item)?ranaRojoTopics(item).join(','):'';const body=element('div','card-body');
    {const candidates=fallbackVisualCandidates(item),primary=candidates.shift()||'';if(primary){const visual=link(articleURL(item),'','card-visual news-image'),img=element('img');img.alt=item.title;img.width=800;img.height=450;img.loading=index<4?'eager':'lazy';if(index<2)img.fetchPriority='high';img.decoding='async';img.referrerPolicy='no-referrer';imageWithFallback(img,primary,candidates,()=>{visual.remove();});visual.append(img);card.append(visual);}}
-   const meta=element('div','meta');meta.append(element('span','badge '+(item.category==='f1'?'badge-f1':item.category==='agenda'?'badge-agenda':'badge-site'),item.sport));const time=element('time','',dateFormat.format(item.date)+' (ARG)');time.dateTime=new Date(item.date).toISOString();meta.append(time);body.append(meta);const heading=element('h3');heading.append(link(articleURL(item),item.title));body.append(heading,element('p','news-excerpt',item.summary));const actions=element('div','hero-actions');actions.append(link(articleURL(item),'Leer →','read-more'));body.append(actions);card.append(body);fragment.append(card);});
+   const meta=element('div','meta');meta.append(element('span','badge '+(item.category==='f1'?'badge-f1':item.category==='agenda'?'badge-agenda':'badge-site'),item.sport));const time=element('time','',dateFormat.format(item.date)+' (ARG)');time.dateTime=new Date(item.date).toISOString();meta.append(time);body.append(meta);const heading=element('h3');heading.append(link(articleURL(item),item.title));body.append(heading,element('p','news-excerpt',item.summary));const actions=element('div','hero-actions');actions.append(link(articleURL(item),'Leer →','read-more'));body.append(actions);card.append(body);fragment.append(card);ordered.push(card);});
   let changed=fragment.childElementCount>0;
   for(const old of existingCards.values()){if(!keep.has(old)){old.remove();changed=true;}}
   if(fragment.childElementCount)grid.append(fragment);
+  ordered.forEach((card,index)=>{const current=grid.children[index];if(current!==card){grid.insertBefore(card,current||null);changed=true;}});
   mountLoadMore(filtered.length);
   if(changed)document.dispatchEvent(new Event('ranasports:news-updated'));
   if(history&&!history.files&&!history.done&&!history.loading)loadArchiveChunk();
@@ -872,13 +873,17 @@
    else if(!snapshot){status.hidden=false;status.textContent=detail?'Cargando noticia…':'Cargando noticias…';}
    else{status.textContent='';status.hidden=true;}
   }
-  const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),8000);
+  const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),12000);
   try{
    // Fetch the live GitHub feed and Sheets in parallel. The homepage paints only
    // news-live.csv, so the user never sees cache -> GitHub -> Sheets redraws.
    // Sheets remains a background/fallback source and can refresh the stored backup,
    // but it never replaces an already-visible homepage during the same pass.
-   const fastPromise=fetchFeed(CSV_URLS[0],0,controller.signal);
+   const fastPromise=Promise.all([
+     fetchFeed(new URL('api/news-live',siteBase).href,0,controller.signal),
+     fetchFeed(CSV_URLS[0],0,controller.signal),
+     fetchFeed(new URL('assets/news-live-rojo.csv',siteBase).href,0,controller.signal)
+    ]).then(results=>results.filter(Boolean).sort((a,b)=>b.max-a.max||b.news.length-a.news.length)[0]||null);
    const primaryPromise=fetchFeed(CSV_URLS[1],1,controller.signal);
    const fastAttempt=await fastPromise;
    if(fastAttempt&&!detail){
@@ -1032,7 +1037,7 @@
   })();
   window.addEventListener('online',async()=>{const fresh=await fetchRequestedFromSheet();if(fresh)reconcileDetail(fresh);else if(!snapshot)refresh();});
  }else{
-  refresh();window.addEventListener('online',refresh);
+  refresh();window.addEventListener('online',refresh);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')refresh();});
   setInterval(()=>{if(document.visibilityState==='visible')refresh();},60*1000);
  }
 })();
