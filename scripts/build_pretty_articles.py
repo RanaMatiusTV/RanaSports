@@ -118,9 +118,38 @@ def page_markup(template, token, row, when, path):
                               'property="og:description" content="' + desc + '"', 1)
     content = content.replace('property="og:url" content="https://ranasports.com.ar/noticia.html"',
                               'property="og:url" content="' + link + '"', 1)
-    content = content.replace('property="og:image" content="https://ranasports.com.ar/assets/icon-512.png"',
-                              'property="og:image" content="' + picture + '"', 1)
+    content = re.sub(r'property="og:image" content="[^"]*"',
+                     lambda _: 'property="og:image" content="' + picture + '"', content, count=1)
     content = content.replace('content="summary"', 'content="summary_large_image"', 1)
+    # One static canonical is authoritative; legacy query handling must not add a second.
+    content = content.replace("if (!id || !/^[A-Za-z0-9_-]{12,1500}$/.test(id)) return;",
+                              "if (document.querySelector('link[rel=canonical]') || !id || !/^[A-Za-z0-9_-]{12,1500}$/.test(id)) return;", 1)
+    content = content.replace('<meta name="robots" content="index,follow">', '', 1)
+    # Preserve the existing editorial text in initial HTML; the regular client renderer
+    # replaces this markup when it starts, with its normal images, embeds and controls.
+    paragraphs = [p.strip() for p in re.split(r"\r?\n\s*\r?\n", row["resumen"]) if p.strip()]
+    body = "".join('<p class="' + ('article-summary' if i == 0 else 'article-paragraph') +
+                   '">' + html.escape(p) + '</p>' for i, p in enumerate(paragraphs))
+    static_article = ('<article id="newsDetail" aria-label="Noticia"><header class="article-header">'
+                      '<h1 id="articleTitle">' + html.escape(row["titulo"]) + '</h1>'
+                      '<time datetime="' + when.isoformat() + '">' + when.strftime("%d/%m/%Y %H:%M") +
+                      ' (ARG)</time></header><div class="article-body">' + body + '</div></article>')
+    content = content.replace('<article id="newsDetail" aria-label="Noticia"></article>', static_article, 1)
+    content = content.replace('<noscript><p>Activá JavaScript para leer esta noticia desde la planilla pública.</p></noscript>', '', 1)
+    schema = {"@context": "https://schema.org", "@type": "NewsArticle",
+              "headline": row["titulo"], "description": " ".join(row["resumen"].split())[:170],
+              "datePublished": when.isoformat(), "articleBody": row["resumen"],
+              "articleSection": row["categoria"], "inLanguage": "es-AR", "url": link,
+              "mainEntityOfPage": {"@type": "WebPage", "@id": link},
+              "author": {"@type": "Organization", "name": "RanaSports", "url": BASE + "/legal/acerca-de.html"},
+              "publisher": {"@type": "Organization", "name": "RanaSports"}}
+    if image_url != BASE + "/assets/icon-512.png":
+        schema["image"] = image_url
+    if row.get("url fuente"):
+        schema["citation"] = row["url fuente"]
+    safe_schema = json.dumps(schema, ensure_ascii=False).replace("<", "\\u003c")
+    content = content.replace("</head>", '<script id="articleSchema" type="application/ld+json">' +
+                              safe_schema + '</script>\n</head>', 1)
     return content.encode("utf-8")
 
 def main():
