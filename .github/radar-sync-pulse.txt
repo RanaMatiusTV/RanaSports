@@ -5,4 +5,9 @@ K6326|https://x.com/JuanchiEgido/status/2132275337350230392
 S6326|https://x.com/LucianoNakis/status/2132276074004570380
 2026-12-14 00:35 ART | Nota nueva mensaje institucional de Nakis
 EXPECTED_TITLE|LAS PRIMERAS PALABRAS DE LUCIANO NAKIS COMO PRESIDENTE DE INDEPENDIENTE
-K2|https://x.com/Independiente/status/2132305839083954544
+K3|https://x.com/Independiente/status/2132305839083954544
+
+2026-12-14 00:50 ART | Reparación de sincronización: nota Bochini confirmada en planilla
+EXPECTED_TITLE|EL HIJO DE BOCHINI APUNTÓ CONTRA LOS SOCIOS TRAS LAS ELECCIONES EN INDEPENDIENTE
+K2|https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/13215152/bochini-393x702.webp
+S2|https://tn.com.ar/resizer/v2/el-posteo-del-hijo-de-bochini-contra-los-hinchas-de-independiente-foto-instagram-simonbochini-MWPHPW5IFZDKFBO45TBP5Y5QEU.jpeg?auth=68fa8114c4f1770e56bfc4adf674d018071a455353d760a96548856da98393f7&width=767
