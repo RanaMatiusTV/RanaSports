@@ -343,6 +343,15 @@
   const day=new Date(item.date-3*60*60*1000).toISOString().slice(0,10).replaceAll('-','');
   return 's'+day+'-'+compactHash(articleToken(item));
  }
+ // Add readable title words without changing the stable identifier.
+ function readableArticleId(item){
+  const words=simpleSlug(item.title).split('-').filter(word=>word&&!['a','al','de','del','el','en','es','la','las','los','por','un','una','y'].includes(word));
+  const slug=words.slice(0,4).join('-').slice(0,36).replace(/-+$/,'')||'noticia';
+  return slug+'-'+compactArticleId(item);
+ }
+ function stripReadableId(id){
+  return /^[a-z0-9-]+-s\d{8}-[a-f0-9]{16}$/.test(id)?id.match(/s\d{8}-[a-f0-9]{16}$/)[0]:id;
+ }
  let compactLookupId='',compactLookupToken='';
  function expandCompactId(id){
   const match=compactPattern.exec(id);if(!match)return id;
@@ -359,7 +368,7 @@
  function articleURL(item){
   if(item.title==='ELECCIONES EN INDEPENDIENTE 2026: INFORME ESPECIAL'&&item.note)return item.note;
   // Local article URL on RanaRojo.
-  const u=new URL('noticia.html',siteBase);u.searchParams.set('n',compactArticleId(item));return u.href;
+  const u=new URL('noticia.html',siteBase);u.searchParams.set('n',readableArticleId(item));return u.href;
  }
  // Defer expensive third-party widgets until their reserved slot approaches the viewport.
  function nearArticleViewport(node,load){
@@ -540,7 +549,7 @@
   figure.append(img,caption);detail.insertBefore(figure,before);
   if(primary)imageWithFallback(img,primary,candidates,editorialFallback);else editorialFallback();
  }
- function requestedArticleId(){return expandCompactId(new URL(location.href).searchParams.get('n')||window.RS_ARTICLE_ID||'');}
+ function requestedArticleId(){return expandCompactId(stripReadableId(new URL(location.href).searchParams.get('n')||window.RS_ARTICLE_ID||''));}
  function findRequested(news){
   const requested=requestedArticleId();if(!requested)return null;
   if(compactPattern.test(requested)){const matches=news.filter(x=>compactArticleId(x)===requested&&!REVOKED_ARTICLE_IDS.has(articleToken(x)));return matches.length===1?matches[0]:null;}
