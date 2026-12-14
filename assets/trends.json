@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-13T23:08:10.836Z",
+  "updatedAt": "2026-12-14T10:43:46.807Z",
   "trends": [
     {
-      "query": "graciela alfano",
-      "startedAt": "2026-12-13T22:30:00.000Z",
+      "query": "pronostico bahia blanca",
+      "startedAt": "2026-12-14T10:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "pacers - pistons",
-      "startedAt": "2026-12-13T22:30:00.000Z",
+      "query": "diario de cuyo",
+      "startedAt": "2026-12-14T10:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "macará - aucas",
-      "startedAt": "2026-12-13T22:30:00.000Z",
+      "query": "clima tandil",
+      "startedAt": "2026-12-14T09:50:00.000Z",
       "volume": 100
     },
     {
-      "query": "colón - deportivo madryn",
-      "startedAt": "2026-12-13T22:10:00.000Z",
-      "volume": 10000
+      "query": "clima",
+      "startedAt": "2026-12-14T09:40:00.000Z",
+      "volume": 100000
     },
     {
-      "query": "posiciones de ssc napoli contra ac milan",
-      "startedAt": "2026-12-13T22:10:00.000Z",
+      "query": "weather",
+      "startedAt": "2026-12-14T09:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "clima olavarria",
+      "startedAt": "2026-12-14T09:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "aguinaldo",
+      "startedAt": "2026-12-14T08:50:00.000Z",
       "volume": 2000
     },
     {
-      "query": "alianza lima",
-      "startedAt": "2026-12-13T22:00:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "liga de quito",
-      "startedAt": "2026-12-13T22:00:00.000Z",
+      "query": "pronostico cordoba",
+      "startedAt": "2026-12-14T08:50:00.000Z",
       "volume": 100
     },
     {
-      "query": "gaston gaudio",
-      "startedAt": "2026-12-13T22:00:00.000Z",
+      "query": "clima de hoy",
+      "startedAt": "2026-12-14T08:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "kylian mbappé",
-      "startedAt": "2026-12-13T21:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "facundo chapur",
-      "startedAt": "2026-12-13T21:40:00.000Z",
-      "volume": 200
+      "query": "instagram",
+      "startedAt": "2026-12-14T04:30:00.000Z",
+      "volume": 5000
     }
   ]
 }
