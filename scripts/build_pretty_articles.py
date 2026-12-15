@@ -143,6 +143,9 @@ def page_markup(template, token, row, when, path):
         and election_guide.startswith(("elecciones de independiente:", "nakis detallo sus prioridades y el proyecto deportivo antes de las elecciones"))
     ):
         content = content.replace('  <div class="article-cta">', '  <aside class="article-cta" aria-label="Resultado electoral" id="rs-election-result-link"><a class="ghost-btn" href="/futbol/independiente-oficializo-el-ee0a3154/">Ver resultados finales: votos y Asamblea →</a></aside>\n  <div class="article-cta">', 1)
+    # This article links to Rana Gol's original Tagliafico tribute.
+    if path == "/futbol/nakis-confirmo-las-gestiones-a373a7d1/":
+        content = content.replace("  <div class=\"article-cta\">", "  <aside class=\"article-cta\" aria-label=\"Archivo de Rana Gol\" id=\"rs-tagliafico-archive-link\"><a class=\"ghost-btn\" href=\"https://www.youtube.com/watch?v=6bm_PNiUoxU\">Del archivo de Rana Gol: el homenaje a Tagliafico en 2017 →</a></aside>\n  <div class=\"article-cta\">", 1)
     schema = {"@context": "https://schema.org", "@type": "NewsArticle",
               "headline": row["titulo"], "description": " ".join(row["resumen"].split())[:170],
               "datePublished": when.isoformat(), "articleBody": row["resumen"],
