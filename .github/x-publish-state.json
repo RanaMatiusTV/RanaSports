@@ -1,6 +1,42 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/psg-y-mamelodi-sundowns-3f7626a6/": {
+      "account": "sports",
+      "title": "PSG Y MAMELODI SUNDOWNS DEFINIRÁN LA COPA INTERCONTINENTAL",
+      "articleDate": "2026-12-15T10:12:00.000Z",
+      "dueAt": "2026-12-15T13:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b21357bb7759daa2b414223",
+      "createdAt": "2026-12-15T12:41:31.965Z"
+    },
+    "https://ranasports.com.ar/f1/mclaren-fue-el-equipo-grande-36fb33ed/": {
+      "account": "f1",
+      "title": "MCLAREN FUE EL EQUIPO GRANDE QUE MÁS VUELTAS PERDIÓ POR FALLAS EN 2026",
+      "articleDate": "2026-12-15T10:50:00.000Z",
+      "dueAt": "2026-12-15T12:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2135784cf9744b83bc5f21",
+      "createdAt": "2026-12-15T12:41:28.192Z"
+    },
+    "https://ranasports.com.ar/river/di-carlo-destaco-el-potencial-66ddfbf4/": {
+      "account": "sports",
+      "title": "DI CARLO DESTACÓ EL POTENCIAL DE DIEZ JUVENILES DE RIVER",
+      "articleDate": "2026-12-15T11:08:00.000Z",
+      "dueAt": "2026-12-15T13:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2135774cf9744b83bc5f20",
+      "createdAt": "2026-12-15T12:41:27.758Z"
+    },
+    "https://ranasports.com.ar/river/river-busca-refuerzos-en-cuatro-f0b31d0c/": {
+      "account": "sports",
+      "title": "RIVER BUSCA REFUERZOS EN CUATRO PUESTOS PARA 2027",
+      "articleDate": "2026-12-15T11:25:00.000Z",
+      "dueAt": "2026-12-15T12:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b213576e1a1ca8c1a920045",
+      "createdAt": "2026-12-15T12:41:26.794Z"
+    },
     "https://ranasports.com.ar/futbol/las-deudas-y-las-inhibiciones-4038c6b3/": {
       "account": "main",
       "title": "LAS DEUDAS Y LAS INHIBICIONES, LOS PRIMEROS DESAFÍOS ECONÓMICOS DE NAKIS",
@@ -4793,38 +4829,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae22541ac0d79d7033e6a83",
       "createdAt": "2026-10-28T16:39:29.465Z"
-    },
-    "https://ranasports.com.ar/futbol/mercedes-diz-marco-seis-goles-y-lidera-a-la-seleccion-sub-17-en-el-mundial/": {
-      "account": "sports",
-      "title": "MERCEDES DIZ MARCÓ SEIS GOLES Y LIDERA A LA SELECCIÓN SUB-17 EN EL MUNDIAL",
-      "dueAt": "2026-10-28T17:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae22540c867e35d50b9faed",
-      "createdAt": "2026-10-28T16:39:28.506Z"
-    },
-    "https://ranasports.com.ar/futbol/lomonaco-debuto-en-elche-con-triunfo-y-jugo-los-90-minutos/": {
-      "account": "main",
-      "title": "LOMÓNACO DEBUTÓ EN ELCHE CON TRIUNFO Y JUGÓ LOS 90 MINUTOS",
-      "dueAt": "2026-10-28T16:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae2253fbf52775abae13756",
-      "createdAt": "2026-10-28T16:39:28.088Z"
-    },
-    "https://ranasports.com.ar/futbol/river-remonto-ante-flamengo-y-se-metio-en-las-semifinales-de-la-messi-cup/": {
-      "account": "sports",
-      "title": "RIVER REMONTÓ ANTE FLAMENGO Y SE METIÓ EN LAS SEMIFINALES DE LA MESSI CUP",
-      "dueAt": "2026-10-28T17:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae2253fc867e35d50b9fa4f",
-      "createdAt": "2026-10-28T16:39:27.302Z"
-    },
-    "https://ranasports.com.ar/futbol/argentinos-juniors-solo-perdio-dos-partidos-como-local-en-dos-anos/": {
-      "account": "sports",
-      "title": "ARGENTINOS JUNIORS SOLO PERDIÓ DOS PARTIDOS COMO LOCAL EN DOS AÑOS",
-      "dueAt": "2026-10-28T16:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae2253ebf52775abae136f6",
-      "createdAt": "2026-10-28T16:39:26.829Z"
     }
   },
   "nextAt": {
