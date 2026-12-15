@@ -36,7 +36,7 @@ export async function onRequestGet({request,env,params}){
    }
   }catch{}
  }
- if(["elecciones-de-independiente","nakis-detallo-sus-prioridades-y-el-proyecto-deportivo-antes-de-las-elecciones"].includes(slug)){
+ if(["elecciones-de-independiente","nakis-detallo-sus-prioridades-y-el-proyecto-deportivo-antes-de-las-elecciones","nakis-detallo-sus-prioridades-s20261210-bab85e19ab8bd45d"].includes(slug)){
   html=html.replace('  <div class="article-cta">',()=> '  <aside class="article-cta" aria-label="Resultado electoral" id="rs-election-result-link"><a class="ghost-btn" href="/futbol/independiente-oficializo-el-ee0a3154/">Ver resultados finales: votos y Asamblea →</a></aside>\n  <div class="article-cta">');
  }
  html=html.replace('property="og:url" content="https://ranasports.com.ar/noticia.html"','property="og:url" content="'+escaped(url.origin+url.pathname)+'"');
