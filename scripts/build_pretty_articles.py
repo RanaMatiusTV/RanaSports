@@ -133,7 +133,7 @@ def page_markup(template, token, row, when, path):
     static_article = ('<article id="newsDetail" aria-label="Noticia"><header class="article-header">'
                       '<h1 id="articleTitle">' + html.escape(row["titulo"]) + '</h1>'
                       '<time datetime="' + when.isoformat() + '">' + when.strftime("%d/%m/%Y %H:%M") +
-                      ' (ARG)</time></header><div class="article-body">' + body + '</div></article>')
+                      ' (ARG)</time><p class="article-meta">Por <a href="https://www.youtube.com/@RanaMatiusTV" target="_blank" rel="noopener noreferrer" title="RanaGol en YouTube">@RanaMatiusTV</a></p></header><div class="article-body">' + body + '</div></article>')
     content = content.replace('<article id="newsDetail" aria-label="Noticia"></article>', static_article, 1)
     content = content.replace('<noscript><p>Activá JavaScript para leer esta noticia desde la planilla pública.</p></noscript>', '', 1)
     # These two pre-election stories link to the published final results.
