@@ -506,3 +506,6 @@ K6464|https://www.youtube.com/watch?v=_q8NRbmtOec
 2026-12-15 09:52 ART | Gráfica contratos juveniles
 EXPECTED_TITLE|LO MENZO Y MOLINA FIRMARON SUS PRIMEROS CONTRATOS CON INDEPENDIENTE
 K6452|https://ranasports.com.ar/assets/graphics/lo-menzo-molina-contratos-20261214.svg
+
+2026-12-15 10:50 ART | Corrección miniatura fila 6407
+EXPECTED_TITLE|SAINZ SUPERÓ A ALBON EN CLASIFICACIÓN EN EL BALANCE DE WILLIAMS
