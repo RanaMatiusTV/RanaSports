@@ -117,8 +117,8 @@
   const url=safeURL(value);if(!url)return '';
   try{
    const u=new URL(url);
-   if(/\.(?:png|jpe?g|webp|gif|avif)$/i.test(u.pathname))return url;
-   if((u.origin===siteBase.origin||u.origin==='https://ranasports.com.ar')&&u.pathname.startsWith(siteBase.pathname+'assets/graphics/')&&/^[a-z0-9-]+\.svg$/i.test(u.pathname.split('/').pop()))return url;
+   if(/\.(?:png|jpe?g|jfif|webp|gif|avif)$/i.test(u.pathname))return url;
+   if((u.origin===siteBase.origin||/^https:\/\/(?:rojo\.|f1\.)?ranasports\.com\.ar$/.test(u.origin))&&/^\/assets\/graphics\/[a-z0-9-]+\.svg$/i.test(u.pathname))return url;
    if(u.hostname==='pbs.twimg.com'&&/^(?:png|jpe?g|webp|gif)$/i.test(u.searchParams.get('format')||''))return url;
    return '';
   }catch{return '';}
@@ -437,21 +437,37 @@
   if(!src||container.querySelector('.video-embed,.x-embed,.image-embed'))return false;
   const wrap=element('figure','image-embed'),img=element('img');
   img.src=src;img.alt=/\/assets\/graphics\//.test(src)?'Gráfica informativa de elaboración propia de RanaSports; fuentes indicadas en la gráfica':'Captura relacionada con la noticia';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';
-  img.addEventListener('error',()=>{if(img.dataset.rsRetried)return;img.dataset.rsRetried='1';const local=new URL(src,siteBase);if(local.origin===siteBase.origin&&local.pathname.startsWith(siteBase.pathname+'assets/graphics/')){img.src='https://raw.githubusercontent.com/RanaMatiusTV/RanaSports/main/'+local.pathname.slice(siteBase.pathname.length);}},{once:true});
+  img.addEventListener('error',()=>{if(img.dataset.rsRetried)return;img.dataset.rsRetried='1';const local=new URL(src,siteBase);if((local.origin===siteBase.origin||/^https:\/\/(?:rojo\.|f1\.)?ranasports\.com\.ar$/.test(local.origin))&&/^\/assets\/graphics\/[a-z0-9-]+\.svg$/i.test(local.pathname)){img.src='https://raw.githubusercontent.com/RanaMatiusTV/RanaSports/main/'+local.pathname.slice(1);}},{once:true});
   wrap.append(img);container.append(wrap);return true;
+ }
+ function instagramEmbedURL(url){
+  try{
+   const u=new URL(url);
+   if(!isInstagramPost(url))return '';
+   const m=u.pathname.match(/^\/(p|reel|reels)\/([A-Za-z0-9_-]+)(?:\/|$)/);
+   if(!m)return '';
+   return 'https://www.instagram.com/'+(m[1]==='p'?'p':'reel')+'/'+m[2]+'/embed/';
+  }catch{return '';}
+ }
+ function renderInstagram(container,url){
+  const src=instagramEmbedURL(url);if(!src)return false;
+  const wrap=element('div','instagram-embed'),frame=element('iframe');
+  frame.title='Publicación de Instagram relacionada con la noticia';frame.loading='lazy';
+  frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';frame.allowFullscreen=true;
+  frame.referrerPolicy='strict-origin-when-cross-origin';
+  wrap.append(frame);container.append(wrap);nearArticleViewport(wrap,()=>{frame.src=src;});return true;
  }
  function renderLinkEmbed(container,url){
   const target=safeURL(url);
   if(!target||!/^https?:\/\//i.test(target)||container.querySelector('.external-embed-card'))return false;
   const card=link(target,'','external-embed-card');
-  const title=element('strong','', 'MIRÁ EL VIDEO ACÁ!');
-  const description=element('span','', 'Abrir contenido original en otra pestaña');
-  card.append(title,description);container.append(card);return true;
+  card.textContent='Contenido original no disponible para incrustar ↗';card.className='external-embed-card embed-fallback';container.append(card);return true;
  }
  function renderEmbed(container,url){
-  if(container.querySelector('.video-embed,.x-embed,.image-embed,.external-embed-card'))return false;
+  if(container.querySelector('.video-embed,.x-embed,.image-embed,.instagram-embed,.external-embed-card'))return false;
   if(imageEmbedURL(url))return renderImageEmbed(container,url);
   if(isXPost(url))return renderXPost(container,url);
+  if(instagramEmbedURL(url))return renderInstagram(container,url);
   if(videoEmbedURL(url))return renderVideo(container,url);
   return renderLinkEmbed(container,url);
  }
@@ -467,8 +483,10 @@
    .video-embed{position:relative;width:100%;aspect-ratio:16/9;margin:22px 0 8px;border-radius:10px;overflow:hidden;background:#000}
    .video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
    .embed-fallback{display:inline-block;margin:0 0 22px;font-size:.9rem}
-   .external-embed-card{display:flex;flex-direction:column;gap:5px;width:100%;margin:22px 0;padding:16px 18px;border:1px solid rgba(255,255,255,.14);border-radius:10px;background:#111820;color:#fff;text-decoration:none}
-   .external-embed-card strong{font-size:15px}.external-embed-card span{font-size:12px;opacity:.75}
+   .external-embed-card{display:inline-block;margin:8px 0 18px;font-size:.85rem;color:inherit;opacity:.8;text-decoration:underline}
+   .instagram-embed{width:100%;max-width:540px;margin:22px auto;min-width:0;overflow:hidden;border-radius:10px;background:transparent}
+   .instagram-embed iframe{display:block;width:100%;height:780px;border:0;background:transparent}
+   @media(max-width:600px){.instagram-embed iframe{height:720px}}
    .x-embed{width:100%;max-width:600px;margin:22px auto;overflow:visible;min-width:0}.x-widget-host{width:100%;min-width:0;min-height:320px;overflow-anchor:none}.x-embed iframe{display:block;max-width:100%;border:0;background:transparent}.x-embed .x-embed-fallback-frame{width:100%;height:900px;max-height:none}.x-embed-status{padding:12px 0}.x-original-link{display:block;margin:8px 0;text-align:center}@media(max-width:600px){.x-embed .x-embed-fallback-frame{height:1000px}}
    .x-embed .twitter-tweet{margin-left:auto!important;margin-right:auto!important}
    .image-embed{width:min(100%,460px);margin:22px auto}
