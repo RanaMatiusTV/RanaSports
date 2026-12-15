@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://f1.ranasports.com.ar/sitemap.xml
