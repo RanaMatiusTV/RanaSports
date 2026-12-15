@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-14T10:43:46.807Z",
+  "updatedAt": "2026-12-15T07:58:12.168Z",
   "trends": [
     {
-      "query": "pronostico bahia blanca",
-      "startedAt": "2026-12-14T10:20:00.000Z",
+      "query": "brandon williams",
+      "startedAt": "2026-12-15T03:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "jazz - timberwolves",
+      "startedAt": "2026-12-15T03:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "diario de cuyo",
-      "startedAt": "2026-12-14T10:00:00.000Z",
+      "query": "lakers - pelicans",
+      "startedAt": "2026-12-15T02:30:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "mavericks - bucks",
+      "startedAt": "2026-12-15T02:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "maru botana",
+      "startedAt": "2026-12-15T02:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "clima tandil",
-      "startedAt": "2026-12-14T09:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "clima",
-      "startedAt": "2026-12-14T09:40:00.000Z",
-      "volume": 100000
-    },
-    {
-      "query": "weather",
-      "startedAt": "2026-12-14T09:40:00.000Z",
+      "query": "clima junin",
+      "startedAt": "2026-12-15T01:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "clima olavarria",
-      "startedAt": "2026-12-14T09:00:00.000Z",
-      "volume": 100
+      "query": "rockets - knicks",
+      "startedAt": "2026-12-15T01:40:00.000Z",
+      "volume": 500
     },
     {
-      "query": "aguinaldo",
-      "startedAt": "2026-12-14T08:50:00.000Z",
-      "volume": 2000
+      "query": "tuli",
+      "startedAt": "2026-12-15T01:40:00.000Z",
+      "volume": 500
     },
     {
-      "query": "pronostico cordoba",
-      "startedAt": "2026-12-14T08:50:00.000Z",
-      "volume": 100
+      "query": "karina mazzocco",
+      "startedAt": "2026-12-15T01:20:00.000Z",
+      "volume": 1000
     },
     {
-      "query": "clima de hoy",
-      "startedAt": "2026-12-14T08:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "instagram",
-      "startedAt": "2026-12-14T04:30:00.000Z",
-      "volume": 5000
+      "query": "hugo ibarra",
+      "startedAt": "2026-12-15T01:20:00.000Z",
+      "volume": 200
     }
   ]
 }
