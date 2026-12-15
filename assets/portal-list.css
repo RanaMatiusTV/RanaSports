@@ -294,3 +294,27 @@ html.rana-rojo-theme .site-footer{border-top-color:#95223b}
 
 /* Keep the latest-news wrapper below the heading, independent of transient DOM order. */
 @media(min-width:1050px){#newsGrid.single-featured>.latest-columns{grid-row:4!important;grid-column:1/-1!important}#newsGrid.no-featured>.latest-columns{grid-row:auto!important;grid-column:1/-1!important}}
+
+/* 20261215: misma geometría editorial que RanaF1 en los tres portales. */
+#ultimas.portal-layout #feedTitle{font-size:clamp(1.7rem,3vw,2.4rem)!important;border-left-width:5px!important;padding-left:12px!important}
+#ultimas.portal-layout #newsGrid>.more-news-title{font-size:22px!important;line-height:1.1!important;letter-spacing:-.7px!important;margin:22px 0 2px!important}
+@media(max-width:1049px){
+ #ultimas.portal-layout #newsGrid.editorial-grid{display:flex!important;flex-direction:column!important;gap:14px!important}
+ #ultimas.portal-layout #newsGrid.single-featured>.lead-story:has(>.news-image){aspect-ratio:4/3!important;min-height:310px!important;height:auto!important}
+ #ultimas.portal-layout #newsGrid.single-featured>.lead-story h3{font-size:clamp(1.55rem,4vw,2.25rem)!important;line-height:1.08!important}
+ #ultimas.portal-layout #newsGrid .more-story:has(>.news-image){aspect-ratio:16/9!important;min-height:0!important;height:auto!important;border-radius:10px!important}
+ #ultimas.portal-layout #newsGrid>.news-card{margin:0!important}
+}
+@media(max-width:699px){#ultimas.portal-layout #newsGrid.single-featured>.lead-story:has(>.news-image){min-height:290px!important}}
+@media(min-width:1050px){
+ #ultimas.portal-layout #newsGrid.single-featured{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:210px 210px auto auto!important;gap:14px!important}
+ #ultimas.portal-layout #newsGrid.single-featured>.lead-story{grid-column:1/span 2!important;grid-row:1/span 2!important;height:434px!important;min-height:434px!important;aspect-ratio:auto!important}
+ #ultimas.portal-layout #newsGrid.single-featured>.hero-side-first,#ultimas.portal-layout #newsGrid.single-featured>.hero-side-second{grid-column:3!important;height:210px!important;min-height:210px!important;aspect-ratio:auto!important;border-radius:12px!important}
+ #ultimas.portal-layout #newsGrid.single-featured>.hero-side-first{grid-row:1!important}
+ #ultimas.portal-layout #newsGrid.single-featured>.hero-side-second{grid-row:2!important}
+ #ultimas.portal-layout #newsGrid.single-featured>.hero-side-first h3,#ultimas.portal-layout #newsGrid.single-featured>.hero-side-second h3{font-size:1.18rem!important;line-height:1.08!important}
+ #ultimas.portal-layout #newsGrid.single-featured>.hero-side-first .card-body,#ultimas.portal-layout #newsGrid.single-featured>.hero-side-second .card-body{padding:16px!important}
+ #ultimas.portal-layout #newsGrid.single-featured>#moreNewsTitle{grid-column:1/-1!important;grid-row:3!important}
+ #ultimas.portal-layout #newsGrid.single-featured>.latest-columns{grid-column:1/-1!important;grid-row:4!important}
+ #ultimas.portal-layout #newsGrid>.standings-module{grid-column:1/-1!important;grid-row:auto!important}
+}
