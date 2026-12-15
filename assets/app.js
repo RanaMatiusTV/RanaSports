@@ -87,8 +87,9 @@ function layoutNews() {
  const replacement=rona?visible.find(card=>card!==rona&&card.dataset.featured==='1'&&publishedAt(card)>publishedAt(rona)):null;
  // Priorizar noticias recientes marcadas editorialmente Destacada=SI, sin fijarlas permanentemente.
  const recentFeatured=visible.find(card=>card.dataset.featured==='1' && publishedAt(card)>Date.now()-24*60*60*1000);
- const lead=(recentFeatured||replacement||rona||visible[0]);
- const featured=(active==='todas'||active==='independiente')&&!search?.value.trim()&&lead?[lead]:[];
+ const hasPhoto=card=>Boolean(card.querySelector('.news-image img'));
+ const lead=(recentFeatured||replacement||rona||visible.find(hasPhoto)||visible[0]);
+ const featured=(active==='todas'||active==='independiente')&&!search?.value.trim()&&lead&&visible.length>=3?[lead]:[];
  newsGrid.classList.toggle('no-featured',featured.length===0);newsGrid.classList.toggle('single-featured',featured.length===1);
  const selected=new Set(featured);const latest=visible.filter(card=>!selected.has(card));
  const desktop=matchMedia('(min-width:1050px)').matches;
@@ -96,17 +97,18 @@ function layoutNews() {
  const layoutKey=[active,desktop,featured[0]||null,...latest,null,...hidden];
  if(lastLayout&&lastLayout.length===layoutKey.length&&layoutKey.every((v,i)=>v===lastLayout[i]))return;
  lastLayout=layoutKey;
- cards.forEach(card=>{card.classList.remove('lead-story','secondary-story','more-story');card.dataset.section=selected.has(card)?'featured':'latest';});
+ cards.forEach(card=>{card.classList.remove('lead-story','secondary-story','more-story','hero-side-first','hero-side-second');card.dataset.section=selected.has(card)?'featured':'latest';});
  featured.forEach((card,index)=>{card.classList.add(index===0?'lead-story':'secondary-story');card.style.setProperty('--rank',index);const image=card.querySelector('img');if(image){image.loading=index===0?'eager':'lazy';image.fetchPriority=index===0?'high':'auto';}});
  latest.forEach((card,index)=>{card.classList.add('more-story');card.style.setProperty('--more-row',Math.floor(index/3)+(featured.length?5:3));card.style.setProperty('--more-col',index%3+1);card.style.setProperty('--mobile-row',Math.floor(index/2)+(featured.length?6:4));card.style.setProperty('--mobile-col',(index%2)*3+1);});
  const notice=document.querySelector('#featuredNotice');if(notice)notice.hidden=featured.length>0||active!=='todas'||Boolean(search?.value.trim());
- moreTitle.hidden=false;moreTitle.textContent='ÚLTIMAS NOTICIAS';
+ moreTitle.hidden=featured.length===0;moreTitle.textContent='ÚLTIMAS NOTICIAS';
  const modules=isRR()?[]:[standingsModule].filter(Boolean);
- const heroSide=(desktop&&featured.length===1)?latest.slice(0,2):[];
- const feedLatest=(desktop&&featured.length===1)?latest.slice(2):latest;
+ const heroSide=featured.length===1?latest.slice(0,2):[];
+ heroSide.forEach((card,index)=>{card.classList.add(index===0?'hero-side-first':'hero-side-second');card.dataset.section='featured'});
+ const feedLatest=featured.length===1?latest.slice(2):latest;
  const latestColumns=desktop?buildLatestColumns(feedLatest):null;
- if(latestColumns)arrangeChildren(newsGrid,[...featured,...modules,moreTitle,...heroSide,latestColumns,...hidden]);
- else {arrangeChildren(newsGrid,[...featured,...modules,moreTitle,...latest,...hidden]);newsGrid.querySelector('.latest-columns')?.remove();}
+ if(latestColumns)arrangeChildren(newsGrid,[...featured,...heroSide,moreTitle,latestColumns,...modules,...hidden]);
+ else {arrangeChildren(newsGrid,[...featured,...heroSide,moreTitle,...feedLatest,...modules,...hidden]);newsGrid.querySelector('.latest-columns')?.remove();}
 }
 const publishedAt = card => Date.parse(card.querySelector('time')?.dateTime || '') || 0;
 cards.sort((a, b) => publishedAt(b) - publishedAt(a));
@@ -210,7 +212,7 @@ function apply() {
  layoutNews();
  const key = liveView ? 'en-vivo' : active === 'todas' ? 'ultimas' : active;
  const heading = document.querySelector('#feedTitle');
- if (heading) heading.textContent = liveView?'EN VIVO':(active==='todas'&&!search?.value.trim()?'DESTACADAS':isRR()?'RanaRojo'+(active.includes(':')?' · '+(rrSections.find(([slug])=>slug===active.split(':')[1])?.[1]||'Todas'):''):sections[key] || (active.startsWith('club:')?'Club':active.startsWith('torneo:')?'Torneo':active.startsWith('seleccion-sub-')?'Selección Argentina '+active.slice(10).toUpperCase():sections.ultimas));
+ if (heading) heading.textContent = liveView?'EN VIVO':((active==='todas'||active==='independiente')&&!search?.value.trim()?(newsGrid.classList.contains('single-featured')?'DESTACADAS':'ÚLTIMAS NOTICIAS'):(active==='todas'&&!search?.value.trim()?'DESTACADAS':isRR()?'RanaRojo'+(active.includes(':')?' · '+(rrSections.find(([slug])=>slug===active.split(':')[1])?.[1]||'Todas'):''):sections[key] || (active.startsWith('club:')?'Club':active.startsWith('torneo:')?'Torneo':active.startsWith('seleccion-sub-')?'Selección Argentina '+active.slice(10).toUpperCase():sections.ultimas)));
  document.querySelectorAll('.desktop-nav a, .mobile-nav a, .drawer-nav a').forEach(link => {const selected = link.hash && decodeURIComponent(link.hash.slice(1)) === (isRR()?'independiente':key) || (key === 'ultimas' && link.getAttribute('href') === './');link.classList.toggle('active',selected); if(selected) link.setAttribute('aria-current','true');else link.removeAttribute('aria-current');});
  const f1Channel = document.querySelector('#f1Channel');
  if (f1Channel) f1Channel.hidden = liveView || active !== 'f1';
