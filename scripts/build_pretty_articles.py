@@ -139,7 +139,7 @@ def page_markup(template, token, row, when, path):
     # These two pre-election stories link to the published final results.
     election_guide = normalized(row["titulo"])
     if path in {"/futbol/elecciones-de-independiente/", "/futbol/nakis-detallo-sus-prioridades-y-el-proyecto-deportivo-antes-de-las-elecciones/"} or (
-        normalized(row["categoria"]) == "independiente" and when.strftime("%Y-%m-%d") in {"2026-12-12", "2026-12-13"}
+        normalized(row["categoria"]) == "independiente" and when.strftime("%Y-%m-%d") in {"2026-12-10", "2026-12-11", "2026-12-12"}
         and election_guide.startswith(("elecciones de independiente:", "nakis detallo sus prioridades y el proyecto deportivo antes de las elecciones"))
     ):
         content = content.replace('  <div class="article-cta">', '  <aside class="article-cta" aria-label="Resultado electoral" id="rs-election-result-link"><a class="ghost-btn" href="/futbol/independiente-oficializo-el-ee0a3154/">Ver resultados finales: votos y Asamblea →</a></aside>\n  <div class="article-cta">', 1)
