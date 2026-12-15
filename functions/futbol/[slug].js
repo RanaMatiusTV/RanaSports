@@ -39,6 +39,9 @@ export async function onRequestGet({request,env,params}){
  if(["elecciones-de-independiente","nakis-detallo-sus-prioridades-y-el-proyecto-deportivo-antes-de-las-elecciones","nakis-detallo-sus-prioridades-s20261210-bab85e19ab8bd45d"].includes(slug)){
   html=html.replace('  <div class="article-cta">',()=> '  <aside class="article-cta" aria-label="Resultado electoral" id="rs-election-result-link"><a class="ghost-btn" href="/futbol/independiente-oficializo-el-ee0a3154/">Ver resultados finales: votos y Asamblea →</a></aside>\n  <div class="article-cta">');
  }
+ if(["nakis-confirmo-las-gestiones-a373a7d1","nakis-confirmo-gestiones-repatriar-s20261215-6bba1a8432911010"].includes(slug)){
+  html=html.replace("  <div class=\"article-cta\">",()=> "  <aside class=\"article-cta\" aria-label=\"Archivo de Rana Gol\" id=\"rs-tagliafico-archive-link\"><a class=\"ghost-btn\" href=\"https://www.youtube.com/watch?v=6bm_PNiUoxU\">Del archivo de Rana Gol: el homenaje a Tagliafico en 2017 →</a></aside>\n  <div class=\"article-cta\">");
+ }
  html=html.replace('property="og:url" content="https://ranasports.com.ar/noticia.html"','property="og:url" content="'+escaped(url.origin+url.pathname)+'"');
  return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store'}});
 }
