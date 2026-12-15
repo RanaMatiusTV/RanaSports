@@ -22,8 +22,8 @@
  const searchInput=document.querySelector('#searchInput');
  let currentNews=[];
  let detailLookupSettled=!detail;
- const INITIAL_RENDER_LIMIT=30,RENDER_PAGE_SIZE=10;
- let renderLimit=INITIAL_RENDER_LIMIT,loadMoreObserver=null;
+ const INITIAL_RENDER_LIMIT=27,RENDER_PAGE_SIZE=24;
+ let renderLimit=INITIAL_RENDER_LIMIT,loadMoreObserver=null,fullHistory=[],fullHistoryReady=false,fullHistoryLoading=false,searchHistoryTimer;
  const categories={independiente:'Independiente',futbol:'Fútbol',f1:'F1',seleccion:'Selección Argentina',agenda:'Agenda'};
  const normalize=v=>(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
  const categoryAlias={'otros deportes':'otros','formula 1':'f1','formula uno':'f1','futbol argentino':'futbol','seleccion argentina':'seleccion','boca juniors':'boca','river plate':'river','racing club':'racing','velez sarsfield':'velez'};
@@ -695,21 +695,24 @@
   if(!query)return true;
   return normalize([item.title,item.summary,item.sport,item.source].filter(Boolean).join(' ')).includes(query);
  }
+ async function ensureFullHistory(){
+  if(fullHistoryReady||fullHistoryLoading)return;
+  fullHistoryLoading=true;
+  try{fullHistory=await getFullArchive();fullHistoryReady=true;}
+  catch{fullArchivePromise=null;if(status){status.hidden=false;status.textContent='No se pudo cargar el historial. Intentá nuevamente.';}}
+  finally{fullHistoryLoading=false;if(!detail&&grid)render(lastGoodNews.length?lastGoodNews:currentNews);}
+ }
  function mountLoadMore(total){
   document.querySelector('#newsLoadMore')?.remove();loadMoreObserver?.disconnect();loadMoreObserver=null;
-  const history=archiveState();
-  if(!grid||(renderLimit>=total&&(!history||history.done)))return;
-  const more=element('button','ghost-btn news-load-more','Cargar más noticias');more.id='newsLoadMore';more.type='button';
-  const load=()=>{
-   if(renderLimit<total){renderLimit=Math.min(total,renderLimit+RENDER_PAGE_SIZE);render(lastGoodNews.length?lastGoodNews:currentNews,true);}
-   else if(history&&!history.loading&&!history.done){renderLimit+=RENDER_PAGE_SIZE;loadArchiveChunk();}
-  };
-  more.addEventListener('click',load);
+  if(!grid||location.hash==='#en-vivo'||location.hash==='#agenda'||(renderLimit>=total&&fullHistoryReady))return;
+  const more=element('button','ghost-btn news-load-more',fullHistoryLoading&&renderLimit>=total?'Cargando noticias…':'Ver más noticias');more.id='newsLoadMore';more.type='button';
+  more.disabled=fullHistoryLoading&&renderLimit>=total;
+  more.addEventListener('click',()=>{
+   renderLimit+=RENDER_PAGE_SIZE;
+   if(renderLimit>total&&!fullHistoryReady)ensureFullHistory();
+   render(lastGoodNews.length?lastGoodNews:currentNews,true);
+  });
   grid.insertAdjacentElement('afterend',more);
-  if('IntersectionObserver' in window){
-   loadMoreObserver=new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting))load();},{rootMargin:'900px 0px'});
-   loadMoreObserver.observe(more);
-  }
  }
  let archiveNavigationCategories=[];
  let archiveManifestPromise=null,fullArchivePromise=null;
@@ -814,6 +817,7 @@
    news=[...news,...readNews(csv,false)];
   }
   news=news.filter(item=>item.category==='independiente'&&!REVOKED_ARTICLE_IDS.has(articleToken(item))).sort((a,b)=>b.date-a.date);
+  if(!detail&&fullHistoryReady){const seen=new Set(news.map(x=>x.category+'|'+x.date+'|'+x.title));news=[...news,...fullHistory.filter(x=>{const k=x.category+'|'+x.date+'|'+x.title;if(seen.has(k))return false;seen.add(k);return true;})].filter(item=>item.category==='independiente'&&!REVOKED_ARTICLE_IDS.has(articleToken(item))).sort((a,b)=>b.date-a.date);}
   currentNews=news;
   if(detail){if(renderDetail(news)!==false)document.dispatchEvent(new Event('ranasports:news-updated'));return;}if(!grid)return;const fragment=document.createDocumentFragment();
   const query=normalize(searchInput?.value||'');
@@ -1064,7 +1068,7 @@
    if(status&&snapshot)status.hidden=true;
   }finally{clearTimeout(timeout);busy=false;}
  }
- searchInput?.addEventListener('input',()=>{renderLimit=INITIAL_RENDER_LIMIT;if(currentNews.length)render(lastGoodNews.length?lastGoodNews:currentNews);});
+ searchInput?.addEventListener('input',()=>{renderLimit=searchInput.value.trim()?24:INITIAL_RENDER_LIMIT;if(currentNews.length)render(lastGoodNews.length?lastGoodNews:currentNews);clearTimeout(searchHistoryTimer);if(searchInput.value.trim()&&!fullHistoryReady)searchHistoryTimer=setTimeout(ensureFullHistory,300);});
  window.addEventListener('hashchange',()=>{renderLimit=INITIAL_RENDER_LIMIT;if(lastGoodNews.length||currentNews.length)render(lastGoodNews.length?lastGoodNews:currentNews);});
  // Enlaces cortos: la nota está incluida en su HTML, sin descargar el feed completo.
  // Enlaces antiguos: mostrar una copia local si existe y buscar solo las noticias del día.
