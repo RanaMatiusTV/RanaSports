@@ -606,9 +606,9 @@
   const meta=element('div','meta');meta.append(element('span','badge '+(item.category==='f1'?'badge-f1':'badge-site'),item.sport));const time=element('time','',dateFormat.format(item.date)+' (ARG)');time.dateTime=new Date(item.date).toISOString();meta.append(time);
   const header=element('header','article-header'),heading=element('h1','',item.title);heading.id='articleTitle';
   const authorInfo=element('p','article-meta');
-  const ranaGolLink=link('https://www.youtube.com/@RanaMatiusTV','@RanaRojo');
+  const ranaGolLink=link('https://www.youtube.com/@RanaMatiusTV','@RanaMatiusTV');
   ranaGolLink.title='Rana Gol en YouTube';ranaGolLink.setAttribute('aria-label','Rana Gol, canal de YouTube');
-  authorInfo.append(document.createTextNode('Redacción '),ranaGolLink);
+  authorInfo.append(document.createTextNode('Por '),ranaGolLink);
   header.append(meta,heading,authorInfo);
   if(sameArticle){
    const oldHeader=detail.querySelector('.article-header');
@@ -618,7 +618,7 @@
     detail.querySelector('.article-photo')?.remove();appendArticlePhoto(item,existingBody);
    }
   }else{detail.append(header);appendArticlePhoto(item);}
-  document.querySelector('meta[name="author"]')?.setAttribute('content','Redacción RanaRojo');
+  document.querySelector('meta[name="author"]')?.setAttribute('content','@RanaMatiusTV');
   const paragraphs=editorialParagraphs(item),articleText=paragraphs.join('\n\n');
   const content=sameArticle?existingBody:element('div','article-body');
   if(!sameArticle||item.summary!==prior.summary||item.body!==prior.body){
