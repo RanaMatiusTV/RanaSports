@@ -318,3 +318,6 @@ html.rana-rojo-theme .site-footer{border-top-color:#95223b}
  #ultimas.portal-layout #newsGrid.single-featured>.latest-columns{grid-column:1/-1!important;grid-row:4!important}
  #ultimas.portal-layout #newsGrid>.standings-module{grid-column:1/-1!important;grid-row:auto!important}
 }
+
+/* Unified manual pagination, matching RanaF1. */
+#newsLoadMore{display:block!important;margin:24px auto 52px!important;padding:14px 17px!important;min-height:44px!important;border:1px solid var(--red)!important;border-radius:7px!important;color:var(--red)!important;background:var(--panel)!important;font-family:Arial,Helvetica,sans-serif!important;font-weight:700!important;font-size:14px!important;cursor:pointer}#newsLoadMore:disabled{opacity:.7;cursor:wait}
