@@ -640,6 +640,8 @@
   if(!sameArticle)detail.append(content);
   renderedDetailItem=item;
   window.RS_ARTICLE_DATA=item;
+  window.RS_REACTION_ARTICLE_ID=articleToken(item);
+  import('/assets/reactions.js?v=20261215-v1').catch(e=>console.warn('Rana reactions:',e));
   const footer=element('footer','article-sources');
   if(item.source||item.sourceURL){const p=element('p','','Fuente: ');p.append(item.sourceURL?link(item.sourceURL,item.source||'Consultar fuente original'):document.createTextNode(item.source));footer.append(p);}
   if(item.note&&item.note!==articleURL(item)&&item.note!==item.sourceURL){const p=element('p');p.append(link(item.note,'Consultar la nota enlazada'));footer.append(p);}

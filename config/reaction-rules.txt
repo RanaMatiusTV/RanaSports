@@ -1,0 +1,43 @@
+// Insert inside existing match /databases/{database}/documents block.
+// Do not replace the existing comments rules.
+// No other overlapping rules should grant write or list access to these paths.
+match /reactionConfig/public {
+  allow get: if true;
+  allow list, create, update, delete: if false;
+}
+match /reactionArticles/{article} {
+  function aggregatePath() {
+    return /databases/$(database)/documents/reactionArticles/$(article);
+  }
+  function votePath() {
+    return /databases/$(database)/documents/reactionArticles/$(article)/votes/$(request.auth.uid);
+  }
+  function previousVote() {
+    return exists(votePath()) ? get(votePath()).data.reaction : 'none';
+  }
+  function nextVote() { return getAfter(votePath()).data.reaction; }
+  function countBefore(k) { return exists(aggregatePath()) ? get(aggregatePath()).data[k] : 0; }
+  function validCount(k) {
+    let n = getAfter(aggregatePath()).data[k];
+    return n is int && n >= 0 &&
+      n == countBefore(k) - (previousVote() == k ? 1 : 0) + (nextVote() == k ? 1 : 0);
+  }
+  function validTransition() {
+    return request.auth != null && request.auth.token.firebase.sign_in_provider == 'anonymous' &&
+      get(/databases/$(database)/documents/reactionConfig/public).data.enabled == true &&
+      existsAfter(votePath()) && existsAfter(aggregatePath()) &&
+      getAfter(votePath()).data.keys().hasOnly(['reaction']) &&
+      nextVote() in ['none','like','fire','angry','doubt'] &&
+      previousVote() != nextVote() &&
+      getAfter(aggregatePath()).data.keys().hasOnly(['like','fire','angry','doubt']) &&
+      validCount('like') && validCount('fire') && validCount('angry') && validCount('doubt');
+  }
+  allow get: if true;
+  allow list, delete: if false;
+  allow create, update: if validTransition();
+  match /votes/{uid} {
+    allow get: if request.auth != null && request.auth.uid == uid;
+    allow list, delete: if false;
+    allow create, update: if request.auth != null && request.auth.uid == uid && validTransition();
+  }
+}
