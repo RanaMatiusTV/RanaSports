@@ -122,3 +122,6 @@
  document.addEventListener('ranasports:news-updated',schedule);
  schedule();
 })();
+
+// Article reactions: staging branch only.
+if(document.querySelector('#newsDetail') && document.currentScript){import(new URL('./reactions.js',document.currentScript.src).href).catch(e=>console.warn('Rana reactions:',e));}
