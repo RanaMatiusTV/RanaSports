@@ -2,6 +2,20 @@
   const detail=document.querySelector('[data-rs-share]')||document.querySelector('#newsDetail')||document.querySelector('#detail');
   if(!detail)return;
 
+  // Older generated articles also load this script, so they share the same layout.
+  const shell=detail.closest('.article-shell');
+  if(shell){
+    shell.classList.add('rs-article-layout');
+    if(!document.getElementById('rs-article-layout-css')){
+      const css=document.createElement('link');
+      css.id='rs-article-layout-css';css.rel='stylesheet';
+      css.href=new URL('article-layout.css?v=20261216-article-layout-v1',document.currentScript.src).href;
+      document.head.append(css);
+    }
+    const back=shell.querySelector(':scope > .kicker-link,:scope > .back');
+    if(back)back.textContent='← Volver a las noticias';
+  }
+
   const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const current=()=>({title:(detail.querySelector('h1')?.textContent||document.title||'RanaSports').trim(),url:detail.dataset.rsShareUrl||location.href});
 
@@ -54,9 +68,10 @@
     .rs-share-menu a,.rs-share-menu button{display:block;width:100%;box-sizing:border-box;border:0;background:transparent;color:#eef2f6;text-align:left;text-decoration:none;padding:10px 11px;border-radius:8px;font-size:.86rem;cursor:pointer}
     .rs-share-menu a:hover,.rs-share-menu button:hover{background:#1a222b}
     .rs-share-menu[hidden],.rs-share-menu [hidden]{display:none!important}
-    @media(max-width:699px){.rs-share-main{padding:8px 12px}.rs-share-menu{position:fixed;left:12px;right:12px;bottom:14px;top:auto;min-width:0}}
+    @media(max-width:699px){.rs-share-main{padding:8px 12px}.rs-share-menu{position:fixed;left:12px;right:12px;bottom:calc(94px + env(safe-area-inset-bottom,0px));top:auto;min-width:0}}
   `;document.head.append(style);
 
   build();
   new MutationObserver(build).observe(detail,{childList:true,subtree:true});
 })();
+

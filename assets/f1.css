@@ -12,3 +12,26 @@ html.rana-f1-theme .site-header{position:sticky!important;top:0!important;z-inde
 @media(max-width:699px){html,body{max-width:100%;overflow-x:clip;overflow-y:visible}#ultimas{padding-top:12px}.site-header .shell{width:calc(100% - 24px)}.site-header .header-youtube{font-size:0;width:34px;height:32px;min-width:34px;padding:0}.site-header .header-youtube:before{display:block}.article-shell{padding-top:25px}#detail .article-body{font-size:17px}}
 
 #detail .article-meta{color:var(--muted);font-size:.9rem;margin:12px 0 24px}#detail .article-meta a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+/* Header controls match the other two portals, including mobile dimensions. */
+html.rana-f1-theme .site-header .header-inner.rs-responsive-header{height:auto!important;min-height:0!important;flex-wrap:wrap!important;max-width:100%!important;min-width:0!important}
+html.rana-f1-theme .site-header .header-inner.rs-responsive-header>.theme-toggle{width:40px!important;min-width:40px!important;height:40px!important;min-height:40px!important;flex:0 0 40px!important}
+html.rana-f1-theme .site-header .header-inner.rs-responsive-header>.mobile-menu-button{display:inline-flex!important;align-items:center;justify-content:center;gap:7px;width:auto!important;min-width:76px!important;height:44px!important;min-height:44px!important;padding:0 10px!important;font-size:13px!important;line-height:1;border-radius:8px!important;flex:0 0 auto!important;margin:0!important;background:var(--panel)!important;border:1px solid var(--line)!important;color:var(--text)!important}
+#navDrawer{position:fixed;inset:0 0 0 auto;margin:0 0 0 auto;width:min(100%,390px);max-width:100%;height:100vh;height:100dvh;max-height:100dvh;padding:0;border:0;border-left:1px solid var(--line);border-radius:0;background:var(--panel);color:var(--text);box-shadow:-12px 0 40px rgba(0,0,0,.3);overflow:auto;overscroll-behavior:contain}
+#navDrawer::backdrop{background:rgba(0,0,0,.6)}
+#navDrawer .drawer-header{display:flex;align-items:center;justify-content:space-between;padding:16px;border-bottom:1px solid var(--line)}
+#navDrawer .drawer-nav{display:grid;padding:12px;gap:8px}
+#navDrawer .drawer-nav a{display:block;padding:12px;color:var(--text);border-radius:7px;text-decoration:none;font-weight:700}
+#navDrawer .drawer-nav a:hover,#navDrawer .drawer-nav a.active{background:var(--panel2)}
+#navDrawer :focus-visible,.mobile-menu-button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(max-width:699px){
+ html.rana-f1-theme .site-header .header-inner.rs-responsive-header{display:grid!important;grid-template-columns:minmax(0,1fr) 44px auto;grid-template-rows:auto auto;align-items:center;column-gap:6px!important;row-gap:0!important;padding:6px 0 0!important}
+ html.rana-f1-theme .site-header .header-inner.rs-responsive-header>.brand{grid-column:1;grid-row:1;display:flex!important;align-items:center;gap:5px!important;width:100%;min-width:0!important;max-width:100%!important;overflow:visible!important;justify-self:start}
+ html.rana-f1-theme .site-header .header-inner.rs-responsive-header>.brand .brand-frog{width:34px!important;height:32px!important;flex:0 0 34px!important;object-fit:contain}
+ html.rana-f1-theme .site-header .header-inner.rs-responsive-header>.brand .brand-copy b{display:block!important;font-size:clamp(16px,4.7vw,22px)!important;letter-spacing:-.6px!important;white-space:nowrap!important;line-height:1.1!important}
+ html.rana-f1-theme .site-header .header-inner.rs-responsive-header>.theme-toggle{grid-column:2;grid-row:1;width:44px!important;min-width:44px!important;height:44px!important;min-height:44px!important;flex:0 0 44px!important;margin:0!important;justify-self:center;font-size:18px!important}
+ html.rana-f1-theme .site-header .header-inner.rs-responsive-header>.mobile-menu-button{grid-column:3;grid-row:1;min-width:70px!important;padding:0 8px!important;gap:5px!important}
+ html.rana-f1-theme .site-header .header-inner.rs-responsive-header>.header-youtube,html.rana-f1-theme .site-header .header-inner.rs-responsive-header>#installBtn{display:none!important}
+ html.rana-f1-theme .site-header .header-inner.rs-responsive-header>#rsUnifiedNav{grid-column:1/-1!important;grid-row:2!important}
+}
+

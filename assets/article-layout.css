@@ -1,0 +1,127 @@
+/* Shared article layout for RanaSports, RanaRojo and RanaF1.
+   Portal styles own the palette; this file owns spacing and typography. */
+html body .article-shell.rs-article-layout {
+  box-sizing: border-box;
+  width: min(calc(100% - 36px), 820px) !important;
+  max-width: 820px !important;
+  margin: 0 auto !important;
+  padding: 30px 0 90px !important;
+  font-family: Arial, Helvetica, system-ui, sans-serif;
+  color: var(--text);
+}
+html body .rs-article-layout > .kicker-link,
+html body .rs-article-layout > .back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  margin: 0 0 18px !important;
+  padding: 0;
+  color: var(--text) !important;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none !important;
+}
+html body .rs-article-layout > .kicker-link:hover,
+html body .rs-article-layout > .back:hover { text-decoration: underline !important; }
+html body .rs-article-layout .article-header { margin: 0; padding: 0; }
+html body .rs-article-layout .article-header > .meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  margin: 0 0 12px !important;
+  color: var(--muted) !important;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+html body .rs-article-layout .article-header > .meta .badge {
+  display: inline-flex;
+  padding: 5px 7px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: .3px;
+  text-transform: uppercase;
+}
+html body .rs-article-layout .article-header > .meta time { white-space: nowrap; }
+html body .rs-article-layout h1 {
+  margin: 12px 0 18px !important;
+  color: var(--text) !important;
+  font-family: inherit;
+  font-size: clamp(32px, 6vw, 56px) !important;
+  font-weight: 900;
+  line-height: 1.04 !important;
+  letter-spacing: -1.5px;
+  overflow-wrap: anywhere;
+}
+html body .rs-article-layout .rs-share-wrap { margin: 12px 0 18px !important; }
+html body .rs-article-layout .article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  margin: 12px 0 24px !important;
+  color: var(--muted) !important;
+  font-size: 14px !important;
+  font-weight: 400;
+  line-height: 1.5;
+}
+html body .rs-article-layout .article-meta a {
+  color: inherit !important;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+html body .rs-article-layout .article-photo { margin: 0 0 24px !important; }
+html body .rs-article-layout .article-image {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  margin: 0 !important;
+  border-radius: 8px;
+  object-fit: contain;
+}
+html body .rs-article-layout .photo-credit {
+  margin: 8px 0 0 !important;
+  color: var(--muted) !important;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+html body .rs-article-layout .article-body {
+  color: var(--text) !important;
+  font-size: 18px;
+  line-height: 1.75 !important;
+  overflow-wrap: anywhere;
+}
+html body .rs-article-layout .article-body p {
+  margin: 0 0 22px;
+  color: inherit !important;
+  line-height: inherit;
+}
+html body .rs-article-layout .article-sources,
+html body .rs-article-layout .sources {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 699px) {
+  html body .article-shell.rs-article-layout {
+    width: calc(100% - 24px) !important;
+    padding-top: 26px !important;
+  }
+  html body .rs-article-layout .article-body { font-size: 17px; }
+}
