@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-16T03:43:02.630Z",
+  "updatedAt": "2026-12-16T14:53:20.616Z",
   "trends": [
     {
-      "query": "zendaya",
-      "startedAt": "2026-12-16T03:20:00.000Z",
+      "query": "murio orestes lucero",
+      "startedAt": "2026-12-16T14:00:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "clima santa rosa",
+      "startedAt": "2026-12-16T14:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "nancy pazos cirugía estética",
-      "startedAt": "2026-12-16T03:10:00.000Z",
+      "query": "manuel adorni",
+      "startedAt": "2026-12-16T13:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "jensen huang",
+      "startedAt": "2026-12-16T13:40:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "16 de diciembre",
+      "startedAt": "2026-12-16T13:20:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "chapadmalal",
+      "startedAt": "2026-12-16T13:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "asociación bancaria",
+      "startedAt": "2026-12-16T13:00:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "utedyc",
+      "startedAt": "2026-12-16T13:00:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "criticas doomsday",
+      "startedAt": "2026-12-16T12:30:00.000Z",
       "volume": 500
     },
     {
-      "query": "américa - once caldas",
-      "startedAt": "2026-12-16T03:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "vix index",
-      "startedAt": "2026-12-16T03:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "promedio industrial dow jones",
-      "startedAt": "2026-12-16T03:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "buque de guerra",
-      "startedAt": "2026-12-16T02:40:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "cirujano",
-      "startedAt": "2026-12-16T02:40:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "pedro alfonso",
-      "startedAt": "2026-12-16T02:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "adolfo cambiaso",
-      "startedAt": "2026-12-16T02:10:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "marta fort",
-      "startedAt": "2026-12-16T02:10:00.000Z",
+      "query": "comisario",
+      "startedAt": "2026-12-16T12:20:00.000Z",
       "volume": 200
     }
   ]
