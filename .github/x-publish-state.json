@@ -1,6 +1,33 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/nakis-sera-presentado-ante-los-96f10238/": {
+      "account": "main",
+      "title": "NAKIS SERÁ PRESENTADO ANTE LOS SOCIOS EN EL LIBERTADORES DE AMÉRICA",
+      "articleDate": "2026-12-15T20:02:00.000Z",
+      "dueAt": "2026-12-16T01:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b21e32c15fab30c3c4815a4",
+      "createdAt": "2026-12-16T01:02:36.831Z"
+    },
+    "https://ranasports.com.ar/futbol/manchester-city-goleo-a-7b3bf411/": {
+      "account": "sports",
+      "title": "MANCHESTER CITY GOLEÓ A BRADFORD Y PASÓ A SEMIFINALES DE LA COPA DE LA LIGA",
+      "articleDate": "2026-12-15T22:03:00.000Z",
+      "dueAt": "2026-12-16T01:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b21e32b5737ad864458b306",
+      "createdAt": "2026-12-16T01:02:35.819Z"
+    },
+    "https://ranasports.com.ar/copa-del-rey/barcelona-vencio-a-zaragoza-y-c3da15d5/": {
+      "account": "sports",
+      "title": "BARCELONA VENCIÓ A ZARAGOZA Y AVANZÓ EN LA COPA DEL REY",
+      "articleDate": "2026-12-15T22:22:00.000Z",
+      "dueAt": "2026-12-16T01:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b21e32a15fab30c3c48159c",
+      "createdAt": "2026-12-16T01:02:34.857Z"
+    },
     "https://ranasports.com.ar/futbol/psg-y-mamelodi-sundowns-3f7626a6/": {
       "account": "sports",
       "title": "PSG Y MAMELODI SUNDOWNS DEFINIRÁN LA COPA INTERCONTINENTAL",
@@ -4805,30 +4832,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae26ba18185dfd5bef4094b",
       "createdAt": "2026-10-28T21:39:45.255Z"
-    },
-    "https://ranasports.com.ar/river/acuna-volvio-a-entrenarse-con-normalidad-y-apunta-al-superclasico/": {
-      "account": "sports",
-      "title": "ACUÑA VOLVIÓ A ENTRENARSE CON NORMALIDAD Y APUNTA AL SUPERCLÁSICO",
-      "dueAt": "2026-10-28T22:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae26ba08185dfd5bef40918",
-      "createdAt": "2026-10-28T21:39:44.527Z"
-    },
-    "https://ranasports.com.ar/futbol/river-remonto-ante-flamengo-y-avanzo-a-la-semifinal-de-la-messi-cup/": {
-      "account": "sports",
-      "title": "RIVER REMONTÓ ANTE FLAMENGO Y AVANZÓ A LA SEMIFINAL DE LA MESSI CUP",
-      "dueAt": "2026-10-28T21:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae26b9fcde7aca7f31c23a3",
-      "createdAt": "2026-10-28T21:39:44.129Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-no-correra-la-primera-practica-en-mexico-y-sera-reemplazado-por-gabriele-mini/": {
-      "account": "f1",
-      "title": "COLAPINTO NO CORRERÁ LA PRIMERA PRÁCTICA EN MÉXICO Y SERÁ REEMPLAZADO POR GABRIELE MINÌ",
-      "dueAt": "2026-10-28T16:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae22541ac0d79d7033e6a83",
-      "createdAt": "2026-10-28T16:39:29.465Z"
     }
   },
   "nextAt": {
