@@ -802,3 +802,73 @@ EXPECTED_EMBED|6564|16/12/2026|RENAULT BUSCARÍA RECUPERAR EL 24% DE ALPINE QUE 
 SECOND_EMBED|6564|16/12/2026|RENAULT BUSCARÍA RECUPERAR EL 24% DE ALPINE QUE ESTÁ EN MANOS DE OTRO CAPITAL|https://cdn-1.motorsport.com/images/amp/0ZqApgd6/s1000/franco-colapinto-alpine.webp
 EXPECTED_EMBED|6565|16/12/2026|BINOTTO DEJÓ ABIERTA LA POSIBILIDAD DE UNA RENOVACIÓN DE HÜLKENBERG EN AUDI|https://cdn-1.motorsport.com/images/amp/68Vw8z42/s1000/gabriel-bortoleto-audi-nico-hu-2.webp
 SECOND_EMBED|6565|16/12/2026|BINOTTO DEJÓ ABIERTA LA POSIBILIDAD DE UNA RENOVACIÓN DE HÜLKENBERG EN AUDI|https://e6.365dm.de/26/05/768x432/skysport_de-nico-hlkenberg_7236440.jpg?20260501190536=
+
+Verificación de medios 16/12 11:08 ART
+EXPECTED_TITLE|MILTON GIMÉNEZ APARECE EN LA ÓRBITA DE INDEPENDIENTE
+K6539|https://media.tycsports.com/files/2026/12/10/1010677/milton-gimenez_w862.webp
+S6539|https://www.youtube.com/watch?v=jCxfqwvVcdQ
+EXPECTED_TITLE|HERNÁN CRESPO SURGE COMO ALTERNATIVA PARA EL BANCO DE INDEPENDIENTE
+K6540|https://media.tycsports.com/files/2026/07/16/970787/hernan-crespo-atlas_w862.webp
+EXPECTED_TITLE|TOMÁS ARANDA SUPERÓ A ALMADA Y ES EL JUGADOR MÁS COTIZADO DEL FÚTBOL ARGENTINO
+K6541|https://media.tycsports.com/files/2026/12/15/1011772/tomas-aranda_416x234.webp?v=1
+S6541|https://www.youtube.com/watch?v=ZSYBL_oEIrI
+EXPECTED_TITLE|BOCA CONSULTÓ POR GONZALO PLATA Y LIBERARÁ UN CUPO DE EXTRANJERO
+K6542|https://www.youtube.com/watch?v=l7DeFb86sGw
+S6542|https://media.tycsports.com/files/2026/12/10/1010632/gonzalo-plata-el-nombre-con-el-que-boca-quiere-romper-el-mercado_416x234.webp?v=1
+EXPECTED_TITLE|INDEPENDIENTE RIVADAVIA IRÁ AL BOMBO 2 EN EL SORTEO DE LA LIBERTADORES
+K6543|https://www.youtube.com/watch?v=vONE0cBYxpQ
+S6543|https://media.tycsports.com/files/2026/12/15/1011654/independiente-rivadavia-copa-libertadores_w862.webp
+EXPECTED_TITLE|GARY MEDEL Y DANIEL GARNERO NO SEGUIRÁN EN UNIVERSIDAD CATÓLICA
+K6544|https://www.youtube.com/watch?v=T6m9KT3OiHg
+S6544|https://www.latercera.com/resizer/v2/SYGNS32W7ZD3TCGAKRGCIZAHOA.jpg?auth=c4ac5d047a6add40ef7efd0697bdecd5d677c7018ae4b2ad6115ce40c9521a54&height=450&quality=70&smart=true&width=800
+EXPECTED_TITLE|JÚNIOR MARABEL CONFIRMÓ QUE NO SEGUIRÁ EN SARMIENTO
+K6545|https://www.youtube.com/watch?v=ATBgNMR_2wE
+S6545|https://www.youtube.com/watch?v=7T8Aw1LxqjE
+EXPECTED_TITLE|HOWARD WEBB RECONOCIÓ QUE AL CITY LE FALTÓ UN PENAL ANTE ARSENAL
+K6546|https://www.youtube.com/watch?v=wuoANTr91CQ
+S6546|https://www.youtube.com/watch?v=lhQX4Eupap8
+EXPECTED_TITLE|EN EUROPA PROPONEN TRES SEMANAS DE VACACIONES Y 48 HORAS ENTRE PARTIDOS
+K6547|https://www.relevo.com/wp-content/uploads/2026/12/fifpro-uefa-acuerdo-descanso-futbolistas-2026-1024x576.jpg
+EXPECTED_TITLE|ANDRADA CONTÓ QUÉ LE DIJO ENZO PÉREZ DESPUÉS DEL SUPERCLÁSICO
+K6548|https://media.tycsports.com/files/2026/10/21/997986/tobias-andrada_416x234.webp?v=3
+EXPECTED_TITLE|MESSI GANÓ POR TERCER AÑO SEGUIDO EL PREMIO AL MEJOR JUGADOR DE LA MLS
+K6549|https://www.youtube.com/watch?v=IyZDTYxlNEs
+EXPECTED_TITLE|IMANE KHELIF GANÓ POR NOCAUT TÉCNICO EN SU DEBUT PROFESIONAL
+K6550|https://1-e8259.azureedge.net/wp-content/uploads/2026/12/AFP__20261215__E2M86MA__v3__HighRes__BoxWomenFraSuperWelterweightKhelifHemat-1797390632.jpg?quality=80&resize=770%2C513&w=770
+EXPECTED_TITLE|NAHUEL LOSADA SE MOSTRÓ DISPUESTO A NEGOCIAR CON RACING
+K6551|https://fortalezagranate.com.ar/wp-content/uploads/2026/04/FB_IMG_1775106554557.webp
+EXPECTED_TITLE|DIEGO MARTÍNEZ DIRIGIRÁ A INDEPENDIENTE DEL VALLE
+K6552|https://media.tycsports.com/files/2026/11/26/1007622/diego-martinez_416x555.webp?v=1
+EXPECTED_TITLE|SIMEONE EVITÓ DAR PRECISIONES SOBRE SU RENOVACIÓN EN EL ATLÉTICO
+K6553|https://www.youtube.com/watch?v=kqqpRN_b3FM
+EXPECTED_TITLE|RIQUELME ASEGURÓ QUE PAREDES NO SE VENDE Y RESPALDÓ A ARRUABARRENA
+K6554|https://www.youtube.com/watch?v=j5h9BDSnqR4
+EXPECTED_TITLE|ORLANDO SUPERÓ A PHILADELPHIA POR 32 PUNTOS Y SE METIÓ ENTRE LOS SEIS PRIMEROS DEL ESTE
+K6555|https://www.youtube.com/watch?v=KP5VJCzb4rs
+EXPECTED_TITLE|LA PRIMERA RECOPA DE CAMPEONES QUEDÓ SIN FECHA
+K6556|https://www.youtube.com/watch?v=v1nKiMoScNU
+S6556|https://img.lagaceta.com.ar/fotos/notas/2026/12/10/1200x800_en-suspenso-tapia-decidio-postergar-torneo-afa-iba-estrenar-enero-2027-por-ahora-trofeo-campeones-no-tiene-fecha-confirmada-1166473-144137.webp
+EXPECTED_TITLE|LA LIGA PROFESIONAL ELIMINARÁ LAS ZONAS Y MANTENDRÁ LOS PLAYOFFS EN 2027
+K6557|https://deportv.gob.ar/thumbs/advf/imagenes/2026/12/6b1b1cf409c82_1200.webp
+S6557|https://media.tycsports.com/files/2026/11/13/1004679/boca-el-campeon-de-la-tabla-anual-2026_416x234.webp
+EXPECTED_TITLE|EL HOCKEY SOBRE CÉSPED SIGUE SIN LUGAR ASEGURADO EN BRISBANE 2032
+K6558|https://www.youtube.com/watch?v=Q3CAdZHRaW0
+EXPECTED_TITLE|THIAGO PÉREZ FIRMÓ SU PRIMER CONTRATO CON HURACÁN Y RECORDÓ EL AÑO QUE PASÓ SIN JUGAR
+K6559|https://media.tycsports.com/files/2026/12/15/1011753/thiago-perez-huracan_w862.webp
+S6559|https://www.youtube.com/watch?v=zfKxp3AsVtA
+EXPECTED_TITLE|BELGRANO LLEGARÁ A LA FINAL CON RIVER CON CASI UN MES SIN COMPETIR
+K6560|https://media.tycsports.com/files/2026/12/13/1011362/belgrano_416x234.webp?v=1
+EXPECTED_TITLE|MADRYN Y COLÓN DEFINIRÁN EL ASCENSO EL SÁBADO A LAS 17.30
+K6561|https://www.youtube.com/watch?v=0KPi1rmvNkU
+S6561|https://www.youtube.com/watch?v=w6zLPZpbRmI
+EXPECTED_TITLE|LONGORIA EXPLICÓ CÓMO TRABAJARÁ EN LAS INFERIORES Y LA BÚSQUEDA DE REFUERZOS DE RIVER
+K6562|https://media.tycsports.com/files/2026/12/15/1011814/pablo-longoria_w862.webp
+S6562|https://i0.wp.com/soydelmillo.com/wp-content/uploads/2026/09/Diseno-sin-titulo-32-1.png?fit=880%2C660&quality=80&ssl=1
+EXPECTED_TITLE|PONZIO PIDIÓ MANTENER LA BASE DEL RIVER CAMPEÓN PARA 2027
+K6563|https://www.youtube.com/watch?v=OaKTctQQV6g
+EXPECTED_TITLE|RENAULT BUSCARÍA RECUPERAR EL 24% DE ALPINE QUE ESTÁ EN MANOS DE OTRO CAPITAL
+K6564|https://cdn-cs-images.racer.com/v3/assets/blte77f57883ea46be1/blta0c601a874ffb880/6a218b8f8355c377b6f63c3b/GettyImages-2277882707.jpg?environment=live
+S6564|https://cdn-1.motorsport.com/images/amp/0ZqApgd6/s1000/franco-colapinto-alpine.webp
+EXPECTED_TITLE|BINOTTO DEJÓ ABIERTA LA POSIBILIDAD DE UNA RENOVACIÓN DE HÜLKENBERG EN AUDI
+K6565|https://cdn-1.motorsport.com/images/amp/68Vw8z42/s1000/gabriel-bortoleto-audi-nico-hu-2.webp
+S6565|https://e6.365dm.de/26/05/768x432/skysport_de-nico-hlkenberg_7236440.jpg?20260501190536=
