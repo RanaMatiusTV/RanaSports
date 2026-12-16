@@ -1,0 +1,38 @@
+// Insertar este bloque DENTRO de match /databases/{database}/documents,
+// sin borrar ni modificar las reglas existentes de comentarios.
+match /ranarojoPolls/dt-2026-12-16 {
+  function googleUser() {
+    return request.auth != null && request.auth.token.firebase.sign_in_provider == 'google.com';
+  }
+  function validChoice(choice) {
+    return choice in ['holan','milito','diez','matheu'];
+  }
+  function ballotPath(uid) {
+    return /databases/$(database)/documents/ranarojoPolls/dt-2026-12-16/ballots/$(uid);
+  }
+  function countPath(choice) {
+    return /databases/$(database)/documents/ranarojoPolls/dt-2026-12-16/counts/$(choice);
+  }
+  function priorCount(choice) {
+    return exists(countPath(choice)) ? get(countPath(choice)).data.count : 0;
+  }
+  match /ballots/{uid} {
+    allow get: if googleUser() && request.auth.uid == uid;
+    allow create: if googleUser() && request.auth.uid == uid
+      && request.resource.data.keys().hasOnly(['choice'])
+      && validChoice(request.resource.data.choice)
+      && getAfter(countPath(request.resource.data.choice)).data.count
+         == priorCount(request.resource.data.choice) + 1;
+    allow list, update, delete: if false;
+  }
+  match /counts/{choice} {
+    allow read: if true;
+    allow create, update: if googleUser() && validChoice(choice)
+      && request.resource.data.keys().hasOnly(['count'])
+      && request.resource.data.count is int
+      && request.resource.data.count == priorCount(choice) + 1
+      && !exists(ballotPath(request.auth.uid))
+      && getAfter(ballotPath(request.auth.uid)).data.choice == choice;
+    allow delete: if false;
+  }
+}
