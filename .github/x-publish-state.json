@@ -1,6 +1,33 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/nakis-se-reunio-con-albil-y-2a451c27/": {
+      "account": "main",
+      "title": "NAKIS SE REUNIÓ CON ALBIL Y DESIO PARA AVANZAR EN LA BÚSQUEDA DEL DT",
+      "articleDate": "2026-12-16T12:35:00.000Z",
+      "dueAt": "2026-12-16T18:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b22d1542c4d4e4a72e51e1d",
+      "createdAt": "2026-12-16T17:58:44.619Z"
+    },
+    "https://ranasports.com.ar/f1/binotto-dejo-abierta-la-2d9376a4/": {
+      "account": "f1",
+      "title": "BINOTTO DEJÓ ABIERTA LA POSIBILIDAD DE UNA RENOVACIÓN DE HÜLKENBERG EN AUDI",
+      "articleDate": "2026-12-16T12:38:00.000Z",
+      "dueAt": "2026-12-16T18:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b22d15483c7d5102106f800",
+      "createdAt": "2026-12-16T17:58:44.221Z"
+    },
+    "https://ranasports.com.ar/mundial-2030/sudamerica-podra-tener-hasta-2c1842c7/": {
+      "account": "sports",
+      "title": "SUDAMÉRICA PODRÁ TENER HASTA OCHO SELECCIONES EN EL MUNDIAL 2030",
+      "articleDate": "2026-12-16T13:07:00.000Z",
+      "dueAt": "2026-12-16T18:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b22d1525d022a505aab6532",
+      "createdAt": "2026-12-16T17:58:42.472Z"
+    },
     "https://ranasports.com.ar/futbol/argentinos-juniors-no-quiere-59c4f6c4/": {
       "account": "main",
       "title": "ARGENTINOS JUNIORS NO QUIERE DEJAR IR A NICOLÁS DIEZ",
@@ -4811,30 +4838,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae2a600411377cb91aec543",
       "createdAt": "2026-10-29T01:48:48.649Z"
-    },
-    "https://ranasports.com.ar/futbol/platense-se-consagro-como-primer-campeon-del-torneo-femenino-sub-12/": {
-      "account": "sports",
-      "title": "PLATENSE SE CONSAGRÓ COMO PRIMER CAMPEÓN DEL TORNEO FEMENINO SUB 12",
-      "dueAt": "2026-10-29T02:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae2a5ff7a72c9efac0eff45",
-      "createdAt": "2026-10-29T01:48:47.891Z"
-    },
-    "https://ranasports.com.ar/futbol/mbangula-marco-tres-goles-y-bologna-le-gano-4-2-al-milan-en-san-siro/": {
-      "account": "sports",
-      "title": "MBANGULA MARCÓ TRES GOLES Y BOLOGNA LE GANÓ 4-2 AL MILAN EN SAN SIRO",
-      "dueAt": "2026-10-29T01:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae2a5fecc91be5434c00cb2",
-      "createdAt": "2026-10-29T01:48:47.059Z"
-    },
-    "https://ranasports.com.ar/futbol/argentina-cayo-por-penales-ante-ghana-y-se-despidio-del-mundial-sub-17-femenino/": {
-      "account": "sports",
-      "title": "ARGENTINA CAYÓ POR PENALES ANTE GHANA Y SE DESPIDIÓ DEL MUNDIAL SUB-17 FEMENINO",
-      "dueAt": "2026-10-29T01:48:44.458Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae2a5fc7d94db46db2bc851",
-      "createdAt": "2026-10-29T01:48:46.539Z"
     }
   },
   "nextAt": {
