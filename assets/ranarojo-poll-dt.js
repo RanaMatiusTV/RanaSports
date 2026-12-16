@@ -21,13 +21,13 @@ if(root && location.hostname==='rojo.ranasports.com.ar'){
    for(const k of choices){const item=root.querySelector('[data-choice="'+k+'"]'), pct=total?100*(tallies[k]||0)/total:0;
      item.querySelector('progress').value=pct; item.querySelector('[data-percent]').textContent=new Intl.NumberFormat('es-AR',{maximumFractionDigits:1}).format(pct)+'%';
    }
-   root.querySelector('[data-results]').hidden=!voted;
+   root.querySelector('[data-results]').hidden=!voted; form.hidden=!!voted;
  }
  function note(message){status.textContent=message;}
  onSnapshot(counts,{includeMetadataChanges:true},snap=>{
    if(snap.metadata.fromCache||snap.metadata.hasPendingWrites)return;
    tallies={};snap.forEach(d=>{if(choices.includes(d.id)&&Number.isSafeInteger(d.data().count)&&d.data().count>=0)tallies[d.id]=d.data().count;});
-   ready=true;root.hidden=false;render();
+   const first=!ready;ready=true;root.hidden=false;render();if(first&&new URLSearchParams(location.search).get('encuesta')==='dt')root.scrollIntoView({block:'start'});
  },err=>{ready=false;root.hidden=true;console.warn('RanaRojo encuesta: permisos o conexión',err);});
  async function lookup(u){const snap=await getDoc(doc(ballots,u.uid));return snap.exists()?snap.data().choice:null;}
  onAuthStateChanged(auth,async u=>{
@@ -49,12 +49,12 @@ if(root && location.hostname==='rojo.ranasports.com.ar'){
        const current=await tx.get(counter);const n=current.exists()?current.data().count:0;
        tx.set(ballot,{choice});tx.set(counter,{count:n+1});return choice;
      });
-     voted=result;note(result===choice?'Gracias por participar.':'Ya habías votado en esta encuesta.');
+     ++authEpoch;authReady=true;user=account;voted=result;note(result===choice?'Gracias por participar.':'Ya habías votado en esta encuesta.');
    }catch(err){console.warn('RanaRojo encuesta',err);note(err.code==='auth/unauthorized-domain'?'El acceso con Google todavía no está habilitado para este dominio.':err.code==='auth/popup-blocked'?'Permití la ventana de Google y volvé a intentar.':'No se pudo registrar el voto. Intentá nuevamente.');}
    finally{busy=false;render();}
  });
  root.querySelector('[data-share]').addEventListener('click',async()=>{
-   const url='https://rojo.ranasports.com.ar/#encuesta-dt';
+   const url='https://rojo.ranasports.com.ar/?encuesta=dt';
    try{if(navigator.share)await navigator.share({title:'¿A quién querés de DT en Independiente?',url});else{await navigator.clipboard.writeText(url);note('Enlace copiado.');}}catch(e){if(e.name!=='AbortError')note('Compartí este enlace: '+url);}
  });
  render();
