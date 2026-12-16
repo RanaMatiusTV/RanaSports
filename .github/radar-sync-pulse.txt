@@ -708,3 +708,5 @@ SECOND_EMBED|6495|15/12/2026|CHARLES LECLERC AGRADECIÓ A FRED VASSEUR TRAS SU S
 SECOND_EMBED|6516|15/12/2026|PONZIO RESPALDÓ A LUCAS MARTÍNEZ QUARTA|https://x.com/SC_ESPN/status/2132846561923064264
 SECOND_EMBED|6521|15/12/2026|ARGENTINOS PIDIÓ CERCA DE SEIS MILLONES DE DÓLARES POR FRANCISCO ÁLVAREZ|https://tn.com.ar/resizer/v2/alvarez-es-pretendido-por-boca-foto-ig-franalvarezf-R54JIOREFJEVHFHHCYYFCTD3HI.jpeg?auth=6e049da31120ed792f16b3644906c2a50de8eac13f61a4a5853b5ca4b728fe71&width=767
 SECOND_EMBED|6523|15/12/2026|BENEDETTO REVELÓ CÓMO FUE SU PELEA CON ZAMBRANO EN 2022|https://media.tycsports.com/files/2022/08/14/465323/boca-discusion-entretiempo_416x234.webp
+
+2026-12-16 00:44 ART | Corrección editorial retroactiva 13-16 diciembre: 45 resúmenes, fuentes exclusivamente al pie; preservar fotos, embeds, fechas y enlaces.
