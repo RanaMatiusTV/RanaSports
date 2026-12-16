@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-15T07:58:12.168Z",
+  "updatedAt": "2026-12-16T03:43:02.630Z",
   "trends": [
     {
-      "query": "brandon williams",
-      "startedAt": "2026-12-15T03:50:00.000Z",
+      "query": "zendaya",
+      "startedAt": "2026-12-16T03:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "jazz - timberwolves",
-      "startedAt": "2026-12-15T03:10:00.000Z",
+      "query": "nancy pazos cirugía estética",
+      "startedAt": "2026-12-16T03:10:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "américa - once caldas",
+      "startedAt": "2026-12-16T03:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "lakers - pelicans",
-      "startedAt": "2026-12-15T02:30:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "mavericks - bucks",
-      "startedAt": "2026-12-15T02:20:00.000Z",
+      "query": "vix index",
+      "startedAt": "2026-12-16T03:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "maru botana",
-      "startedAt": "2026-12-15T02:10:00.000Z",
+      "query": "promedio industrial dow jones",
+      "startedAt": "2026-12-16T03:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "buque de guerra",
+      "startedAt": "2026-12-16T02:40:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "cirujano",
+      "startedAt": "2026-12-16T02:40:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "pedro alfonso",
+      "startedAt": "2026-12-16T02:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "clima junin",
-      "startedAt": "2026-12-15T01:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "rockets - knicks",
-      "startedAt": "2026-12-15T01:40:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "tuli",
-      "startedAt": "2026-12-15T01:40:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "karina mazzocco",
-      "startedAt": "2026-12-15T01:20:00.000Z",
+      "query": "adolfo cambiaso",
+      "startedAt": "2026-12-16T02:10:00.000Z",
       "volume": 1000
     },
     {
-      "query": "hugo ibarra",
-      "startedAt": "2026-12-15T01:20:00.000Z",
+      "query": "marta fort",
+      "startedAt": "2026-12-16T02:10:00.000Z",
       "volume": 200
     }
   ]
