@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-16T14:53:20.616Z",
+  "updatedAt": "2026-12-16T22:37:41.402Z",
   "trends": [
     {
-      "query": "murio orestes lucero",
-      "startedAt": "2026-12-16T14:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "clima santa rosa",
-      "startedAt": "2026-12-16T14:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "manuel adorni",
-      "startedAt": "2026-12-16T13:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "jensen huang",
-      "startedAt": "2026-12-16T13:40:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "16 de diciembre",
-      "startedAt": "2026-12-16T13:20:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "chapadmalal",
-      "startedAt": "2026-12-16T13:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "asociación bancaria",
-      "startedAt": "2026-12-16T13:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "utedyc",
-      "startedAt": "2026-12-16T13:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "criticas doomsday",
-      "startedAt": "2026-12-16T12:30:00.000Z",
+      "query": "ssc napoli contra fiorentina",
+      "startedAt": "2026-12-16T22:20:00.000Z",
       "volume": 500
     },
     {
-      "query": "comisario",
-      "startedAt": "2026-12-16T12:20:00.000Z",
+      "query": "s&p 500",
+      "startedAt": "2026-12-16T22:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "jimena barón",
+      "startedAt": "2026-12-16T22:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "mirandés - deportivo",
+      "startedAt": "2026-12-16T21:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "girona futbol club contra alavés",
+      "startedAt": "2026-12-16T21:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "china",
+      "startedAt": "2026-12-16T21:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "wanda nara",
+      "startedAt": "2026-12-16T21:30:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "santiago vázquez",
+      "startedAt": "2026-12-16T21:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "monja",
+      "startedAt": "2026-12-16T21:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "paso",
+      "startedAt": "2026-12-16T21:10:00.000Z",
       "volume": 200
     }
   ]
