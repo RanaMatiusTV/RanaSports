@@ -5,6 +5,7 @@ import csv
 import datetime as dt
 import json
 import os
+import re
 from pathlib import Path
 import tempfile
 import unicodedata
@@ -84,10 +85,23 @@ def load_articles(filename):
             identity = json.dumps([category, millis, title], ensure_ascii=False,
                                   separators=(",", ":"))
             token = base64.urlsafe_b64encode(identity.encode("utf-8")).decode("ascii").rstrip("=")
-            url = BASE + ROUTES.get(token, "/noticia.html?n=" + token)
+            route = ROUTES.get(token)
+            if not route or not verified_article(route):
+                continue
+            url = BASE + route
             articles[url] = (local, title)
     return sorted(((url, when, title) for url, (when, title) in articles.items()),
                   key=lambda article: article[1], reverse=True)
+
+
+def verified_article(route):
+    if not re.fullmatch(r"/[a-z0-9-]+/[a-z0-9-]+/", route):
+        return False
+    page = Path(route.lstrip("/")) / "index.html"
+    if not page.is_file():
+        return False
+    content = page.read_text(encoding="utf-8")
+    return ('rel="canonical" href="' + BASE + route + '"') in content and not re.search(r'<meta[^>]+content="[^"]*noindex', content, re.I)
 
 
 def existing_static_urls(filename):
@@ -96,6 +110,15 @@ def existing_static_urls(filename):
     for node in root.findall(f"{{{SM_NS}}}url"):
         loc = (node.findtext(f"{{{SM_NS}}}loc") or "").strip()
         if loc.startswith(BASE + "/") and not loc.startswith(BASE + "/noticia.html?n="):
+            route = loc[len(BASE):]
+            # Drop only verified legacy redirects to existing canonical articles.
+            if re.fullmatch(r"/[a-z0-9-]+/[a-z0-9-]+/", route) and route not in ROUTES.values():
+                page = Path(route.lstrip("/")) / "index.html"
+                if page.is_file():
+                    content = page.read_text(encoding="utf-8")
+                    match = re.search(r'rel="canonical" href="' + re.escape(BASE) + r'(/[a-z0-9-]+/[a-z0-9-]+/)"', content)
+                    if match and match.group(1) != route and match.group(1) in ROUTES.values() and verified_article(match.group(1)) and ('content="0;url=' + BASE + match.group(1) + '"') in content:
+                        continue
             if loc not in urls:
                 urls.append(loc)
     if not urls:
