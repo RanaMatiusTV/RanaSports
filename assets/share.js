@@ -1,6 +1,20 @@
 (() => {
-  const detail=document.querySelector('[data-rs-share]')||document.querySelector('#newsDetail');
+  const detail=document.querySelector('[data-rs-share]')||document.querySelector('#newsDetail')||document.querySelector('#detail');
   if(!detail)return;
+
+  // Older generated articles also load this script, so they share the same layout.
+  const shell=detail.closest('.article-shell');
+  if(shell){
+    shell.classList.add('rs-article-layout');
+    if(!document.getElementById('rs-article-layout-css')){
+      const css=document.createElement('link');
+      css.id='rs-article-layout-css';css.rel='stylesheet';
+      css.href=new URL('article-layout.css?v=20261216-article-layout-v1',document.currentScript.src).href;
+      document.head.append(css);
+    }
+    const back=shell.querySelector(':scope > .kicker-link,:scope > .back');
+    if(back)back.textContent='← Volver a las noticias';
+  }
 
   const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const current=()=>({title:(detail.querySelector('h1')?.textContent||document.title||'RanaSports').trim(),url:detail.dataset.rsShareUrl||location.href});
@@ -21,7 +35,7 @@
   }
 
   function build(){
-    if(detail.querySelector('.rs-share-wrap'))return;
+    if(detail.hidden||detail.querySelector('.rs-share-wrap'))return;
     const h1=detail.querySelector('h1');if(!h1)return;
     const wrap=document.createElement('div');wrap.className='rs-share-wrap';
     wrap.innerHTML=`
@@ -53,9 +67,11 @@
     .rs-share-menu{position:absolute;z-index:40;top:calc(100% + 8px);left:0;min-width:190px;padding:7px;background:#10151b;border:1px solid #2a333d;border-radius:12px;box-shadow:0 14px 36px rgba(0,0,0,.34)}
     .rs-share-menu a,.rs-share-menu button{display:block;width:100%;box-sizing:border-box;border:0;background:transparent;color:#eef2f6;text-align:left;text-decoration:none;padding:10px 11px;border-radius:8px;font-size:.86rem;cursor:pointer}
     .rs-share-menu a:hover,.rs-share-menu button:hover{background:#1a222b}
-    @media(max-width:699px){.rs-share-main{padding:8px 12px}.rs-share-menu{position:fixed;left:12px;right:12px;bottom:14px;top:auto;min-width:0}}
+    .rs-share-menu[hidden],.rs-share-menu [hidden]{display:none!important}
+    @media(max-width:699px){.rs-share-main{padding:8px 12px}.rs-share-menu{position:fixed;left:12px;right:12px;bottom:calc(94px + env(safe-area-inset-bottom,0px));top:auto;min-width:0}}
   `;document.head.append(style);
 
   build();
   new MutationObserver(build).observe(detail,{childList:true,subtree:true});
 })();
+
