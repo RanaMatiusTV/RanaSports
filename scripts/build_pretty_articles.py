@@ -72,7 +72,7 @@ def articles():
             category = normalized(row.get("categoria", ""))
             category = CATEGORY_ALIASES.get(category, category)
             when = timestamp(row) if row.get("fecha") and row.get("hora") else None
-            if not when or when.date() < CUTOFF or not category or not row.get("titulo") or not row.get("resumen"):
+            if not when or not category or not row.get("titulo") or not row.get("resumen"):
                 continue
             millis = int(when.timestamp() * 1000)
             identity = json.dumps([category, millis, row["titulo"]], ensure_ascii=False, separators=(",", ":"))
@@ -170,6 +170,7 @@ def main():
     for when, token, row, category in sorted(articles(), key=lambda item: (item[0], item[1])):
         sport = folder_for(category)
         old_path = mapping.get(token)
+        # Historical SEO repair: preserve existing URLs and editorial HTML.\n        if when.date() < CUTOFF:\n            if not old_path:\n                continue\n            dest = Path(old_path.lstrip("/")) / "index.html"\n            if not dest.is_file():\n                continue\n            existing = dest.read_text(encoding="utf-8")\n            if re.search(r'"@type"\s*:\s*"NewsArticle"', existing):\n                continue\n            canonical = BASE + old_path\n            if ('rel="canonical" href="' + canonical + '"') not in existing or "</head>" not in existing:\n                continue\n            generated = page_markup(template, token, row, when, old_path).decode("utf-8")\n            schema = re.search(r'<script id="articleSchema" type="application/ld\+json">.*?</script>', generated, re.S)\n            if schema and write_if_different(dest, existing.replace("</head>", schema.group(0) + "\\n</head>", 1).encode("utf-8")):\n                touched.append(str(dest))\n            continue
         if not old_path or old_path.split("/")[1] != sport or len(old_path.strip("/").split("/", 1)[1]) > 41:
             slug = slugify(row["titulo"])
             digest = hashlib.sha256(token.encode("ascii")).hexdigest()
