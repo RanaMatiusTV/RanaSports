@@ -1152,3 +1152,8 @@ EXPECTED_EMBED|6656|17/12/2026|DENUNCIA EN INDEPENDIENTE POR TROFEOS Y DOCUMENTA
 EXPECTED_TITLE|DE LA RESERVA DEL ROJO A PRIMERA: BANFIELD PRESENTÓ A CARLOS MATHEU
 K6657|https://ranasports.com.ar/assets/graphics/embeds-20261216-6623.svg
 S6657|https://deportv.gob.ar/thumbs/advf/imagenes/2026/12/6b22fac768546_1200.webp
+
+2026-12-17 | Reparar miniatura del traspaso (JPEG real, conservar los dos videos)
+EXPECTED_TITLE|URGENTE: EL TRASPASO DE MANDO EN INDEPENDIENTE, A PUERTAS CERRADAS
+K2|https://x.com/Facusanches9/status/2133564257451032875
+S2|https://x.com/Facusanches9/status/2133562171275567309
