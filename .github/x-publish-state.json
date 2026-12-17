@@ -1,6 +1,15 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/copa-del-rey/cuti-romero-abrio-la-goleada-ca6f2de6/": {
+      "account": "sports",
+      "title": "CUTI ROMERO ABRIÓ LA GOLEADA DEL ATLÉTICO DE MADRID EN LA COPA DEL REY",
+      "articleDate": "2026-12-17T01:27:00.000Z",
+      "dueAt": "2026-12-17T06:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b23793ef2e4ce8c6e62d625",
+      "createdAt": "2026-12-17T05:55:10.448Z"
+    },
     "https://ranasports.com.ar/copa-intercontinental/psg-vencio-a-mamelodi-sundowns-8004305d/": {
       "account": "sports",
       "title": "PSG VENCIÓ A MAMELODI SUNDOWNS Y RETUVO LA COPA INTERCONTINENTAL",
@@ -4831,14 +4840,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae2a6017a72c9efac0eff8d",
       "createdAt": "2026-10-29T01:48:49.501Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-protagonizo-un-comercial-lleno-de-guinos-argentinos/": {
-      "account": "f1",
-      "title": "COLAPINTO PROTAGONIZÓ UN COMERCIAL LLENO DE GUIÑOS ARGENTINOS",
-      "dueAt": "2026-10-29T01:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae2a60004f348da4003d94f",
-      "createdAt": "2026-10-29T01:48:49.042Z"
     }
   },
   "nextAt": {
