@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-17T16:15:04.353Z",
+  "updatedAt": "2026-12-17T20:33:58.253Z",
   "trends": [
     {
-      "query": "michael landon",
-      "startedAt": "2026-12-17T16:00:00.000Z",
+      "query": "benfica - tondela",
+      "startedAt": "2026-12-17T20:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "ajax",
+      "startedAt": "2026-12-17T20:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "everton",
+      "startedAt": "2026-12-17T20:10:00.000Z",
       "volume": 100
     },
     {
-      "query": "diego simeone",
-      "startedAt": "2026-12-17T15:40:00.000Z",
+      "query": "privatización",
+      "startedAt": "2026-12-17T20:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "atleta",
+      "startedAt": "2026-12-17T19:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "blue dolar hoy",
+      "startedAt": "2026-12-17T19:50:00.000Z",
       "volume": 2000
     },
     {
-      "query": "matías abaldo",
-      "startedAt": "2026-12-17T15:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "accidente brasil",
-      "startedAt": "2026-12-17T15:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "paro ate aeropuertos",
-      "startedAt": "2026-12-17T15:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "sorteo copa libertadores 2027",
-      "startedAt": "2026-12-17T15:20:00.000Z",
+      "query": "granada - athletic",
+      "startedAt": "2026-12-17T19:30:00.000Z",
       "volume": 500
     },
     {
-      "query": "clima mar del plata",
-      "startedAt": "2026-12-17T15:20:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "al riyadh - al ittihad",
-      "startedAt": "2026-12-17T15:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "davoo xeneize",
-      "startedAt": "2026-12-17T14:50:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "alberto fernández",
-      "startedAt": "2026-12-17T14:40:00.000Z",
+      "query": "cristina kirchner",
+      "startedAt": "2026-12-17T19:30:00.000Z",
       "volume": 1000
+    },
+    {
+      "query": "porto",
+      "startedAt": "2026-12-17T19:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "ajax - getafe",
+      "startedAt": "2026-12-17T19:20:00.000Z",
+      "volume": 500
     }
   ]
 }
