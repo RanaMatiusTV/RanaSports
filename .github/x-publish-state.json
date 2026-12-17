@@ -1,6 +1,62 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/matias-abaldo-dejara-cb1168a4/": {
+      "account": "main",
+      "title": "MATÍAS ABALDO DEJARÁ INDEPENDIENTE Y SE IRÁ AL ARIS SALÓNICA",
+      "articleDate": "2026-12-17T13:10:00.000Z",
+      "dueAt": "2026-12-17T18:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b24298d71b0000a22052974",
+      "createdAt": "2026-12-17T18:27:25.403Z"
+    },
+    "https://ranasports.com.ar/f1/ferrari-podria-perder-a-matteo-2ed3eab9/": {
+      "account": "f1",
+      "title": "FERRARI PODRÍA PERDER A MATTEO TOGNINALLI TRAS LA SALIDA DE VASSEUR",
+      "articleDate": "2026-12-17T13:30:00.000Z",
+      "dueAt": "2026-12-17T18:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b24298c7b8fbe2e711b44f1",
+      "createdAt": "2026-12-17T18:27:24.936Z"
+    },
+    "https://ranasports.com.ar/futbol/san-lorenzo-pago-la-deuda-con-a79e7d1a/": {
+      "account": "sports",
+      "title": "SAN LORENZO PAGÓ LA DEUDA CON FACUNDO FARÍAS Y EL DELANTERO SEGUIRÁ EN EL CLUB",
+      "articleDate": "2026-12-17T14:23:00.000Z",
+      "dueAt": "2026-12-17T19:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b24298c71b0000a22052972",
+      "createdAt": "2026-12-17T18:27:24.166Z"
+    },
+    "https://ranasports.com.ar/independiente-rivadavia/independiente-rivadavia-1fae1b6e/": {
+      "account": "sports",
+      "title": "INDEPENDIENTE RIVADAVIA ENFRENTARÁ A THE STRONGEST EN LA FASE 2 DE LA LIBERTADORES",
+      "articleDate": "2026-12-17T15:47:00.000Z",
+      "dueAt": "2026-12-17T19:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b24298bba4de161c29c2d4e",
+      "createdAt": "2026-12-17T18:27:23.323Z"
+    },
+    "https://ranasports.com.ar/futbol/una-version-pone-en-duda-la-a9c3248f/": {
+      "account": "sports",
+      "title": "UNA VERSIÓN PONE EN DUDA LA CONTINUIDAD DE SIMEONE EN ATLÉTICO DE MADRID",
+      "articleDate": "2026-12-17T16:15:00.000Z",
+      "dueAt": "2026-12-17T18:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b24298a6490df8af31c60e9",
+      "createdAt": "2026-12-17T18:27:22.583Z"
+    },
+    "https://ranasports.com.ar/futbol/urgente-e213ed3a/": {
+      "account": "main",
+      "title": "LUCIANO NAKIS ASUMIÓ COMO PRESIDENTE DE INDEPENDIENTE",
+      "articleDate": "2026-12-17T15:33:00.000Z",
+      "dueAt": "2026-12-17T16:36:11.698Z",
+      "bufferPostId": "6b240f7bb6c2c48aacdfe0ce",
+      "createdAt": "2026-12-17T16:36:12.855Z",
+      "mode": "shareNow",
+      "sentAt": "2026-12-17T16:36:12.016Z",
+      "externalLink": "https://twitter.com/RanaMatiusTV/status/2133602167697149999"
+    },
     "https://ranasports.com.ar/futbol/de-la-reserva-del-rojo-a-primera-00c79796/": {
       "account": "main",
       "title": "DE LA RESERVA DEL ROJO A PRIMERA: BANFIELD PRESENTÓ A CARLOS MATHEU",
@@ -4799,65 +4855,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae3ad123e03e4917a7c7ac2",
       "createdAt": "2026-10-29T20:31:14.939Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-se-tomo-dos-dias-en-los-cabos-antes-del-gp-de-mexico/": {
-      "account": "f1",
-      "title": "COLAPINTO SE TOMÓ DOS DÍAS EN LOS CABOS ANTES DEL GP DE MÉXICO",
-      "dueAt": "2026-10-29T17:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae36fab22e5eb36271c47b5",
-      "createdAt": "2026-10-29T16:09:15.864Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-palpito-mexico-y-explico-por-que-correr-alli-se-siente-como-estar-en-familia/": {
-      "account": "f1",
-      "title": "COLAPINTO PALPITÓ MÉXICO Y EXPLICÓ POR QUÉ CORRER ALLÍ SE SIENTE COMO ESTAR EN FAMILIA",
-      "dueAt": "2026-10-29T16:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae36fab041e128612bc388a",
-      "createdAt": "2026-10-29T16:09:15.252Z"
-    },
-    "https://ranasports.com.ar/futbol/machuca-quedara-habilitado-y-podria-ser-titular-en-independiente-ante-defensa/": {
-      "account": "main",
-      "title": "MACHUCA QUEDARÁ HABILITADO Y PODRÍA SER TITULAR EN INDEPENDIENTE ANTE DEFENSA",
-      "dueAt": "2026-10-29T17:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae36faa1b42fad16d9136f1",
-      "createdAt": "2026-10-29T16:09:14.257Z"
-    },
-    "https://ranasports.com.ar/futbol/avalos-brilla-en-olimpia-mientras-independiente-extrana-sus-goles/": {
-      "account": "main",
-      "title": "ÁVALOS BRILLA EN OLIMPIA MIENTRAS INDEPENDIENTE EXTRAÑA SUS GOLES",
-      "dueAt": "2026-10-29T16:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae36fa9041e128612bc3836",
-      "createdAt": "2026-10-29T16:09:13.905Z"
-    },
-    "https://ranasports.com.ar/boca/boca-se-apoya-en-paredes-y-su-defensa-pero-debe-mejorar-la-eficacia-ante-river/": {
-      "account": "sports",
-      "title": "BOCA SE APOYA EN PAREDES Y SU DEFENSA, PERO DEBE MEJORAR LA EFICACIA ANTE RIVER",
-      "dueAt": "2026-10-29T17:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae36fa888bef8e9b74b0f33",
-      "createdAt": "2026-10-29T16:09:13.121Z"
-    },
-    "https://ranasports.com.ar/tenis/villa-real-gano-una-final-dramatica-y-ascendio-a-la-copa-profesional-de-clubes/": {
-      "account": "sports",
-      "title": "VILLA REAL GANÓ UNA FINAL DRAMÁTICA Y ASCENDIÓ A LA COPA PROFESIONAL DE CLUBES",
-      "dueAt": "2026-10-29T16:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae36fa80471a99f44a8cb34",
-      "createdAt": "2026-10-29T16:09:12.576Z"
-    },
-    "https://ranasports.com.ar/futbol/urgente-e213ed3a/": {
-      "account": "main",
-      "title": "LUCIANO NAKIS ASUMIÓ COMO PRESIDENTE DE INDEPENDIENTE",
-      "articleDate": "2026-12-17T15:33:00.000Z",
-      "dueAt": "2026-12-17T16:36:11.698Z",
-      "bufferPostId": "6b240f7bb6c2c48aacdfe0ce",
-      "createdAt": "2026-12-17T16:36:12.855Z",
-      "mode": "shareNow",
-      "sentAt": "2026-12-17T16:36:12.016Z",
-      "externalLink": "https://twitter.com/RanaMatiusTV/status/2133602167697149999"
     }
   },
   "nextAt": {
