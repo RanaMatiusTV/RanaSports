@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-17T09:45:43.024Z",
+  "updatedAt": "2026-12-17T16:04:54.788Z",
   "trends": [
     {
-      "query": "clima san luis",
-      "startedAt": "2026-12-17T09:20:00.000Z",
+      "query": "diego simeone",
+      "startedAt": "2026-12-17T15:40:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "matías abaldo",
+      "startedAt": "2026-12-17T15:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "accidente brasil",
+      "startedAt": "2026-12-17T15:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "paro ate aeropuertos",
+      "startedAt": "2026-12-17T15:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "stake",
-      "startedAt": "2026-12-17T07:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "ley malvinas",
-      "startedAt": "2026-12-17T03:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "avengers secret wars",
-      "startedAt": "2026-12-17T03:20:00.000Z",
+      "query": "sorteo copa libertadores 2027",
+      "startedAt": "2026-12-17T15:20:00.000Z",
       "volume": 500
     },
     {
-      "query": "secret wars",
-      "startedAt": "2026-12-17T03:20:00.000Z",
+      "query": "clima mar del plata",
+      "startedAt": "2026-12-17T15:20:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "al riyadh - al ittihad",
+      "startedAt": "2026-12-17T15:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "quien se fue de masterchef",
-      "startedAt": "2026-12-17T03:10:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "nets - mavericks",
-      "startedAt": "2026-12-17T03:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "patricia bullrich",
-      "startedAt": "2026-12-17T02:50:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "ezequiel cannavo",
-      "startedAt": "2026-12-17T02:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "pelicans - knicks",
-      "startedAt": "2026-12-17T02:30:00.000Z",
+      "query": "davoo xeneize",
+      "startedAt": "2026-12-17T14:50:00.000Z",
       "volume": 200
+    },
+    {
+      "query": "alberto fernández",
+      "startedAt": "2026-12-17T14:40:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "jonatan gómez",
+      "startedAt": "2026-12-17T14:40:00.000Z",
+      "volume": 100
     }
   ]
 }
