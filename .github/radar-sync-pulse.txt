@@ -1257,3 +1257,80 @@ EXPECTED_TITLE|NAKIS CUESTIONÓ LA PRÓRROGA DEL CONTRATO DE INDEPENDIENTE CON S
 
 2026-12-17 18:36 ART | Publish both separately sourced SportsBet estimates
 EXPECTED_TITLE|NAKIS CUESTIONÓ LA PRÓRROGA DEL CONTRATO DE INDEPENDIENTE CON SPORTSBET HASTA 2028
+
+2026-12-17 19:00 ART | Noticias extraordinarias: 30 altas verificadas | filas 6677–6706
+EXPECTED_TITLE|BOCA Y TALLERES ABRIERON LA NEGOCIACIÓN POR MATÍAS GALARZA
+H6677|https://media.tycsports.com/files/2026/12/17/1012039/galarza-viene-de-marcarle-a-boca-con-la-camiseta-de-talleres-1_1440x810.webp
+K6677|https://www.youtube.com/watch?v=8lHdSODJ25M
+EXPECTED_TITLE|TIGRES SE INTERESÓ EN ALMIRÓN MIENTRAS CENTRAL BUSCA RENOVARLE
+H6678|https://media.tycsports.com/files/2026/12/03/1009346/_1440x810.webp
+EXPECTED_TITLE|DE MERCEDES A PRIMERA: KEVIN SEMENIUK FIRMÓ CON RIESTRA
+H6679|https://media.tycsports.com/files/2026/12/17/1011978/kevin-semeniuk_1440x810.webp
+EXPECTED_TITLE|ORSI Y GÓMEZ ACORDARON DE PALABRA SU VUELTA A PLATENSE
+H6680|https://media.tycsports.com/files/2026/12/17/1012089/gomez-y-orsi_1440x810.webp
+EXPECTED_TITLE|CONFIRMARON LOS ACCESOS Y LA APERTURA DEL KEMPES PARA RIVER Y BELGRANO
+H6681|https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b23e479a136074ee24df114/facebook?v=5fd4c8b82c6e6ca66208c5d565f2b5df&s=eced60f61c157fbcfb09315fd737073c
+EXPECTED_TITLE|PÁRENSE DE MANOS IV: EL PESAJE DE LA VELADA SE PROGRAMÓ PARA ESTE JUEVES
+H6682|https://deportv.gob.ar/thumbs/advf/imagenes/2026/12/6b23cbdf1e1fc_450.webp
+K6682|https://x.com/ParenseDeManos/status/2132264308793110598
+EXPECTED_TITLE|HORNER NO RECIBIÓ UN CONTACTO DE FERRARI TRAS LA SALIDA DE VASSEUR
+H6683|https://cdn-1.motorsport.com/images/amp/YMXb1Mv2/s6/lewis-hamilton-ferrari-a10882972-b704-2.jpg
+K6683|https://www.youtube.com/watch?v=oNnc-8Ep8mM
+EXPECTED_TITLE|VIGNA ENCABEZÓ EL ENCUENTRO DE FIN DE AÑO DE FERRARI TRAS LA SALIDA DE VASSEUR
+H6684|https://cdn-1.motorsport.com/images/amp/YP74kXG2/s6/scuderia-ferrari-lunch.jpg
+EXPECTED_TITLE|VERSTAPPEN SE EMOCIONÓ CON EL VIDEO DE DESPEDIDA DE LAMBIASE
+H6685|https://cdn-1.motorsport.com/images/amp/0o5AVQ7Y/s6/max-verstappen-red-bull-racing-a10883533-b707-2.jpg
+K6685|https://www.youtube.com/watch?v=RWxZdO8uVJQ
+EXPECTED_TITLE|ALL BOYS EVALÚA EL REGRESO DEL DELANTERO FRANCO TOLOZA
+H6686|https://www.soloascenso.com.ar/Noticias/nfrancotoloza2.jpg
+EXPECTED_TITLE|DUCATI CONFIRMÓ A RAÚL FERNÁNDEZ COMO REEMPLAZANTE DE MARC MÁRQUEZ
+H6687|https://cdn-1.motorsport.com/images/amp/6Alvlx9Y/s6/raul-fernandez-trackhouse-raci-3.jpg
+EXPECTED_TITLE|ARGENTINOS BUSCA RETENER A NICOLÁS DIEZ Y COMPLICA SU LLEGADA A INDEPENDIENTE
+H6688|https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Nakis20-20Nico20Diez.webp?fit=1200%2C740&quality=95&ssl=1
+EXPECTED_TITLE|LIBERTADORES 2027: NO HABRÁ REVANCHAS DE GRUPO EN OCTAVOS Y CAMBIARÁ EL VAR
+H6689|https://media.tycsports.com/files/2026/11/07/1003492/libertadores-2027_1440x810.webp?v=1
+K6689|https://www.youtube.com/watch?v=vONE0cBYxpQ
+EXPECTED_TITLE|NICOLÁS VALENTINI DIJO QUE LE GUSTARÍA VOLVER A BOCA
+H6690|https://media.tycsports.com/files/2026/12/17/1012075/nicolas-valentini-festejando-un-gol-en-boca-_1440x810.webp?v=1
+EXPECTED_TITLE|PELLEGRINI SE ALEJÓ DE RACING Y VÉLEZ TODAVÍA BUSCA RETENERLO
+H6691|https://media.tycsports.com/files/2026/12/17/1012071/matias-pellegrini_1440x810.webp
+EXPECTED_TITLE|PONZIO BUSCA SUMAR A ARIEL ROJAS A SU CUERPO TÉCNICO EN RIVER
+H6692|https://media.tycsports.com/files/2026/12/17/1012057/river-festeja-el-triunfo-ante-cruzeiro-en-la-copa-libertadores-2015_1440x810.webp?v=1
+EXPECTED_TITLE|RIVER TRABAJA PARA JUGAR UN AMISTOSO EN PUNTA DEL ESTE EN ENERO
+H6693|https://media.tycsports.com/files/2026/11/18/1005825/leo-ponzio-en-el-entrenamiento-de-river_1440x810.webp?v=1
+EXPECTED_TITLE|BRASIL ELIMINÓ EL LÍMITE DE PARTIDOS PARA CAMBIAR DE CLUB EN LA SERIE A
+H6694|https://media.tycsports.com/files/2026/12/17/1012043/palmeiras-flamengo_1440x810.webp?v=1
+EXPECTED_TITLE|CONFIRMARON LAS FECHAS DE BOCA Y PALMEIRAS POR LA RECOPA SUDAMERICANA
+H6695|https://deportv.gob.ar/thumbs/advf/imagenes/2026/12/6b244e2d791d9_450.webp
+K6695|https://x.com/ConmebolRecopa/status/2133654724146524486
+EXPECTED_TITLE|LOURDES CARLÉ INGRESÓ AL EQUIPO ARGENTINO PARA LA UNITED CUP 2027
+H6696|https://deportv.gob.ar/thumbs/advf/imagenes/2026/12/6b23dc92be86e_450.webp
+EXPECTED_TITLE|LUCÍA MUELLO CERRÓ EL AÑO QUINTA EN EL RANKING MUNDIAL DE BOXEO
+H6697|https://deportv.gob.ar/thumbs/advf/imagenes/2026/10/6ade07c702045_450.webp
+EXPECTED_TITLE|ARGENTINA YA TIENE RIVALES PARA LA COPA AMÉRICA DE FÚTBOL PLAYA 2027
+H6698|https://deportv.gob.ar/thumbs/advf/imagenes/2026/12/6b2424317e74f_450.webp
+K6698|https://x.com/CopaAmerica/status/2133614679968612759
+EXPECTED_TITLE|EDUARDO BERIZZO QUEDÓ COMO PRIMERA OPCIÓN PARA DIRIGIR NEWELL’S
+H6699|https://deportv.gob.ar/thumbs/advf/imagenes/2026/12/6b24379e6aff4_450.webp
+EXPECTED_TITLE|KICKER REMONTÓ ANTE ORLOV Y AVANZÓ A CUARTOS EN BLUMENAU
+H6700|https://deportv.gob.ar/thumbs/advf/imagenes/2026/12/6b1565021265e_450.webp
+K6700|https://x.com/Tenisinfo247/status/2133660332090671149
+EXPECTED_TITLE|ABOIAN CAYÓ EN OCTAVOS DEL CHALLENGER DE LA PAZ TRAS TENER PUNTO DE PARTIDO
+H6701|https://deportv.gob.ar/thumbs/advf/imagenes/2026/12/6b147e4d5b9b4_450.webp
+K6701|https://x.com/ATPChallenger/status/2133654745982325191
+EXPECTED_TITLE|OBRAS, UNIÓN FLORIDA, EL TALAR Y BOCA DEFINIRÁN EL APERTURA FEMENINO
+H6702|https://deportv.gob.ar/thumbs/advf/imagenes/2026/12/6b232201493c1_450.webp
+EXPECTED_TITLE|HAAS ELIGIÓ A KOKORO SATO, LA PRIMERA PILOTO JAPONESA DE F1 ACADEMY
+H6703|https://cdn.haasf1team.com/s3fs-public/styles/landscape_desktop_1x/public/2026-12/tgrhf1_icontact_kokoro_red_background_media_site_0.jpg?VersionId=8xtS.JyXGwAAxeB_saN.mPN1OZ_m6irj
+K6703|https://x.com/f1academy/status/2133488150198558797
+EXPECTED_TITLE|PEÑAROL REMONTÓ ANTE BOCA Y GANÓ 86-82 EN MAR DEL PLATA
+H6704|https://media.tycsports.com/files/2026/12/17/1012028/penarol-vs-boca_416x234.webp
+K6704|https://www.youtube.com/watch?v=1lmLqffU-ps
+S6704|https://x.com/LigaNacional/status/2133391240649707779
+EXPECTED_TITLE|INDEPENDIENTE DE OLIVA VENCIÓ A SAN MARTÍN DE CORRIENTES 81-69
+H6705|https://media.tycsports.com/files/2026/12/17/1012026/san-martin-vs-independiente_416x234.webp
+K6705|https://www.youtube.com/watch?v=AoyeHrTLdto
+S6705|https://x.com/LigaNacional/status/2133369823144874292
+EXPECTED_TITLE|EL SORTEO DEFINIÓ LOS 16 CRUCES DE LA PRIMERA FASE DE LA SUDAMERICANA
+H6706|https://media.a24.com/p/9bead3b41903807aeaee41efa99095e7/adjuntos/296/imagenes/009/864/0009864901/1200x675/smart/imagenes-notas-a24-2026-12-17t145806389.png
+K6706|https://www.youtube.com/watch?v=tIxI-Pn0J_4
