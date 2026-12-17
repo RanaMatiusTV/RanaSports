@@ -1233,3 +1233,9 @@ K6674|https://tn.com.ar/resizer/v2/tirol-del-sur-albergo-varias-actividades-de-l
 EXPECTED_TITLE|MATÍAS ABALDO DEJARÁ INDEPENDIENTE Y SE IRÁ AL ARIS SALÓNICA
 K6675|https://media.tycsports.com/files/2026/12/17/1012001/matias-abaldo_w862.webp
 S6675|https://ranasports.com.ar/assets/graphics/embed-20261217-extra-abaldo.svg
+
+2026-12-17 | Ajuste de cobertura del segundo embed
+EXPECTED_TITLE|ATLÉTICO MINEIRO SE SUMÓ A LA CARRERA POR NICOLÁS TAGLIAFICO
+S6653|https://media.tycsports.com/files/2026/12/16/1011962/nicolas-tagliafico_416x234.webp
+EXPECTED_TITLE|JOSÉ BAUTISTA DELICH CORRERÁ EN LA FÓRMULA 4 ITALIANA EN 2027
+S6654|https://media.tycsports.com/files/2026/12/15/1011711/delich-alpha-54_416x234.webp
