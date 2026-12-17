@@ -1239,3 +1239,9 @@ EXPECTED_TITLE|ATLÉTICO MINEIRO SE SUMÓ A LA CARRERA POR NICOLÁS TAGLIAFICO
 S6653|https://media.tycsports.com/files/2026/12/16/1011962/nicolas-tagliafico_416x234.webp
 EXPECTED_TITLE|JOSÉ BAUTISTA DELICH CORRERÁ EN LA FÓRMULA 4 ITALIANA EN 2027
 S6654|https://media.tycsports.com/files/2026/12/15/1011711/delich-alpha-54_416x234.webp
+
+2026-12-17 | Asunción de Independiente: cargos y nueva foto grupal en la nota original
+EXPECTED_TITLE|LUCIANO NAKIS ASUMIÓ COMO PRESIDENTE DE INDEPENDIENTE
+H2|https://pbs.twimg.com/media/HZwVjikXcAA8fFv?format=jpg&name=medium
+K2|https://x.com/Independiente/status/2133586351761068253
+S2|https://x.com/Lugonzalezdiezz/status/2133604029276082610
