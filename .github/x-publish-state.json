@@ -1,6 +1,42 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/automovilismo/jose-bautista-delich-correra-en-ac520731/": {
+      "account": "sports",
+      "title": "JOSÉ BAUTISTA DELICH CORRERÁ EN LA FÓRMULA 4 ITALIANA EN 2027",
+      "articleDate": "2026-12-17T10:09:00.000Z",
+      "dueAt": "2026-12-17T15:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b23f479df6b24cbe647f4ed",
+      "createdAt": "2026-12-17T14:40:57.179Z"
+    },
+    "https://ranasports.com.ar/atletico-tucuman/troglio-pidio-la-continuidad-de-2c0f0bfc/": {
+      "account": "sports",
+      "title": "TROGLIO PIDIÓ LA CONTINUIDAD DE MARTÍN BENÍTEZ EN ATLÉTICO TUCUMÁN",
+      "articleDate": "2026-12-17T10:10:00.000Z",
+      "dueAt": "2026-12-17T15:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b23f47873c6a9a12688569a",
+      "createdAt": "2026-12-17T14:40:56.663Z"
+    },
+    "https://ranasports.com.ar/futbol/la-sudamericana-sortea-su-6a8a2bdb/": {
+      "account": "sports",
+      "title": "LA SUDAMERICANA SORTEA SU PRIMERA FASE CON SEIS ARGENTINOS YA CLASIFICADOS A GRUPOS",
+      "articleDate": "2026-12-17T11:00:00.000Z",
+      "dueAt": "2026-12-17T14:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b23f47770b907478f2550e1",
+      "createdAt": "2026-12-17T14:40:55.867Z"
+    },
+    "https://ranasports.com.ar/futbol/denuncia-en-independiente-por-1587c6c4/": {
+      "account": "main",
+      "title": "DENUNCIA EN INDEPENDIENTE POR TROFEOS Y DOCUMENTACIÓN EN BOLSAS DE BASURA",
+      "articleDate": "2026-12-17T13:33:00.000Z",
+      "dueAt": "2026-12-17T14:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b23f476d61e4070028e54dd",
+      "createdAt": "2026-12-17T14:40:54.908Z"
+    },
     "https://ranasports.com.ar/natacion/agostina-hein-afronta-los-200-y-8145b51c/": {
       "account": "sports",
       "title": "AGOSTINA HEIN AFRONTA LOS 200 Y 400 METROS LIBRE EN EL ARGENTINO OPEN",
@@ -4810,38 +4846,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae36fa70471a99f44a8cae0",
       "createdAt": "2026-10-29T16:09:11.886Z"
-    },
-    "https://ranasports.com.ar/basquet/gimnasia-de-comodoro-vencio-73-61-a-ferro-y-sumo-su-tercer-triunfo-seguido/": {
-      "account": "sports",
-      "title": "GIMNASIA DE COMODORO VENCIÓ 73-61 A FERRO Y SUMÓ SU TERCER TRIUNFO SEGUIDO",
-      "dueAt": "2026-10-29T10:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae304612467e67f128a3b07",
-      "createdAt": "2026-10-29T08:31:29.613Z"
-    },
-    "https://ranasports.com.ar/basquet/platense-aplasto-80-58-a-san-lorenzo-en-boedo/": {
-      "account": "sports",
-      "title": "PLATENSE APLASTÓ 80-58 A SAN LORENZO EN BOEDO",
-      "dueAt": "2026-10-29T09:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae304609c8338621358118b",
-      "createdAt": "2026-10-29T08:31:28.761Z"
-    },
-    "https://ranasports.com.ar/futbol/platense-vencio-a-atletico-tucuman-por-penales-y-es-finalista-de-la-copa-argentina/": {
-      "account": "sports",
-      "title": "PLATENSE VENCIÓ A ATLÉTICO TUCUMÁN POR PENALES Y ES FINALISTA DE LA COPA ARGENTINA",
-      "dueAt": "2026-10-29T08:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae3045f2467e67f128a3a80",
-      "createdAt": "2026-10-29T08:31:27.467Z"
-    },
-    "https://ranasports.com.ar/f1/la-fia-revelo-que-gasly-recibio-13-000-amenazas-tras-el-cruce-con-colapinto/": {
-      "account": "f1",
-      "title": "LA FIA REVELÓ QUE GASLY RECIBIÓ 13.000 AMENAZAS TRAS EL CRUCE CON COLAPINTO",
-      "dueAt": "2026-10-29T08:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae3045ef66393dd5697e17e",
-      "createdAt": "2026-10-29T08:31:27.073Z"
     }
   },
   "nextAt": {
