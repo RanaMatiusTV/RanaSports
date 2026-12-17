@@ -1183,3 +1183,53 @@ EXPECTED_TITLE|BISCAY PROYECTA ENTRE CINCO Y SEIS REFUERZOS PARA HURACÁN
 H6625|https://admin.cahuracan.com/wp-content/uploads/2026/12/BISCAY-WEB.jpg-1-710x400.jpeg
 EXPECTED_TITLE|AGOSTINA HEIN GANÓ DOS OROS Y BATIÓ UN RÉCORD ARGENTINO VIGENTE DESDE 2009
 H6626|https://deportv.gob.ar/thumbs/advf/imagenes/2026/12/6b0ffe2640afe_450.webp
+
+2026-12-17 | Corrida extraordinaria Embeds | lote 6659–6675, 17 primeros y 14 segundos
+EXPECTED_TITLE|EL GOBIERNO CREÓ EN EL CENARD UN PROGRAMA PARA JÓVENES TALENTOS DEPORTIVOS
+K6659|https://ranasports.com.ar/assets/graphics/embed-20261217-extra-cenard.svg
+EXPECTED_TITLE|INDEPENDIENTE RIVADAVIA ENFRENTARÁ A THE STRONGEST EN LA FASE 2 DE LA LIBERTADORES
+K6660|https://x.com/Libertadores/status/2133589341117263929
+S6660|https://www.infobae.com/resizer/v2/JWEOPOBUBJBHFLNPHQDVLDCDDU.jpg?auth=926b60ef23669a9a45f4f939edfd3964640d5cb5d362b754d9914762dd71dab9&smart=true&width=350&height=466&quality=85
+EXPECTED_TITLE|FERRARI PODRÍA PERDER A MATTEO TOGNINALLI TRAS LA SALIDA DE VASSEUR
+K6661|https://www.infobae.com/resizer/v2/UFEOWNR7WZD5JBPKDZG3W3T2YM.jpg?auth=c3834c444e75d7df138258b564f0635a78b409c651ab68fc09a81937571a3212&smart=true&width=350&height=197&quality=85
+S6661|https://www.infobae.com/resizer/v2/HCWQE6GM35H7VGKL4HCDBNJ5SM.jpg?auth=5511b698c49f161f87b00cb375d19e23b8e2dfcadbadbb0110f29e25faae14c3&smart=true&width=350&height=233&quality=85
+EXPECTED_TITLE|UNA VERSIÓN PONE EN DUDA LA CONTINUIDAD DE SIMEONE EN ATLÉTICO DE MADRID
+K6662|https://api.vodgc.net/player/v2/embed/playerId/HKA9Y71614802794/contentId/1935225
+S6662|https://www.infobae.com/resizer/v2/FDOPOP2DO5BABKS2FFCQO6NROQ.JPG?auth=9ba8fad92ee3d480b50e64efee823036af7843749219fd8e9a544806416187a0&smart=true&width=350&height=244&quality=85
+EXPECTED_TITLE|BOCA AVANZÓ EN LA RENOVACIÓN DE RODRIGO BATTAGLIA
+K6663|https://media.tycsports.com/files/2026/11/24/1007109/premonicion-rodrigo-battaglia_w862.webp
+S6663|https://ranasports.com.ar/assets/graphics/embed-20261217-extra-battaglia.svg
+EXPECTED_TITLE|SAN LORENZO PAGÓ LA DEUDA CON FACUNDO FARÍAS Y EL DELANTERO SEGUIRÁ EN EL CLUB
+K6664|https://media.tycsports.com/files/2026/10/21/998087/facundo-farias_1440x810.webp?v=1
+S6664|https://ranasports.com.ar/assets/graphics/embed-20261217-extra-farias.svg
+EXPECTED_TITLE|D'ONOFRIO CALIFICÓ COMO "UN MAMARRACHO" EL FORMATO DEL FÚTBOL ARGENTINO
+K6665|https://api.vodgc.net/player/v2/embed/playerId/HKA9Y71614802794/contentId/1935269
+S6665|https://tn.com.ar/resizer/v2/stefano-di-carlo-aseguro-que-el-campeonato-local-vale-mas-que-la-copa-sudamericana-foto-igstefanodcdc-CMY7O6KJR5FZNMLES535UOAKS4.jpg?auth=0e1e67c17b7456769ddbf8a1770fa0e077a752c1fdf916c592f3bb6126c99fc1&width=767
+EXPECTED_TITLE|RIQUELME DEFENDIÓ SU AMISTAD CON TAPIA Y RECHAZÓ QUE LA AFA BENEFICIE A BOCA
+K6666|https://api.vodgc.net/player/v2/embed/playerId/HKA9Y71614802794/contentId/1935355
+S6666|https://tn.com.ar/resizer/v2/juan-roman-riquelme-y-stefano-di-carlo-fotos-fotobairesefe-PVHFMYMOIVGE7BDS5LWWVGM4Q4.jpg?auth=b9221cd96d264723b9124a032eb556ae48fcd9017e4f28401c096bbb519ca392&width=767
+EXPECTED_TITLE|BORRÉ QUEDÓ BAJO EVALUACIÓN EN RIVER TRAS UN SEMESTRE CON POCO RODAJE
+K6667|https://www.youtube.com/watch?v=EIfGVtUuzHY
+S6667|https://ranasports.com.ar/assets/graphics/embed-20261217-extra-borre.svg
+EXPECTED_TITLE|CRISTIANO RONALDO QUEDÓ EN EL CENTRO DE UNA POLÉMICA POR BURLARSE DE UN EMPLEADO
+K6668|https://api.vodgc.net/player/v2/embed/playerId/HKA9Y71614802794/contentId/1935361
+S6668|https://api.vodgc.net/player/v2/embed/playerId/HKA9Y71614802794/contentId/1935362
+EXPECTED_TITLE|ARRUABARRENA SE METIÓ EN EL DEBATE POR EL VALOR DE LOS TÍTULOS ENTRE BOCA Y RIVER
+K6669|https://api.vodgc.net/player/v2/embed/playerId/HKA9Y71614802794/contentId/1935388
+S6669|https://tn.com.ar/resizer/v2/stefano-di-carlo-se-refirio-al-titulo-del-torneo-clausura-que-gano-river-foto-stefanodcdcig-46CRBLOF4VBNHESLTUH7DLGGBQ.jpg?auth=ed12587e8b073a9567018a6737c5dae3f2becf5a61c03345f9b446628c18ab06&width=767
+EXPECTED_TITLE|MANCHESTER CITY PODRÍA JUGAR COPAS EUROPEAS AUN SI DESCIENDE POR SANCIÓN
+K6670|https://ranasports.com.ar/assets/graphics/embed-20261217-extra-city.svg
+S6670|https://media.tycsports.com/files/2026/12/17/1011987/enzo-fernandez-y-geronimo-rulli_416x234.webp?v=1
+EXPECTED_TITLE|MAURO ICARDI Y LA CHINA SUÁREZ ANUNCIARON QUE SERÁN PADRES
+K6671|https://www.youtube.com/watch?v=OVUFykoCvGw
+S6671|https://media.tycsports.com/files/2026/12/16/1011944/china-suarez-y-mauro-icardi_416x234.webp
+EXPECTED_TITLE|MAURO ICARDI RECHAZÓ UNA OFERTA DEL LOKOMOTIV DE MOSCÚ
+K6672|https://ranasports.com.ar/assets/graphics/embed-20261217-extra-icardi.svg
+S6672|https://tn.com.ar/resizer/v2/mauro-icardi-era-considerado-un-idolo-en-el-galatasaray-foto-mauroicardiig-56BV26SIXFCGBEZXM4OG7LI7WM.jpg?auth=8a65c169896b028cba8fbbb1faa9adeaa5b282df079e0e6a34c61e66e7cec435&width=767
+EXPECTED_TITLE|TEVEZ BROMEÓ SOBRE CÓMO DEBERÁ LLEGAR MESSI A SU DESPEDIDA EN LA BOMBONERA
+K6673|https://api.vodgc.net/player/v2/embed/playerId/HKA9Y71614802794/contentId/1935330
+EXPECTED_TITLE|UN NIÑO DE 11 AÑOS MURIÓ TRAS CAER POR UN BARRANCO MIENTRAS ESQUIABA EN LOS ALPES
+K6674|https://tn.com.ar/resizer/v2/tirol-del-sur-albergo-varias-actividades-de-los-ultimos-juegos-olimpicos-de-invierno-milan-cortina-dampezzo-2026-foto-reuters-CK3I2YEYMRACUOHL3FTB446Y5A.jpg?auth=10ca7e8de2c03d412e557f3b63b8ccc6b2ba99b44d224e073f529ed770bcf90a&width=767
+EXPECTED_TITLE|MATÍAS ABALDO DEJARÁ INDEPENDIENTE Y SE IRÁ AL ARIS SALÓNICA
+K6675|https://media.tycsports.com/files/2026/12/17/1012001/matias-abaldo_w862.webp
+S6675|https://ranasports.com.ar/assets/graphics/embed-20261217-extra-abaldo.svg
