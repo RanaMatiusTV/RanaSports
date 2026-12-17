@@ -1245,3 +1245,9 @@ EXPECTED_TITLE|LUCIANO NAKIS ASUMIÓ COMO PRESIDENTE DE INDEPENDIENTE
 H2|https://pbs.twimg.com/media/HZwVjikXcAA8fFv?format=jpg&name=medium
 K2|https://x.com/Independiente/status/2133586351761068253
 S2|https://x.com/Lugonzalezdiezz/status/2133604029276082610
+
+2026-12-17 18:28 ART | RanaRojo: comunicado sobre SportsBet (fila 6676, hora original 17:14)
+EXPECTED_TITLE|NAKIS CUESTIONÓ LA PRÓRROGA DEL CONTRATO DE INDEPENDIENTE CON SPORTSBET HASTA 2028
+H6676|https://pbs.twimg.com/media/HZxFxWkWoAEpiSX?format=jpg&name=medium
+K6676|https://x.com/Independiente/status/2133657060625482055
+S6676|https://pbs.twimg.com/media/HZxFyGHXAAAhrnM?format=jpg&name=medium
