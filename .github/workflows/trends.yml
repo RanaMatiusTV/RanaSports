@@ -31,8 +31,16 @@ jobs:
           git add assets/trends.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Update Argentina search trends'
-          git pull --rebase origin main
-          git push origin main
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+            if [ "$attempt" -lt 5 ]; then
+              echo "::warning::main moved during the trends push; retrying ($attempt/5)."
+              sleep "$((attempt * 3))"
+            fi
+          done
+          echo "::error::Could not push the trends snapshot after five attempts."
+          exit 1
       - name: Refresh branch-based Pages
         env:
           GH_TOKEN: ${{ github.token }}
