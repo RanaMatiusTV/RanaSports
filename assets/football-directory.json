@@ -485,6 +485,10 @@
       "Recopa de Campeones"
     ],
     [
+      "recopa-sudamericana",
+      "Recopa Sudamericana"
+    ],
+    [
       "supercopa-argentina",
       "Supercopa Argentina"
     ],
@@ -542,6 +546,7 @@
   "footballCategories": [
     "acassuso",
     "afa",
+    "all boys",
     "altos hornos zapla",
     "arbitraje",
     "argentinos en el exterior",
@@ -628,6 +633,7 @@
     "futbol femenino",
     "futbol internacional",
     "futbol juvenil",
+    "futbol playa",
     "futsal",
     "gimnasia de chivilcoy",
     "gimnasia de jujuy",
@@ -686,6 +692,7 @@
     "racing club",
     "racing de olavarria",
     "recopa de campeones",
+    "recopa sudamericana",
     "reserva",
     "river",
     "river / institucional",
