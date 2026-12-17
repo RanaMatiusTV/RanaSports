@@ -1,6 +1,15 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/copa-intercontinental/psg-vencio-a-mamelodi-sundowns-8004305d/": {
+      "account": "sports",
+      "title": "PSG VENCIÓ A MAMELODI SUNDOWNS Y RETUVO LA COPA INTERCONTINENTAL",
+      "articleDate": "2026-12-16T18:22:00.000Z",
+      "dueAt": "2026-12-17T00:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2327c39d055cc19dae5811",
+      "createdAt": "2026-12-17T00:07:31.581Z"
+    },
     "https://ranasports.com.ar/futbol/nakis-se-reunio-con-albil-y-2a451c27/": {
       "account": "main",
       "title": "NAKIS SE REUNIÓ CON ALBIL Y DESIO PARA AVANZAR EN LA BÚSQUEDA DEL DT",
@@ -4830,14 +4839,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae2a60004f348da4003d94f",
       "createdAt": "2026-10-29T01:48:49.042Z"
-    },
-    "https://ranasports.com.ar/futbol/messi-se-saco-fotos-con-los-juveniles-de-river-tras-el-pase-a-semifinales/": {
-      "account": "sports",
-      "title": "MESSI SE SACÓ FOTOS CON LOS JUVENILES DE RIVER TRAS EL PASE A SEMIFINALES",
-      "dueAt": "2026-10-29T03:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae2a600411377cb91aec543",
-      "createdAt": "2026-10-29T01:48:48.649Z"
     }
   },
   "nextAt": {
