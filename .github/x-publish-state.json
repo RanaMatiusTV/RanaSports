@@ -1,6 +1,33 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/recopa-sudamericana/confirmaron-las-fechas-de-boca-146b15b6/": {
+      "account": "sports",
+      "title": "CONFIRMARON LAS FECHAS DE BOCA Y PALMEIRAS POR LA RECOPA SUDAMERICANA",
+      "articleDate": "2026-12-17T20:05:00.000Z",
+      "dueAt": "2026-12-17T23:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2466f41944729d8890ca78",
+      "createdAt": "2026-12-17T22:49:24.379Z"
+    },
+    "https://ranasports.com.ar/futbol/nakis-cuestiono-la-prorroga-del-c0054143/": {
+      "account": "main",
+      "title": "NAKIS CUESTIONÓ LA PRÓRROGA DEL CONTRATO DE INDEPENDIENTE CON SPORTSBET HASTA 2028",
+      "articleDate": "2026-12-17T20:14:00.000Z",
+      "dueAt": "2026-12-17T22:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2466f3fe56bf747ccfde25",
+      "createdAt": "2026-12-17T22:49:23.387Z"
+    },
+    "https://ranasports.com.ar/tenis/kicker-remonto-ante-orlov-y-c7210956/": {
+      "account": "sports",
+      "title": "KICKER REMONTÓ ANTE ORLOV Y AVANZÓ A CUARTOS EN BLUMENAU",
+      "articleDate": "2026-12-17T20:53:00.000Z",
+      "dueAt": "2026-12-17T22:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2466f251188606e6f960e6",
+      "createdAt": "2026-12-17T22:49:22.755Z"
+    },
     "https://ranasports.com.ar/futbol/matias-abaldo-dejara-cb1168a4/": {
       "account": "main",
       "title": "MATÍAS ABALDO DEJARÁ INDEPENDIENTE Y SE IRÁ AL ARIS SALÓNICA",
@@ -4830,31 +4857,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae3ad143e03e4917a7c7b92",
       "createdAt": "2026-10-29T20:31:17.025Z"
-    },
-    "https://ranasports.com.ar/futbol/platense-se-consagro-primer-campeon-del-torneo-femenino-sub-12/": {
-      "account": "sports",
-      "title": "PLATENSE SE CONSAGRÓ PRIMER CAMPEÓN DEL TORNEO FEMENINO SUB 12",
-      "dueAt": "2026-10-29T21:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae3ad143e03e4917a7c7b66",
-      "createdAt": "2026-10-29T20:31:16.534Z",
-      "formattedFor": "https://ranasports.com.ar/futbol/platense-se-consagro-primer-campeon-del-torneo-femenino-sub-12/"
-    },
-    "https://ranasports.com.ar/tenis/sierra-y-ortenzi-avanzaron-en-curitiba-y-podoroska-gano-en-queretaro/": {
-      "account": "sports",
-      "title": "SIERRA Y ORTENZI AVANZARON EN CURITIBA Y PODOROSKA GANÓ EN QUERÉTARO",
-      "dueAt": "2026-10-29T21:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae3ad13f1e846b65afc658b",
-      "createdAt": "2026-10-29T20:31:15.921Z"
-    },
-    "https://ranasports.com.ar/racing/las-cenizas-de-tita-mattiussi-descansan-en-el-cilindro-de-racing/": {
-      "account": "sports",
-      "title": "LAS CENIZAS DE TITA MATTIUSSI DESCANSAN EN EL CILINDRO DE RACING",
-      "dueAt": "2026-10-29T20:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae3ad123e03e4917a7c7ac2",
-      "createdAt": "2026-10-29T20:31:14.939Z"
     }
   },
   "nextAt": {
