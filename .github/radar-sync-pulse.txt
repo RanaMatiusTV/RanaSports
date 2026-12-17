@@ -1154,7 +1154,6 @@ K6657|https://ranasports.com.ar/assets/graphics/embeds-20261216-6623.svg
 S6657|https://deportv.gob.ar/thumbs/advf/imagenes/2026/12/6b22fac768546_1200.webp
 
 2026-12-17 | Reparar miniatura del traspaso (JPEG real, conservar los dos videos)
-EXPECTED_TITLE|URGENTE: EL TRASPASO DE MANDO EN INDEPENDIENTE, A PUERTAS CERRADAS
-H2|https://pbs.twimg.com/amplify_video_thumb/2133564000940003328/img/-QZEMJSVkO4BNkDj.jpg
-K2|https://x.com/Facusanches9/status/2133564257451032875
-S2|https://x.com/Facusanches9/status/2133562171275567309
+EXPECTED_TITLE|LUCIANO NAKIS ASUMIÓ COMO PRESIDENTE DE INDEPENDIENTE
+H2|https://pbs.twimg.com/media/HZwFeNkXsAEhQXw?format=jpg&name=medium
+K2|https://x.com/Independiente/status/2133586351761068253
