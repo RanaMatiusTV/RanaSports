@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: '17,47 * * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/trends.yml']
 permissions:
   contents: write
   pages: write
@@ -33,4 +36,33 @@ jobs:
       - name: Refresh branch-based Pages
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST repos/${{ github.repository }}/pages/builds
+        shell: bash
+        run: |
+          # A successful build request does not need a JSON response body.
+          response="$(mktemp)"
+          status="$(curl --silent --show-error --max-time 15 \
+            --output "$response" --write-out '%{http_code}' \
+            --request POST \
+            --header "Authorization: Bearer $GH_TOKEN" \
+            --header 'Accept: application/vnd.github+json' \
+            --header 'Content-Type: application/json' \
+            --data '{}' \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/pages/builds")" || status="transport-error"
+          case "$status" in
+            2??) echo "Pages accepted the build request (HTTP $status)."; exit 0 ;;
+          esac
+
+          # An ambiguous response can still mean the request reached Pages.
+          # Only accept that case if the exact snapshot is actually public.
+          public="$(mktemp)"
+          for attempt in 1 2 3 4 5 6; do
+            if curl --fail --silent --show-error --max-time 10 \
+              "https://ranasports.com.ar/assets/trends.json?check=$GITHUB_RUN_ID-$attempt" \
+              --output "$public" && cmp -s assets/trends.json "$public"; then
+              echo "Pages is serving the current trends snapshot (build response: $status)."
+              exit 0
+            fi
+            if [ "$attempt" -lt 6 ]; then sleep 10; fi
+          done
+          echo "::error::Pages build request returned $status and the public snapshot is not current."
+          exit 1
