@@ -1,6 +1,15 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/de-la-reserva-del-rojo-a-primera-00c79796/": {
+      "account": "main",
+      "title": "DE LA RESERVA DEL ROJO A PRIMERA: BANFIELD PRESENTÓ A CARLOS MATHEU",
+      "articleDate": "2026-12-17T14:59:00.000Z",
+      "dueAt": "2026-12-17T16:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b240a523cc45767922f30c7",
+      "createdAt": "2026-12-17T16:14:10.553Z"
+    },
     "https://ranasports.com.ar/automovilismo/jose-bautista-delich-correra-en-ac520731/": {
       "account": "sports",
       "title": "JOSÉ BAUTISTA DELICH CORRERÁ EN LA FÓRMULA 4 ITALIANA EN 2027",
@@ -4838,14 +4847,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae36fa80471a99f44a8cb34",
       "createdAt": "2026-10-29T16:09:12.576Z"
-    },
-    "https://ranasports.com.ar/futbol/la-afa-dispuso-un-minuto-de-silencio-en-memoria-de-la-madre-de-scaloni/": {
-      "account": "sports",
-      "title": "LA AFA DISPUSO UN MINUTO DE SILENCIO EN MEMORIA DE LA MADRE DE SCALONI",
-      "dueAt": "2026-10-29T16:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae36fa70471a99f44a8cae0",
-      "createdAt": "2026-10-29T16:09:11.886Z"
     }
   },
   "nextAt": {
