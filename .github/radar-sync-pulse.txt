@@ -1251,3 +1251,6 @@ EXPECTED_TITLE|NAKIS CUESTIONÓ LA PRÓRROGA DEL CONTRATO DE INDEPENDIENTE CON S
 H6676|https://pbs.twimg.com/media/HZxFxWkWoAEpiSX?format=jpg&name=medium
 K6676|https://x.com/Independiente/status/2133657060625482055
 S6676|https://pbs.twimg.com/media/HZxFyGHXAAAhrnM?format=jpg&name=medium
+
+2026-12-17 18:35 ART | Update SportsBet article with attributed unconfirmed figures
+EXPECTED_TITLE|NAKIS CUESTIONÓ LA PRÓRROGA DEL CONTRATO DE INDEPENDIENTE CON SPORTSBET HASTA 2028
