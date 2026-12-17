@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-17T20:33:58.253Z",
+  "updatedAt": "2026-12-17T23:53:12.823Z",
   "trends": [
     {
-      "query": "benfica - tondela",
-      "startedAt": "2026-12-17T20:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "ajax",
-      "startedAt": "2026-12-17T20:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "everton",
-      "startedAt": "2026-12-17T20:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "privatización",
-      "startedAt": "2026-12-17T20:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "atleta",
-      "startedAt": "2026-12-17T19:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "blue dolar hoy",
-      "startedAt": "2026-12-17T19:50:00.000Z",
+      "query": "cuanto dura doomsday",
+      "startedAt": "2026-12-17T23:30:00.000Z",
       "volume": 2000
     },
     {
-      "query": "granada - athletic",
-      "startedAt": "2026-12-17T19:30:00.000Z",
-      "volume": 500
+      "query": "contaminación hídrica",
+      "startedAt": "2026-12-17T23:20:00.000Z",
+      "volume": 100
     },
     {
-      "query": "cristina kirchner",
-      "startedAt": "2026-12-17T19:30:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "porto",
-      "startedAt": "2026-12-17T19:30:00.000Z",
+      "query": "david coulthard",
+      "startedAt": "2026-12-17T23:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "ajax - getafe",
-      "startedAt": "2026-12-17T19:20:00.000Z",
+      "query": "garnacho",
+      "startedAt": "2026-12-17T23:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "recibo de sueldo",
+      "startedAt": "2026-12-17T22:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "frente frío",
+      "startedAt": "2026-12-17T22:20:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "automóvil",
+      "startedAt": "2026-12-17T22:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "posiciones de ajax de ámsterdam contra getafe cf",
+      "startedAt": "2026-12-17T22:10:00.000Z",
       "volume": 500
+    },
+    {
+      "query": "recopa sudamericana",
+      "startedAt": "2026-12-17T22:00:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "pesaje parense de manos",
+      "startedAt": "2026-12-17T22:00:00.000Z",
+      "volume": 200
     }
   ]
 }
