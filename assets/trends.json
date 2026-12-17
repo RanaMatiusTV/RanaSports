@@ -1,8 +1,13 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-17T16:04:54.788Z",
+  "updatedAt": "2026-12-17T16:15:04.353Z",
   "trends": [
+    {
+      "query": "michael landon",
+      "startedAt": "2026-12-17T16:00:00.000Z",
+      "volume": 100
+    },
     {
       "query": "diego simeone",
       "startedAt": "2026-12-17T15:40:00.000Z",
@@ -41,17 +46,12 @@
     {
       "query": "davoo xeneize",
       "startedAt": "2026-12-17T14:50:00.000Z",
-      "volume": 200
+      "volume": 500
     },
     {
       "query": "alberto fernández",
       "startedAt": "2026-12-17T14:40:00.000Z",
       "volume": 1000
-    },
-    {
-      "query": "jonatan gómez",
-      "startedAt": "2026-12-17T14:40:00.000Z",
-      "volume": 100
     }
   ]
 }
