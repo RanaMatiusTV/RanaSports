@@ -10,9 +10,10 @@ export async function onRequestGet({request,env,params}){
  let html=await base.text();
  if(!html.includes('<base href="/">'))html=html.replace('<head>','<head><base href="/">');
  const localCompact=/^.+-s\d{8}-[a-f0-9]{16}$/.test(slug);
- if(!localCompact){
+ const sourceSlug=slug==='urgente-traspaso-mando-independiente-s20261217-575013439f3c00b4'?'urgente-e213ed3a':slug;
+ if(!localCompact||sourceSlug!==slug){
   try{
-   const source=await fetch(origin+'/futbol/'+slug+'/',{signal:AbortSignal.timeout(5000)});
+   const source=await fetch(origin+'/futbol/'+sourceSlug+'/',{signal:AbortSignal.timeout(5000)});
    if(source.ok&&new URL(source.url).origin===origin){
     const body=await source.text();
     const tokenMatch=body.match(new RegExp('window\\.RS_ARTICLE_ID=('+jsonString+')'));
