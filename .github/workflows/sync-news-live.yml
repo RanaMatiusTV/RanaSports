@@ -63,7 +63,7 @@ jobs:
               expected_title = None
           elif expected_title and re.fullmatch(r'\d{1,2}/\d{1,2}/\d{4}\s+\d{1,2}:\d{2}(?::\d{2})?(?:\s+art)?\.?', expected_title):
               expected_title = None
-          # Each K/S entry belongs to the immediately preceding EXPECTED_TITLE.
+          # Each H/K/S entry belongs to the immediately preceding EXPECTED_TITLE.
           # Last entry for a title/column wins when a pulse contains corrections.
           expected_media = {}
           media_title = None
@@ -71,9 +71,9 @@ jobs:
               if line.startswith('EXPECTED_TITLE|'):
                   media_title = line.split('|', 1)[1].strip().casefold()
                   continue
-              media = re.fullmatch(r'([KS])\d+\|(.*)', line)
+              media = re.fullmatch(r'([HKS])\d+\|(.*)', line)
               if media and media_title:
-                  col = 10 if media.group(1) == 'K' else 18
+                  col = {'H': 7, 'K': 10, 'S': 18}[media.group(1)]
                   expected_media[(media_title, col)] = media.group(2).strip()
 
           def missing_media(rows):
@@ -82,7 +82,7 @@ jobs:
                   if len(row) < 5:
                       continue
                   title = row[4].strip().casefold()
-                  for col in (10, 18):
+                  for col in (7, 10, 18):
                       actual.setdefault((title, col), set()).add(row[col].strip() if len(row) > col else '')
               return [key for key, url in expected_media.items() if url not in actual.get(key, set())]
 
@@ -375,7 +375,7 @@ jobs:
               item = re.match(r'^\s*(?:EXPECTED_TITLE\||[0-9]{3,6}\s+)(.+?)\s*$', line)
               if item:
                   required_titles.add(item.group(1).strip().casefold())
-          # Each K/S entry belongs to the immediately preceding EXPECTED_TITLE.
+          # Each H/K/S entry belongs to the immediately preceding EXPECTED_TITLE.
           # Last entry for a title/column wins when a pulse contains corrections.
           expected_media = {}
           media_title = None
@@ -383,9 +383,9 @@ jobs:
               if line.startswith('EXPECTED_TITLE|'):
                   media_title = line.split('|', 1)[1].strip().casefold()
                   continue
-              media = re.fullmatch(r'([KS])\d+\|(.*)', line)
+              media = re.fullmatch(r'([HKS])\d+\|(.*)', line)
               if media and media_title:
-                  col = 10 if media.group(1) == 'K' else 18
+                  col = {'H': 7, 'K': 10, 'S': 18}[media.group(1)]
                   expected_media[(media_title, col)] = media.group(2).strip()
 
           def missing_media(rows):
@@ -394,7 +394,7 @@ jobs:
                   if len(row) < 5:
                       continue
                   title = row[4].strip().casefold()
-                  for col in (10, 18):
+                  for col in (7, 10, 18):
                       actual.setdefault((title, col), set()).add(row[col].strip() if len(row) > col else '')
               return [key for key, url in expected_media.items() if url not in actual.get(key, set())]
 
