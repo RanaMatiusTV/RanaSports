@@ -1,6 +1,24 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/natacion/agostina-hein-afronta-los-200-y-8145b51c/": {
+      "account": "sports",
+      "title": "AGOSTINA HEIN AFRONTA LOS 200 Y 400 METROS LIBRE EN EL ARGENTINO OPEN",
+      "articleDate": "2026-12-17T11:13:00.000Z",
+      "dueAt": "2026-12-17T13:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b23df1cce32c16b473d543c",
+      "createdAt": "2026-12-17T13:09:48.674Z"
+    },
+    "https://ranasports.com.ar/futbol/luis-enrique-alcanzo-a-bianchi-3f56b268/": {
+      "account": "sports",
+      "title": "LUIS ENRIQUE ALCANZÓ A BIANCHI CON TRES TÍTULOS MUNDIALES DE CLUBES",
+      "articleDate": "2026-12-17T11:38:00.000Z",
+      "dueAt": "2026-12-17T13:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b23df1b85b0c3dcb136cd46",
+      "createdAt": "2026-12-17T13:09:47.285Z"
+    },
     "https://ranasports.com.ar/copa-del-rey/cuti-romero-abrio-la-goleada-ca6f2de6/": {
       "account": "sports",
       "title": "CUTI ROMERO ABRIÓ LA GOLEADA DEL ATLÉTICO DE MADRID EN LA COPA DEL REY",
@@ -4824,22 +4842,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae3045ef66393dd5697e17e",
       "createdAt": "2026-10-29T08:31:27.073Z"
-    },
-    "https://ranasports.com.ar/formula-2/lando-norris-tendra-su-propio-equipo-en-la-formula-2-desde-2027/": {
-      "account": "f1",
-      "title": "LANDO NORRIS TENDRÁ SU PROPIO EQUIPO EN LA FÓRMULA 2 DESDE 2027",
-      "dueAt": "2026-10-29T02:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae2a601411377cb91aec58c",
-      "createdAt": "2026-10-29T01:48:49.848Z"
-    },
-    "https://ranasports.com.ar/futbol/gaudio-prometio-una-ciudad-roja-y-confirmo-a-burdisso-como-asesor/": {
-      "account": "main",
-      "title": "GAUDIO PROMETIÓ UNA “CIUDAD ROJA” Y CONFIRMÓ A BURDISSO COMO ASESOR",
-      "dueAt": "2026-10-29T01:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae2a6017a72c9efac0eff8d",
-      "createdAt": "2026-10-29T01:48:49.501Z"
     }
   },
   "nextAt": {
