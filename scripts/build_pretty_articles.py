@@ -169,6 +169,12 @@ def main():
     touched = []
     for when, token, row, category in sorted(articles(), key=lambda item: (item[0], item[1])):
         sport = folder_for(category)
+        # Preserve the shared URL after correcting this published F1 headline.
+        if (sport == "f1" and when.strftime("%Y-%m-%d %H:%M") == "2026-12-16 18:36"
+                and row.get("url nota") == "https://tn.com.ar/deportes/formula-1/2026/12/16/la-formula-1-recopilo-las-mejores-maniobras-de-franco-colapinto-en-la-temporada-y-lo-bautizo-como-el-maestro-de-la-salvacion/"
+                and row["titulo"] == "COLAPINTO, EL “MAESTRO DE LAS SALVADAS” PARA LA FÓRMULA 1"):
+            mapping[token] = "/f1/la-formula-1-destaco-las-3c7b8fec/"
+            used.add(mapping[token])
         old_path = mapping.get(token)
         # Historical SEO repair: preserve existing URLs and editorial HTML.\n        if when.date() < CUTOFF:\n            if not old_path:\n                continue\n            dest = Path(old_path.lstrip("/")) / "index.html"\n            if not dest.is_file():\n                continue\n            existing = dest.read_text(encoding="utf-8")\n            if re.search(r'"@type"\s*:\s*"NewsArticle"', existing):\n                continue\n            canonical = BASE + old_path\n            if ('rel="canonical" href="' + canonical + '"') not in existing or "</head>" not in existing:\n                continue\n            generated = page_markup(template, token, row, when, old_path).decode("utf-8")\n            schema = re.search(r'<script id="articleSchema" type="application/ld\+json">.*?</script>', generated, re.S)\n            if schema and write_if_different(dest, existing.replace("</head>", schema.group(0) + "\\n</head>", 1).encode("utf-8")):\n                touched.append(str(dest))\n            continue
         if not old_path or old_path.split("/")[1] != sport or len(old_path.strip("/").split("/", 1)[1]) > 41:
