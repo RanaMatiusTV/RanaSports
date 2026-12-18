@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-17T23:53:12.823Z",
+  "updatedAt": "2026-12-18T05:18:45.156Z",
   "trends": [
     {
-      "query": "cuanto dura doomsday",
-      "startedAt": "2026-12-17T23:30:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "contaminación hídrica",
-      "startedAt": "2026-12-17T23:20:00.000Z",
+      "query": "hay escena post credito en doomsday",
+      "startedAt": "2026-12-18T04:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "david coulthard",
-      "startedAt": "2026-12-17T23:10:00.000Z",
+      "query": "avengers",
+      "startedAt": "2026-12-18T04:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "avengers secret wars",
+      "startedAt": "2026-12-18T03:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "garnacho",
-      "startedAt": "2026-12-17T23:10:00.000Z",
+      "query": "canal 13",
+      "startedAt": "2026-12-18T03:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "juzgado",
+      "startedAt": "2026-12-18T03:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "manu ginobili",
+      "startedAt": "2026-12-18T02:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "marta fort",
+      "startedAt": "2026-12-18T02:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "ámbito financiero",
+      "startedAt": "2026-12-18T02:10:00.000Z",
       "volume": 100
     },
     {
-      "query": "recibo de sueldo",
-      "startedAt": "2026-12-17T22:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "frente frío",
-      "startedAt": "2026-12-17T22:20:00.000Z",
+      "query": "carmen barbieri",
+      "startedAt": "2026-12-18T01:50:00.000Z",
       "volume": 1000
     },
     {
-      "query": "automóvil",
-      "startedAt": "2026-12-17T22:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "posiciones de ajax de ámsterdam contra getafe cf",
-      "startedAt": "2026-12-17T22:10:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "recopa sudamericana",
-      "startedAt": "2026-12-17T22:00:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "pesaje parense de manos",
-      "startedAt": "2026-12-17T22:00:00.000Z",
+      "query": "rocio robles",
+      "startedAt": "2026-12-18T01:50:00.000Z",
       "volume": 200
     }
   ]
