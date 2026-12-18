@@ -1624,3 +1624,7 @@ EXPECTED_TITLE|EL GRAN PREMIO DE LAS VEGAS FUE ELEGIDO COMO LA CARRERA FAVORITA 
 K6747|https://www.youtube.com/watch?v=Vyk_6bNm7lo
 EXPECTED_TITLE|TEVEZ SUBIÓ AL OBELISCO Y PATEÓ PENALES CON INVITADOS A SU DESPEDIDA
 K6748|https://www.youtube.com/watch?v=ew7ZozuJWLo
+
+# 2026-12-18 ART | alta de Tagliafico, hora de fuente 12:19
+EXPECTED_TITLE|RIVER AVANZÓ POR NICOLÁS TAGLIAFICO, PERO SU LLEGADA NO ESTÁ CONFIRMADA
+H6751|https://upload.wikimedia.org/wikipedia/commons/f/f1/Tagliafico_with_Lyon_in_2022.png?download=1
