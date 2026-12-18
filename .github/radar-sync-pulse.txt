@@ -1522,3 +1522,18 @@ EXPECTED_TITLE|VERSTAPPEN SE EMOCIONÓ CON EL VIDEO DE DESPEDIDA DE LAMBIASE
 SECOND_EMBED|6685|17/12/2026|VERSTAPPEN SE EMOCIONÓ CON EL VIDEO DE DESPEDIDA DE LAMBIASE|https://x.com/FormulaArgOK/status/2133539375925412252
 EXPECTED_TITLE|ADRIAN SUTIL FUE A JUICIO POR UN PRESUNTO FRAUDE DE 48 MILLONES DE EUROS
 H6725|https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Adrian_Sutil.jpg/960px-Adrian_Sutil.jpg
+
+2026-12-17 ART | Noticias extraordinarias solicitadas a las 23:39 | 6 altas verificadas (6728–6733)
+EXPECTED_TITLE|SPORTSBET DIJO QUE NO ADELANTÓ PAGOS Y QUE NO SEGUIRÁ COMO SPONSOR DE INDEPENDIENTE
+H6728|https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b244f7e7b68c6f314d402c0/facebook?v=dfecc2500afbf7c455849109118ec99a&s=f1ff38b8ba4c8fda65d2282f20cb4031
+EXPECTED_TITLE|CONFIRMARON EL HORARIO Y LOS INVITADOS PARA LA DESPEDIDA DE CARLOS TEVEZ
+H6729|https://tn.com.ar/resizer/v2/despedida-de-carlos-tevez-la-lista-de-jugadores-confirmados-para-el-partido-en-la-bombonera-foto-ap-E2HN5WEZDRFQ5BDOQ5VYGW3SIM.jpg?auth=b2e0ccbef44ad491a99a1519a7cc880b88e67d44e50c07117feab1a9b9b76abe&width=1023
+EXPECTED_TITLE|MÓDICA VALORÓ SU AÑO EN GIMNASIA DE MENDOZA Y DEJÓ ABIERTA LA PUERTA A VOLVER A CENTRAL
+H6730|https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b2487797b68c6f314d61532/facebook?v=2e83fb1ae9360dcbaf30b473fa4ff36c&s=d945cdae16a827150c9d0d1d32f5327e
+K6730|https://x.com/DSportsRadio/status/2133724175038550208
+EXPECTED_TITLE|BRIGHTON EMPATÓ CON PANATHINAIKOS Y PASÓ DIRECTO A OCTAVOS DE LA CONFERENCE LEAGUE
+H6731|https://e0.365dm.com/26/12/1600x900/skysports-brighton-fc_7436047.jpg?20261217205531&outputformat=webp
+EXPECTED_TITLE|LA FIFA NOMBRÓ A FRANCISCO BARBOSA COMO ASESOR DE GIANNI INFANTINO
+H6732|https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b247c057b68c6f314d5b353/facebook?v=acf5559e4c42a0226a6cc26771a45826&s=e6f7618a34bf43ecc87747786709b975
+EXPECTED_TITLE|SMEDLEY DIJO QUE LA SALIDA DE VASSEUR NO CIERRA LA CHANCE DE HAMILTON DE PELEAR OTRO TÍTULO
+H6733|https://images.ps-aws.com/c?url=https%3A%2F%2Fd3cm515ijfiu6w.cloudfront.net%2Fwp-content%2Fuploads%2F2026%2F11%2F22093046%2Ffred-vasseur-ferrar-las-vegas.jpg
