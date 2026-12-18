@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-18T05:18:45.156Z",
+  "updatedAt": "2026-12-18T11:37:48.210Z",
   "trends": [
     {
-      "query": "hay escena post credito en doomsday",
-      "startedAt": "2026-12-18T04:20:00.000Z",
+      "query": "viento",
+      "startedAt": "2026-12-18T11:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "avengers",
-      "startedAt": "2026-12-18T04:10:00.000Z",
+      "query": "desaparición de loan peña",
+      "startedAt": "2026-12-18T11:10:00.000Z",
       "volume": 100
     },
     {
-      "query": "avengers secret wars",
-      "startedAt": "2026-12-18T03:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "canal 13",
-      "startedAt": "2026-12-18T03:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "juzgado",
-      "startedAt": "2026-12-18T03:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "manu ginobili",
-      "startedAt": "2026-12-18T02:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "marta fort",
-      "startedAt": "2026-12-18T02:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "ámbito financiero",
-      "startedAt": "2026-12-18T02:10:00.000Z",
+      "query": "la capital",
+      "startedAt": "2026-12-18T11:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "carmen barbieri",
-      "startedAt": "2026-12-18T01:50:00.000Z",
-      "volume": 1000
+      "query": "clima mendoza",
+      "startedAt": "2026-12-18T10:40:00.000Z",
+      "volume": 200
     },
     {
-      "query": "rocio robles",
-      "startedAt": "2026-12-18T01:50:00.000Z",
+      "query": "aire de santa fe",
+      "startedAt": "2026-12-18T10:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "el chalten",
+      "startedAt": "2026-12-18T09:30:00.000Z",
       "volume": 200
+    },
+    {
+      "query": "sofia bonelli",
+      "startedAt": "2026-12-18T09:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "bono",
+      "startedAt": "2026-12-18T09:10:00.000Z",
+      "volume": 5000
+    },
+    {
+      "query": "pronostico santa fe",
+      "startedAt": "2026-12-18T09:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "la nación",
+      "startedAt": "2026-12-18T09:00:00.000Z",
+      "volume": 100
     }
   ]
 }
