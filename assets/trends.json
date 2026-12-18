@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-18T11:37:48.210Z",
+  "updatedAt": "2026-12-18T16:56:00.871Z",
   "trends": [
     {
-      "query": "viento",
-      "startedAt": "2026-12-18T11:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "desaparición de loan peña",
-      "startedAt": "2026-12-18T11:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "la capital",
-      "startedAt": "2026-12-18T11:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "clima mendoza",
-      "startedAt": "2026-12-18T10:40:00.000Z",
+      "query": "pablo guede",
+      "startedAt": "2026-12-18T16:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "aire de santa fe",
-      "startedAt": "2026-12-18T10:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "el chalten",
-      "startedAt": "2026-12-18T09:30:00.000Z",
+      "query": "kasımpaşa - fenerbahçe",
+      "startedAt": "2026-12-18T16:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "sofia bonelli",
-      "startedAt": "2026-12-18T09:30:00.000Z",
-      "volume": 100
+      "query": "cruz del eje",
+      "startedAt": "2026-12-18T15:40:00.000Z",
+      "volume": 200
     },
     {
-      "query": "bono",
-      "startedAt": "2026-12-18T09:10:00.000Z",
-      "volume": 5000
+      "query": "japón",
+      "startedAt": "2026-12-18T15:30:00.000Z",
+      "volume": 1000
     },
     {
-      "query": "pronostico santa fe",
-      "startedAt": "2026-12-18T09:10:00.000Z",
-      "volume": 100
+      "query": "cuti romero",
+      "startedAt": "2026-12-18T15:30:00.000Z",
+      "volume": 200
     },
     {
-      "query": "la nación",
-      "startedAt": "2026-12-18T09:00:00.000Z",
-      "volume": 100
+      "query": "mariano werner",
+      "startedAt": "2026-12-18T15:20:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "tagliafico",
+      "startedAt": "2026-12-18T14:50:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "arresto",
+      "startedAt": "2026-12-18T14:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "rodrigo de paul",
+      "startedAt": "2026-12-18T14:20:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "18 de diciembre",
+      "startedAt": "2026-12-18T14:10:00.000Z",
+      "volume": 1000
     }
   ]
 }
