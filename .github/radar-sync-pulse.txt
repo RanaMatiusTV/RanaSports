@@ -1632,3 +1632,8 @@ H6751|https://upload.wikimedia.org/wikipedia/commons/f/f1/Tagliafico_with_Lyon_i
 # 2026-12-18 ART | edición de Tagliafico en RanaRojo (12:19)
 EXPECTED_TITLE|TAGLIAFICO: RIVER AVANZÓ Y EL REGRESO A INDEPENDIENTE SIGUE SIN DEFINICIÓN
 H6752|https://upload.wikimedia.org/wikipedia/commons/f/f1/Tagliafico_with_Lyon_in_2022.png?download=1
+
+# 2026-12-18 ART | Abonos 2027 de Independiente (18:05)
+EXPECTED_TITLE|INDEPENDIENTE: PRECIOS DE LOS ABONOS 2027 Y CÓMO RENOVAR HASTA EL 24 DE DICIEMBRE
+H6753|https://clubaindependiente.com.ar/img/noticias/2026/g/aboonos_2027_cai._we.jpg__1_.jpeg
+K6753|https://ranasports.com.ar/assets/graphics/independiente-abonos-2027-precios-renovacion.svg
