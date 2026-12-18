@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-18T16:56:00.871Z",
+  "updatedAt": "2026-12-18T21:08:15.059Z",
   "trends": [
     {
-      "query": "pablo guede",
-      "startedAt": "2026-12-18T16:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "kasımpaşa - fenerbahçe",
-      "startedAt": "2026-12-18T16:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "cruz del eje",
-      "startedAt": "2026-12-18T15:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "japón",
-      "startedAt": "2026-12-18T15:30:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "cuti romero",
-      "startedAt": "2026-12-18T15:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "mariano werner",
-      "startedAt": "2026-12-18T15:20:00.000Z",
+      "query": "nestor lopez",
+      "startedAt": "2026-12-18T20:50:00.000Z",
       "volume": 500
     },
     {
-      "query": "tagliafico",
-      "startedAt": "2026-12-18T14:50:00.000Z",
+      "query": "jagger herrera",
+      "startedAt": "2026-12-18T20:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "andoni",
+      "startedAt": "2026-12-18T20:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "clima comodoro rivadavia",
+      "startedAt": "2026-12-18T20:40:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "inter de milán",
+      "startedAt": "2026-12-18T20:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "us lecce contra inter milan",
+      "startedAt": "2026-12-18T20:10:00.000Z",
       "volume": 2000
     },
     {
-      "query": "arresto",
-      "startedAt": "2026-12-18T14:50:00.000Z",
+      "query": "inter milan",
+      "startedAt": "2026-12-18T20:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "rodrigo de paul",
-      "startedAt": "2026-12-18T14:20:00.000Z",
-      "volume": 500
+      "query": "matías galarza",
+      "startedAt": "2026-12-18T19:50:00.000Z",
+      "volume": 200
     },
     {
-      "query": "18 de diciembre",
-      "startedAt": "2026-12-18T14:10:00.000Z",
-      "volume": 1000
+      "query": "clima santiago del estero",
+      "startedAt": "2026-12-18T19:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "kick",
+      "startedAt": "2026-12-18T19:10:00.000Z",
+      "volume": 5000
     }
   ]
 }
