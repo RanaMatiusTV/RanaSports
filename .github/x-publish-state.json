@@ -1,6 +1,33 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/tagliafico-cdd5bc90/": {
+      "account": "main",
+      "title": "TAGLIAFICO: RIVER AVANZÓ Y EL REGRESO A INDEPENDIENTE SIGUE SIN DEFINICIÓN",
+      "articleDate": "2026-12-18T15:19:00.000Z",
+      "dueAt": "2026-12-18T21:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b25a1101b94594abeb446f6",
+      "createdAt": "2026-12-18T21:09:36.821Z"
+    },
+    "https://ranasports.com.ar/futbol/tevez-subio-al-obelisco-y-pateo-daad3e80/": {
+      "account": "sports",
+      "title": "TEVEZ SUBIÓ AL OBELISCO Y PATEÓ PENALES CON INVITADOS A SU DESPEDIDA",
+      "articleDate": "2026-12-18T16:10:00.000Z",
+      "dueAt": "2026-12-18T21:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b25a10f1b94594abeb446f5",
+      "createdAt": "2026-12-18T21:09:36.046Z"
+    },
+    "https://ranasports.com.ar/f1/irvine-pidio-que-ferrari-no-3f87cc82/": {
+      "account": "f1",
+      "title": "IRVINE PIDIÓ QUE FERRARI NO DEFINA UN NÚMERO UNO ENTRE HAMILTON Y LECLERC",
+      "articleDate": "2026-12-18T16:34:00.000Z",
+      "dueAt": "2026-12-18T21:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b25a10e54df89886e626635",
+      "createdAt": "2026-12-18T21:09:35.016Z"
+    },
     "https://ranasports.com.ar/mundial-2030/netflix-transmitira-los-f09a75d0/": {
       "account": "sports",
       "title": "NETFLIX TRANSMITIRÁ LOS MUNDIALES 2030 Y 2034 EN ESTADOS UNIDOS",
@@ -4836,30 +4863,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae3ec986385db216a193d06",
       "createdAt": "2026-10-30T01:02:16.170Z"
-    },
-    "https://ranasports.com.ar/futbol/enzo-fernandez-revelo-la-charla-de-messi-antes-de-la-final-y-nego-teorias-conspirativas/": {
-      "account": "sports",
-      "title": "ENZO FERNÁNDEZ REVELÓ LA CHARLA DE MESSI ANTES DE LA FINAL Y NEGÓ TEORÍAS CONSPIRATIVAS",
-      "dueAt": "2026-10-30T01:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae3ec962782e7f331c50ae7",
-      "createdAt": "2026-10-30T01:02:14.951Z"
-    },
-    "https://ranasports.com.ar/futbol/nico-williams-revelo-que-un-empujon-de-molina-fue-clave-en-la-final-del-mundial/": {
-      "account": "sports",
-      "title": "NICO WILLIAMS REVELÓ QUE UN EMPUJÓN DE MOLINA FUE CLAVE EN LA FINAL DEL MUNDIAL",
-      "dueAt": "2026-10-30T01:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae3ec954b8768bfb2d0f259",
-      "createdAt": "2026-10-30T01:02:14.142Z"
-    },
-    "https://ranasports.com.ar/futbol/avalos-se-destaca-en-olimpia-tras-su-paso-por-independiente/": {
-      "account": "main",
-      "title": "ÁVALOS SE DESTACA EN OLIMPIA TRAS SU PASO POR INDEPENDIENTE",
-      "dueAt": "2026-10-29T21:10:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae3b5e0397c2ef8f3460aff",
-      "createdAt": "2026-10-29T21:08:48.676Z"
     }
   },
   "nextAt": {
