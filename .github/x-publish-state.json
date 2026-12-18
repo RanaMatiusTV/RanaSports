@@ -1,6 +1,42 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/mundial-2030/netflix-transmitira-los-f09a75d0/": {
+      "account": "sports",
+      "title": "NETFLIX TRANSMITIRÁ LOS MUNDIALES 2030 Y 2034 EN ESTADOS UNIDOS",
+      "articleDate": "2026-12-17T22:00:00.000Z",
+      "dueAt": "2026-12-18T03:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2498c0fe56bf747ce0d148",
+      "createdAt": "2026-12-18T02:21:52.954Z"
+    },
+    "https://ranasports.com.ar/futbol/gustavo-alvarez-se-sumo-a-los-22be3831/": {
+      "account": "main",
+      "title": "GUSTAVO ÁLVAREZ SE SUMÓ A LOS CANDIDATOS PARA DIRIGIR A INDEPENDIENTE",
+      "articleDate": "2026-12-17T22:04:00.000Z",
+      "dueAt": "2026-12-18T02:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2498bffe56bf747ce0d146",
+      "createdAt": "2026-12-18T02:21:51.673Z"
+    },
+    "https://ranasports.com.ar/futbol/velez-y-gustavo-quinteros-14d3dff8/": {
+      "account": "sports",
+      "title": "VÉLEZ Y GUSTAVO QUINTEROS ALCANZARON UN ACUERDO DE PALABRA",
+      "articleDate": "2026-12-17T23:37:00.000Z",
+      "dueAt": "2026-12-18T02:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2498be9ad967ec1ee6eb67",
+      "createdAt": "2026-12-18T02:21:50.362Z"
+    },
+    "https://ranasports.com.ar/real-madrid/tebas-dijo-que-laliga-trabaja-d345252e/": {
+      "account": "sports",
+      "title": "TEBAS DIJO QUE LALIGA TRABAJA PARA QUE EL REAL MADRID VUELVA A LA TV CHINA",
+      "articleDate": "2026-12-18T00:11:00.000Z",
+      "dueAt": "2026-12-18T02:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2498bd51188606e60a4766",
+      "createdAt": "2026-12-18T02:21:49.897Z"
+    },
     "https://ranasports.com.ar/recopa-sudamericana/confirmaron-las-fechas-de-boca-146b15b6/": {
       "account": "sports",
       "title": "CONFIRMARON LAS FECHAS DE BOCA Y PALMEIRAS POR LA RECOPA SUDAMERICANA",
@@ -4824,39 +4860,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae3b5e0397c2ef8f3460aff",
       "createdAt": "2026-10-29T21:08:48.676Z"
-    },
-    "https://ranasports.com.ar/boca/arruabarrena-mezclo-el-equipo-y-mantiene-dos-dudas-en-el-ataque-de-boca-para-el-superclasico/": {
-      "account": "sports",
-      "title": "ARRUABARRENA MEZCLÓ EL EQUIPO Y MANTIENE DOS DUDAS EN EL ATAQUE DE BOCA PARA EL SUPERCLÁSICO",
-      "dueAt": "2026-10-29T22:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae3b5e0d62dd708c6d9869d",
-      "createdAt": "2026-10-29T21:08:48.318Z"
-    },
-    "https://ranasports.com.ar/futbol/zeballos-sumo-minutos-en-la-goleada-que-sufrio-monza-y-sigue-sin-afianzarse-en-italia/": {
-      "account": "sports",
-      "title": "ZEBALLOS SUMÓ MINUTOS EN LA GOLEADA QUE SUFRIÓ MONZA Y SIGUE SIN AFIANZARSE EN ITALIA",
-      "dueAt": "2026-10-29T22:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae3b5df397c2ef8f3460ad4",
-      "createdAt": "2026-10-29T21:08:47.691Z"
-    },
-    "https://ranasports.com.ar/f1/cadillac-renovo-a-checo-perez-hasta-2029-en-la-formula-1/": {
-      "account": "f1",
-      "title": "CADILLAC RENOVÓ A CHECO PÉREZ HASTA 2029 EN LA FÓRMULA 1",
-      "dueAt": "2026-10-29T21:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae3ad1574dca2a545c5c805",
-      "createdAt": "2026-10-29T20:31:17.825Z",
-      "formattedFor": "https://ranasports.com.ar/f1/cadillac-renovo-a-checo-perez-hasta-2029-en-la-formula-1/"
-    },
-    "https://ranasports.com.ar/f1/colapinto-cedera-su-alpine-a-mini-en-una-practica-record-en-mexico/": {
-      "account": "f1",
-      "title": "COLAPINTO CEDERÁ SU ALPINE A MINÌ EN UNA PRÁCTICA RÉCORD EN MÉXICO",
-      "dueAt": "2026-10-29T20:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae3ad143e03e4917a7c7b92",
-      "createdAt": "2026-10-29T20:31:17.025Z"
     }
   },
   "nextAt": {
