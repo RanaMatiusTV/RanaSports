@@ -1628,3 +1628,7 @@ K6748|https://www.youtube.com/watch?v=ew7ZozuJWLo
 # 2026-12-18 ART | alta de Tagliafico, hora de fuente 12:19
 EXPECTED_TITLE|RIVER AVANZÓ POR NICOLÁS TAGLIAFICO, PERO SU LLEGADA NO ESTÁ CONFIRMADA
 H6751|https://upload.wikimedia.org/wikipedia/commons/f/f1/Tagliafico_with_Lyon_in_2022.png?download=1
+
+# 2026-12-18 ART | edición de Tagliafico en RanaRojo (12:19)
+EXPECTED_TITLE|TAGLIAFICO: RIVER AVANZÓ Y EL REGRESO A INDEPENDIENTE SIGUE SIN DEFINICIÓN
+H6752|https://upload.wikimedia.org/wikipedia/commons/f/f1/Tagliafico_with_Lyon_in_2022.png?download=1
