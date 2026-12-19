@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-19T15:53:38.463Z",
+  "updatedAt": "2026-12-19T19:49:21.093Z",
   "trends": [
     {
-      "query": "bournemouth",
-      "startedAt": "2026-12-19T15:30:00.000Z",
+      "query": "roma vs",
+      "startedAt": "2026-12-19T19:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "scarlett johansson",
-      "startedAt": "2026-12-19T15:10:00.000Z",
+      "query": "lilia lemoine",
+      "startedAt": "2026-12-19T19:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "tini",
-      "startedAt": "2026-12-19T14:40:00.000Z",
+      "query": "horacio rosatti",
+      "startedAt": "2026-12-19T19:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "roma fc",
+      "startedAt": "2026-12-19T19:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "valencia c. f. - rcd espanyol",
-      "startedAt": "2026-12-19T14:30:00.000Z",
+      "query": "fondo monetario internacional",
+      "startedAt": "2026-12-19T19:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "barco",
+      "startedAt": "2026-12-19T19:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "serie a",
+      "startedAt": "2026-12-19T19:10:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "condena",
+      "startedAt": "2026-12-19T19:10:00.000Z",
       "volume": 500
     },
     {
-      "query": "recoleta",
-      "startedAt": "2026-12-19T14:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "leeds - fulham",
-      "startedAt": "2026-12-19T14:20:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "manchester city - hull city",
-      "startedAt": "2026-12-19T14:10:00.000Z",
+      "query": "barcelona - real sociedad",
+      "startedAt": "2026-12-19T19:00:00.000Z",
       "volume": 10000
     },
     {
-      "query": "leverkusen - frankfurt",
-      "startedAt": "2026-12-19T14:00:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "sassuolo - parma",
-      "startedAt": "2026-12-19T13:50:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "dolarización",
-      "startedAt": "2026-12-19T13:50:00.000Z",
-      "volume": 200
+      "query": "roma - juventus",
+      "startedAt": "2026-12-19T19:00:00.000Z",
+      "volume": 2000
     }
   ]
 }
