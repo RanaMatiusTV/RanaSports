@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-19T19:49:21.093Z",
+  "updatedAt": "2026-12-19T23:00:01.241Z",
   "trends": [
     {
-      "query": "roma vs",
-      "startedAt": "2026-12-19T19:30:00.000Z",
+      "query": "el litoral",
+      "startedAt": "2026-12-19T22:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "lilia lemoine",
-      "startedAt": "2026-12-19T19:30:00.000Z",
+      "query": "colom",
+      "startedAt": "2026-12-19T22:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "horacio rosatti",
-      "startedAt": "2026-12-19T19:30:00.000Z",
+      "query": "supercopa argentina",
+      "startedAt": "2026-12-19T22:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "roma fc",
-      "startedAt": "2026-12-19T19:20:00.000Z",
+      "query": "river plate - belgrano",
+      "startedAt": "2026-12-19T22:20:00.000Z",
+      "volume": 200000
+    },
+    {
+      "query": "lago superior",
+      "startedAt": "2026-12-19T22:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "fondo monetario internacional",
-      "startedAt": "2026-12-19T19:20:00.000Z",
-      "volume": 100
+      "query": "posiciones de fc barcelona contra real sociedad",
+      "startedAt": "2026-12-19T22:10:00.000Z",
+      "volume": 5000
     },
     {
-      "query": "barco",
-      "startedAt": "2026-12-19T19:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "serie a",
-      "startedAt": "2026-12-19T19:10:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "condena",
-      "startedAt": "2026-12-19T19:10:00.000Z",
+      "query": "lucas beltrán",
+      "startedAt": "2026-12-19T22:10:00.000Z",
       "volume": 500
     },
     {
-      "query": "barcelona - real sociedad",
-      "startedAt": "2026-12-19T19:00:00.000Z",
-      "volume": 10000
+      "query": "colo",
+      "startedAt": "2026-12-19T21:50:00.000Z",
+      "volume": 200
     },
     {
-      "query": "roma - juventus",
-      "startedAt": "2026-12-19T19:00:00.000Z",
-      "volume": 2000
+      "query": "nazareno solis",
+      "startedAt": "2026-12-19T21:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "enero",
+      "startedAt": "2026-12-19T21:40:00.000Z",
+      "volume": 200
     }
   ]
 }
