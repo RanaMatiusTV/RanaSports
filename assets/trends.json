@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-19T00:28:09.171Z",
+  "updatedAt": "2026-12-19T05:44:21.710Z",
   "trends": [
     {
-      "query": "flor vigna",
-      "startedAt": "2026-12-19T00:10:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "wizards - knicks",
-      "startedAt": "2026-12-19T00:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "amoníaco",
-      "startedAt": "2026-12-19T00:00:00.000Z",
+      "query": "alerta roja",
+      "startedAt": "2026-12-19T04:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "la velada del año",
-      "startedAt": "2026-12-18T23:40:00.000Z",
+      "query": "clima trelew",
+      "startedAt": "2026-12-19T04:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "raptors - warriors",
-      "startedAt": "2026-12-18T23:20:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "julián santero",
-      "startedAt": "2026-12-18T23:10:00.000Z",
+      "query": "gaspi",
+      "startedAt": "2026-12-19T04:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "velada del año",
-      "startedAt": "2026-12-18T23:10:00.000Z",
+      "query": "knockout",
+      "startedAt": "2026-12-19T04:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "grizzlies - rockets",
+      "startedAt": "2026-12-19T03:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "delicia mamani desaparecida",
+      "startedAt": "2026-12-19T02:50:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "brunenger accidente",
+      "startedAt": "2026-12-19T02:50:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "recopa sudamericana",
+      "startedAt": "2026-12-19T02:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "geneviève bujold",
-      "startedAt": "2026-12-18T22:50:00.000Z",
+      "query": "china",
+      "startedAt": "2026-12-19T02:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "cristina fernández de kirchner",
-      "startedAt": "2026-12-18T22:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "belgrano vs river",
-      "startedAt": "2026-12-18T22:30:00.000Z",
-      "volume": 500
+      "query": "alvaro montoro",
+      "startedAt": "2026-12-19T02:30:00.000Z",
+      "volume": 100
     }
   ]
 }
