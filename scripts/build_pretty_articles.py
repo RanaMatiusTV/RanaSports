@@ -189,6 +189,14 @@ def main():
             mapping.pop(previous, None)
             mapping[token] = "/futbol/urgente-e213ed3a/"
             used.add(mapping[token])
+        # Preserve the published slug when the original fight time is restored.
+        if (sport == "boxeo" and when.strftime("%Y-%m-%d %H:%M") == "2026-12-18 21:57"
+                and row.get("url nota", "").endswith("-id775593.html")
+                and row["titulo"] == "VECCHIO VENCIÓ A SARMIENTO Y EL FINAL DE PÁRENSE DE MANOS TERMINÓ CON UN CRUCE"):
+            previous = "WyJib3hlbyIsMTc5NzY4NTIwMDAwMCwiVkVDQ0hJTyBWRU5DScOTIEEgU0FSTUlFTlRPIFkgRUwgRklOQUwgREUgUMOBUkVOU0UgREUgTUFOT1MgVEVSTUlOw5MgQ09OIFVOIENSVUNFIl0"
+            if previous in mapping:
+                mapping[token] = mapping[previous]
+                used.add(mapping[token])
         old_path = mapping.get(token)
         # Historical SEO repair: preserve existing URLs and editorial HTML.\n        if when.date() < CUTOFF:\n            if not old_path:\n                continue\n            dest = Path(old_path.lstrip("/")) / "index.html"\n            if not dest.is_file():\n                continue\n            existing = dest.read_text(encoding="utf-8")\n            if re.search(r'"@type"\s*:\s*"NewsArticle"', existing):\n                continue\n            canonical = BASE + old_path\n            if ('rel="canonical" href="' + canonical + '"') not in existing or "</head>" not in existing:\n                continue\n            generated = page_markup(template, token, row, when, old_path).decode("utf-8")\n            schema = re.search(r'<script id="articleSchema" type="application/ld\+json">.*?</script>', generated, re.S)\n            if schema and write_if_different(dest, existing.replace("</head>", schema.group(0) + "\\n</head>", 1).encode("utf-8")):\n                touched.append(str(dest))\n            continue
         if not old_path:
