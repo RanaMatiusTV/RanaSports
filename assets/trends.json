@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-19T11:00:43.044Z",
+  "updatedAt": "2026-12-19T15:53:38.463Z",
   "trends": [
     {
-      "query": "alerta roja",
-      "startedAt": "2026-12-19T04:40:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "clima trelew",
-      "startedAt": "2026-12-19T04:40:00.000Z",
+      "query": "bournemouth",
+      "startedAt": "2026-12-19T15:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "gaspi",
-      "startedAt": "2026-12-19T04:20:00.000Z",
+      "query": "scarlett johansson",
+      "startedAt": "2026-12-19T15:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "tini",
+      "startedAt": "2026-12-19T14:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "knockout",
-      "startedAt": "2026-12-19T04:20:00.000Z",
-      "volume": 100
+      "query": "valencia c. f. - rcd espanyol",
+      "startedAt": "2026-12-19T14:30:00.000Z",
+      "volume": 500
     },
     {
-      "query": "grizzlies - rockets",
-      "startedAt": "2026-12-19T03:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "delicia mamani desaparecida",
-      "startedAt": "2026-12-19T02:50:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "recopa sudamericana",
-      "startedAt": "2026-12-19T02:50:00.000Z",
+      "query": "recoleta",
+      "startedAt": "2026-12-19T14:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "china",
-      "startedAt": "2026-12-19T02:30:00.000Z",
-      "volume": 200
+      "query": "leeds - fulham",
+      "startedAt": "2026-12-19T14:20:00.000Z",
+      "volume": 500
     },
     {
-      "query": "alvaro montoro",
-      "startedAt": "2026-12-19T02:30:00.000Z",
-      "volume": 100
+      "query": "manchester city - hull city",
+      "startedAt": "2026-12-19T14:10:00.000Z",
+      "volume": 10000
     },
     {
-      "query": "heat - clippers",
-      "startedAt": "2026-12-19T02:20:00.000Z",
+      "query": "leverkusen - frankfurt",
+      "startedAt": "2026-12-19T14:00:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "sassuolo - parma",
+      "startedAt": "2026-12-19T13:50:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "dolarización",
+      "startedAt": "2026-12-19T13:50:00.000Z",
       "volume": 200
     }
   ]
