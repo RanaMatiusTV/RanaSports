@@ -1,6 +1,15 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/independiente-c975a2d7/": {
+      "account": "main",
+      "title": "INDEPENDIENTE: PRECIOS DE LOS ABONOS 2027 Y CÓMO RENOVAR HASTA EL 24 DE DICIEMBRE",
+      "articleDate": "2026-12-18T21:05:00.000Z",
+      "dueAt": "2026-12-19T00:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b25d05d2b6ec5ec494bb6b3",
+      "createdAt": "2026-12-19T00:31:25.910Z"
+    },
     "https://ranasports.com.ar/futbol/tagliafico-cdd5bc90/": {
       "account": "main",
       "title": "TAGLIAFICO: RIVER AVANZÓ Y EL REGRESO A INDEPENDIENTE SIGUE SIN DEFINICIÓN",
@@ -4855,14 +4864,6 @@
       "mode": "shareNow",
       "bufferPostId": "6ae4429b4b8768bfb2e58c53",
       "createdAt": "2026-10-30T07:09:17.932Z"
-    },
-    "https://ranasports.com.ar/futbol/prieto-sigue-habilitado-en-argentinos-tras-aclararse-la-amarilla-fantasma/": {
-      "account": "sports",
-      "title": "PRIETO SIGUE HABILITADO EN ARGENTINOS TRAS ACLARARSE LA AMARILLA FANTASMA",
-      "dueAt": "2026-10-30T02:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae3ec986385db216a193d06",
-      "createdAt": "2026-10-30T01:02:16.170Z"
     }
   },
   "nextAt": {
