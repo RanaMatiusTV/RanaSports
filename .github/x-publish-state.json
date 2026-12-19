@@ -1,6 +1,15 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/el-blooper-de-donnarumma-le-regalo-la-pelota-a-ansah-y-el-hull-desconto/": {
+      "account": "sports",
+      "title": "EL BLOOPER DE DONNARUMMA: LE REGALÓ LA PELOTA A ANSAH Y EL HULL DESCONTÓ",
+      "articleDate": "2026-12-19T16:53:00.000Z",
+      "dueAt": "2026-12-19T21:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b26f55aba690c34a1fddaf7",
+      "createdAt": "2026-12-19T21:21:30.306Z"
+    },
     "https://ranasports.com.ar/futbol/gustavo-alvarez-quedo-cerca-de-3bf2442d/": {
       "account": "main",
       "title": "GUSTAVO ÁLVAREZ QUEDÓ CERCA DE SALIR DE LIGA DE QUITO Y SE ACERCÓ A INDEPENDIENTE",
@@ -4858,14 +4867,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae442a0ba1ca51fd3fe6166",
       "createdAt": "2026-10-30T07:09:20.443Z"
-    },
-    "https://ranasports.com.ar/futbol/flamengo-goleo-4-1-a-vasco-y-le-saco-tres-puntos-a-palmeiras-en-brasil/": {
-      "account": "sports",
-      "title": "FLAMENGO GOLEÓ 4-1 A VASCO Y LE SACÓ TRES PUNTOS A PALMEIRAS EN BRASIL",
-      "dueAt": "2026-10-30T07:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae4429f4b8768bfb2e58d05",
-      "createdAt": "2026-10-30T07:09:19.694Z"
     }
   },
   "nextAt": {
