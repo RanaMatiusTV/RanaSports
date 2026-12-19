@@ -1,12 +1,12 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-19T05:44:21.710Z",
+  "updatedAt": "2026-12-19T11:00:43.044Z",
   "trends": [
     {
       "query": "alerta roja",
       "startedAt": "2026-12-19T04:40:00.000Z",
-      "volume": 100
+      "volume": 1000
     },
     {
       "query": "clima trelew",
@@ -34,11 +34,6 @@
       "volume": 2000
     },
     {
-      "query": "brunenger accidente",
-      "startedAt": "2026-12-19T02:50:00.000Z",
-      "volume": 1000
-    },
-    {
       "query": "recopa sudamericana",
       "startedAt": "2026-12-19T02:50:00.000Z",
       "volume": 200
@@ -52,6 +47,11 @@
       "query": "alvaro montoro",
       "startedAt": "2026-12-19T02:30:00.000Z",
       "volume": 100
+    },
+    {
+      "query": "heat - clippers",
+      "startedAt": "2026-12-19T02:20:00.000Z",
+      "volume": 200
     }
   ]
 }
