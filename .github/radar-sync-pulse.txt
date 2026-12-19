@@ -1661,3 +1661,4 @@ S6755|https://ranasports.com.ar/assets/graphics/parense-de-manos-iv-resultados-2
 EXPECTED_TITLE|RIVER Y BELGRANO DEFINEN EL TROFEO DE CAMPEONES EN CÓRDOBA
 H6765|https://www.ligaprofesional.ar/wp-content/uploads/2026/12/IMG_6538.JPG-2-1024x683.jpeg
 CHRONOLOGY_CHECK|VECCHIO VENCIÓ A SARMIENTO Y EL FINAL DE PÁRENSE DE MANOS TERMINÓ CON UN CRUCE|18/12/2026|21:57
+# Portada editorial de River–Belgrano confirmada junto a la cronología de boxeo.
