@@ -197,6 +197,15 @@ def main():
             if previous in mapping:
                 mapping[token] = mapping[previous]
                 used.add(mapping[token])
+        # Editorial updates retain the two original public URLs.
+        editorial_paths = {
+            ("2026-12-17 10:10", "MATÍAS ABALDO SE ACERCA AL ARIS SALÓNICA: QUÉ FALTA PARA SU SALIDA DE INDEPENDIENTE"): "/futbol/matias-abaldo-dejara-cb1168a4/",
+            ("2026-12-17 16:27", "EDUARDO BERIZZO ACORDÓ SU LLEGADA A NEWELL’S Y FALTA EL ANUNCIO"): "/newell-s/eduardo-berizzo-quedo-como-af95637b/",
+        }
+        editorial_path = editorial_paths.get((when.strftime("%Y-%m-%d %H:%M"), row["titulo"]))
+        if editorial_path:
+            mapping[token] = editorial_path
+            used.add(editorial_path)
         old_path = mapping.get(token)
         # Historical SEO repair: preserve existing URLs and editorial HTML.\n        if when.date() < CUTOFF:\n            if not old_path:\n                continue\n            dest = Path(old_path.lstrip("/")) / "index.html"\n            if not dest.is_file():\n                continue\n            existing = dest.read_text(encoding="utf-8")\n            if re.search(r'"@type"\s*:\s*"NewsArticle"', existing):\n                continue\n            canonical = BASE + old_path\n            if ('rel="canonical" href="' + canonical + '"') not in existing or "</head>" not in existing:\n                continue\n            generated = page_markup(template, token, row, when, old_path).decode("utf-8")\n            schema = re.search(r'<script id="articleSchema" type="application/ld\+json">.*?</script>', generated, re.S)\n            if schema and write_if_different(dest, existing.replace("</head>", schema.group(0) + "\\n</head>", 1).encode("utf-8")):\n                touched.append(str(dest))\n            continue
         if not old_path:
