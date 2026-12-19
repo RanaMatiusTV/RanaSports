@@ -4,7 +4,6 @@ import base64
 import csv
 import datetime as dt
 import html
-import hashlib
 import io
 import json
 from pathlib import Path
@@ -43,21 +42,27 @@ def folder_for(category):
     return re.sub(r"[^a-z0-9-]+", "-", category).strip("-") or "mas-deportes"
 
 
-def redirect_html(destination):
-    url = BASE + destination
-    return ('<!doctype html><html lang="es-AR"><head><meta charset="utf-8">'
-            '<meta name="robots" content="noindex,follow">'
-            '<link rel="canonical" href="' + url + '">'
-            '<meta http-equiv="refresh" content="0;url=' + url + '">'
-            '<title>Noticia trasladada | RanaSports</title></head><body>'
-            '<p>Esta noticia cambió de dirección: <a href="' + url + '">abrir noticia</a>.</p>'
-            '</body></html>\n').encode("utf-8")
-
 def slugify(title):
-    first = normalized(title).split(":", 1)[0].split(" | ", 1)[0]
-    first = re.sub(r"\s+a\s+los\s+\d+\s+anos\b.*$", "", first)
-    slug = re.sub(r"[^a-z0-9]+", "-", first).strip("-") or "noticia"
-    return (slug[:32].rsplit("-", 1)[0] or slug[:32]) if len(slug) > 32 else slug
+    # Keep the entire editorial title; normalize accents and punctuation for URLs.
+    return re.sub(r"[^a-z0-9]+", "-", normalized(title)).strip("-") or "noticia"
+
+
+def allocate_path(sport, title, used):
+    slug = slugify(title)
+    path = f"/{sport}/{slug}/"
+    # An exact title collision cannot use the same address. Use a readable
+    # edition label only in that exception, never a hash or a generated number.
+    edition = 0
+    while path in used or (Path(path.lstrip("/")) / "index.html").exists():
+        edition += 1
+        letters = ""
+        serial = edition
+        while serial:
+            serial, letter = divmod(serial - 1, 26)
+            letters = chr(97 + letter) + letters
+        path = f"/{sport}/{slug}-edicion-{letters}/"
+    return path
+
 
 def articles():
     with Path("assets/news-archive.csv").open(encoding="utf-8-sig", newline="") as f:
@@ -186,24 +191,10 @@ def main():
             used.add(mapping[token])
         old_path = mapping.get(token)
         # Historical SEO repair: preserve existing URLs and editorial HTML.\n        if when.date() < CUTOFF:\n            if not old_path:\n                continue\n            dest = Path(old_path.lstrip("/")) / "index.html"\n            if not dest.is_file():\n                continue\n            existing = dest.read_text(encoding="utf-8")\n            if re.search(r'"@type"\s*:\s*"NewsArticle"', existing):\n                continue\n            canonical = BASE + old_path\n            if ('rel="canonical" href="' + canonical + '"') not in existing or "</head>" not in existing:\n                continue\n            generated = page_markup(template, token, row, when, old_path).decode("utf-8")\n            schema = re.search(r'<script id="articleSchema" type="application/ld\+json">.*?</script>', generated, re.S)\n            if schema and write_if_different(dest, existing.replace("</head>", schema.group(0) + "\\n</head>", 1).encode("utf-8")):\n                touched.append(str(dest))\n            continue
-        if not old_path or old_path.split("/")[1] != sport or len(old_path.strip("/").split("/", 1)[1]) > 41:
-            slug = slugify(row["titulo"])
-            digest = hashlib.sha256(token.encode("ascii")).hexdigest()
-            # Avoid recycling even older paths that now contain redirects.
-            path = f"/{sport}/{slug}-{digest[:8]}/"
-            width = 8
-            while path in used or (Path(path.lstrip("/")) / "index.html").exists():
-                width += 2
-                if width > len(digest):
-                    raise RuntimeError("Unable to allocate a unique article path")
-                path = f"/{sport}/{slug}-{digest[:width]}/"
+        if not old_path:
+            path = allocate_path(sport, row["titulo"], used)
             mapping[token] = path
             used.add(path)
-            if old_path:
-                legacy = Path(old_path.lstrip("/")) / "index.html"
-                legacy.parent.mkdir(parents=True, exist_ok=True)
-                if write_if_different(legacy, redirect_html(path)):
-                    touched.append(str(legacy))
         path = mapping[token]
         dest = Path(path.lstrip("/")) / "index.html"
         dest.parent.mkdir(parents=True, exist_ok=True)
