@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-18T21:08:15.059Z",
+  "updatedAt": "2026-12-19T00:28:09.171Z",
   "trends": [
     {
-      "query": "nestor lopez",
-      "startedAt": "2026-12-18T20:50:00.000Z",
+      "query": "flor vigna",
+      "startedAt": "2026-12-19T00:10:00.000Z",
       "volume": 500
     },
     {
-      "query": "jagger herrera",
-      "startedAt": "2026-12-18T20:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "andoni",
-      "startedAt": "2026-12-18T20:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "clima comodoro rivadavia",
-      "startedAt": "2026-12-18T20:40:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "inter de milán",
-      "startedAt": "2026-12-18T20:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "us lecce contra inter milan",
-      "startedAt": "2026-12-18T20:10:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "inter milan",
-      "startedAt": "2026-12-18T20:00:00.000Z",
+      "query": "wizards - knicks",
+      "startedAt": "2026-12-19T00:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "matías galarza",
-      "startedAt": "2026-12-18T19:50:00.000Z",
+      "query": "amoníaco",
+      "startedAt": "2026-12-19T00:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "la velada del año",
+      "startedAt": "2026-12-18T23:40:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "raptors - warriors",
+      "startedAt": "2026-12-18T23:20:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "julián santero",
+      "startedAt": "2026-12-18T23:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "clima santiago del estero",
-      "startedAt": "2026-12-18T19:50:00.000Z",
+      "query": "velada del año",
+      "startedAt": "2026-12-18T23:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "kick",
-      "startedAt": "2026-12-18T19:10:00.000Z",
-      "volume": 5000
+      "query": "geneviève bujold",
+      "startedAt": "2026-12-18T22:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "cristina fernández de kirchner",
+      "startedAt": "2026-12-18T22:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "belgrano vs river",
+      "startedAt": "2026-12-18T22:30:00.000Z",
+      "volume": 500
     }
   ]
 }
