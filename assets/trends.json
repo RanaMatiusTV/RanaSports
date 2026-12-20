@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-20T08:06:45.361Z",
+  "updatedAt": "2026-12-20T14:30:55.232Z",
   "trends": [
     {
-      "query": "a",
-      "startedAt": "2026-12-20T07:00:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "clima concordia",
-      "startedAt": "2026-12-20T05:50:00.000Z",
+      "query": "torino - cagliari",
+      "startedAt": "2026-12-20T14:10:00.000Z",
       "volume": 100
     },
     {
-      "query": "sampacho",
-      "startedAt": "2026-12-20T04:10:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "racing",
-      "startedAt": "2026-12-20T03:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "20 de diciembre",
-      "startedAt": "2026-12-20T02:40:00.000Z",
+      "query": "venezia - monza",
+      "startedAt": "2026-12-20T14:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "bom",
-      "startedAt": "2026-12-20T02:40:00.000Z",
+      "query": "nochebuena",
+      "startedAt": "2026-12-20T14:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "miniserie",
-      "startedAt": "2026-12-20T02:00:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "luli gonzalez",
-      "startedAt": "2026-12-20T01:50:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "tamara pettinato",
-      "startedAt": "2026-12-20T01:40:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "río mapocho",
-      "startedAt": "2026-12-20T01:40:00.000Z",
+      "query": "lampedusa",
+      "startedAt": "2026-12-20T14:00:00.000Z",
       "volume": 100
+    },
+    {
+      "query": "cristian auguadra",
+      "startedAt": "2026-12-20T13:40:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "sunderland afc - crystal palace",
+      "startedAt": "2026-12-20T13:30:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "nottingham forest - everton",
+      "startedAt": "2026-12-20T13:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "brighton - ipswich",
+      "startedAt": "2026-12-20T13:20:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "rayo vallecano - málaga",
+      "startedAt": "2026-12-20T13:00:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "el destape web",
+      "startedAt": "2026-12-20T12:50:00.000Z",
+      "volume": 2000
     }
   ]
 }
