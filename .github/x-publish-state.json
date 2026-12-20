@@ -1,6 +1,15 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/trofeo-de-campeones/el-video-de-otamendi-y-tapia-en-la-premiacion-de-river-ante-belgrano/": {
+      "account": "sports",
+      "title": "OTAMENDI NO SALUDÓ A TAPIA AL RECIBIR LA COPA",
+      "articleDate": "2026-12-20T01:05:00.000Z",
+      "dueAt": "2026-12-20T06:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b277448425e7504c48622d9",
+      "createdAt": "2026-12-20T06:23:04.592Z"
+    },
     "https://ranasports.com.ar/futbol/el-blooper-de-donnarumma-le-regalo-la-pelota-a-ansah-y-el-hull-desconto/": {
       "account": "sports",
       "title": "EL BLOOPER DE DONNARUMMA: LE REGALÓ LA PELOTA A ANSAH Y EL HULL DESCONTÓ",
@@ -4859,14 +4868,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae442a056e01b976390c59f",
       "createdAt": "2026-10-30T07:09:21.114Z"
-    },
-    "https://ranasports.com.ar/f1/antonelli-llego-enfermo-al-gp-de-mexico-y-mercedes-espera-que-pueda-correr/": {
-      "account": "f1",
-      "title": "ANTONELLI LLEGÓ ENFERMO AL GP DE MÉXICO Y MERCEDES ESPERA QUE PUEDA CORRER",
-      "dueAt": "2026-10-30T07:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae442a0ba1ca51fd3fe6166",
-      "createdAt": "2026-10-30T07:09:20.443Z"
     }
   },
   "nextAt": {
