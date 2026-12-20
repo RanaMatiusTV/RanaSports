@@ -1,6 +1,15 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/despedida-de-carlos-tevez-en-la-bombonera-cronograma-y-donde-ver-el-partido/": {
+      "account": "sports",
+      "title": "DESPEDIDA DE CARLOS TÉVEZ EN LA BOMBONERA: CRONOGRAMA Y DÓNDE VER EL PARTIDO",
+      "articleDate": "2026-12-20T19:31:00.000Z",
+      "dueAt": "2026-12-20T22:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2855f4f2c012c1b786c712",
+      "createdAt": "2026-12-20T22:25:56.732Z"
+    },
     "https://ranasports.com.ar/trofeo-de-campeones/el-video-de-otamendi-y-tapia-en-la-premiacion-de-river-ante-belgrano/": {
       "account": "sports",
       "title": "OTAMENDI NO SALUDÓ A TAPIA AL RECIBIR LA COPA",
@@ -4860,14 +4869,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae442a16385db216a2d8fda",
       "createdAt": "2026-10-30T07:09:21.775Z"
-    },
-    "https://ranasports.com.ar/futbol/argentina-femenina-reinaugurara-el-estadio-de-la-plata-ante-alemania/": {
-      "account": "sports",
-      "title": "ARGENTINA FEMENINA REINAUGURARÁ EL ESTADIO DE LA PLATA ANTE ALEMANIA",
-      "dueAt": "2026-10-30T08:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae442a056e01b976390c59f",
-      "createdAt": "2026-10-30T07:09:21.114Z"
     }
   },
   "nextAt": {
