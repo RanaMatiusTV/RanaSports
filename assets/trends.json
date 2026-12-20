@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-20T18:51:15.886Z",
+  "updatedAt": "2026-12-20T22:20:28.412Z",
   "trends": [
     {
-      "query": "atalanta",
-      "startedAt": "2026-12-20T18:30:00.000Z",
-      "volume": 100
+      "query": "posiciones de deportivo la coruña contra real madrid",
+      "startedAt": "2026-12-20T22:00:00.000Z",
+      "volume": 1000
     },
     {
-      "query": "dolar blue hoy argentina",
-      "startedAt": "2026-12-20T18:20:00.000Z",
-      "volume": 100
+      "query": "disney plus",
+      "startedAt": "2026-12-20T22:00:00.000Z",
+      "volume": 500
     },
     {
-      "query": "mama de mauro icardi",
-      "startedAt": "2026-12-20T18:00:00.000Z",
+      "query": "gustavo yarroch",
+      "startedAt": "2026-12-20T22:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "cristian pavón",
-      "startedAt": "2026-12-20T18:00:00.000Z",
+      "query": "ryan giggs",
+      "startedAt": "2026-12-20T22:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "ajax vs",
-      "startedAt": "2026-12-20T17:50:00.000Z",
+      "query": "teves",
+      "startedAt": "2026-12-20T22:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "raul padovani",
-      "startedAt": "2026-12-20T17:30:00.000Z",
-      "volume": 1000
+      "query": "advincula",
+      "startedAt": "2026-12-20T21:50:00.000Z",
+      "volume": 200
     },
     {
-      "query": "getafe - levante",
-      "startedAt": "2026-12-20T17:30:00.000Z",
+      "query": "fito páez",
+      "startedAt": "2026-12-20T21:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "mancini",
+      "startedAt": "2026-12-20T21:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "rooney",
+      "startedAt": "2026-12-20T21:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "disney",
+      "startedAt": "2026-12-20T21:40:00.000Z",
       "volume": 500
-    },
-    {
-      "query": "posiciones de celta de vigo contra atlético de madrid",
-      "startedAt": "2026-12-20T17:20:00.000Z",
-      "volume": 5000
-    },
-    {
-      "query": "genoa",
-      "startedAt": "2026-12-20T17:20:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "alavés - elche c. f.",
-      "startedAt": "2026-12-20T16:50:00.000Z",
-      "volume": 1000
     }
   ]
 }
