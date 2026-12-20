@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-20T01:55:15.390Z",
+  "updatedAt": "2026-12-20T08:06:45.361Z",
   "trends": [
+    {
+      "query": "a",
+      "startedAt": "2026-12-20T07:00:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "clima concordia",
+      "startedAt": "2026-12-20T05:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "sampacho",
+      "startedAt": "2026-12-20T04:10:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "racing",
+      "startedAt": "2026-12-20T03:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "20 de diciembre",
+      "startedAt": "2026-12-20T02:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "bom",
+      "startedAt": "2026-12-20T02:40:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "miniserie",
+      "startedAt": "2026-12-20T02:00:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "luli gonzalez",
+      "startedAt": "2026-12-20T01:50:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "tamara pettinato",
+      "startedAt": "2026-12-20T01:40:00.000Z",
+      "volume": 500
+    },
     {
       "query": "río mapocho",
       "startedAt": "2026-12-20T01:40:00.000Z",
       "volume": 100
-    },
-    {
-      "query": "tomas galvan",
-      "startedAt": "2026-12-20T01:30:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "felicidades",
-      "startedAt": "2026-12-20T01:30:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "cayetano",
-      "startedAt": "2026-12-20T01:20:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "nuggets - lakers",
-      "startedAt": "2026-12-20T01:20:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "lautaro rivero",
-      "startedAt": "2026-12-20T01:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "fuerzas armadas",
-      "startedAt": "2026-12-20T01:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "estatua",
-      "startedAt": "2026-12-20T01:10:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "pampita",
-      "startedAt": "2026-12-20T01:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "quiniela nocturna",
-      "startedAt": "2026-12-20T01:10:00.000Z",
-      "volume": 200
     }
   ]
 }
