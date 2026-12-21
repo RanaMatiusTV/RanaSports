@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-20T22:20:28.412Z",
+  "updatedAt": "2026-12-21T01:34:10.898Z",
   "trends": [
     {
-      "query": "posiciones de deportivo la coruña contra real madrid",
-      "startedAt": "2026-12-20T22:00:00.000Z",
+      "query": "celtics - pistons",
+      "startedAt": "2026-12-21T01:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "omar de felippe",
+      "startedAt": "2026-12-21T01:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "hawks - thunder",
+      "startedAt": "2026-12-21T01:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "quini 6",
+      "startedAt": "2026-12-21T00:50:00.000Z",
+      "volume": 10000
+    },
+    {
+      "query": "clima rio cuarto",
+      "startedAt": "2026-12-21T00:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "tuqui 10",
+      "startedAt": "2026-12-21T00:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "juan carlos olave",
+      "startedAt": "2026-12-21T00:40:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "choque frontal",
+      "startedAt": "2026-12-21T00:30:00.000Z",
       "volume": 1000
     },
     {
-      "query": "disney plus",
-      "startedAt": "2026-12-20T22:00:00.000Z",
+      "query": "bucks - warriors",
+      "startedAt": "2026-12-21T00:30:00.000Z",
       "volume": 500
     },
     {
-      "query": "gustavo yarroch",
-      "startedAt": "2026-12-20T22:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "ryan giggs",
-      "startedAt": "2026-12-20T22:00:00.000Z",
+      "query": "yogur",
+      "startedAt": "2026-12-21T00:30:00.000Z",
       "volume": 100
-    },
-    {
-      "query": "teves",
-      "startedAt": "2026-12-20T22:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "advincula",
-      "startedAt": "2026-12-20T21:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "fito páez",
-      "startedAt": "2026-12-20T21:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "mancini",
-      "startedAt": "2026-12-20T21:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "rooney",
-      "startedAt": "2026-12-20T21:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "disney",
-      "startedAt": "2026-12-20T21:40:00.000Z",
-      "volume": 500
     }
   ]
 }
