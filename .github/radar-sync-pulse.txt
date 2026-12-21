@@ -1795,9 +1795,11 @@ CHRONOLOGY_CHECK|MIAMI ES MÁS BARATÍN: LA CHARLA DE MESSI Y TÉVEZ EN EL VESTU
 
 # 2026-12-20 ART | Noche de Colapinto en la Bombonera
 EXPECTED_TITLE|DEL PASE DE MESSI AL CANTO DE LA BOMBONERA: LA NOCHE DE COLAPINTO EN LA DESPEDIDA DE TÉVEZ
-H6796|https://i.ytimg.com/vi/OIKb7K1-pUA/hqdefault.jpg
+H6796|https://ranasports.com.ar/assets/img/colapinto-bombonera-brazos-arriba.webp
 K6796|https://x.com/Joaconel/status/2134821204993142970
 SECOND_EMBED|6796|20/12/2026|DEL PASE DE MESSI AL CANTO DE LA BOMBONERA: LA NOCHE DE COLAPINTO EN LA DESPEDIDA DE TÉVEZ|https://x.com/AlpineArg_/status/2134784804616859729
 CHRONOLOGY_CHECK|DEL PASE DE MESSI AL CANTO DE LA BOMBONERA: LA NOCHE DE COLAPINTO EN LA DESPEDIDA DE TÉVEZ|20/12/2026|22:26
 
 # 2026-12-21 ART | Compilado: incorporados los nueve videos pedidos para la nota de Colapinto (fila 6796)
+
+# 2026-12-21 ART | Miniatura elegida por Rana: Colapinto con los brazos levantados
