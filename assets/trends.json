@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-21T07:54:38.091Z",
+  "updatedAt": "2026-12-21T17:54:02.291Z",
   "trends": [
     {
-      "query": "temblor tucuman",
-      "startedAt": "2026-12-21T07:20:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "lance henriksen",
-      "startedAt": "2026-12-21T04:00:00.000Z",
+      "query": "marcos acuña",
+      "startedAt": "2026-12-21T17:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "loto",
-      "startedAt": "2026-12-21T04:00:00.000Z",
+      "query": "paulo ferrari",
+      "startedAt": "2026-12-21T17:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "clippers - pacers",
-      "startedAt": "2026-12-21T03:30:00.000Z",
+      "query": "paso de la patria",
+      "startedAt": "2026-12-21T17:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "al ittihad - al-shabab",
+      "startedAt": "2026-12-21T17:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "betano",
-      "startedAt": "2026-12-21T03:30:00.000Z",
+      "query": "pavón",
+      "startedAt": "2026-12-21T16:50:00.000Z",
       "volume": 2000
     },
     {
-      "query": "adrian suar",
-      "startedAt": "2026-12-21T02:30:00.000Z",
-      "volume": 100
+      "query": "trabzonspor",
+      "startedAt": "2026-12-21T16:40:00.000Z",
+      "volume": 500
     },
     {
-      "query": "rodolfo arruabarrena",
-      "startedAt": "2026-12-21T02:20:00.000Z",
-      "volume": 2000
+      "query": "2026",
+      "startedAt": "2026-12-21T16:30:00.000Z",
+      "volume": 1000
     },
     {
-      "query": "robert de niro",
-      "startedAt": "2026-12-21T02:20:00.000Z",
+      "query": "moria casán",
+      "startedAt": "2026-12-21T16:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "apple tv",
-      "startedAt": "2026-12-21T02:20:00.000Z",
-      "volume": 100
+      "query": "martín migueles",
+      "startedAt": "2026-12-21T16:10:00.000Z",
+      "volume": 200
     },
     {
-      "query": "joaquin giorda quien es",
-      "startedAt": "2026-12-21T02:10:00.000Z",
-      "volume": 100
+      "query": "moratoria",
+      "startedAt": "2026-12-21T16:00:00.000Z",
+      "volume": 1000
     }
   ]
 }
