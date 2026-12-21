@@ -1871,3 +1871,6 @@ EXPECTED_TITLE|AGUSTÍN LOSER Y SEBASTIÁN SOLÉ FUERON BICAMPEONES MUNDIALES CO
 H6814|https://media.sitioandino.com.ar/p/817ea02e309e04f9017a604e603ed1a4/adjuntos/335/imagenes/000/904/0000904278/1200x630/smart/loser.jpg
 K6814|https://www.youtube.com/watch?v=WAaRasaSsR0
 CHRONOLOGY_CHECK|AGUSTÍN LOSER Y SEBASTIÁN SOLÉ FUERON BICAMPEONES MUNDIALES CON PERUGIA|20/12/2026|18:27
+
+# 2026-12-21 ART — previa de los Olimpia actualizada en su nota existente
+K6527|https://www.youtube.com/watch?v=Sg328qgqYeg
