@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-21T01:34:10.898Z",
+  "updatedAt": "2026-12-21T07:54:38.091Z",
   "trends": [
     {
-      "query": "celtics - pistons",
-      "startedAt": "2026-12-21T01:10:00.000Z",
+      "query": "temblor tucuman",
+      "startedAt": "2026-12-21T07:20:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "lance henriksen",
+      "startedAt": "2026-12-21T04:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "omar de felippe",
-      "startedAt": "2026-12-21T01:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "hawks - thunder",
-      "startedAt": "2026-12-21T01:00:00.000Z",
+      "query": "loto",
+      "startedAt": "2026-12-21T04:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "quini 6",
-      "startedAt": "2026-12-21T00:50:00.000Z",
-      "volume": 10000
-    },
-    {
-      "query": "clima rio cuarto",
-      "startedAt": "2026-12-21T00:50:00.000Z",
+      "query": "clippers - pacers",
+      "startedAt": "2026-12-21T03:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "tuqui 10",
-      "startedAt": "2026-12-21T00:50:00.000Z",
-      "volume": 200
+      "query": "betano",
+      "startedAt": "2026-12-21T03:30:00.000Z",
+      "volume": 2000
     },
     {
-      "query": "juan carlos olave",
-      "startedAt": "2026-12-21T00:40:00.000Z",
+      "query": "adrian suar",
+      "startedAt": "2026-12-21T02:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "choque frontal",
-      "startedAt": "2026-12-21T00:30:00.000Z",
-      "volume": 1000
+      "query": "rodolfo arruabarrena",
+      "startedAt": "2026-12-21T02:20:00.000Z",
+      "volume": 2000
     },
     {
-      "query": "bucks - warriors",
-      "startedAt": "2026-12-21T00:30:00.000Z",
-      "volume": 500
+      "query": "robert de niro",
+      "startedAt": "2026-12-21T02:20:00.000Z",
+      "volume": 200
     },
     {
-      "query": "yogur",
-      "startedAt": "2026-12-21T00:30:00.000Z",
+      "query": "apple tv",
+      "startedAt": "2026-12-21T02:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "joaquin giorda quien es",
+      "startedAt": "2026-12-21T02:10:00.000Z",
       "volume": 100
     }
   ]
