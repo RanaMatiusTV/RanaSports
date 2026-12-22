@@ -125,3 +125,13 @@ html body .rs-article-layout .sources {
   }
   html body .rs-article-layout .article-body { font-size: 17px; }
 }
+
+/* El cuadro de ganadores se lee con desplazamiento natural, no en una caja de video. */
+html body .article-body [data-embed-url*="/assets/graphics/premios-olimpia-2026-ganadores.svg"] .image-embed {
+  width: min(100%, 680px);
+}
+html body .article-body [data-embed-url*="/assets/graphics/premios-olimpia-2026-ganadores.svg"] .image-embed img {
+  height: auto;
+  max-height: none;
+  width: 100%;
+}
