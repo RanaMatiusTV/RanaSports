@@ -2028,3 +2028,7 @@ K6833|https://www.youtube.com/watch?v=bExiru66JC4
 
 EXPECTED_TITLE|FAUSTINO ORO TERMINÓ INVICTO EL MAGISTRAL Y QUEDÓ A MEDIO PUNTO DEL CAMPEÓN
 K6834|https://www.youtube.com/watch?v=utu1rY7cPxQ
+
+# Video original de Luciano Benavides (archivo Dakar)
+EXPECTED_TITLE|LUCIANO BENAVIDES GANÓ SU SEGUNDO OLIMPIA DE PLATA TRAS CONQUISTAR EL DAKAR
+K6823|https://www.instagram.com/reel/DTm3m-4DoO1/
