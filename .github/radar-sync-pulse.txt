@@ -2032,3 +2032,9 @@ K6834|https://www.youtube.com/watch?v=utu1rY7cPxQ
 # Video original de Luciano Benavides (archivo Dakar)
 EXPECTED_TITLE|LUCIANO BENAVIDES GANÓ SU SEGUNDO OLIMPIA DE PLATA TRAS CONQUISTAR EL DAKAR
 K6823|https://www.instagram.com/reel/DTm3m-4DoO1/
+
+# Nakis y Tapia en la gala Olimpia
+EXPECTED_TITLE|LUCIANO NAKIS COINCIDIÓ CON CLAUDIO TAPIA EN LOS PREMIOS OLIMPIA
+H6841|https://media.tycsports.com/files/2026/12/17/1012118/luciano-nakis-_862x485.webp
+K6841|https://x.com/CAInoduerme/status/2135204867253637564
+CHRONOLOGY_CHECK|LUCIANO NAKIS COINCIDIÓ CON CLAUDIO TAPIA EN LOS PREMIOS OLIMPIA|21/12/2026|22:03
