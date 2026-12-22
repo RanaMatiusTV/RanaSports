@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-22T00:31:34.157Z",
+  "updatedAt": "2026-12-22T07:02:51.873Z",
   "trends": [
     {
-      "query": "hornets - 76ers",
-      "startedAt": "2026-12-22T00:10:00.000Z",
+      "query": "nfl",
+      "startedAt": "2026-12-22T04:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "loteria nacional nocturna",
-      "startedAt": "2026-12-22T00:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "armada",
-      "startedAt": "2026-12-22T00:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "ignacio ovando",
-      "startedAt": "2026-12-22T00:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "cavaliers - knicks",
-      "startedAt": "2026-12-22T00:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "mercado de divisas",
-      "startedAt": "2026-12-22T00:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "adrian suar",
-      "startedAt": "2026-12-22T00:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "mirtha legrand hoy",
-      "startedAt": "2026-12-22T00:00:00.000Z",
+      "query": "clippers - nuggets",
+      "startedAt": "2026-12-22T03:40:00.000Z",
       "volume": 500
     },
     {
-      "query": "juan manuel sara",
-      "startedAt": "2026-12-22T00:00:00.000Z",
-      "volume": 100
+      "query": "roblox replay 2026",
+      "startedAt": "2026-12-22T03:10:00.000Z",
+      "volume": 500
     },
     {
-      "query": "cadena nacional milei",
-      "startedAt": "2026-12-22T00:00:00.000Z",
+      "query": "mauro icardi",
+      "startedAt": "2026-12-22T02:50:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "nacho viale",
+      "startedAt": "2026-12-22T02:40:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "lakers - pacers",
+      "startedAt": "2026-12-22T02:20:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "detención",
+      "startedAt": "2026-12-22T02:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "daniel tinayre",
+      "startedAt": "2026-12-22T01:50:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "fuego",
+      "startedAt": "2026-12-22T01:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "consejo de seguridad de las naciones unidas",
+      "startedAt": "2026-12-22T01:40:00.000Z",
       "volume": 100
     }
   ]
