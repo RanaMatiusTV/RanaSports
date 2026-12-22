@@ -1,6 +1,15 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/independiente-confirmo-que-rodrigo-rey-no-renovara-su-contrato/": {
+      "account": "main",
+      "title": "INDEPENDIENTE CONFIRMÓ QUE RODRIGO REY NO RENOVARÁ SU CONTRATO",
+      "articleDate": "2026-12-22T18:54:00.000Z",
+      "dueAt": "2026-12-22T22:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2af2caa7f3c175859566e2",
+      "createdAt": "2026-12-22T21:59:38.161Z"
+    },
     "https://ranasports.com.ar/futbol/lamine-yamal-poso-con-la-camiseta-de-boca-durante-sus-vacaciones-en-dubai/": {
       "account": "sports",
       "title": "LAMINE YAMAL POSÓ CON LA CAMISETA DE BOCA DURANTE SUS VACACIONES EN DUBÁI",
@@ -4871,14 +4880,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae4ef8feaa24d6f9a354b25",
       "createdAt": "2026-10-30T19:27:11.270Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-revelo-que-checo-perez-es-su-unico-amigo-en-la-formula-1/": {
-      "account": "f1",
-      "title": "COLAPINTO REVELÓ QUE CHECO PÉREZ ES SU ÚNICO AMIGO EN LA FÓRMULA 1",
-      "dueAt": "2026-10-30T20:30:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae4ef8e10a950f1373ec271",
-      "createdAt": "2026-10-30T19:27:10.562Z"
     }
   },
   "nextAt": {
