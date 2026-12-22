@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-22T14:58:42.555Z",
+  "updatedAt": "2026-12-22T20:50:58.149Z",
   "trends": [
     {
-      "query": "brian fernández",
-      "startedAt": "2026-12-22T14:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "capitán de navío",
-      "startedAt": "2026-12-22T14:40:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "irán",
-      "startedAt": "2026-12-22T14:40:00.000Z",
+      "query": "incendio",
+      "startedAt": "2026-12-22T20:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "sylvester stallone",
-      "startedAt": "2026-12-22T14:30:00.000Z",
+      "query": "inter milan",
+      "startedAt": "2026-12-22T20:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "daniel radcliffe",
+      "startedAt": "2026-12-22T20:10:00.000Z",
       "volume": 100
     },
     {
-      "query": "árbol",
-      "startedAt": "2026-12-22T14:10:00.000Z",
-      "volume": 200
+      "query": "braga vs",
+      "startedAt": "2026-12-22T20:10:00.000Z",
+      "volume": 100
     },
     {
-      "query": "christian horner",
-      "startedAt": "2026-12-22T14:10:00.000Z",
-      "volume": 200
+      "query": "misil",
+      "startedAt": "2026-12-22T20:00:00.000Z",
+      "volume": 100
     },
     {
-      "query": "riesgo de inundación repentina",
-      "startedAt": "2026-12-22T14:10:00.000Z",
-      "volume": 200
+      "query": "cotización dólar oficial dólar blue hoy",
+      "startedAt": "2026-12-22T19:50:00.000Z",
+      "volume": 500
     },
     {
-      "query": "carmen barbieri",
-      "startedAt": "2026-12-22T14:00:00.000Z",
-      "volume": 200
+      "query": "inter - lazio",
+      "startedAt": "2026-12-22T19:20:00.000Z",
+      "volume": 5000
     },
     {
-      "query": "ciberataques supermercados",
-      "startedAt": "2026-12-22T13:40:00.000Z",
+      "query": "inter vs lazio",
+      "startedAt": "2026-12-22T19:20:00.000Z",
       "volume": 1000
     },
     {
-      "query": "factura",
-      "startedAt": "2026-12-22T13:30:00.000Z",
-      "volume": 200
+      "query": "federico sturzenegger",
+      "startedAt": "2026-12-22T19:20:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "hipoteca",
+      "startedAt": "2026-12-22T19:20:00.000Z",
+      "volume": 100
     }
   ]
 }
