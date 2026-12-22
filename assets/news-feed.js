@@ -812,6 +812,15 @@
   else if(section.startsWith('deporte:'))filtered=filtered.filter(item=>item.sportGroup===section.slice(8));
   if(!['','ultimas','agenda','en-vivo','futbol','seleccion','seleccion-mayor','seleccion-femenina','independiente','suramericanos-2026'].includes(section)&&!section.startsWith('independiente:')&&!section.startsWith('club:')&&!section.startsWith('torneo:')&&!section.startsWith('seleccion-sub-')&&!section.startsWith('deporte:'))filtered=filtered.filter(item=>item.category===section||item.group===section);
   if(query)filtered=filtered.filter(item=>matchesSearch(item,query));
+  // La portada general muestra toda la actualidad de las últimas 24 horas.
+  // Los portales temáticos tienen menos competencia por los primeros lugares; en el
+  // portal general, un límite fijo ocultaba parte de la jornada detrás de «Ver más».
+  // Las búsquedas, secciones y el historial conservan su paginación normal.
+  if(!query&&(!section||section==='ultimas')){
+   const cutoff=Date.now()-24*60*60*1000;
+   const recentCount=filtered.filter(item=>item.date>=cutoff).length;
+   renderLimit=Math.max(renderLimit,recentCount);
+  }
   // No adelantar destacadas antiguas: la portada se recorre solo por fecha y hora.
   const visibleNews=filtered.slice(0,renderLimit);
   // Al hacer scroll, conservar las tarjetas y sus imágenes ya renderizadas.
