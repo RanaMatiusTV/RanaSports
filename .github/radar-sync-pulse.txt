@@ -2066,3 +2066,9 @@ H6846|https://locoxelrojo.com/independiente/wp-content/uploads/2025/02/mauro-zur
 CHRONOLOGY_CHECK|MAURO ZURITA NO SEGUIRÍA EN INDEPENDIENTE TRAS SU PRÉSTAMO EN VILLA DÁLMINE|22/12/2026|00:32
 
 # Actualización editorial: Zylberberg de Sexta al cuerpo técnico de Reserva
+
+# David Tata Martínez: posibles alternativas de mercado
+EXPECTED_TITLE|INDEPENDIENTE EVALÚA UNA SALIDA PARA DAVID TATA MARTÍNEZ
+H6847|https://media.tycsports.com/files/2026/06/23/961930/david-martinez-independiente_416x234.webp?v=1
+K6847|https://x.com/Mati_Martinez/status/2037291422085218584
+CHRONOLOGY_CHECK|INDEPENDIENTE EVALÚA UNA SALIDA PARA DAVID TATA MARTÍNEZ|22/12/2026|00:36
