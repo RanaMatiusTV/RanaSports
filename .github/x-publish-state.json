@@ -1,6 +1,33 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/el-chelsea-del-dibu-martinez-cayo-ante-aston-villa-en-stamford-bridge/": {
+      "account": "sports",
+      "title": "EL CHELSEA DEL DIBU MARTÍNEZ CAYÓ ANTE ASTON VILLA EN STAMFORD BRIDGE",
+      "articleDate": "2026-12-21T22:05:00.000Z",
+      "dueAt": "2026-12-22T02:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b29d21fb3b57be55d0c1c22",
+      "createdAt": "2026-12-22T01:27:59.793Z"
+    },
+    "https://ranasports.com.ar/polideportivo/premios-olimpia-2026-cuando-se-entregan-y-quienes-son-los-ternados/": {
+      "account": "sports",
+      "title": "PREMIOS OLIMPIA 2026: CUÁNDO SE ENTREGAN Y QUIÉNES SON LOS TERNADOS",
+      "articleDate": "2026-12-21T23:52:00.000Z",
+      "dueAt": "2026-12-22T01:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b29d21eb3b57be55d0c1c1e",
+      "createdAt": "2026-12-22T01:27:59.048Z"
+    },
+    "https://ranasports.com.ar/f1/colapinto-va-por-el-olimpia-de-automovilismo-contra-quienes-compite-y-donde-verlo/": {
+      "account": "f1",
+      "title": "COLAPINTO VA POR EL OLIMPIA DE AUTOMOVILISMO: CONTRA QUIÉNES COMPITE Y DÓNDE VERLO",
+      "articleDate": "2026-12-22T00:16:00.000Z",
+      "dueAt": "2026-12-22T01:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b29d21db73269c56610c68c",
+      "createdAt": "2026-12-22T01:27:58.090Z"
+    },
     "https://ranasports.com.ar/futbol/rio-ferdinand-beso-la-camiseta-de-maradona-en-la-despedida-de-carlos-tevez/": {
       "account": "sports",
       "title": "RIO FERDINAND BESÓ LA CAMISETA DE MARADONA EN LA DESPEDIDA DE CARLOS TÉVEZ",
@@ -4848,30 +4875,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae4ef89260ad0ee5bc623fe",
       "createdAt": "2026-10-30T19:27:05.220Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-cree-que-la-altura-de-mexico-puede-favorecer-al-alpine/": {
-      "account": "f1",
-      "title": "COLAPINTO CREE QUE LA ALTURA DE MÉXICO PUEDE FAVORECER AL ALPINE",
-      "dueAt": "2026-10-30T15:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae4a59cd9c1092d2629abcc",
-      "createdAt": "2026-10-30T14:11:40.470Z"
-    },
-    "https://ranasports.com.ar/f1/colapinto-bromeo-con-pedir-por-radio-el-resultado-del-superclasico-en-mexico/": {
-      "account": "f1",
-      "title": "COLAPINTO BROMEÓ CON PEDIR POR RADIO EL RESULTADO DEL SUPERCLÁSICO EN MÉXICO",
-      "dueAt": "2026-10-30T14:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae4a59cdf85d8ab2f3af564",
-      "createdAt": "2026-10-30T14:11:40.128Z"
-    },
-    "https://ranasports.com.ar/boca/boca-aprobo-un-balance-con-mas-de-15-500-millones-de-superavit/": {
-      "account": "sports",
-      "title": "BOCA APROBÓ UN BALANCE CON MÁS DE $15.500 MILLONES DE SUPERÁVIT",
-      "dueAt": "2026-10-30T15:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae4a59be266b27191ecbab2",
-      "createdAt": "2026-10-30T14:11:39.764Z"
     }
   },
   "nextAt": {
