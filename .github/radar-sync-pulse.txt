@@ -1884,3 +1884,10 @@ EXPECTED_TITLE|COLAPINTO VA POR EL OLIMPIA DE AUTOMOVILISMO: CONTRA QUIÉNES COM
 H6815|https://media.tycsports.com/files/2024/12/19/798187/franco-colapinto-ganador-del-premio-olimpia-de-oro-junto-a-emiliano-martinez-_1440x810.webp?v=1
 K6815|https://www.youtube.com/watch?v=Sg328qgqYeg
 CHRONOLOGY_CHECK|COLAPINTO VA POR EL OLIMPIA DE AUTOMOVILISMO: CONTRA QUIÉNES COMPITE Y DÓNDE VERLO|21/12/2026|21:16
+
+# Olimpia: Oro de Paredes y gráfico de Plata por disciplina
+EXPECTED_TITLE|LEANDRO PAREDES GANÓ EL OLIMPIA DE ORO 2026: TODOS LOS RESULTADOS CONFIRMADOS
+H6816|https://cdn.jwplayer.com/v2/media/vjtZMwh4/poster.jpg?width=1920
+K6816|https://www.youtube.com/watch?v=Sg328qgqYeg
+S6816|https://ranasports.com.ar/assets/graphics/premios-olimpia-2026-ganadores.svg
+CHRONOLOGY_CHECK|LEANDRO PAREDES GANÓ EL OLIMPIA DE ORO 2026: TODOS LOS RESULTADOS CONFIRMADOS|21/12/2026|23:13
