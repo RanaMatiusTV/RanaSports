@@ -1873,6 +1873,8 @@ K6814|https://www.youtube.com/watch?v=WAaRasaSsR0
 CHRONOLOGY_CHECK|AGUSTÍN LOSER Y SEBASTIÁN SOLÉ FUERON BICAMPEONES MUNDIALES CON PERUGIA|20/12/2026|18:27
 
 # 2026-12-21 ART — previa de los Olimpia actualizada en su nota existente
-K6527|https://www.youtube.com/watch?v=Sg328qgqYeg
 CHRONOLOGY_CHECK|PREMIOS OLIMPIA 2026: CUÁNDO SE ENTREGAN Y QUIÉNES SON LOS TERNADOS|21/12/2026|20:52
 # Añadidos TV, operadores y TyC Sports Play a la previa de los Olimpia.
+
+EXPECTED_TITLE|PREMIOS OLIMPIA 2026: CUÁNDO SE ENTREGAN Y QUIÉNES SON LOS TERNADOS
+K6527|https://www.youtube.com/watch?v=Sg328qgqYeg
