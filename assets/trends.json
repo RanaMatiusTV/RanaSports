@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-22T07:02:51.873Z",
+  "updatedAt": "2026-12-22T14:58:42.555Z",
   "trends": [
     {
-      "query": "nfl",
-      "startedAt": "2026-12-22T04:20:00.000Z",
+      "query": "brian fernández",
+      "startedAt": "2026-12-22T14:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "clippers - nuggets",
-      "startedAt": "2026-12-22T03:40:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "roblox replay 2026",
-      "startedAt": "2026-12-22T03:10:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "mauro icardi",
-      "startedAt": "2026-12-22T02:50:00.000Z",
+      "query": "capitán de navío",
+      "startedAt": "2026-12-22T14:40:00.000Z",
       "volume": 1000
     },
     {
-      "query": "nacho viale",
-      "startedAt": "2026-12-22T02:40:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "lakers - pacers",
-      "startedAt": "2026-12-22T02:20:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "detención",
-      "startedAt": "2026-12-22T02:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "daniel tinayre",
-      "startedAt": "2026-12-22T01:50:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "fuego",
-      "startedAt": "2026-12-22T01:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "consejo de seguridad de las naciones unidas",
-      "startedAt": "2026-12-22T01:40:00.000Z",
+      "query": "irán",
+      "startedAt": "2026-12-22T14:40:00.000Z",
       "volume": 100
+    },
+    {
+      "query": "sylvester stallone",
+      "startedAt": "2026-12-22T14:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "árbol",
+      "startedAt": "2026-12-22T14:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "christian horner",
+      "startedAt": "2026-12-22T14:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "riesgo de inundación repentina",
+      "startedAt": "2026-12-22T14:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "carmen barbieri",
+      "startedAt": "2026-12-22T14:00:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "ciberataques supermercados",
+      "startedAt": "2026-12-22T13:40:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "factura",
+      "startedAt": "2026-12-22T13:30:00.000Z",
+      "volume": 200
     }
   ]
 }
