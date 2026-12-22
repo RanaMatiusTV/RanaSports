@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-21T17:54:02.291Z",
+  "updatedAt": "2026-12-22T00:31:34.157Z",
   "trends": [
     {
-      "query": "marcos acuña",
-      "startedAt": "2026-12-21T17:20:00.000Z",
+      "query": "hornets - 76ers",
+      "startedAt": "2026-12-22T00:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "paulo ferrari",
-      "startedAt": "2026-12-21T17:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "paso de la patria",
-      "startedAt": "2026-12-21T17:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "al ittihad - al-shabab",
-      "startedAt": "2026-12-21T17:00:00.000Z",
+      "query": "loteria nacional nocturna",
+      "startedAt": "2026-12-22T00:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "pavón",
-      "startedAt": "2026-12-21T16:50:00.000Z",
-      "volume": 2000
+      "query": "armada",
+      "startedAt": "2026-12-22T00:10:00.000Z",
+      "volume": 100
     },
     {
-      "query": "trabzonspor",
-      "startedAt": "2026-12-21T16:40:00.000Z",
+      "query": "ignacio ovando",
+      "startedAt": "2026-12-22T00:00:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "cavaliers - knicks",
+      "startedAt": "2026-12-22T00:00:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "mercado de divisas",
+      "startedAt": "2026-12-22T00:00:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "adrian suar",
+      "startedAt": "2026-12-22T00:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "mirtha legrand hoy",
+      "startedAt": "2026-12-22T00:00:00.000Z",
       "volume": 500
     },
     {
-      "query": "2026",
-      "startedAt": "2026-12-21T16:30:00.000Z",
-      "volume": 1000
+      "query": "juan manuel sara",
+      "startedAt": "2026-12-22T00:00:00.000Z",
+      "volume": 100
     },
     {
-      "query": "moria casán",
-      "startedAt": "2026-12-21T16:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "martín migueles",
-      "startedAt": "2026-12-21T16:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "moratoria",
-      "startedAt": "2026-12-21T16:00:00.000Z",
-      "volume": 1000
+      "query": "cadena nacional milei",
+      "startedAt": "2026-12-22T00:00:00.000Z",
+      "volume": 100
     }
   ]
 }
