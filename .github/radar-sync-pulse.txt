@@ -1891,3 +1891,14 @@ H6816|https://cdn.jwplayer.com/v2/media/vjtZMwh4/poster.jpg?width=1920
 K6816|https://www.youtube.com/watch?v=Sg328qgqYeg
 S6816|https://ranasports.com.ar/assets/graphics/premios-olimpia-2026-ganadores.svg
 CHRONOLOGY_CHECK|LEANDRO PAREDES GANÓ EL OLIMPIA DE ORO 2026: TODOS LOS RESULTADOS CONFIRMADOS|21/12/2026|23:13
+
+# Olimpia 2026: cobertura final y verificación de la gala
+EXPECTED_TITLE|LEANDRO PAREDES GANÓ EL OLIMPIA DE ORO 2026: TODOS LOS RESULTADOS CONFIRMADOS
+H6816|https://media.tycsports.com/files/2026/12/21/1012823/paredes-olimpia-de-oro_1440x810.webp?v=2
+K6816|https://api.vodgc.net/player/v2/embed/playerId/HKA9Y71614802794/contentId/1936630
+S6816|https://ranasports.com.ar/assets/graphics/premios-olimpia-2026-ganadores.svg
+CHRONOLOGY_CHECK|LEANDRO PAREDES GANÓ EL OLIMPIA DE ORO 2026: TODOS LOS RESULTADOS CONFIRMADOS|21/12/2026|23:13
+EXPECTED_TITLE|FRANCO COLAPINTO GANÓ EL OLIMPIA DE PLATA DE AUTOMOVILISMO 2026
+H6817|https://media.carburando.com/files/2026/12/21/4312/franco-colapinto-gano-el-olimpia-de-plata-en-automovilismo_862x485.webp?v=2
+K6817|https://www.formula1.com/en/video/probably-the-worst-start-of-the-year-was-very-costly-for-us-colapinto.1883842294192911107
+CHRONOLOGY_CHECK|FRANCO COLAPINTO GANÓ EL OLIMPIA DE PLATA DE AUTOMOVILISMO 2026|21/12/2026|22:26
