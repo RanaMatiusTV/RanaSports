@@ -607,10 +607,10 @@
             },
             {
               "name": "Diego Tarzia",
-              "status": "Salida encaminada; pendiente",
-              "note": "Trascendió un principio de acuerdo con Vitória; falta confirmar.",
-              "contract": "Préstamo en Vitória; 5% transferido. Principio de acuerdo por su continuidad en Brasil; sin cierre oficial.",
-              "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
+              "status": "Acuerdo de venta informado · pendiente oficialización",
+              "note": "El 23/12 se informó un acuerdo por el 50% de la ficha a cambio de USD 1.650.000. Aún no hay comunicado oficial de los clubes.",
+              "contract": "Cedido a Vitória; acuerdo informado de transferencia por el 50% del pase por USD 1.650.000. Pendiente formalización y confirmación del porcentaje total retenido por cada club.",
+              "contractSource": "https://x.com/MuyCAI/status/2135755730825163139",
               "transfer": "outgoing",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/27._tarzia.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -816,6 +816,10 @@
         {
           "label": "Mateo Morro · préstamo a Laferrere",
           "url": "https://www.soloascenso.com.ar/notas/deportivo-laferrere/un-arquero-se-convirtio-en-el-cuarto-refuerzo-de-laferrere/230473"
+        },
+        {
+          "label": "Diego Tarzia · acuerdo informado el 23/12 (pendiente oficialización)",
+          "url": "https://x.com/MuyCAI/status/2135755730825163139"
         }
       ],
       "legend": [
