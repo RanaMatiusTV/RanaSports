@@ -317,7 +317,7 @@
   const status=add(contents,'p','rrpl-loading','Cargando los listados…');
   status.setAttribute('role','status');
   try{
-   const r=await fetch('/assets/plantel-data.json',{cache:'no-store'});
+   const r=await fetch('/assets/plantel-data.json?v=20261223-career',{cache:'no-store'});
    if(!r.ok)throw new Error(String(r.status));
    render(await r.json());loaded=true;
   }catch{
