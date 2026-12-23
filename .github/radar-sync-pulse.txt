@@ -2516,3 +2516,9 @@ EXPECTED_TITLE|NICO PAZ ABRAZÓ A UN PEQUEÑO HINCHA DEL COMO Y LE ENSEÑÓ SU F
 H6918|https://raw.githubusercontent.com/RanaMatiusTV/RanaSports/4cfb0926ced52e3ee58fad4e3dde7a230dbabe31/assets/news-images/nico-paz-abrazo-20261223.webp
 K6918|https://x.com/sudanalytics_/status/2135723580096930288
 CHRONOLOGY_CHECK|NICO PAZ ABRAZÓ A UN PEQUEÑO HINCHA DEL COMO Y LE ENSEÑÓ SU FESTEJO|23/12/2026|10:05
+
+2026-12-23 | Gladys contó su encuentro con Colapinto, destacada en RanaF1
+EXPECTED_TITLE|NO RECONOCIÓ A COLAPINTO EN SU KIOSCO Y EL PILOTO LA SORPRENDIÓ CON UN GESTO
+H6919|https://tn.com.ar/resizer/v2/gladys-tiene-un-negocio-en-la-localidad-bonaerense-donde-vive-anibal-el-papa-del-piloto-de-alpinefoto-carburando-3IKTV3AYCFEANDU7K5JIK5AXAU.jpg?auth=d0030bba42a95584552c7cd57b57a46139885ad3903819f34fcce076bc76090d&width=767
+K6919|https://x.com/DiarioOle/status/2135526559725560126
+CHRONOLOGY_CHECK|NO RECONOCIÓ A COLAPINTO EN SU KIOSCO Y EL PILOTO LA SORPRENDIÓ CON UN GESTO|22/12/2026|21:03
