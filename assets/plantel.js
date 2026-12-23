@@ -33,7 +33,10 @@
  #rrPlantel .rrpl-jump{display:block}
  #rrPlantel .rrpl-discipline-select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:7px;background:var(--panel2);color:var(--text);font:700 13px/1.35 Arial,sans-serif;cursor:pointer}
  #rrPlantel .rrpl-discipline-select:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}
- #rrPlantel .rrpl-discipline-sections{grid-template-columns:minmax(0,1fr)}
+ #rrPlantel .rrpl-sections.rrpl-discipline-sections{grid-template-columns:minmax(0,1fr);align-items:start}
+ #rrPlantel .rrpl-desktop-category{display:none}
+ @media(min-width:661px){#rrPlantel .rrpl-desktop-category{display:flex;align-items:center;gap:10px;padding:12px 12px 0;color:var(--muted);font-size:12px;font-weight:700}#rrPlantel .rrpl-desktop-category select{min-width:0;flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:7px;background:var(--panel2);color:var(--text);font:700 13px/1.3 Arial,sans-serif;cursor:pointer}#rrPlantel .rrpl-discipline-sections>details:not([data-desktop-selected]){display:none!important}}
+ #rrPlantel .rrpl-discipline-sections>.rrpl-subsection{scroll-margin-top:115px}
  #rrPlantel .rrpl-player-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
  #rrPlantel .rrpl-player-part{min-width:0;border:1px solid var(--line);border-radius:7px;padding:10px}
  #rrPlantel .rrpl-position-label{font-size:13px;font-weight:800;line-height:1.35;margin:0 0 9px}
@@ -177,6 +180,7 @@
   const wordRanks=[['primera',1],['liga metro',1],['superiores',1],['mayores',2],['reserva',2],['tercera',3],['cuarta',4],['quinta',5],['sexta',6],['séptima',7],['octava',8],['novena',9],['infantil',10]];
   for(const [k,v] of wordRanks)if(c.includes(k)){rank=v;break;}
   const edad=c.match(/sub[- ]?(\d+)/i);if(edad)rank=40-Number(edad[1]);
+  const veteran=c.match(/\+(28|36|43|48)/);if(c.includes('veteranos')&&veteran)rank=Number(veteran[1]);
   return branch+rank;
  }
  function displayGroups(data){
@@ -211,12 +215,15 @@
    section.setAttribute('aria-labelledby',id);
    const option=add(select,'option',null,group.title||'Listado');option.value=id;
    const discipline=group.kind==='discipline';
+   let categorySelect=null;const boxes=[];
+   if(discipline){const categoryPicker=add(section,'label','rrpl-desktop-category','Categoría');categorySelect=add(categoryPicker,'select');categorySelect.setAttribute('aria-label','Categoría de '+group.title);}
    const list=add(section,'div',discipline?'rrpl-sections rrpl-discipline-sections':'rrpl-sections');
    for(const sub of group.sections||[]){
     const collapsible=discipline||group.kind==='teams';
     const box=add(list,collapsible?'details':'section','rrpl-subsection');
     const count=sub.count??(sub.people||[]).length;
     const title=sub.category||sub.title;
+    if(categorySelect){const id=String(boxes.length);boxes.push(box);const opt=add(categorySelect,'option',null,title+(count?' ('+count+')':''));opt.value=id;if(boxes.length===1){box.dataset.desktopSelected='true';categorySelect.value=id;}}
     if(title){if(collapsible){add(box,'summary',null,title+(count?' ('+count+')':''));if(sub.defaultOpen)box.open=true;}else add(box,'h4',null,title);}
     let populated=false;
     function populate(){
@@ -235,9 +242,23 @@
     if(Array.isArray(sub.legend)&&sub.legend.length){const legend=add(box,'div','rrpl-legend');legend.setAttribute('aria-label','Referencia de colores del mercado');sub.legend.forEach(item=>{if(!['negotiation','incoming','outgoing'].includes(item.type))return;const badge=add(legend,'span','rrpl-legend-item',item.label);badge.dataset.transfer=item.type;});}
     if(sub.sources?.length)renderSources(box,sub.sources);
     }
-    if(collapsible){if(box.open)populate();else box.addEventListener('toggle',()=>{if(box.open)populate();});}
+    if(collapsible){
+     if(box.open)populate();
+     box.addEventListener('toggle',()=>{
+      if(!box.open)return;
+      populate();
+      if(discipline&&window.matchMedia('(min-width:661px)').matches){
+       const others=[...list.querySelectorAll(':scope > details[open]')].filter(x=>x!==box);
+       if(others.length){others.forEach(x=>{x.open=false;});requestAnimationFrame(()=>{if(box.open)box.scrollIntoView({block:'start',behavior:'auto'});});}
+      }
+     });
+    }
     else populate();
    }
+   if(categorySelect)categorySelect.addEventListener('change',()=>{
+    const chosen=boxes[Number(categorySelect.value)];if(!chosen)return;
+    for(const box of boxes){if(box===chosen){box.dataset.desktopSelected='true';box.open=true;}else{box.removeAttribute('data-desktop-selected');box.open=false;}}
+   });
    if(group.description){const note=add(section,'div','rrpl-group-note');add(note,'p',null,group.description);}
    renderSources(section,group.sources);
    contents.append(section);
