@@ -4,7 +4,7 @@
   "groups": [
     {
       "title": "Plantel de Primera",
-      "description": "Nómina oficial del club: 36 futbolistas registrados al cierre de 2026. Dorsales del último registro publicado, contrastados con las planillas del Clausura 2026 cuando hubo diferencias. Bajas y retornos en transición; el plantel vuelve el 26/12 y la lista definitiva 2027 aún no fue confirmada. Situación contractual individual, fechas y porcentajes únicamente cuando hay respaldo público. Los colores distinguen novedades del mercado; una versión informada no constituye una transferencia confirmada.",
+      "description": "Nómina oficial del club: 36 futbolistas registrados al cierre de 2026. Dorsales del último registro publicado, contrastados con las planillas del Clausura 2026 cuando hubo diferencias. Bajas y retornos en transición; el plantel vuelve el 26/12 y la lista definitiva 2027 aún no fue confirmada. Situación contractual individual, fechas y porcentajes únicamente cuando hay respaldo público. Los colores distinguen novedades del mercado; una versión informada no constituye una transferencia confirmada. Las estadísticas de Primera corresponden a la Liga Profesional 2026 con Independiente. En las cesiones y los juveniles se indica el club y competencia registrados. Los datos ausentes se muestran como pendientes, no como cero.",
       "sections": [
         {
           "title": "Arqueros",
@@ -23,7 +23,26 @@
                 46,
                 17,
                 49
-              ]
+              ],
+              "bio": {
+                "birth": "1991-03-08",
+                "place": "Río Cuarto, Córdoba",
+                "height": 1.91,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/rodrigorey",
+                "extraSource": "https://clubaindependiente.com.ar/futbol/noticias/1671833945_rodrigo-rey-llego-a-independiente-"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 30,
+                "minutes": 2700,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad",
+                "goalkeeper": true,
+                "goalsAgainst": 36,
+                "cleanSheets": 9,
+                "detailSource": "https://statz.ai/es/player/rodrigo-rey/333870"
+              }
             },
             {
               "name": "Santiago Mele",
@@ -38,7 +57,25 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1997-09-06",
+                "place": "Montevideo, Uruguay",
+                "height": 1.85,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santiagomele"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 6,
+                "minutes": 570,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad",
+                "goalkeeper": true,
+                "goalsAgainst": 11,
+                "cleanSheets": 0,
+                "detailSource": "https://www.fotmob.com/es/players/848027/santiago-mele"
+              }
             },
             {
               "name": "Juan Centurión",
@@ -51,7 +88,18 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2008-06-12",
+                "place": "Avellaneda, Buenos Aires",
+                "height": 1.84,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juancenturion"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "pending": true,
+                "goalkeeper": true
+              }
             },
             {
               "name": "Joaquín Blázquez",
@@ -67,7 +115,24 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2001-01-28",
+                "place": "Río Segundo, Córdoba",
+                "height": 1.93,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joaquinblazquez"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 0,
+                "minutes": 0,
+                "goals": null,
+                "assists": null,
+                "source": "https://scoutingstats.ai/es/clubs/10840/independiente/squad",
+                "goalkeeper": true,
+                "goalsAgainst": 0,
+                "cleanSheets": 0
+              }
             }
           ]
         },
@@ -85,7 +150,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2008-11-17",
+                "place": "Capital Federal",
+                "height": 1.84,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juanarrayago"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 14,
+                "minutes": 1290,
+                "goals": 1,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Fernando Closter",
@@ -98,7 +177,18 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2008-07-18",
+                "place": "General Güemes, Chaco",
+                "height": 1.86,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/fernandocloster"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "pending": true,
+                "goalkeeper": false
+              }
             },
             {
               "name": "Santiago Arias",
@@ -111,7 +201,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1992-01-13",
+                "place": "Medellín, Colombia",
+                "height": 1.77,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santiagoarias"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 26,
+                "minutes": 1760,
+                "goals": 0,
+                "assists": 2,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Leonardo Godoy",
@@ -124,7 +228,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1995-04-28",
+                "place": "Concordia, Entre Ríos",
+                "height": 1.74,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/leonardogodoy"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 23,
+                "minutes": 1479,
+                "goals": 1,
+                "assists": 1,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Facundo Zabala",
@@ -137,7 +255,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1999-01-02",
+                "place": "Rosario, Santa Fe",
+                "height": 1.71,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/facundozabala"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 28,
+                "minutes": 2055,
+                "goals": 0,
+                "assists": 1,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Gonzalo Bordón",
@@ -150,7 +282,18 @@
                 47,
                 23,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2005-06-23",
+                "place": "Lomas de Zamora, Buenos Aires",
+                "height": 1.85,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/gonzalobordon"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "pending": true,
+                "goalkeeper": false
+              }
             },
             {
               "name": "Sebastián Valdéz",
@@ -163,7 +306,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1995-11-06",
+                "place": "Capital Federal",
+                "height": 1.83,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/sebastianvaldez"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 24,
+                "minutes": 2076,
+                "goals": 1,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Franco Calderón",
@@ -176,7 +333,21 @@
                 53,
                 22,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1998-05-13",
+                "place": "Sáenz Peña, Chaco",
+                "height": 1.84,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/francocalderon"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 3,
+                "minutes": 109,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Jonathan De Irastorza",
@@ -189,7 +360,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2005-08-05",
+                "place": "Bahía Blanca, Buenos Aires",
+                "height": 1.74,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/jonathandeirastorza"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 0,
+                "minutes": 0,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://scoutingstats.ai/es/clubs/10840/independiente/squad"
+              }
             },
             {
               "name": "Ramiro Martino",
@@ -202,7 +387,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2006-01-21",
+                "place": "Quilmes, Buenos Aires",
+                "height": 1.7,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ramiromartino"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 4,
+                "minutes": 113,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Juan Fedorco",
@@ -215,7 +414,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2000-11-28",
+                "place": "Capital Federal",
+                "height": 1.71,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juanfedorco"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 21,
+                "minutes": 1289,
+                "goals": 1,
+                "assists": 1,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Joshua Velardez",
@@ -228,7 +441,18 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2006-03-06",
+                "place": "Tucumán, Tucumán",
+                "height": 1.86,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joshuavelardez"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "pending": true,
+                "goalkeeper": false
+              }
             },
             {
               "name": "Nahuel Banegas",
@@ -243,7 +467,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1996-10-06",
+                "place": "Tigre, Buenos Aires",
+                "height": 1.77,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/nahuelbanegas"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 9,
+                "minutes": 716,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             }
           ]
         },
@@ -261,7 +499,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2006-05-22",
+                "place": "Avellaneda, Buenos Aires",
+                "height": 1.8,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/facundocruz"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 6,
+                "minutes": 187,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Matheo Benítez Machuca",
@@ -274,7 +526,18 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2009-01-26",
+                "place": "Quilmes, Buenos Aires",
+                "height": 1.86,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/matheobenitezmachuca"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "pending": true,
+                "goalkeeper": false
+              }
             },
             {
               "name": "Iván Marcone",
@@ -290,7 +553,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1990-06-03",
+                "place": "Avellaneda, Buenos Aires",
+                "height": 1.83,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ivanmarcone"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 33,
+                "minutes": 2831,
+                "goals": 1,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Mateo Pérez Curci",
@@ -303,7 +580,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2006-01-24",
+                "place": "Mendoza, Mendoza",
+                "height": 1.79,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateoperezcurci"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 27,
+                "minutes": 1906,
+                "goals": 1,
+                "assists": 1,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "David Martínez",
@@ -318,7 +609,21 @@
                 50,
                 26,
                 46
-              ]
+              ],
+              "bio": {
+                "birth": "2004-06-14",
+                "place": "Florencio Varela, Buenos Aires",
+                "height": 1.7,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/davidmartinez"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 7,
+                "minutes": 113,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Maximiliano Meza",
@@ -331,7 +636,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1992-01-15",
+                "place": "General Paz, Corrientes",
+                "height": 1.81,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/maximilianomeza"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 18,
+                "minutes": 1044,
+                "goals": 6,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Tomás Parmo",
@@ -344,7 +663,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2008-01-08",
+                "place": "Capital Federal",
+                "height": 1.7,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasparmo"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 3,
+                "minutes": 32,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Lautaro Millán",
@@ -359,7 +692,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2005-08-16",
+                "place": "Bahía Blanca, Buenos Aires",
+                "height": 1.71,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/lautaromillan"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 28,
+                "minutes": 1135,
+                "goals": 3,
+                "assists": 1,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Joel Medina",
@@ -372,7 +719,21 @@
                 51,
                 29,
                 46
-              ]
+              ],
+              "bio": {
+                "birth": "2007-07-07",
+                "place": "Avellaneda, Buenos Aires",
+                "height": 1.74,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joelmedina"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 0,
+                "minutes": 0,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://scoutingstats.ai/es/clubs/10840/independiente/squad"
+              }
             },
             {
               "name": "Luciano Cabral",
@@ -387,7 +748,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1995-04-26",
+                "place": "General Alvear, Mendoza",
+                "height": 1.73,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/lucianocabral"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 14,
+                "minutes": 392,
+                "goals": 1,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             }
           ]
         },
@@ -405,7 +780,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2000-01-15",
+                "place": "San Lorenzo, Santa Fe",
+                "height": 1.7,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/imanolmachuca"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 2,
+                "minutes": 62,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Iván Morales",
@@ -418,7 +807,22 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1999-07-29",
+                "place": "Longaví, Chile",
+                "height": 1.8,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ivanmorales",
+                "extraSource": "https://www.transfermarkt.es/ivan-morales/profil/spieler/461608"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 9,
+                "minutes": 222,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Ezequiel Ávila",
@@ -431,7 +835,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1994-02-06",
+                "place": "Rosario, Santa Fe",
+                "height": 1.77,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ezequielavila"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 9,
+                "minutes": 542,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Santiago Montiel",
@@ -444,7 +862,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2000-11-22",
+                "place": "La Matanza, Buenos Aires",
+                "height": 1.68,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santiagomontiel"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 30,
+                "minutes": 2229,
+                "goals": 5,
+                "assists": 6,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Felipe Tempone",
@@ -457,7 +889,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2006-02-03",
+                "place": "Avellaneda, Buenos Aires",
+                "height": 1.84,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/felipetempone"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 11,
+                "minutes": 483,
+                "goals": 1,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Nahuel Junco",
@@ -470,7 +916,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2005-09-08",
+                "place": "San Lorenzo, Santa Fe",
+                "height": 1.83,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/nahueljunco"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 2,
+                "minutes": 69,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Josías Palais",
@@ -483,7 +943,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2006-04-11",
+                "place": "Mar del Plata, Buenos Aires",
+                "height": 1.83,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/josiaspalais"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 13,
+                "minutes": 752,
+                "goals": 0,
+                "assists": 3,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Matías Abaldo",
@@ -499,7 +973,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2004-04-02",
+                "place": "Montevideo, Uruguay",
+                "height": 1.72,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/matiasabaldo"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "played": 33,
+                "minutes": 2097,
+                "goals": 5,
+                "assists": 3,
+                "source": "https://statz.ai/es/team/independiente/squad"
+              }
             },
             {
               "name": "Santino Viollaz",
@@ -512,7 +1000,18 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2008-06-08",
+                "place": "Colón, Entre Ríos",
+                "height": 1.82,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santinoviollaz"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Independiente",
+                "pending": true,
+                "goalkeeper": false
+              }
             }
           ]
         },
@@ -533,7 +1032,24 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2005-08-01",
+                "place": "Avellaneda, Buenos Aires",
+                "height": 1.85,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateomorro"
+              },
+              "stats": {
+                "label": "Primera B 2026 · Laferrere",
+                "played": 7,
+                "minutes": 630,
+                "goals": null,
+                "assists": null,
+                "source": "https://www.ceroacero.es/jugador/mateo-morro/1408899/resultados",
+                "goalkeeper": true,
+                "goalsAgainst": 13,
+                "detailSource": "https://www.soloascenso.com.ar/perfil/mateo-morro/33338"
+              }
             },
             {
               "name": "Diego Segovia",
@@ -547,7 +1063,25 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2000-05-15",
+                "place": "Paysandú, Uruguay",
+                "height": 1.88,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/diegosegovia",
+                "extraSource": "https://www.transfermarkt.com.ar/diego-segovia/profil/spieler/876456"
+              },
+              "stats": {
+                "label": "Competiciones 2026 · Deportivo Maldonado",
+                "played": 28,
+                "minutes": null,
+                "goals": null,
+                "assists": null,
+                "source": "https://www.elpais.com.uy/ovacion/futbol/dura-baja-para-deportivo-maldonado-segovia-no-estara-para-enfrentar-a-nacional-y-se-pierde-lo-que-resta-del-ano",
+                "goalkeeper": true,
+                "goalsAgainst": 21,
+                "cleanSheets": 12
+              }
             },
             {
               "name": "Agustín Quiroga",
@@ -561,7 +1095,22 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2002-04-06",
+                "place": "Adolfo Gonzales Chaves, Buenos Aires",
+                "height": 1.79,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/agustinquiroga",
+                "extraSource": "https://cap.org.ar/2024/01/agustin-quiroga-es-el-primer-refuerzo-para-la-temporada-2024/"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Central Córdoba + Estudiantes (RC)",
+                "played": 22,
+                "minutes": 1585,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://ballnomics.com/es/jugadores/agustin-quiroga/estadisticas"
+              }
             },
             {
               "name": "Patricio Ostachuk",
@@ -575,7 +1124,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2000-05-05",
+                "place": "Oberá, Misiones",
+                "height": 1.8,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/patricioostachuk"
+              },
+              "stats": {
+                "label": "Temporada 2026 · Atlanta",
+                "played": 18,
+                "minutes": null,
+                "goals": 1,
+                "assists": null,
+                "source": "https://www.soloascenso.com.ar/perfil/patricio-ostachuk/24647"
+              }
             },
             {
               "name": "Franco Paredes",
@@ -589,7 +1152,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1999-03-18",
+                "place": "La Matanza, Buenos Aires",
+                "height": 1.76,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/francoparedes"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Argentinos",
+                "played": 10,
+                "minutes": 641,
+                "goals": 0,
+                "assists": 1,
+                "source": "https://statz.ai/es/team/argentinos-juniors/squad"
+              }
             },
             {
               "name": "Federico Vera",
@@ -603,7 +1180,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1998-03-24",
+                "place": "Ciudad de Santa Fe, Santa Fe",
+                "height": 1.78,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/federicovera"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Huracán",
+                "played": 8,
+                "minutes": 559,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/huracan/squad"
+              }
             },
             {
               "name": "Diego Tarzia",
@@ -618,7 +1209,22 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2003-04-26",
+                "place": "Colegiales, Ciudad de Buenos Aires",
+                "height": 1.74,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/diegotarzia"
+              },
+              "stats": {
+                "label": "Competiciones 2026 · Vitória",
+                "played": 45,
+                "minutes": 2045,
+                "goals": 5,
+                "assists": 4,
+                "source": "https://minutelab.com.br/jogadores/diego-tarzia-43d193",
+                "detailSource": "https://atarde.com.br/esportes/ecvitoria/vitoria-acerta-a-compra-em-definitivo-de-diego-tarzia-1413508?_=amp"
+              }
             },
             {
               "name": "Kevin López",
@@ -632,7 +1238,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2001-12-28",
+                "place": "Ciudad de Córdoba, Córdoba",
+                "height": 1.7,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/kevinlopez"
+              },
+              "stats": {
+                "label": "Primera Nacional 2026 · San Martín (T)",
+                "played": 10,
+                "minutes": null,
+                "goals": 1,
+                "assists": 2,
+                "source": "https://www.lagaceta.com.ar/nota/1161019/deportes/bajas-continuidades-urgencias-uno-uno-plantel-definira-proximo-ano"
+              }
             },
             {
               "name": "Santiago Salle",
@@ -646,7 +1266,22 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2004-06-04",
+                "place": "Olavarria, Buenos Aires",
+                "height": 1.85,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santiagosalle",
+                "extraSource": "https://www.sofascore.com/es/football/player/salle-santiago/1461801"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Sarmiento",
+                "played": 30,
+                "minutes": 2006,
+                "goals": 0,
+                "assists": 2,
+                "source": "https://statz.ai/team/sarmiento/squad"
+              }
             },
             {
               "name": "Jhonny Quiñónez",
@@ -660,7 +1295,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1998-06-10",
+                "place": "Quito, Ecuador",
+                "height": 1.82,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/jhonnyquinonez"
+              },
+              "stats": {
+                "label": "Competiciones 2026 · Barcelona SC",
+                "played": 42,
+                "minutes": null,
+                "goals": 7,
+                "assists": 3,
+                "source": "https://www.kovascore.com/player/jhonny-quinonez-56115"
+              }
             },
             {
               "name": "Alan Laprida",
@@ -674,7 +1323,22 @@
                 50,
                 22,
                 40
-              ]
+              ],
+              "bio": {
+                "birth": "2004-09-30",
+                "place": "La Plata, Buenos Aires",
+                "height": 1.77,
+                "source": "https://www.transfermarkt.es/alan-daian-laprida/profil/spieler/1322290",
+                "extraSource": "https://www.cacentralcordoba.com/alan-laprida-se-sumo-a-central-cordoba/"
+              },
+              "stats": {
+                "label": "Liga Profesional 2026 · Central Córdoba",
+                "played": 11,
+                "minutes": 411,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://statz.ai/es/team/central-cordoba-sde/squad"
+              }
             },
             {
               "name": "Walter Mazzantti",
@@ -688,7 +1352,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1996-09-05",
+                "place": "Capital Federal",
+                "height": 1.76,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/waltermazzantti"
+              },
+              "stats": {
+                "label": "Temporada 2026 · Newell’s",
+                "played": 26,
+                "minutes": null,
+                "goals": 5,
+                "assists": 3,
+                "source": "https://elintransigente.com/2026/12/22/independiente-recupera-walter-mazzantti-sera-evaluado-gustavo-alvarez/"
+              }
             },
             {
               "name": "Braian Martínez",
@@ -702,7 +1380,21 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "1999-08-18",
+                "place": "Sáenz Peña, Chaco",
+                "height": 1.7,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/braianmartinez"
+              },
+              "stats": {
+                "label": "Liga chilena 2026 · Everton (corte 5/12)",
+                "played": 26,
+                "minutes": 970,
+                "goals": 3,
+                "assists": 3,
+                "source": "https://tactix.football/player/b-martinez"
+              }
             },
             {
               "name": "Ignacio Maestro Puch",
@@ -716,7 +1408,22 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2003-08-13",
+                "place": "Tucumán, Tucumán",
+                "height": 1.76,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ignaciomaestropuch"
+              },
+              "stats": {
+                "label": "Apertura 2026 · Puebla",
+                "played": 9,
+                "minutes": 459,
+                "goals": 1,
+                "assists": 1,
+                "source": "https://fbref.com/en/players/3fc0e136/matchlogs/2026-2027/summary",
+                "detailSource": "https://www.fotmob.com/es/players/1221231/ignacio-maestro-puch"
+              }
             }
           ]
         },
@@ -736,7 +1443,23 @@
                 47,
                 24,
                 30
-              ]
+              ],
+              "bio": {
+                "birth": "2006-04-16",
+                "place": "Las Perdices, Córdoba",
+                "height": null,
+                "source": "https://www.365scores.com/football/player/matias-molina-274009",
+                "extraSource": "https://titulos.com.ar/nota/423454/primer-contrato-para-molina"
+              },
+              "stats": {
+                "label": "Torneo Proyección 2026 · Independiente",
+                "played": 12,
+                "minutes": null,
+                "goals": null,
+                "assists": null,
+                "source": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-matias-molina/",
+                "goalkeeper": true
+              }
             },
             {
               "name": "Bautista Lo Menzo",
@@ -751,7 +1474,18 @@
                 55,
                 25,
                 24
-              ]
+              ],
+              "stats": {
+                "label": "Temporada 2026 · Inferiores",
+                "pending": true,
+                "goalkeeper": false
+              },
+              "bio": {
+                "birth": "2006-06-09",
+                "place": "Rosario, Santa Fe",
+                "height": 1.74,
+                "source": "https://www.transfermarkt.es/bautista-lo-menzo/profil/spieler/1379961"
+              }
             }
           ]
         }
@@ -820,6 +1554,14 @@
         {
           "label": "Diego Tarzia · acuerdo informado el 23/12 (pendiente oficialización)",
           "url": "https://x.com/MuyCAI/status/2135755730825163139"
+        },
+        {
+          "label": "Ficha oficial del plantel profesional · datos biográficos",
+          "url": "https://clubaindependiente.com.ar/futbol/plantel"
+        },
+        {
+          "label": "Estadísticas individuales · Liga Profesional 2026 (corte 6/12/2026)",
+          "url": "https://statz.ai/es/team/independiente/squad"
         }
       ],
       "legend": [
@@ -2184,7 +2926,7 @@
       "sections": [
         {
           "title": "Fútbol masculino · Reserva",
-          "description": "Nómina anual de jugadores que participaron en Reserva según el club (24/11/2026), contrastada con los 20 convocados para la semifinal ante Boca (03/12). Se indican promovidos, salidas y nombres aún no confirmados para 2027.",
+          "description": "Nómina anual de jugadores que participaron en Reserva según el club (24/11/2026), contrastada con los 20 convocados para la semifinal ante Boca (03/12). Se indican promovidos, salidas y nombres aún no confirmados para 2027. Los datos biográficos y estadísticas individuales de Reserva se incorporan cuando existe respaldo público de la categoría.",
           "people": [
             {
               "name": "Joaquín Blázquez",
@@ -2195,7 +2937,13 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2001-01-28",
+                "place": "Río Segundo, Córdoba",
+                "height": 1.93,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joaquinblazquez"
+              }
             },
             {
               "name": "Juan Manuel Centurión",
@@ -2207,7 +2955,13 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2008-06-12",
+                "place": "Avellaneda, Buenos Aires",
+                "height": 1.84,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juancenturion"
+              }
             },
             {
               "name": "Santino Ciciliani",
@@ -2236,7 +2990,23 @@
                 24,
                 30
               ],
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "bio": {
+                "birth": "2006-04-16",
+                "place": "Las Perdices, Córdoba",
+                "height": null,
+                "source": "https://www.365scores.com/football/player/matias-molina-274009",
+                "extraSource": "https://titulos.com.ar/nota/423454/primer-contrato-para-molina"
+              },
+              "stats": {
+                "label": "Torneo Proyección 2026 · Independiente",
+                "played": 12,
+                "minutes": null,
+                "goals": null,
+                "assists": null,
+                "source": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-matias-molina/",
+                "goalkeeper": true
+              }
             },
             {
               "name": "Mateo Morro",
@@ -2250,7 +3020,23 @@
                 25,
                 50
               ],
-              "note": "Integró la Reserva en 2026. Se informó el regreso anticipado de su préstamo; aún no se oficializó la repesca ni su categoría para 2027."
+              "note": "Integró la Reserva en 2026. Se informó el regreso anticipado de su préstamo; aún no se oficializó la repesca ni su categoría para 2027.",
+              "bio": {
+                "birth": "2005-08-01",
+                "place": "Avellaneda, Buenos Aires",
+                "height": 1.85,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateomorro"
+              },
+              "stats": {
+                "label": "Torneo Proyección 2026 · Independiente",
+                "played": 6,
+                "minutes": 540,
+                "goals": null,
+                "assists": null,
+                "source": "https://www.ceroacero.es/jugador/mateo-morro/1408899/resultados",
+                "goalkeeper": true,
+                "goalsAgainst": 7
+              }
             },
             {
               "name": "Thiago Nahuel",
@@ -2271,7 +3057,13 @@
                 25,
                 50
               ],
-              "status": "Participó en Reserva durante 2026 · promovido a Primera"
+              "status": "Participó en Reserva durante 2026 · promovido a Primera",
+              "bio": {
+                "birth": "2008-11-17",
+                "place": "Capital Federal",
+                "height": 1.84,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juanarrayago"
+              }
             },
             {
               "name": "Luciano Barros Ayala",
@@ -2296,7 +3088,13 @@
                 25,
                 50
               ],
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "bio": {
+                "birth": "2005-06-23",
+                "place": "Lomas de Zamora, Buenos Aires",
+                "height": 1.85,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/gonzalobordon"
+              }
             },
             {
               "name": "Fernando Nicolás Closter",
@@ -2308,7 +3106,13 @@
                 25,
                 50
               ],
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "bio": {
+                "birth": "2008-07-18",
+                "place": "General Güemes, Chaco",
+                "height": 1.86,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/fernandocloster"
+              }
             },
             {
               "name": "Jonathan De Irastorza",
@@ -2319,12 +3123,23 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2005-08-05",
+                "place": "Bahía Blanca, Buenos Aires",
+                "height": 1.74,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/jonathandeirastorza"
+              }
             },
             {
               "name": "Maximiliano Ezequiel Duarte",
               "role": "Defensor",
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "bio": {
+                "birth": "2006-09-02",
+                "height": 1.75,
+                "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
+              }
             },
             {
               "name": "Tiago Franco",
@@ -2349,7 +3164,12 @@
                 25,
                 34
               ],
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "bio": {
+                "birth": "2008-06-19",
+                "height": 1.83,
+                "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
+              }
             },
             {
               "name": "Francisco Martínez",
@@ -2365,7 +3185,13 @@
                 25,
                 50
               ],
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "bio": {
+                "birth": "2006-01-21",
+                "place": "Quilmes, Buenos Aires",
+                "height": 1.7,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ramiromartino"
+              }
             },
             {
               "name": "Renzo Pereira",
@@ -2381,7 +3207,13 @@
                 25,
                 50
               ],
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "bio": {
+                "birth": "2006-03-06",
+                "place": "Tucumán, Tucumán",
+                "height": 1.86,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joshuavelardez"
+              }
             },
             {
               "name": "Nicolás Wabeke",
@@ -2407,7 +3239,13 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "bio": {
+                "birth": "2009-01-26",
+                "place": "Quilmes, Buenos Aires",
+                "height": 1.86,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/matheobenitezmachuca"
+              }
             },
             {
               "name": "José Miguel Buralli Torales",
@@ -2424,7 +3262,13 @@
                 25,
                 50
               ],
-              "status": "Participó en Reserva durante 2026 · promovido a Primera"
+              "status": "Participó en Reserva durante 2026 · promovido a Primera",
+              "bio": {
+                "birth": "2006-05-22",
+                "place": "Avellaneda, Buenos Aires",
+                "height": 1.8,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/facundocruz"
+              }
             },
             {
               "name": "Santino Cirocco",
@@ -2485,7 +3329,12 @@
                 25,
                 50
               ],
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "bio": {
+                "birth": "2005-01-27",
+                "height": 1.72,
+                "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
+              }
             },
             {
               "name": "Ayrton Joel Medina",
@@ -2496,7 +3345,13 @@
                 51,
                 29,
                 46
-              ]
+              ],
+              "bio": {
+                "birth": "2007-07-07",
+                "place": "Avellaneda, Buenos Aires",
+                "height": 1.74,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joelmedina"
+              }
             },
             {
               "name": "Tomás Parmo",
@@ -2508,7 +3363,13 @@
                 25,
                 50
               ],
-              "status": "Participó en Reserva durante 2026 · promovido a Primera"
+              "status": "Participó en Reserva durante 2026 · promovido a Primera",
+              "bio": {
+                "birth": "2008-01-08",
+                "place": "Capital Federal",
+                "height": 1.7,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasparmo"
+              }
             },
             {
               "name": "Santiago Varela",
@@ -2540,14 +3401,24 @@
                 23,
                 46
               ],
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "bio": {
+                "birth": "2007-08-22",
+                "height": 1.85,
+                "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
+              }
             },
             {
               "name": "Mathias De Las Carreras",
               "role": "Delantero",
               "photo": "https://pbs.twimg.com/media/HHLguIMWQAAIHEA.jpg",
               "photoSource": "https://x.com/Independiente/status/2049947866777485779",
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "bio": {
+                "birth": "2007-03-08",
+                "height": null,
+                "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
+              }
             },
             {
               "name": "Elías Ferreyra",
@@ -2579,7 +3450,13 @@
                 25,
                 50
               ],
-              "status": "Participó en Reserva durante 2026 · promovido a Primera"
+              "status": "Participó en Reserva durante 2026 · promovido a Primera",
+              "bio": {
+                "birth": "2005-09-08",
+                "place": "San Lorenzo, Santa Fe",
+                "height": 1.83,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/nahueljunco"
+              }
             },
             {
               "name": "Josías Emanuel Palais",
@@ -2591,7 +3468,13 @@
                 25,
                 50
               ],
-              "status": "Participó en Reserva durante 2026 · promovido a Primera"
+              "status": "Participó en Reserva durante 2026 · promovido a Primera",
+              "bio": {
+                "birth": "2006-04-11",
+                "place": "Mar del Plata, Buenos Aires",
+                "height": 1.83,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/josiaspalais"
+              }
             },
             {
               "name": "Felipe Tempone",
@@ -2603,7 +3486,13 @@
                 25,
                 50
               ],
-              "status": "Participó en Reserva durante 2026 · promovido a Primera"
+              "status": "Participó en Reserva durante 2026 · promovido a Primera",
+              "bio": {
+                "birth": "2006-02-03",
+                "place": "Avellaneda, Buenos Aires",
+                "height": 1.84,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/felipetempone"
+              }
             },
             {
               "name": "Facundo Samuel Valdéz",
@@ -2628,7 +3517,13 @@
                 25,
                 50
               ],
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "bio": {
+                "birth": "2008-06-08",
+                "place": "Colón, Entre Ríos",
+                "height": 1.82,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santinoviollaz"
+              }
             },
             {
               "name": "Luciano Gael Palo",
