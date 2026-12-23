@@ -2764,3 +2764,14 @@ EXPECTED_TITLE|LUCIANO NAKIS SE REUNIÓ CON JORGE FERRARESI TRAS ASUMIR EN INDEP
 H6945|https://ranasports.com.ar/assets/img/nakis-ferraresi.webp
 K6945|https://ranasports.com.ar/assets/img/nakis-ferraresi-post.webp
 CHRONOLOGY_CHECK|LUCIANO NAKIS SE REUNIÓ CON JORGE FERRARESI TRAS ASUMIR EN INDEPENDIENTE|23/12/2026|15:57
+
+2026-12-23 | Cuello y previa de presentación de Álvarez
+EXPECTED_TITLE|ALEXIS CUELLO ESTARÍA EN LA MIRA DE INDEPENDIENTE PARA REFORZAR EL ATAQUE
+H6946|https://ranasports.com.ar/assets/img/cuello-san-lorenzo.webp
+K6946|https://ranasports.com.ar/assets/img/cuello-interes-post.webp
+CHRONOLOGY_CHECK|ALEXIS CUELLO ESTARÍA EN LA MIRA DE INDEPENDIENTE PARA REFORZAR EL ATAQUE|23/12/2026|20:12
+EXPECTED_TITLE|GUSTAVO ÁLVAREZ SERÍA PRESENTADO ESTE JUEVES AL MEDIODÍA EN EL BOCHINI
+H6947|https://ranasports.com.ar/assets/img/alvarez-presentacion.webp
+K6947|https://www.youtube.com/watch?v=fGeC9nELjyE
+S6947|https://ranasports.com.ar/assets/img/alvarez-presentacion-post.webp
+CHRONOLOGY_CHECK|GUSTAVO ÁLVAREZ SERÍA PRESENTADO ESTE JUEVES AL MEDIODÍA EN EL BOCHINI|23/12/2026|20:13
