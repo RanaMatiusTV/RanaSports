@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T18:21:31.718Z",
-  "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes.",
+  "updated": "2026-12-23T18:44:34.016Z",
+  "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes. En fútbol masculino, una ficha por futbolista de Primera o Reserva; los primeros contratos sin ascenso confirmado permanecen en su categoría. Los registros históricos de Primera se conservan al cambiar de categoría.",
   "groups": [
     {
       "title": "Plantel de Primera",
-      "description": "Nómina oficial del club: 36 futbolistas registrados al cierre de 2026. Dorsales del último registro publicado, contrastados con las planillas del Clausura 2026 cuando hubo diferencias. Bajas y retornos en transición; el plantel vuelve el 26/12 y la lista definitiva 2027 aún no fue confirmada. Situación contractual individual, fechas y porcentajes únicamente cuando hay respaldo público. Los colores distinguen novedades del mercado; una versión informada no constituye una transferencia confirmada. Estadísticas acumuladas en Primera de Independiente, todas las competiciones oficiales hasta el cierre de la actividad de 2026. Excluyen amistosos, Reserva y partidos en otros clubes. Minutos reconstruidos de planillas de partido (tiempo reglamentario y alargue, sin descuento); en trayectorias con cobertura histórica incompleta se usa el registro publicado en la ficha individual. Las asistencias y los minutos pueden variar según la fuente. Los datos no conciliados se aclaran en la ficha; los no corroborados no se muestran como cero.",
+      "description": "Nómina oficial del club: 36 futbolistas registrados al cierre de 2026. Dorsales del último registro publicado, contrastados con las planillas del Clausura 2026 cuando hubo diferencias. Bajas y retornos en transición; el plantel vuelve el 26/12 y la lista definitiva 2027 aún no fue confirmada. Situación contractual individual, fechas y porcentajes únicamente cuando hay respaldo público. Los colores distinguen novedades del mercado; una versión informada no constituye una transferencia confirmada. Estadísticas acumuladas en Primera de Independiente, todas las competiciones oficiales hasta el cierre de la actividad de 2026. Excluyen amistosos, Reserva y partidos en otros clubes. Minutos reconstruidos de planillas de partido (tiempo reglamentario y alargue, sin descuento); en trayectorias con cobertura histórica incompleta se usa el registro publicado en la ficha individual. Las asistencias y los minutos pueden variar según la fuente. Los datos no conciliados se aclaran en la ficha; los no corroborados no se muestran como cero. Los jugadores registrados en Primera no se repiten en Reserva o inferiores; si cambian de categoría, llevan sus estadísticas históricas del primer equipo.",
       "sections": [
         {
           "title": "Arqueros",
@@ -1478,69 +1478,6 @@
               }
             }
           ]
-        },
-        {
-          "title": "Primeros contratos (incorporación a Primera pendiente)",
-          "people": [
-            {
-              "name": "Matías Molina",
-              "role": "Arquero",
-              "status": "Primer contrato confirmado",
-              "contract": "Primer contrato profesional confirmado hasta 31/12/2029.",
-              "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1797526360_dos-con-primeros-contratos",
-              "transfer": "incoming",
-              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/12/matias-molina-independiente-696x464.jpeg",
-              "photoSource": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-matias-molina/",
-              "photoCrop": [
-                47,
-                24,
-                30
-              ],
-              "bio": {
-                "birth": "2006-04-16",
-                "place": "Las Perdices, Córdoba",
-                "height": null,
-                "source": "https://www.365scores.com/football/player/matias-molina-274009",
-                "extraSource": "https://titulos.com.ar/nota/423454/primer-contrato-para-molina"
-              },
-              "stats": {
-                "label": "Primera de Independiente · total oficial",
-                "pending": true,
-                "note": "Sin debut oficial registrado en las planillas consultadas.",
-                "source": "https://es.besoccer.com/jugador/matias-molina-3707182",
-                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
-                "goalkeeper": true
-              }
-            },
-            {
-              "name": "Bautista Lo Menzo",
-              "role": "Volante ofensivo",
-              "status": "Primer contrato confirmado",
-              "contract": "Primer contrato profesional confirmado hasta 31/12/2028.",
-              "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1797526360_dos-con-primeros-contratos",
-              "transfer": "incoming",
-              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/12/bautista-lo-menzo-independiente-696x464.jpeg",
-              "photoSource": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-bautista-lo-menzo/",
-              "photoCrop": [
-                55,
-                25,
-                24
-              ],
-              "stats": {
-                "label": "Primera de Independiente · total oficial",
-                "pending": true,
-                "note": "Sin debut oficial registrado en las planillas consultadas.",
-                "source": "https://www.besoccer.com/player/bautista-lo-menzo-3667972",
-                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              },
-              "bio": {
-                "birth": "2006-06-09",
-                "place": "Rosario, Santa Fe",
-                "height": 1.74,
-                "source": "https://www.transfermarkt.es/bautista-lo-menzo/profil/spieler/1379961"
-              }
-            }
-          ]
         }
       ],
       "sources": [
@@ -2979,43 +2916,8 @@
       "sections": [
         {
           "title": "Fútbol masculino · Reserva",
-          "description": "Nómina anual de jugadores que participaron en Reserva según el club (24/11/2026), contrastada con los 20 convocados para la semifinal ante Boca (03/12). Se indican promovidos, salidas y nombres aún no confirmados para 2027. Los datos biográficos y estadísticas individuales de Reserva se incorporan cuando existe respaldo público de la categoría.",
+          "description": "Nómina anual de Reserva según el club (24/11/2026), contrastada con la semifinal del 03/12. No repite jugadores que hoy figuran en Primera, ni retornos de cesión todavía por definir. Los jugadores que bajen conservarán su acumulado oficial de Primera. La lista definitiva 2027 aún no se confirmó.",
           "people": [
-            {
-              "name": "Joaquín Blázquez",
-              "role": "Arquero",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/01_blazquez_joaquin.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "bio": {
-                "birth": "2001-01-28",
-                "place": "Río Segundo, Córdoba",
-                "height": 1.93,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joaquinblazquez"
-              }
-            },
-            {
-              "name": "Juan Manuel Centurión",
-              "role": "Arquero",
-              "status": "Convocado ante Boca (03/12)",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/12_centurion_juan.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "bio": {
-                "birth": "2008-06-12",
-                "place": "Avellaneda, Buenos Aires",
-                "height": 1.84,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juancenturion"
-              }
-            },
             {
               "name": "Santino Ciciliani",
               "role": "Arquero"
@@ -3043,7 +2945,7 @@
                 24,
                 30
               ],
-              "status": "Convocado ante Boca (03/12)",
+              "status": "Primer contrato confirmado",
               "bio": {
                 "birth": "2006-04-16",
                 "place": "Las Perdices, Córdoba",
@@ -3059,37 +2961,19 @@
                 "assists": null,
                 "source": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-matias-molina/",
                 "goalkeeper": true
-              }
-            },
-            {
-              "name": "Mateo Morro",
-              "role": "Arquero",
-              "status": "Regreso de Laferrere informado · pendiente",
-              "transfer": "negotiation",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/1._morro.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateomorro",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "note": "Integró la Reserva en 2026. Se informó el regreso anticipado de su préstamo; aún no se oficializó la repesca ni su categoría para 2027.",
-              "bio": {
-                "birth": "2005-08-01",
-                "place": "Avellaneda, Buenos Aires",
-                "height": 1.85,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateomorro"
               },
-              "stats": {
-                "label": "Torneo Proyección 2026 · Independiente",
-                "played": 6,
-                "minutes": 540,
-                "goals": null,
-                "assists": null,
-                "source": "https://www.ceroacero.es/jugador/mateo-morro/1408899/resultados",
-                "goalkeeper": true,
-                "goalsAgainst": 7
-              }
+              "contract": "Primer contrato profesional confirmado hasta 31/12/2029.",
+              "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1797526360_dos-con-primeros-contratos",
+              "transfer": "incoming",
+              "firstTeamStats": {
+                "label": "Primera de Independiente · total oficial",
+                "pending": true,
+                "note": "Sin debut oficial registrado en las planillas consultadas.",
+                "source": "https://es.besoccer.com/jugador/matias-molina-3707182",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
+                "goalkeeper": true
+              },
+              "note": "Primer contrato profesional; continúa identificado en Reserva, sin promoción oficial a Primera."
             },
             {
               "name": "Thiago Nahuel",
@@ -3099,24 +2983,6 @@
             {
               "name": "Lucas Tobías Alfonso",
               "role": "Defensor"
-            },
-            {
-              "name": "Juan Miguel Arrayago",
-              "role": "Defensor",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/35_arrayago_juan.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "status": "Participó en Reserva durante 2026 · promovido a Primera",
-              "bio": {
-                "birth": "2008-11-17",
-                "place": "Capital Federal",
-                "height": 1.84,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juanarrayago"
-              }
             },
             {
               "name": "Luciano Barros Ayala",
@@ -3130,59 +2996,6 @@
                 29,
                 28
               ]
-            },
-            {
-              "name": "Gonzalo Enzo Bordón",
-              "role": "Defensor",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/1000460961.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "status": "Convocado ante Boca (03/12)",
-              "bio": {
-                "birth": "2005-06-23",
-                "place": "Lomas de Zamora, Buenos Aires",
-                "height": 1.85,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/gonzalobordon"
-              }
-            },
-            {
-              "name": "Fernando Nicolás Closter",
-              "role": "Defensor",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/21_closter_fernando.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "status": "Convocado ante Boca (03/12)",
-              "bio": {
-                "birth": "2008-07-18",
-                "place": "General Güemes, Chaco",
-                "height": 1.86,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/fernandocloster"
-              }
-            },
-            {
-              "name": "Jonathan De Irastorza",
-              "role": "Defensor",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/03_de_irastorza_jonathan.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "bio": {
-                "birth": "2005-08-05",
-                "place": "Bahía Blanca, Buenos Aires",
-                "height": 1.74,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/jonathandeirastorza"
-              }
             },
             {
               "name": "Maximiliano Ezequiel Duarte",
@@ -3229,44 +3042,8 @@
               "role": "Defensor"
             },
             {
-              "name": "Ramiro Martino",
-              "role": "Defensor",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/39_martino_ramiro.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "status": "Convocado ante Boca (03/12)",
-              "bio": {
-                "birth": "2006-01-21",
-                "place": "Quilmes, Buenos Aires",
-                "height": 1.7,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ramiromartino"
-              }
-            },
-            {
               "name": "Renzo Pereira",
               "role": "Defensor"
-            },
-            {
-              "name": "Joshua Guillermo Velardez",
-              "role": "Defensor",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/40_velardez_joshua.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "status": "Convocado ante Boca (03/12)",
-              "bio": {
-                "birth": "2006-03-06",
-                "place": "Tucumán, Tucumán",
-                "height": 1.86,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joshuavelardez"
-              }
             },
             {
               "name": "Nicolás Wabeke",
@@ -3284,44 +3061,9 @@
               "status": "Convocado en Reserva ante Boca 01/10"
             },
             {
-              "name": "Matheo Benítez Machuca",
-              "role": "Mediocampista",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/15_benitez_machuca_matheo.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "bio": {
-                "birth": "2009-01-26",
-                "place": "Quilmes, Buenos Aires",
-                "height": 1.86,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/matheobenitezmachuca"
-              }
-            },
-            {
               "name": "José Miguel Buralli Torales",
               "role": "Mediocampista",
               "status": "Convocado ante Boca (03/12)"
-            },
-            {
-              "name": "Facundo Lionel Cruz",
-              "role": "Mediocampista",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/20_cruz_facundo.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "status": "Participó en Reserva durante 2026 · promovido a Primera",
-              "bio": {
-                "birth": "2006-05-22",
-                "place": "Avellaneda, Buenos Aires",
-                "height": 1.8,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/facundocruz"
-              }
             },
             {
               "name": "Santino Cirocco",
@@ -3387,41 +3129,6 @@
                 "birth": "2005-01-27",
                 "height": 1.72,
                 "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
-              }
-            },
-            {
-              "name": "Ayrton Joel Medina",
-              "role": "Mediocampista",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/37_medina_facundo.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                51,
-                29,
-                46
-              ],
-              "bio": {
-                "birth": "2007-07-07",
-                "place": "Avellaneda, Buenos Aires",
-                "height": 1.74,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joelmedina"
-              }
-            },
-            {
-              "name": "Tomás Parmo",
-              "role": "Mediocampista",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/30._parmo.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasparmo",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "status": "Participó en Reserva durante 2026 · promovido a Primera",
-              "bio": {
-                "birth": "2008-01-08",
-                "place": "Capital Federal",
-                "height": 1.7,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasparmo"
               }
             },
             {
@@ -3494,60 +3201,6 @@
               "role": "Delantero"
             },
             {
-              "name": "Horacio Nahuel Junco",
-              "role": "Delantero",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/25_junco_nahuel.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "status": "Participó en Reserva durante 2026 · promovido a Primera",
-              "bio": {
-                "birth": "2005-09-08",
-                "place": "San Lorenzo, Santa Fe",
-                "height": 1.83,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/nahueljunco"
-              }
-            },
-            {
-              "name": "Josías Emanuel Palais",
-              "role": "Delantero",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/24_palais_josias.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "status": "Participó en Reserva durante 2026 · promovido a Primera",
-              "bio": {
-                "birth": "2006-04-11",
-                "place": "Mar del Plata, Buenos Aires",
-                "height": 1.83,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/josiaspalais"
-              }
-            },
-            {
-              "name": "Felipe Tempone",
-              "role": "Delantero",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/34_tempone_felipe.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "status": "Participó en Reserva durante 2026 · promovido a Primera",
-              "bio": {
-                "birth": "2006-02-03",
-                "place": "Avellaneda, Buenos Aires",
-                "height": 1.84,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/felipetempone"
-              }
-            },
-            {
               "name": "Facundo Samuel Valdéz",
               "role": "Delantero",
               "status": "Salida a Boston River informada",
@@ -3559,24 +3212,6 @@
                 25,
                 50
               ]
-            },
-            {
-              "name": "Santino Viollaz",
-              "role": "Delantero",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/17_viollaz_santino.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "status": "Convocado ante Boca (03/12)",
-              "bio": {
-                "birth": "2008-06-08",
-                "place": "Colón, Entre Ríos",
-                "height": 1.82,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santinoviollaz"
-              }
             },
             {
               "name": "Luciano Gael Palo",
@@ -4923,16 +4558,6 @@
           "description": "Nómina parcial de futbolistas identificados en las formaciones de noviembre y diciembre de 2026, y registros previos de septiembre. No es lista definitiva 2027.",
           "people": [
             {
-              "name": "Juan Manuel Centurión",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/12_centurion_juan.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ]
-            },
-            {
               "name": "Nicolás Wabeke"
             },
             {
@@ -4971,7 +4596,26 @@
                 55,
                 25,
                 24
-              ]
+              ],
+              "role": "Volante ofensivo",
+              "status": "Primer contrato confirmado",
+              "contract": "Primer contrato profesional confirmado hasta 31/12/2028.",
+              "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1797526360_dos-con-primeros-contratos",
+              "transfer": "incoming",
+              "bio": {
+                "birth": "2006-06-09",
+                "place": "Rosario, Santa Fe",
+                "height": 1.74,
+                "source": "https://www.transfermarkt.es/bautista-lo-menzo/profil/spieler/1379961"
+              },
+              "firstTeamStats": {
+                "label": "Primera de Independiente · total oficial",
+                "pending": true,
+                "note": "Sin debut oficial registrado en las planillas consultadas.",
+                "source": "https://www.besoccer.com/player/bautista-lo-menzo-3667972",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "note": "Primer contrato profesional; su categoría registrada es Cuarta, sin promoción oficial a Primera."
             },
             {
               "name": "Julián Folini"
@@ -5087,17 +4731,6 @@
             },
             {
               "name": "Bautista Figueroa"
-            },
-            {
-              "name": "Santino Viollaz",
-              "status": "Registro de septiembre de 2026",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/17_viollaz_santino.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ]
             },
             {
               "name": "Agustín González",
@@ -9497,5 +9130,1168 @@
     "Tiro con arco",
     "Patín artístico",
     "eSports"
+  ],
+  "firstTeamHistory": [
+    {
+      "name": "Rodrigo Rey",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 166,
+        "minutes": null,
+        "goalkeeper": true,
+        "goalsAgainst": 144,
+        "cleanSheets": 69,
+        "source": "https://www.tycsports.com/independiente/rodrigo-rey-se-va-de-independiente-que-dijo-nakis-del-mercado-de-pases-id776140.html",
+        "detailSource": "https://es.besoccer.com/jugador/r-rey-111561",
+        "note": "14.850 minutos en 165 planillas disponibles; el total publicado es de 166 partidos, queda uno por conciliar."
+      },
+      "birth": "1991-03-08"
+    },
+    {
+      "name": "Santiago Mele",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 7,
+        "minutes": 660,
+        "goalkeeper": true,
+        "goalsAgainst": 15,
+        "cleanSheets": 0,
+        "source": "https://es.besoccer.com/jugador/s-mele-314836",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "1997-09-06"
+    },
+    {
+      "name": "Juan Centurión",
+      "aliases": [
+        "Juan Manuel Centurión"
+      ],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "pending": true,
+        "note": "Sin debut oficial registrado en las planillas consultadas.",
+        "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juancenturion",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
+        "goalkeeper": true
+      },
+      "birth": "2008-06-12"
+    },
+    {
+      "name": "Joaquín Blázquez",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 1,
+        "minutes": 90,
+        "goalkeeper": true,
+        "goalsAgainst": 2,
+        "cleanSheets": 0,
+        "source": "https://www.copaargentina.org/es/pwa/match/3674_Independiente-vs-Atenas-de-Rio-Cuarto.html",
+        "detailSource": "https://es.besoccer.com/jugador/j-blazquez-638631",
+        "note": "Debut oficial por Copa Argentina ante Atenas de Río Cuarto."
+      },
+      "birth": "2001-01-28"
+    },
+    {
+      "name": "Juan Arrayago",
+      "aliases": [
+        "Juan Miguel Arrayago"
+      ],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 15,
+        "minutes": 1306,
+        "goals": 1,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/j-arrayago-3804171",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2008-11-17"
+    },
+    {
+      "name": "Fernando Closter",
+      "aliases": [
+        "Fernando Nicolás Closter"
+      ],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "pending": true,
+        "note": "Sin debut oficial registrado en las planillas consultadas.",
+        "source": "https://es.besoccer.com/jugador/f-closter-3597437",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2008-07-18"
+    },
+    {
+      "name": "Santiago Arias",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 28,
+        "minutes": 1943,
+        "goals": 0,
+        "assists": 2,
+        "source": "https://es.besoccer.com/jugador/s-arias-64748",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "1992-01-13"
+    },
+    {
+      "name": "Leonardo Godoy",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 37,
+        "minutes": 2343,
+        "goals": 1,
+        "assists": 2,
+        "source": "https://es.besoccer.com/jugador/leonardo-godoy",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "1995-04-28"
+    },
+    {
+      "name": "Facundo Zabala",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 43,
+        "minutes": 3185,
+        "goals": 0,
+        "assists": 2,
+        "source": "https://es.besoccer.com/jugador/f-zabala-867214",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "1999-01-02"
+    },
+    {
+      "name": "Gonzalo Bordón",
+      "aliases": [
+        "Gonzalo Enzo Bordón"
+      ],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "pending": true,
+        "note": "Sin debut oficial registrado en las planillas consultadas.",
+        "source": "https://es.besoccer.com/jugador/gonzalo-bordon-3478398",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2005-06-23"
+    },
+    {
+      "name": "Sebastián Valdéz",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 62,
+        "minutes": 5232,
+        "goals": 1,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/s-valdez-328933",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "1995-11-06"
+    },
+    {
+      "name": "Franco Calderón",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 3,
+        "minutes": 109,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/f-calderon-848060",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "1998-05-13"
+    },
+    {
+      "name": "Jonathan De Irastorza",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 7,
+        "minutes": 497,
+        "goals": 0,
+        "assists": 2,
+        "source": "https://es.besoccer.com/jugador/jonathan-de-irastorza-3285838",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2005-08-05"
+    },
+    {
+      "name": "Ramiro Martino",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 4,
+        "minutes": 114,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/ramiro-martino-3486250",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2006-01-21"
+    },
+    {
+      "name": "Juan Fedorco",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 50,
+        "minutes": 3194,
+        "goals": 1,
+        "assists": 1,
+        "source": "https://es.besoccer.com/jugador/j-fedorco-848225",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2000-11-28"
+    },
+    {
+      "name": "Joshua Velardez",
+      "aliases": [
+        "Joshua Guillermo Velardez"
+      ],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "pending": true,
+        "note": "Sin debut oficial registrado en las planillas consultadas.",
+        "source": "https://es.besoccer.com/jugador/joshua-velardez-3686943",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2006-03-06"
+    },
+    {
+      "name": "Nahuel Banegas",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 9,
+        "minutes": 716,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/n-banegas-822609",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "1996-10-06"
+    },
+    {
+      "name": "Facundo Cruz",
+      "aliases": [
+        "Facundo Lionel Cruz"
+      ],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 6,
+        "minutes": 186,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/f-cruz-3387333",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2006-05-22"
+    },
+    {
+      "name": "Matheo Benítez Machuca",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "pending": true,
+        "note": "Sin debut oficial registrado en las planillas consultadas.",
+        "source": "https://es.besoccer.com/jugador/matheo-machuca-3801032",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2009-01-26"
+    },
+    {
+      "name": "Iván Marcone",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 166,
+        "minutes": 13690,
+        "goals": 2,
+        "assists": 4,
+        "source": "https://www.tycsports.com/independiente/ivan-marcone-cerca-de-renovar-en-independiente-id775471.html",
+        "detailSource": "https://es.besoccer.com/jugador/i-marcone-71698"
+      },
+      "birth": "1990-06-03"
+    },
+    {
+      "name": "Mateo Pérez Curci",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 33,
+        "minutes": 2205,
+        "goals": 1,
+        "assists": 2,
+        "source": "https://es.besoccer.com/jugador/m-perez-3591315",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2006-01-24"
+    },
+    {
+      "name": "David Martínez",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 53,
+        "minutes": 2364,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/r-martinez-3256652",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2004-06-14"
+    },
+    {
+      "name": "Maximiliano Meza",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 102,
+        "minutes": 6924,
+        "goals": 17,
+        "assists": 14,
+        "source": "https://www.infiernorojo.com/independiente/meza-y-un-centenar-de-partidos-con-independiente/amp/",
+        "detailSource": "https://es.besoccer.com/jugador/m-meza-159463",
+        "note": "Total histórico de la ficha individual; asistencias contrastadas con el registro de sus primeros 100 partidos."
+      },
+      "birth": "1992-01-15"
+    },
+    {
+      "name": "Tomás Parmo",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 4,
+        "minutes": 27,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/t-parmo-3420243",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2008-01-08"
+    },
+    {
+      "name": "Lautaro Millán",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 67,
+        "minutes": 3189,
+        "goals": 7,
+        "assists": 2,
+        "source": "https://es.besoccer.com/jugador/l-millan-3378832",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2005-08-16"
+    },
+    {
+      "name": "Joel Medina",
+      "aliases": [
+        "Ayrton Joel Medina"
+      ],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 3,
+        "minutes": 113,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/joel-medina-3541770",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2007-07-07"
+    },
+    {
+      "name": "Luciano Cabral",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 59,
+        "minutes": 3201,
+        "goals": 4,
+        "assists": 5,
+        "source": "https://es.besoccer.com/jugador/l-cabral-166324",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "1995-04-26"
+    },
+    {
+      "name": "Imanol Machuca",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 2,
+        "minutes": 62,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/i-machuca-857295",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2000-01-15"
+    },
+    {
+      "name": "Iván Morales",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 9,
+        "minutes": 221,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/j-jorge-336608",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "1999-07-29"
+    },
+    {
+      "name": "Ezequiel Ávila",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 9,
+        "minutes": 542,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/l-avila-161131",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "1994-02-06"
+    },
+    {
+      "name": "Santiago Montiel",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 84,
+        "minutes": 6127,
+        "goals": 17,
+        "assists": 13,
+        "source": "https://es.besoccer.com/jugador/santiago-montiel-922606",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2000-11-22"
+    },
+    {
+      "name": "Felipe Tempone",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 19,
+        "minutes": 567,
+        "goals": 2,
+        "assists": 1,
+        "source": "https://es.besoccer.com/jugador/f-tempone-3667844",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2006-02-03"
+    },
+    {
+      "name": "Nahuel Junco",
+      "aliases": [
+        "Horacio Nahuel Junco"
+      ],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 2,
+        "minutes": 69,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/nahuel-junco-3505972",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2005-09-08"
+    },
+    {
+      "name": "Josías Palais",
+      "aliases": [
+        "Josías Emanuel Palais"
+      ],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 14,
+        "minutes": 761,
+        "goals": 0,
+        "assists": 3,
+        "source": "https://es.besoccer.com/jugador/josias-palais-3544299",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
+        "note": "Asistencias según planillas ESPN (otro proveedor registra dos)."
+      },
+      "birth": "2006-04-11"
+    },
+    {
+      "name": "Matías Abaldo",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 50,
+        "minutes": 3286,
+        "goals": 6,
+        "assists": 4,
+        "source": "https://es.besoccer.com/jugador/m-abaldo-3182723",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2004-04-02"
+    },
+    {
+      "name": "Santino Viollaz",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "pending": true,
+        "note": "Sin debut oficial registrado en las planillas consultadas.",
+        "source": "https://es.besoccer.com/jugador/s-viollaz-3667841",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2008-06-08"
+    },
+    {
+      "name": "Mateo Morro",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 0,
+        "minutes": 0,
+        "goalkeeper": true,
+        "goalsAgainst": 0,
+        "cleanSheets": 0,
+        "source": "https://www.soloascenso.com.ar/notas/deportivo-laferrere/un-arquero-se-convirtio-en-el-cuarto-refuerzo-de-laferrere/230473",
+        "detailSource": "https://es.besoccer.com/jugador/mateo-morro-3413705",
+        "note": "Sin debut oficial de Primera en Independiente."
+      },
+      "birth": "2005-08-01"
+    },
+    {
+      "name": "Diego Segovia",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 0,
+        "minutes": 0,
+        "goalkeeper": true,
+        "goalsAgainst": 0,
+        "cleanSheets": 0,
+        "source": "https://www.tycsports.com/independiente/el-arquero-de-independiente-que-hizo-historia-en-uruguay-y-suena-con-volver-id731471.html",
+        "detailSource": "https://es.besoccer.com/jugador/d-segovia-906971",
+        "note": "Sin debut oficial de Primera en Independiente."
+      },
+      "birth": "2000-05-15"
+    },
+    {
+      "name": "Agustín Quiroga",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 1,
+        "minutes": 14,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/a-quiroga-927706",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2002-04-06"
+    },
+    {
+      "name": "Patricio Ostachuk",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 31,
+        "minutes": 1485,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/trayectoria/p-ostachuk-928255",
+        "detailSource": "https://es.besoccer.com/jugador/p-ostachuk-928255",
+        "note": "Total histórico publicado por la ficha individual."
+      },
+      "birth": "2000-05-05"
+    },
+    {
+      "name": "Franco Paredes",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 9,
+        "minutes": 470,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/f-paredes-869928",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "1999-03-18"
+    },
+    {
+      "name": "Federico Vera",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 53,
+        "minutes": 3972,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/f-vera-857297",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "1998-03-24"
+    },
+    {
+      "name": "Diego Tarzia",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 64,
+        "minutes": 2934,
+        "goals": 5,
+        "assists": 4,
+        "source": "https://www.besoccer.com/player/diego-tarzia-3257753",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2003-04-26"
+    },
+    {
+      "name": "Kevin López",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 25,
+        "minutes": 1025,
+        "goals": 0,
+        "assists": 1,
+        "source": "https://es.besoccer.com/jugador/k-lopez-3232414",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
+        "note": "25 partidos registrados en las planillas y ficha individual; otra publicación informó 26."
+      },
+      "birth": "2001-12-28"
+    },
+    {
+      "name": "Santiago Salle",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 26,
+        "minutes": 1124,
+        "goals": 0,
+        "assists": 1,
+        "source": "https://es.besoccer.com/jugador/s-salle-3308738",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2004-06-04"
+    },
+    {
+      "name": "Jhonny Quiñónez",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 13,
+        "minutes": 515,
+        "goals": 2,
+        "assists": 0,
+        "source": "https://www.besoccer.com/player/r-quinonez-ruiz-j-376837",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "1998-06-10"
+    },
+    {
+      "name": "Alan Laprida",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 0,
+        "minutes": 0,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://locoxelrojo.com/independiente/2026/01/26/laprida-a-un-paso-de-central-cordoba/",
+        "detailSource": "https://es.besoccer.com/jugador/alan-laprida-3413704",
+        "note": "Sin debut oficial de Primera en Independiente."
+      },
+      "birth": "2004-09-30"
+    },
+    {
+      "name": "Walter Mazzantti",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 19,
+        "minutes": 850,
+        "goals": 0,
+        "assists": 0,
+        "source": "https://es.besoccer.com/jugador/w-mazzantti-352328",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "1996-09-05"
+    },
+    {
+      "name": "Braian Martínez",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 77,
+        "minutes": 3189,
+        "goals": 5,
+        "assists": 3,
+        "source": "https://www.tycsports.com/independiente/chaco-martinez-independiente-cedido-tigre-id670008.html",
+        "detailSource": "https://es.besoccer.com/jugador/b-martinez-917260"
+      },
+      "birth": "1999-08-18"
+    },
+    {
+      "name": "Ignacio Maestro Puch",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 37,
+        "minutes": 787,
+        "goals": 2,
+        "assists": 3,
+        "source": "https://es.besoccer.com/jugador/m-puch-i-1023216",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2003-08-13"
+    },
+    {
+      "name": "Matías Molina",
+      "aliases": [
+        "Matías Gabriel Molina"
+      ],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "pending": true,
+        "note": "Sin debut oficial registrado en las planillas consultadas.",
+        "source": "https://es.besoccer.com/jugador/matias-molina-3707182",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
+        "goalkeeper": true
+      },
+      "birth": "2006-04-16"
+    },
+    {
+      "name": "Bautista Lo Menzo",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "pending": true,
+        "note": "Sin debut oficial registrado en las planillas consultadas.",
+        "source": "https://www.besoccer.com/player/bautista-lo-menzo-3667972",
+        "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+      },
+      "birth": "2006-06-09"
+    }
+  ],
+  "previousFootballCategoryRecords": [
+    {
+      "name": "Joaquín Blázquez",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Joaquín Blázquez",
+        "role": "Arquero",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/01_blazquez_joaquin.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "bio": {
+          "birth": "2001-01-28",
+          "place": "Río Segundo, Córdoba",
+          "height": 1.93,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joaquinblazquez"
+        }
+      }
+    },
+    {
+      "name": "Juan Centurión",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Juan Manuel Centurión",
+        "role": "Arquero",
+        "status": "Convocado ante Boca (03/12)",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/12_centurion_juan.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "bio": {
+          "birth": "2008-06-12",
+          "place": "Avellaneda, Buenos Aires",
+          "height": 1.84,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juancenturion"
+        }
+      }
+    },
+    {
+      "name": "Mateo Morro",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Mateo Morro",
+        "role": "Arquero",
+        "status": "Regreso de Laferrere informado · pendiente",
+        "transfer": "negotiation",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/1._morro.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateomorro",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "note": "Integró la Reserva en 2026. Se informó el regreso anticipado de su préstamo; aún no se oficializó la repesca ni su categoría para 2027.",
+        "bio": {
+          "birth": "2005-08-01",
+          "place": "Avellaneda, Buenos Aires",
+          "height": 1.85,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateomorro"
+        },
+        "stats": {
+          "label": "Torneo Proyección 2026 · Independiente",
+          "played": 6,
+          "minutes": 540,
+          "goals": null,
+          "assists": null,
+          "source": "https://www.ceroacero.es/jugador/mateo-morro/1408899/resultados",
+          "goalkeeper": true,
+          "goalsAgainst": 7
+        }
+      }
+    },
+    {
+      "name": "Juan Arrayago",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Juan Miguel Arrayago",
+        "role": "Defensor",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/35_arrayago_juan.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "status": "Participó en Reserva durante 2026 · promovido a Primera",
+        "bio": {
+          "birth": "2008-11-17",
+          "place": "Capital Federal",
+          "height": 1.84,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juanarrayago"
+        }
+      }
+    },
+    {
+      "name": "Gonzalo Bordón",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Gonzalo Enzo Bordón",
+        "role": "Defensor",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/1000460961.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "status": "Convocado ante Boca (03/12)",
+        "bio": {
+          "birth": "2005-06-23",
+          "place": "Lomas de Zamora, Buenos Aires",
+          "height": 1.85,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/gonzalobordon"
+        }
+      }
+    },
+    {
+      "name": "Fernando Closter",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Fernando Nicolás Closter",
+        "role": "Defensor",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/21_closter_fernando.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "status": "Convocado ante Boca (03/12)",
+        "bio": {
+          "birth": "2008-07-18",
+          "place": "General Güemes, Chaco",
+          "height": 1.86,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/fernandocloster"
+        }
+      }
+    },
+    {
+      "name": "Jonathan De Irastorza",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Jonathan De Irastorza",
+        "role": "Defensor",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/03_de_irastorza_jonathan.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "bio": {
+          "birth": "2005-08-05",
+          "place": "Bahía Blanca, Buenos Aires",
+          "height": 1.74,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/jonathandeirastorza"
+        }
+      }
+    },
+    {
+      "name": "Ramiro Martino",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Ramiro Martino",
+        "role": "Defensor",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/39_martino_ramiro.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "status": "Convocado ante Boca (03/12)",
+        "bio": {
+          "birth": "2006-01-21",
+          "place": "Quilmes, Buenos Aires",
+          "height": 1.7,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ramiromartino"
+        }
+      }
+    },
+    {
+      "name": "Joshua Velardez",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Joshua Guillermo Velardez",
+        "role": "Defensor",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/40_velardez_joshua.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "status": "Convocado ante Boca (03/12)",
+        "bio": {
+          "birth": "2006-03-06",
+          "place": "Tucumán, Tucumán",
+          "height": 1.86,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joshuavelardez"
+        }
+      }
+    },
+    {
+      "name": "Matheo Benítez Machuca",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Matheo Benítez Machuca",
+        "role": "Mediocampista",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/15_benitez_machuca_matheo.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "bio": {
+          "birth": "2009-01-26",
+          "place": "Quilmes, Buenos Aires",
+          "height": 1.86,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/matheobenitezmachuca"
+        }
+      }
+    },
+    {
+      "name": "Facundo Cruz",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Facundo Lionel Cruz",
+        "role": "Mediocampista",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/20_cruz_facundo.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "status": "Participó en Reserva durante 2026 · promovido a Primera",
+        "bio": {
+          "birth": "2006-05-22",
+          "place": "Avellaneda, Buenos Aires",
+          "height": 1.8,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/facundocruz"
+        }
+      }
+    },
+    {
+      "name": "Joel Medina",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Ayrton Joel Medina",
+        "role": "Mediocampista",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/37_medina_facundo.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          51,
+          29,
+          46
+        ],
+        "bio": {
+          "birth": "2007-07-07",
+          "place": "Avellaneda, Buenos Aires",
+          "height": 1.74,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joelmedina"
+        }
+      }
+    },
+    {
+      "name": "Tomás Parmo",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Tomás Parmo",
+        "role": "Mediocampista",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/30._parmo.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasparmo",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "status": "Participó en Reserva durante 2026 · promovido a Primera",
+        "bio": {
+          "birth": "2008-01-08",
+          "place": "Capital Federal",
+          "height": 1.7,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasparmo"
+        }
+      }
+    },
+    {
+      "name": "Nahuel Junco",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Horacio Nahuel Junco",
+        "role": "Delantero",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/25_junco_nahuel.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "status": "Participó en Reserva durante 2026 · promovido a Primera",
+        "bio": {
+          "birth": "2005-09-08",
+          "place": "San Lorenzo, Santa Fe",
+          "height": 1.83,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/nahueljunco"
+        }
+      }
+    },
+    {
+      "name": "Josías Palais",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Josías Emanuel Palais",
+        "role": "Delantero",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/24_palais_josias.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "status": "Participó en Reserva durante 2026 · promovido a Primera",
+        "bio": {
+          "birth": "2006-04-11",
+          "place": "Mar del Plata, Buenos Aires",
+          "height": 1.83,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/josiaspalais"
+        }
+      }
+    },
+    {
+      "name": "Felipe Tempone",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Felipe Tempone",
+        "role": "Delantero",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/34_tempone_felipe.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "status": "Participó en Reserva durante 2026 · promovido a Primera",
+        "bio": {
+          "birth": "2006-02-03",
+          "place": "Avellaneda, Buenos Aires",
+          "height": 1.84,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/felipetempone"
+        }
+      }
+    },
+    {
+      "name": "Santino Viollaz",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Santino Viollaz",
+        "role": "Delantero",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/17_viollaz_santino.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ],
+        "status": "Convocado ante Boca (03/12)",
+        "bio": {
+          "birth": "2008-06-08",
+          "place": "Colón, Entre Ríos",
+          "height": 1.82,
+          "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santinoviollaz"
+        }
+      }
+    },
+    {
+      "name": "Juan Centurión",
+      "section": "Fútbol masculino · Cuarta División",
+      "record": {
+        "name": "Juan Manuel Centurión",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/12_centurion_juan.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ]
+      }
+    },
+    {
+      "name": "Santino Viollaz",
+      "section": "Fútbol masculino · Quinta División",
+      "record": {
+        "name": "Santino Viollaz",
+        "status": "Registro de septiembre de 2026",
+        "photo": "https://clubaindependiente.com.ar/cache/plantel/17_viollaz_santino.jpg",
+        "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+        "photoCrop": [
+          50,
+          25,
+          50
+        ]
+      }
+    }
   ]
 }

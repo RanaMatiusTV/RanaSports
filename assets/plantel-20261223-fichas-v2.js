@@ -153,8 +153,8 @@
   try{const u=new URL(value);return /^(https?):$/.test(u.protocol)?u.href:null}catch{return null}
  };
  function renderBioStats(ident,person){
-  const bio=person.bio,stats=person.stats;
-  if(!bio&&!stats)return;
+  const bio=person.bio,allStats=[person.stats,person.firstTeamStats].filter(Boolean);
+  if(!bio&&!allStats.length)return;
   if(bio){
    const row=add(ident,'div','rrpl-bio');
    if(typeof bio.birth==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(bio.birth)){
@@ -165,7 +165,7 @@
    add(row,'span',null,'Lugar: '+(bio.place||'—'));
    add(row,'span',null,'Altura: '+(Number.isFinite(bio.height)?bio.height.toFixed(2).replace('.',',')+' m':'—'));
   }
-  if(stats){
+  for(const stats of allStats){
    const box=add(ident,'div','rrpl-stats');
    add(box,'div','rrpl-stats-label',stats.label||'Estadísticas');
    if(stats.pending){add(box,'div','rrpl-stat-pending',stats.note||'Sin registro individual verificado.');}
@@ -181,7 +181,7 @@
     if(stats.note)add(box,'div','rrpl-stat-pending',stats.note);
    }
   }
-  const urls=[['Ficha',bio?.source],['Dato adicional',bio?.extraSource],['Estadísticas',stats?.source],['Detalle',stats?.detailSource]].map(([label,url])=>[label,sourceURL(url)]).filter(([,url])=>url);
+  const urls=[['Ficha',bio?.source],['Dato adicional',bio?.extraSource],...allStats.flatMap((st,i)=>[[i?'Estadísticas de Primera':'Estadísticas',st.source],[i?'Detalle de Primera':'Detalle',st.detailSource]])].map(([label,url])=>[label,sourceURL(url)]).filter(([,url])=>url);
   if(urls.length){const p=add(ident,'div','rrpl-stat-source','Fuentes: ');const seen=new Set();for(const [label,url] of urls){if(seen.has(url))continue;if(seen.size)p.append(document.createTextNode(' · '));seen.add(url);const a=add(p,'a',null,label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';}}
  }
  function renderPeople(box,people){
@@ -245,6 +245,27 @@
   const edad=c.match(/sub[- ]?(\d+)/i);if(edad)rank=40-Number(edad[1]);
   const veteran=c.match(/\+(28|36|43|48)/);if(c.includes('veteranos')&&veteran)rank=Number(veteran[1]);
   return branch+rank;
+ }
+
+ function normalizeFootballName(value){return String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
+ function reconcileFootballLists(data){
+  const first=data.groups.find(g=>g.title==='Plantel de Primera');
+  const teams=data.groups.find(g=>g.kind==='teams');
+  if(!first||!teams)return data;
+  const histories=new Map();
+  for(const h of data.firstTeamHistory||[]){for(const name of [h.name,...(h.aliases||[])])histories.set(normalizeFootballName(name),h);}
+  const firstPeople=(first.sections||[]).filter(s=>!/^Primeros contratos/.test(s.title||'')).flatMap(s=>s.people||[]);
+  const current=new Set(firstPeople.map(p=>normalizeFootballName(histories.get(normalizeFootballName(p.name))?.name||p.name)));
+  const sections=(teams.sections||[]).map(s=>{
+   if(s.discipline!=='Fútbol'||!/^Masculino · (Reserva|Cuarta|Quinta|Sexta|Séptima|Octava|Novena)/.test(s.category||''))return s;
+   const people=(s.people||[]).filter(p=>!current.has(normalizeFootballName(histories.get(normalizeFootballName(p.name))?.name||p.name))).map(p=>{
+    const h=histories.get(normalizeFootballName(p.name));
+    if(!h?.stats||p.firstTeamStats||p.stats?.label?.startsWith('Primera de Independiente'))return p;
+    return {...p,firstTeamStats:h.stats};
+   });
+   return {...s,people,count:people.length};
+  });
+  return {...data,groups:data.groups.map(g=>g===teams?{...g,sections}:g)};
  }
  function displayGroups(data){
   const principal=data.groups.find(g=>g.title==='Plantel de Primera'),teams=data.groups.find(g=>g.kind==='teams'),cd=data.groups.find(g=>g.title==='Comisión Directiva');
@@ -316,6 +337,7 @@
 
  function render(data){
   if(!Array.isArray(data?.groups)||!data.groups.length)throw new Error('Listado inválido');
+  data=reconcileFootballLists(data);
   description.textContent=data.intro||'';generalNote.hidden=!data.intro;
   update.textContent=data.updated?'Actualizado: '+data.updated:'';
   jumps.replaceChildren();contents.replaceChildren();
@@ -389,7 +411,7 @@
   const status=add(contents,'p','rrpl-loading','Cargando los listados…');
   status.setAttribute('role','status');
   try{
-   const r=await fetch('/assets/plantel-data.json?v=20261223-career',{cache:'no-store'});
+   const r=await fetch('/assets/plantel-data.json?v=20261223-category',{cache:'no-store'});
    if(!r.ok)throw new Error(String(r.status));
    render(await r.json());loaded=true;
   }catch{
