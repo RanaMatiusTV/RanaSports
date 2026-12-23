@@ -2530,3 +2530,10 @@ H6920|https://clubaindependiente.com.ar/img/noticias/2026/img_1349.jpeg
 K6920|https://www.youtube.com/watch?v=aneNxVc7zdU
 S6920|https://x.com/Independiente/status/2133657060625482055
 CHRONOLOGY_CHECK|INDEPENDIENTE: VERSIONES SOBRE DOCUMENTACIÓN DESTRUIDA Y UNA CAJA FUERTE CASI VACÍA|21/12/2026|18:00
+
+2026-12-23 | Entrega del amigo invisible de F1: regalos de Colapinto y resto de la parrilla
+EXPECTED_TITLE|COLAPINTO RECIBIÓ UN MATE DE STROLL Y SORPRENDIÓ A ANTONELLI EN EL AMIGO INVISIBLE DE LA F1
+H6921|https://tn.com.ar/resizer/v2/el-piloto-argentino-descubrio-que-su-secret-santa-fue-lance-stroll-foto-f1-XGFFFWIDCVCFFLPJ6R2XCASRTI.jpg?auth=1536dddb961b118b788e9bf25b39c9d94d9eefaffea2b664df17226a2da1881d&width=767
+K6921|https://www.youtube.com/watch?v=VauCbJ1lKJA
+S6921|https://x.com/TinoCLeclerc/status/2135759685818982415
+CHRONOLOGY_CHECK|COLAPINTO RECIBIÓ UN MATE DE STROLL Y SORPRENDIÓ A ANTONELLI EN EL AMIGO INVISIBLE DE LA F1|23/12/2026|12:29
