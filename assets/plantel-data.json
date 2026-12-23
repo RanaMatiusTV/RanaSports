@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:49:49.480Z",
+  "updated": "2026-12-23T23:10:19.175Z",
   "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes. En fútbol masculino, una ficha por futbolista de Primera o Reserva; los primeros contratos sin ascenso confirmado permanecen en su categoría. Los registros históricos de Primera se conservan al cambiar de categoría.",
   "groups": [
     {
@@ -12,7 +12,7 @@
             {
               "name": "Rodrigo Rey",
               "status": "Salida confirmada",
-              "note": "Finaliza contrato el 31/12/2026.",
+              "note": "Finaliza contrato el 31/12/2026. Se despidió públicamente el 23/12.",
               "number": "33",
               "contract": "Propio · contrato hasta 31/12/2026. No renueva.",
               "contractSource": "https://www.tycsports.com/independiente/rodrigo-rey-se-va-de-independiente-que-dijo-nakis-del-mercado-de-pases-id776140.html",
@@ -41,7 +41,8 @@
                 "source": "https://www.tycsports.com/independiente/rodrigo-rey-se-va-de-independiente-que-dijo-nakis-del-mercado-de-pases-id776140.html",
                 "detailSource": "https://es.besoccer.com/jugador/r-rey-111561",
                 "note": "14.850 minutos en 165 planillas disponibles; el total publicado es de 166 partidos, queda uno por conciliar."
-              }
+              },
+              "statusSource": "https://ranasports.com.ar/assets/img/rey-despedida-carta.webp"
             },
             {
               "name": "Santiago Mele",
@@ -858,7 +859,7 @@
             {
               "name": "Ezequiel Ávila",
               "number": "6",
-              "contract": "Propio · llegó libre; contrato hasta 31/12/2028.",
+              "contract": "Propio · llegó libre; contrato hasta 31/12/2028. Continuidad por ahora según informe partidario, sin rescisión anunciada.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1788517194_a-ponerle-chimy-avila",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/avila-web.jpg.jpeg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -881,7 +882,10 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/l-avila-161131",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "status": "Continuidad informada por ahora (23/12); recuperación física y pretemporada en evaluación.",
+              "transfer": "negotiation",
+              "statusSource": "https://ranasports.com.ar/assets/img/chimy-reunion.webp"
             },
             {
               "name": "Santiago Montiel",
@@ -1451,9 +1455,9 @@
             },
             {
               "name": "Ignacio Maestro Puch",
-              "status": "Situación por definir",
-              "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
-              "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
+              "status": "Regreso de préstamo; la CD buscaría venderlo. Interés de México y del interior argentino, sin oferta formal.",
+              "contract": "Cedido por Independiente hasta 31/12/2026; Puebla no ejercerá opción. Posible venta informada, sin acuerdo.",
+              "contractSource": "https://www.infiernorojo.com/independiente/el-primero-que-pega-la-vuelta-2/",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/maestro-puch.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -1476,7 +1480,8 @@
                 "assists": 3,
                 "source": "https://es.besoccer.com/jugador/m-puch-i-1023216",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "statusSource": "https://ranasports.com.ar/assets/img/maestro-venta.webp"
             }
           ]
         }
