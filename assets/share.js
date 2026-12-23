@@ -75,3 +75,5 @@
   new MutationObserver(build).observe(detail,{childList:true,subtree:true});
 })();
 
+
+;(()=>{if(window.RS_SECTION_SHARE_READY||document.querySelector('script[src*="share-sections-20261223.js"]'))return;const s=document.createElement('script');s.src='/assets/share-sections-20261223.js';s.defer=true;document.head.append(s)})();
