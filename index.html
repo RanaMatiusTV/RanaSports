@@ -2,7 +2,7 @@
 <html lang="es-AR" class="rana-rojo-theme">
 <head><script>(()=>{const n=new URLSearchParams(location.search).get('n');if(n)location.replace('./noticia.html?n='+encodeURIComponent(n));})()</script>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="preconnect" href="https://ranasports.com.ar" crossorigin><script id="rs-fast-home">(()=>{const portal="rojo",base="https://ranasports.com.ar/assets/";let first=null,fullPromise=null,complete=false;async function pull(){const c=new AbortController(),timer=setTimeout(()=>c.abort(),6500);try{const r=await fetch(base+"home-"+portal+".json?_="+Date.now(),{signal:c.signal,cache:"no-store",credentials:"omit"});if(!r.ok)throw Error("Home feed unavailable");const p=await r.json();if(p.version!==1||p.portal!==portal||typeof p.csv!=="string"||!p.csv.trim()||!p.routes||typeof p.routes!=="object"||!Object.keys(p.routes).length)throw Error("Invalid home feed");window.RS_HOME_CSV=p.csv;window.RS_HOME_VALID=true;window.RS_ARTICLE_ROUTES=Object.assign(window.RS_ARTICLE_ROUTES||{},p.routes);if(portal!=="sports")complete=true;return p;}catch(e){window.RS_HOME_VALID=false;throw e;}finally{clearTimeout(timer)}}first=pull();first.catch(()=>{});window.RS_READ_HOME=()=>{const p=first;first=null;return p||pull()};window.RS_LOAD_ALL_ROUTES=()=>{if(complete)return Promise.resolve();if(fullPromise)return fullPromise;fullPromise=new Promise(resolve=>{const s=document.createElement("script");s.src=base+"article-routes.js";s.async=true;const timer=setTimeout(resolve,8000);s.onload=()=>{clearTimeout(timer);complete=true;resolve()};s.onerror=()=>{clearTimeout(timer);fullPromise=null;resolve()};document.head.append(s)});return fullPromise};})();</script>
   <meta name="theme-color" content="#07090f">
   <meta name="description" content="RanaRojo: noticias exclusivas de Independiente, fútbol profesional, inferiores, mercado de pases y actualidad institucional.">
   <meta name="robots" content="index,follow">
@@ -19,10 +19,10 @@
   <link rel="stylesheet" href="assets/portal-list.css?v=20261215-manual-more">
   <script defer src="assets/install-banner.js?v=20261213-solid-icon-v1"></script>
   <script defer src="assets/navigation.js?v=20261223-plantel"></script>
-  <script defer src="assets/article-routes.js?v=20261014"></script><script defer src="assets/rojo-routes.js?v=20261213-clean-routes"></script><script defer src="https://ranasports.com.ar/assets/article-routes.js?v=20261213-short-routes"></script><script defer src="assets/news-feed.js?v=20261215-manual-more"></script>
+  <script defer src="assets/news-feed-20261223-fast-home-v1.js"></script>
   <script defer src="assets/app.js?v=20261223-plantel"></script>
   <script defer src="assets/plantel-20261223-10.js"></script>
-  <script defer src="assets/image-hydrator.js?v=20261006-2135"></script>
+  <script defer src="assets/image-hydrator-20261223-fast-home-v1.js"></script>
   <link rel="canonical" href="https://rojo.ranasports.com.ar/">
   <meta name="author" content="Damián Matías Verdasco">
   <meta property="og:site_name" content="RanaRojo">
