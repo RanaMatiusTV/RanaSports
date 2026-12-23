@@ -4,7 +4,7 @@ const search = document.querySelector('#searchInput');
 const empty = document.querySelector('#emptyState');
 const sections = {ultimas:'Últimas noticias', independiente:'RanaRojo', futbol:'Fútbol', f1:'F1', seleccion:'Selección Argentina masculina', 'seleccion-mayor':'Selección Argentina masculina — Mayor', 'seleccion-femenina':'Selección Argentina femenina', 'suramericanos-2026':'Juegos Suramericanos 2026', otros:'Más deportes', agenda:'Agenda'};
 let active = 'independiente';
-const rrSections=[['','Todas'],['primera','Primera'],['mercado','Mercado de pases'],['inferiores','Inferiores'],['reserva','Reserva'],['copas','Copas'],['partidos','Partidos'],['plantel','Plantel y entrenamientos'],['institucional','Institucional'],['socios','Socios e hinchas'],['historia','Historia'],['notas','Notas y entrevistas'],['femenino','Fútbol femenino'],['futsal','Futsal'],['senior','Senior'],['deportes','Deportes del club']];
+const rrSections=[['','Todas'],['primera','Primera'],['mercado','Mercado de pases'],['inferiores','Inferiores'],['reserva','Reserva'],['copas','Copas'],['partidos','Partidos'],['plantel','Plantel'],['institucional','Institucional'],['socios','Socios e hinchas'],['historia','Historia'],['notas','Notas y entrevistas'],['femenino','Fútbol femenino'],['futsal','Futsal'],['senior','Senior'],['deportes','Deportes del club']];
 const isRR=()=>active==='independiente'||active.startsWith('independiente:');
 const rrElectionBanner=document.querySelector('#especial-elecciones-independiente');
 const rrElectionHome=document.createComment('Ubicación original del informe electoral');
@@ -213,6 +213,7 @@ function apply() {
  const key = liveView ? 'en-vivo' : active === 'todas' ? 'ultimas' : active;
  const heading = document.querySelector('#feedTitle');
  if (heading) heading.textContent = liveView?'EN VIVO':((active==='todas'||active==='independiente')&&!search?.value.trim()?(newsGrid.classList.contains('single-featured')?'DESTACADAS':'ÚLTIMAS NOTICIAS'):(active==='todas'&&!search?.value.trim()?'DESTACADAS':isRR()?(active==='independiente'&&!search?.value.trim()?'DESTACADAS':'RanaRojo')+(active.includes(':')?' · '+(rrSections.find(([slug])=>slug===active.split(':')[1])?.[1]||'Todas'):''):sections[key] || (active.startsWith('club:')?'Club':active.startsWith('torneo:')?'Torneo':active.startsWith('seleccion-sub-')?'Selección Argentina '+active.slice(10).toUpperCase():sections.ultimas)));
+ if(heading && active==='independiente:plantel') heading.textContent='NOTICIAS DEL PLANTEL';
  document.querySelectorAll('.desktop-nav a, .mobile-nav a, .drawer-nav a').forEach(link => {const selected = link.hash && decodeURIComponent(link.hash.slice(1)) === key || (key === 'ultimas' && link.getAttribute('href') === './');link.classList.toggle('active',selected); if(selected) link.setAttribute('aria-current','true');else link.removeAttribute('aria-current');});
  const f1Channel = document.querySelector('#f1Channel');
  if (f1Channel) f1Channel.hidden = liveView || active !== 'f1';

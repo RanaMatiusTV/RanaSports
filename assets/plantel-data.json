@@ -1,0 +1,509 @@
+{
+  "updated": "23/12/2026",
+  "intro": "Información del primer equipo masculino y las autoridades de Independiente. El plantel está en transición hacia la temporada 2027; las novedades pendientes de oficialización se señalan por separado.",
+  "groups": [
+    {
+      "title": "Plantel de Primera",
+      "description": "Nómina oficial del club: 36 futbolistas registrados al cierre de 2026. Dorsales del último registro publicado; dos jugadores con número no inequívoco figuran sin dorsal. Bajas y retornos en transición; el plantel vuelve el 26/12 y la lista definitiva 2027 aún no fue confirmada.",
+      "sections": [
+        {
+          "title": "Arqueros",
+          "people": [
+            {
+              "name": "Rodrigo Rey",
+              "status": "Salida confirmada",
+              "note": "Finaliza contrato el 31/12/2026.",
+              "number": "33"
+            },
+            {
+              "name": "Santiago Mele",
+              "number": "77",
+              "status": "A préstamo",
+              "note": "Cesión hasta junio de 2027."
+            },
+            {
+              "name": "Juan Centurión",
+              "number": "12"
+            },
+            {
+              "name": "Joaquín Blázquez",
+              "status": "Salida informada",
+              "note": "Finaliza préstamo el 31/12; debe regresar a Talleres.",
+              "number": "1"
+            }
+          ]
+        },
+        {
+          "title": "Defensores",
+          "people": [
+            {
+              "name": "Juan Arrayago",
+              "number": "35"
+            },
+            {
+              "name": "Fernando Closter",
+              "number": "21"
+            },
+            {
+              "name": "Santiago Arias",
+              "number": "4"
+            },
+            {
+              "name": "Leonardo Godoy",
+              "number": "29"
+            },
+            {
+              "name": "Facundo Zabala",
+              "number": "22"
+            },
+            {
+              "name": "Gonzalo Bordón",
+              "number": "31"
+            },
+            {
+              "name": "Sebastián Valdéz",
+              "number": "36"
+            },
+            {
+              "name": "Franco Calderón",
+              "number": "2"
+            },
+            {
+              "name": "Jonathan De Irastorza"
+            },
+            {
+              "name": "Ramiro Martino"
+            },
+            {
+              "name": "Juan Fedorco",
+              "number": "13"
+            },
+            {
+              "name": "Joshua Velardez",
+              "number": "40"
+            },
+            {
+              "name": "Nahuel Banegas",
+              "number": "5",
+              "status": "A préstamo",
+              "note": "Cedido por Tigre hasta junio de 2027."
+            }
+          ]
+        },
+        {
+          "title": "Mediocampistas",
+          "people": [
+            {
+              "name": "Facundo Cruz",
+              "number": "20"
+            },
+            {
+              "name": "Matheo Benítez Machuca",
+              "number": "15"
+            },
+            {
+              "name": "Iván Marcone",
+              "status": "Renovación pendiente",
+              "note": "Continuidad en evaluación; falta oficialización.",
+              "number": "23"
+            },
+            {
+              "name": "Mateo Pérez Curci",
+              "number": "16"
+            },
+            {
+              "name": "David Martínez",
+              "number": "32"
+            },
+            {
+              "name": "Maximiliano Meza",
+              "number": "8"
+            },
+            {
+              "name": "Tomás Parmo",
+              "number": "30"
+            },
+            {
+              "name": "Lautaro Millán",
+              "number": "14"
+            },
+            {
+              "name": "Joel Medina",
+              "number": "37"
+            },
+            {
+              "name": "Luciano Cabral",
+              "number": "10"
+            }
+          ]
+        },
+        {
+          "title": "Delanteros",
+          "people": [
+            {
+              "name": "Imanol Machuca",
+              "number": "11"
+            },
+            {
+              "name": "Iván Morales",
+              "number": "9"
+            },
+            {
+              "name": "Ezequiel Ávila",
+              "number": "6"
+            },
+            {
+              "name": "Santiago Montiel",
+              "number": "7"
+            },
+            {
+              "name": "Felipe Tempone",
+              "number": "34"
+            },
+            {
+              "name": "Nahuel Junco",
+              "number": "25"
+            },
+            {
+              "name": "Josías Palais",
+              "number": "24"
+            },
+            {
+              "name": "Matías Abaldo",
+              "number": "19",
+              "status": "Situación en evaluación",
+              "note": "Salida mencionada en el mercado; sin anuncio oficial."
+            },
+            {
+              "name": "Santino Viollaz",
+              "number": "17"
+            }
+          ]
+        },
+        {
+          "title": "Regresos de préstamos en evaluación (no integran aún la nómina)",
+          "people": [
+            {
+              "name": "Diego Segovia",
+              "status": "Situación por definir"
+            },
+            {
+              "name": "Agustín Quiroga",
+              "status": "Situación por definir"
+            },
+            {
+              "name": "Patricio Ostachuk",
+              "status": "Situación por definir"
+            },
+            {
+              "name": "Franco Paredes",
+              "status": "Situación por definir"
+            },
+            {
+              "name": "Federico Vera",
+              "status": "Situación por definir"
+            },
+            {
+              "name": "Diego Tarzia",
+              "status": "Situación por definir",
+              "note": "Trascendió un principio de acuerdo con Vitória; falta confirmar."
+            },
+            {
+              "name": "Kevin López",
+              "status": "Situación por definir"
+            },
+            {
+              "name": "Santiago Salle",
+              "status": "Situación por definir"
+            },
+            {
+              "name": "Jhonny Quiñónez",
+              "status": "Situación por definir"
+            },
+            {
+              "name": "Alan Laprida",
+              "status": "Situación por definir"
+            },
+            {
+              "name": "Walter Mazzantti",
+              "status": "Situación por definir"
+            },
+            {
+              "name": "Braian Martínez",
+              "status": "Situación por definir"
+            },
+            {
+              "name": "Ignacio Maestro Puch",
+              "status": "Situación por definir"
+            }
+          ]
+        },
+        {
+          "title": "Primeros contratos (incorporación a Primera pendiente)",
+          "people": [
+            {
+              "name": "Matías Molina",
+              "role": "Arquero",
+              "status": "Primer contrato oficial"
+            },
+            {
+              "name": "Bautista Lo Menzo",
+              "role": "Volante ofensivo",
+              "status": "Primer contrato oficial"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Plantel oficial del club",
+          "url": "https://clubaindependiente.com.ar/futbol/plantel"
+        },
+        {
+          "label": "Comunicado de salida de Rey",
+          "url": "https://x.com/Independiente/status/2135458195003109761"
+        },
+        {
+          "label": "Situación de Blázquez",
+          "url": "https://www.dobleamarilla.com.ar/liga-/llego-como-apuesta-a-independiente-y-se-confirmo-que-se-ira-en-2027-a-otro-equipo-del-futbol-argentino_a6b2936f4cf4e82f013852b2c"
+        },
+        {
+          "label": "Santiago Mele y Blázquez",
+          "url": "https://www.infiernorojo.com/independiente/otra-salida-confirmada-y-se-abre-un-interrogante-en-el-arco-para-2027/"
+        },
+        {
+          "label": "Préstamo de Nahuel Banegas",
+          "url": "https://juegos.ole.com.ar/independiente/independiente-oficializa-llegada-nahuel-banegas-tigre-prestamo_0_fBkGKSWfiD.html"
+        },
+        {
+          "label": "Regresos de préstamos en evaluación",
+          "url": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html"
+        },
+        {
+          "label": "Primeros contratos (comunicado del club)",
+          "url": "https://www.clubaindependiente.com.ar/futbol/noticias/1797526360_dos-con-primeros-contratos"
+        }
+      ]
+    },
+    {
+      "title": "Cuerpo técnico",
+      "description": "Nuevo ciclo de Gustavo Álvarez. El club todavía no publicó la nómina completa del cuerpo técnico. Los cargos informados y pendientes se distinguen de los anunciados oficialmente.",
+      "sections": [
+        {
+          "title": "Dirección técnica",
+          "people": [
+            {
+              "name": "Gustavo Álvarez",
+              "role": "Director técnico",
+              "status": "Oficial"
+            },
+            {
+              "name": "Óscar Alejandro Limia",
+              "role": "Ayudante de campo",
+              "status": "Informado; pendiente de confirmación oficial"
+            },
+            {
+              "name": "Marcelo Figueroa",
+              "role": "Preparador físico",
+              "status": "Informado; pendiente de confirmación oficial"
+            }
+          ]
+        },
+        {
+          "title": "Otros integrantes",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Entrenador de arqueros, otros asistentes y analistas",
+              "status": "En conformación"
+            },
+            {
+              "name": "José Artese",
+              "role": "Posible médico del plantel",
+              "status": "Trascendido",
+              "note": "No anunciado oficialmente; equipo médico en reestructuración."
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Anuncio oficial del DT",
+          "url": "https://x.com/Independiente/status/2134815507710644644"
+        },
+        {
+          "label": "Integrantes informados del cuerpo técnico",
+          "url": "https://www.directvsports.com/amp/futbol/es-oficial-independiente-confirmo-a-gustavo-alvarez-como-nuevo-entrenador-20261220-0037.html"
+        },
+        {
+          "label": "Cambios en el cuerpo médico",
+          "url": "https://www.delacunaalinfierno.com.ar/2026/12/cambios-en-el-cuerpo-medico-de.html"
+        }
+      ]
+    },
+    {
+      "title": "Comisión Directiva",
+      "description": "Autoridades del Club Atlético Independiente, mandato 2026–2030, asumidas el 17 de diciembre de 2026. Nómina completa según el comunicado institucional.",
+      "sections": [
+        {
+          "title": "Mesa directiva",
+          "people": [
+            {
+              "name": "Luciano Miguel Nakis",
+              "role": "Presidente"
+            },
+            {
+              "name": "Federico Aldo Di Pace",
+              "role": "Vicepresidente 1°"
+            },
+            {
+              "name": "Ricardo Daniel Bertoni",
+              "role": "Vicepresidente 2°"
+            },
+            {
+              "name": "Matías Emilio Fuentes",
+              "role": "Secretario general"
+            },
+            {
+              "name": "Juan Ignacio Canoura Rosenfeld",
+              "role": "Secretario administrativo"
+            },
+            {
+              "name": "Nicolás Pablo Pignataro",
+              "role": "Secretario deportivo"
+            },
+            {
+              "name": "Marcelo Alejandro Gouman",
+              "role": "Secretario de Comunicación y Medios"
+            },
+            {
+              "name": "Guido Stochyk",
+              "role": "Secretario de Relaciones Públicas e Institucionales"
+            },
+            {
+              "name": "María Laura De Vicenti",
+              "role": "Secretaria de Educación y Cultura"
+            },
+            {
+              "name": "Juan Cruz Filgueira",
+              "role": "Secretario de Promoción y Comercialización de Imagen Institucional"
+            },
+            {
+              "name": "Juan José Morelli",
+              "role": "Secretario de Convivencia y Seguridad"
+            },
+            {
+              "name": "Kevin Reami",
+              "role": "Tesorero"
+            },
+            {
+              "name": "Alejandro Di Costanzo",
+              "role": "Protesorero"
+            }
+          ]
+        },
+        {
+          "title": "Vocales titulares",
+          "people": [
+            {
+              "name": "Marcelo Adrián Kabakian",
+              "role": "Vocal titular"
+            },
+            {
+              "name": "Germán Adolfo Gómez",
+              "role": "Vocal titular"
+            },
+            {
+              "name": "Ademar Gerardo Pérez",
+              "role": "Vocal titular"
+            },
+            {
+              "name": "Francisco Viqueira",
+              "role": "Vocal titular"
+            },
+            {
+              "name": "Leonardo Hugo Rego",
+              "role": "Vocal titular"
+            },
+            {
+              "name": "Enrique Raúl González",
+              "role": "Vocal titular"
+            },
+            {
+              "name": "Diego A. Tessandori",
+              "role": "Vocal titular"
+            }
+          ]
+        },
+        {
+          "title": "Vocales suplentes",
+          "people": [
+            {
+              "name": "María Alejandra Petropulos",
+              "role": "Vocal suplente"
+            },
+            {
+              "name": "Martín Mallo",
+              "role": "Vocal suplente"
+            },
+            {
+              "name": "Germán Eulogio Raña",
+              "role": "Vocal suplente"
+            },
+            {
+              "name": "María Celeste Gracca",
+              "role": "Vocal suplente"
+            },
+            {
+              "name": "Cristian Damián De la Cruz",
+              "role": "Vocal suplente"
+            },
+            {
+              "name": "Fernando Yoffe",
+              "role": "Vocal suplente"
+            },
+            {
+              "name": "Pablo Alberto Romano",
+              "role": "Vocal suplente"
+            }
+          ]
+        },
+        {
+          "title": "Comisión Revisora de Cuentas (órgano separado)",
+          "people": [
+            {
+              "name": "Carolina Magalí Bauza Tizón",
+              "role": "Revisor titular"
+            },
+            {
+              "name": "Gonzalo Jorge Montiel",
+              "role": "Revisor titular"
+            },
+            {
+              "name": "Pablo Ariel Pietruszka",
+              "role": "Revisor titular"
+            },
+            {
+              "name": "Diego F. Casero",
+              "role": "Revisor suplente"
+            },
+            {
+              "name": "Ana Clara Vázquez",
+              "role": "Revisor suplente"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Comunicado oficial de asunción del 17/12/2026",
+          "url": "https://clubaindependiente.com.ar/institucion/noticias/1797526601_asuncion-de-las-nuevas-autoridades"
+        },
+        {
+          "label": "Autoridades del club",
+          "url": "https://clubaindependiente.com.ar/institucion/autoridades"
+        }
+      ]
+    }
+  ]
+}
