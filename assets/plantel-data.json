@@ -1,6 +1,6 @@
 {
   "updated": "23/12/2026",
-  "intro": "Plantel de Primera con situación contractual y novedades del mercado, cuerpos técnicos de todas las divisiones y otras disciplinas, y autoridades de Independiente. Datos oficiales y situaciones pendientes se distinguen expresamente.",
+  "intro": "Plantel de Primera con situación contractual y novedades del mercado, cuerpos técnicos de todas las divisiones y otras disciplinas, y autoridades de Independiente. Datos oficiales y situaciones pendientes se distinguen expresamente. Retratos individuales: se enlazan las fotos identificadas en fuentes públicas; las iniciales indican que todavía no hay una foto verificada.",
   "groups": [
     {
       "title": "Plantel de Primera",
@@ -16,7 +16,9 @@
               "number": "33",
               "contract": "Propio · contrato hasta 31/12/2026. No renueva.",
               "contractSource": "https://www.tycsports.com/independiente/rodrigo-rey-se-va-de-independiente-que-dijo-nakis-del-mercado-de-pases-id776140.html",
-              "transfer": "outgoing"
+              "transfer": "outgoing",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/33_rey_rodrigo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Santiago Mele",
@@ -24,13 +26,17 @@
               "status": "A préstamo",
               "note": "Cesión hasta junio de 2027.",
               "contract": "Préstamo de Monterrey hasta 30/06/2027. Opción: USD 3 millones por 80% del pase.",
-              "contractSource": "https://www.infiernorojo.com/independiente/alla-vamos/"
+              "contractSource": "https://www.infiernorojo.com/independiente/alla-vamos/",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/mele-web.jpg.jpeg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Juan Centurión",
               "number": "12",
               "contract": "Juvenil del club. Vencimiento de contrato profesional y porcentaje del pase no verificados.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juancenturion"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juancenturion",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/12_centurion_juan.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Joaquín Blázquez",
@@ -39,7 +45,9 @@
               "number": "1",
               "contract": "Préstamo de Talleres hasta 31/12/2026. Opción de 50% por USD 650.000 no ejecutada; regresa a Talleres.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1767808130_renovaciones-y-mejoras",
-              "transfer": "outgoing"
+              "transfer": "outgoing",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/01_blazquez_joaquin.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             }
           ]
         },
@@ -50,73 +58,97 @@
               "name": "Juan Arrayago",
               "number": "35",
               "contract": "Propio · contrato hasta 31/12/2028.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1789595527_la-firma-vino-con-gol"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1789595527_la-firma-vino-con-gol",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/35_arrayago_juan.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Fernando Closter",
               "number": "21",
               "contract": "Propio · contrato hasta 31/12/2028 (renovado en mayo 2026).",
-              "contractSource": "https://www.infiernorojo.com/independiente/closter-extendio-su-contrato-con-independiente/"
+              "contractSource": "https://www.infiernorojo.com/independiente/closter-extendio-su-contrato-con-independiente/",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/21_closter_fernando.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Santiago Arias",
               "number": "4",
               "contract": "Propio · llegó libre; contrato hasta 31/12/2027.",
-              "contractSource": "https://www.espn.com.ve/futbol/argentina/nota/_/id/16214479/santiago-arias-es-refuerzo-incorporacion-de-independiente"
+              "contractSource": "https://www.espn.com.ve/futbol/argentina/nota/_/id/16214479/santiago-arias-es-refuerzo-incorporacion-de-independiente",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/arias-web.jpg.jpeg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Leonardo Godoy",
               "number": "29",
               "contract": "Propio · 100% del pase; contrato hasta 31/12/2028.",
-              "contractSource": "https://locoxelrojo.com/independiente/2026/10/20/independiente-pago-una-cuota-mas-por-godoy/"
+              "contractSource": "https://locoxelrojo.com/independiente/2026/10/20/independiente-pago-una-cuota-mas-por-godoy/",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/29_godoy_leonardo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Facundo Zabala",
               "number": "22",
               "contract": "Propio · 70% del pase; contrato hasta 31/12/2028.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1754269364_facundo-zabala-2028"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1754269364_facundo-zabala-2028",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/22_zabala_facundo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Gonzalo Bordón",
               "number": "31",
               "contract": "Propio · contrato hasta 31/12/2029.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1748043628_contrato-para-bordon"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1748043628_contrato-para-bordon",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/1000460961.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Sebastián Valdéz",
               "number": "36",
               "contract": "Propio · contrato hasta 31/12/2027. Llegó libre; porcentaje actualizado no corroborado.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1736688349_bienvenido-campeon"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1736688349_bienvenido-campeon",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/36_valdez_sebastian.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Franco Calderón",
               "number": "2",
               "contract": "Préstamo de Universidad de Chile hasta 31/12/2027. Opción: 80% por USD 1,2 millones, según lo informado.",
-              "contractSource": "https://www.tycsports.com/independiente/franco-calderon-a-un-paso-de-ser-refuerzo-de-independiente-que-espera-por-chimy-avila-id755310.html"
+              "contractSource": "https://www.tycsports.com/independiente/franco-calderon-a-un-paso-de-ser-refuerzo-de-independiente-que-espera-por-chimy-avila-id755310.html",
+              "photo": "https://cdn-img.zerozero.pt/img/jogadores/new/39/92/713992_franco_calderon_20250224193231.jpg",
+              "photoSource": "https://www.playmakerstats.com/player/franco-calderon/713992"
             },
             {
               "name": "Jonathan De Irastorza",
               "contract": "Propio · contrato hasta 31/12/2027, según extensión informada en 2025.",
               "contractSource": "https://locoxelrojo.com/independiente/2025/02/20/de-irastorza-estiro-su-contrato/",
-              "number": "3"
+              "number": "3",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/03_de_irastorza_jonathan.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Ramiro Martino",
               "contract": "Propio · contrato hasta 31/12/2029.",
               "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1793645033_firmas-y-renovaciones",
-              "number": "39"
+              "number": "39",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/39_martino_ramiro.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Juan Fedorco",
               "number": "13",
               "contract": "Propio · contrato hasta 31/12/2028. Porcentaje actualizado no confirmado oficialmente.",
-              "contractSource": "https://www.tycsports.com/independiente/independiente-renovo-tres-contratos-y-detallo-las-opciones-de-compra-id706746.html"
+              "contractSource": "https://www.tycsports.com/independiente/independiente-renovo-tres-contratos-y-detallo-las-opciones-de-compra-id706746.html",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/13_fedorco_juan.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Joshua Velardez",
               "number": "40",
               "contract": "Juvenil del club. Sin confirmación pública reciente de primer contrato profesional.",
-              "contractSource": "https://elcrackdeportivo.com.ar/independiente/quinteros-le-quiere-dar-rodaje-en-independiente-quien-es-joshua-velardez-20260327-0007.html"
+              "contractSource": "https://elcrackdeportivo.com.ar/independiente/quinteros-le-quiere-dar-rodaje-en-independiente-quien-es-joshua-velardez-20260327-0007.html",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/40_velardez_joshua.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Nahuel Banegas",
@@ -124,7 +156,9 @@
               "status": "A préstamo",
               "note": "Cedido por Tigre hasta junio de 2027.",
               "contract": "Préstamo de Tigre hasta 30/06/2027. Extensión automática a diciembre 2027 y cláusula de repesca en enero, según lo informado.",
-              "contractSource": "https://www.infiernorojo.com/independiente/firma-y-presentacion-oficial-para-nahuel-banegas/"
+              "contractSource": "https://www.infiernorojo.com/independiente/firma-y-presentacion-oficial-para-nahuel-banegas/",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/banegas-web.jpg.jpeg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             }
           ]
         },
@@ -135,13 +169,17 @@
               "name": "Facundo Cruz",
               "number": "20",
               "contract": "Propio · primer contrato profesional hasta 31/12/2028.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/reserva/noticias/1781742829_el-capitan-con-contrato"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/reserva/noticias/1781742829_el-capitan-con-contrato",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/20_cruz_facundo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Matheo Benítez Machuca",
               "number": "15",
               "contract": "Propio · contrato hasta 31/12/2028.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1793645033_firmas-y-renovaciones"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1793645033_firmas-y-renovaciones",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/15_benitez_machuca_matheo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Iván Marcone",
@@ -150,13 +188,17 @@
               "number": "23",
               "contract": "Propio · vence 31/12/2026. Renovación hasta diciembre 2027 encaminada, sin firma oficial.",
               "contractSource": "https://www.tycsports.com/independiente/ivan-marcone-cerca-de-renovar-en-independiente-id775471.html",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/23_marcone_ivan.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Mateo Pérez Curci",
               "number": "16",
               "contract": "Propio · renovado hasta 31/12/2028.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1764421081_renovo-mate"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1764421081_renovo-mate",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/16_perez_curci_mateo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "David Martínez",
@@ -164,19 +206,25 @@
               "contract": "Propio · contrato hasta 31/12/2027. Regresó de Volos; se informó que el club busca venta o préstamo.",
               "contractSource": "https://www.delacunaalinfierno.com.ar/2024/03/renovacion-del-contrato-para-el-tata.html",
               "transfer": "outgoing",
-              "status": "Salida buscada según versiones; sin acuerdo"
+              "status": "Salida buscada según versiones; sin acuerdo",
+              "photo": "https://media.tycsports.com/files/2025/07/16/862533/david-martinez_862x485.webp?v=1",
+              "photoSource": "https://www.tycsports.com/independiente/david-tata-martinez-con-chances-de-dejar-independiente-para-irse-a-prestamo-al-exterior-id674045.html"
             },
             {
               "name": "Maximiliano Meza",
               "number": "8",
               "contract": "Propio · llegó libre desde River; contrato hasta 31/12/2027.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1782866858_meza-esta-de-regreso"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1782866858_meza-esta-de-regreso",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/08_meza_maximiliano.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Tomás Parmo",
               "number": "30",
               "contract": "Propio · renovado hasta 31/12/2028.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1767212380_renovo-parmo"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1767212380_renovo-parmo",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/30._parmo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasparmo"
             },
             {
               "name": "Lautaro Millán",
@@ -184,13 +232,17 @@
               "contract": "Propio · contrato hasta 31/12/2027. Continuidad en evaluación, sin operación cerrada.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1748043372_millan-con-renovacion",
               "transfer": "negotiation",
-              "status": "Continuidad en evaluación"
+              "status": "Continuidad en evaluación",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/14_millan_lautaro.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Joel Medina",
               "number": "37",
               "contract": "Propio · contrato hasta 31/12/2028.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1774294088_mejora-y-extension"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1774294088_mejora-y-extension",
+              "photo": "https://media.tycsports.com/files/2025/02/12/811602/joel-medina_416x234.webp?v=1",
+              "photoSource": "https://www.tycsports.com/independiente/quien-es-joel-medina-tapado-vaccari-independiente-id634653.html"
             },
             {
               "name": "Luciano Cabral",
@@ -198,7 +250,9 @@
               "contract": "Propio · 90% del pase; contrato hasta 31/12/2027. Interés de San Lorenzo informado, sin acuerdo.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1766528667_venta-de-nicolas-vallejo",
               "transfer": "negotiation",
-              "status": "Interés informado; no hay negociación confirmada"
+              "status": "Interés informado; no hay negociación confirmada",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/10_cabral_luciano.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             }
           ]
         },
@@ -209,43 +263,57 @@
               "name": "Imanol Machuca",
               "number": "11",
               "contract": "Propio · 60% del pase; contrato hasta 31/12/2029.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1785544901_imanol-machuca-es-refuerzo-de-independiente"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1785544901_imanol-machuca-es-refuerzo-de-independiente",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/machuca-web.jpg.jpeg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Iván Morales",
               "number": "9",
               "contract": "Préstamo de Argentinos Juniors hasta junio 2027. Opción: USD 1,5 millones por 50%, según lo informado.",
-              "contractSource": "https://locoxelrojo.com/independiente/2026/09/08/ivan-morales-el-sexto-refuerzo-de-independiente/"
+              "contractSource": "https://locoxelrojo.com/independiente/2026/09/08/ivan-morales-el-sexto-refuerzo-de-independiente/",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/morales-web.jpg.jpeg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Ezequiel Ávila",
               "number": "6",
               "contract": "Propio · llegó libre; contrato hasta 31/12/2028.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1788517194_a-ponerle-chimy-avila"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1788517194_a-ponerle-chimy-avila",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/avila-web.jpg.jpeg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Santiago Montiel",
               "number": "7",
               "contract": "Propio · 50% del pase; renovado hasta 31/12/2028.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1767808130_renovaciones-y-mejoras"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1767808130_renovaciones-y-mejoras",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/07_montiel_santiago.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Felipe Tempone",
               "number": "34",
               "contract": "Propio · contrato hasta diciembre de 2028, con opción de renovación.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1778766364_tempo-me-puso-la-firma"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1778766364_tempo-me-puso-la-firma",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/34_tempone_felipe.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Nahuel Junco",
               "number": "25",
               "contract": "Propio · primer contrato hasta 31/12/2028.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1765396438_tres-mas-con-primer-contrato"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1765396438_tres-mas-con-primer-contrato",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/25_junco_nahuel.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Josías Palais",
               "number": "24",
               "contract": "Propio · contrato hasta 31/12/2029, según registro público.",
-              "contractSource": "https://www.delacunaalinfierno.com.ar/2026/06/josias-palais-firmo-su-primer-contrato.html"
+              "contractSource": "https://www.delacunaalinfierno.com.ar/2026/06/josias-palais-firmo-su-primer-contrato.html",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/24_palais_josias.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Matías Abaldo",
@@ -254,13 +322,17 @@
               "note": "Salida mencionada en el mercado; sin anuncio oficial.",
               "contract": "Propio · 80% del pase; contrato informado hasta 31/12/2029. Salida a préstamo en evaluación, sin anuncio oficial.",
               "contractSource": "https://www.elgrafico.com.ar/articulo/primera-division/104550/mercado-de-pases-verano-2027",
-              "transfer": "outgoing"
+              "transfer": "outgoing",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/19_abaldo_matias.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Santino Viollaz",
               "number": "17",
               "contract": "Propio · contrato hasta 31/12/2027.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1724213801_viollaz-firmo-con-el-rey-de-copas"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1724213801_viollaz-firmo-con-el-rey-de-copas",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/17_viollaz_santino.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             }
           ]
         },
@@ -272,35 +344,45 @@
               "status": "Situación por definir",
               "contract": "Cedido a Deportivo Maldonado; regreso previsto al cierre de 2026.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/segovia.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Agustín Quiroga",
               "status": "Situación por definir",
               "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "photo": "https://clubaindependiente.com.ar/img/plantel/2023/38_agustin_quiroga.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Patricio Ostachuk",
               "status": "Situación por definir",
               "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "photo": "https://clubaindependiente.com.ar/img/plantel/2023/04_patricio_ostachuk.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Franco Paredes",
               "status": "Situación por definir",
               "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/1._paredes.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Federico Vera",
               "status": "Situación por definir",
               "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/1._vera.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Diego Tarzia",
@@ -308,56 +390,72 @@
               "note": "Trascendió un principio de acuerdo con Vitória; falta confirmar.",
               "contract": "Préstamo en Vitória; 5% transferido. Principio de acuerdo por su continuidad en Brasil; sin cierre oficial.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "transfer": "outgoing"
+              "transfer": "outgoing",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/27._tarzia.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Kevin López",
               "status": "Situación por definir",
               "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "photo": "https://clubaindependiente.com.ar/img/plantel/2023/08_kevin_lopez.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Santiago Salle",
               "status": "Situación por definir",
               "contract": "Último préstamo en Sarmiento de Junín; retorno previsto al cierre de 2026.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/salle.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Jhonny Quiñónez",
               "status": "Situación por definir",
               "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/quinonez.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Alan Laprida",
               "status": "Situación por definir",
               "contract": "Cedido a Central Córdoba; regreso previsto al cierre de 2026.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "photo": "https://www.cacentralcordoba.com/wp-content/uploads/2026/01/Alan-Laprida.jpg",
+              "photoSource": "https://www.cacentralcordoba.com/alan-laprida-se-sumo-a-central-cordoba/"
             },
             {
               "name": "Walter Mazzantti",
               "status": "Situación por definir",
               "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/1._mazzantti.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Braian Martínez",
               "status": "Situación por definir",
               "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/martinez-b.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             },
             {
               "name": "Ignacio Maestro Puch",
               "status": "Situación por definir",
               "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/maestro-puch.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
             }
           ]
         },
@@ -370,7 +468,9 @@
               "status": "Primer contrato confirmado",
               "contract": "Primer contrato profesional confirmado hasta 31/12/2029.",
               "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1797526360_dos-con-primeros-contratos",
-              "transfer": "incoming"
+              "transfer": "incoming",
+              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/12/matias-molina-independiente-696x464.jpeg",
+              "photoSource": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-matias-molina/"
             },
             {
               "name": "Bautista Lo Menzo",
@@ -378,7 +478,9 @@
               "status": "Primer contrato confirmado",
               "contract": "Primer contrato profesional confirmado hasta 31/12/2028.",
               "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1797526360_dos-con-primeros-contratos",
-              "transfer": "incoming"
+              "transfer": "incoming",
+              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/12/bautista-lo-menzo-independiente-696x464.jpeg",
+              "photoSource": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-bautista-lo-menzo/"
             }
           ]
         }
@@ -454,12 +556,16 @@
             {
               "name": "Gustavo Álvarez",
               "role": "Director técnico",
-              "status": "Oficial"
+              "status": "Oficial",
+              "photo": "https://static.flashscore.com/res/image/data/YD7n2jYg-Cxd6WF5q.png",
+              "photoSource": "https://www.flashscore.com/player/alvarez-gustavo/OWVVtvDe/transfers/"
             },
             {
               "name": "Óscar Alejandro Limia",
               "role": "Ayudante de campo",
-              "status": "Informado; pendiente de confirmación oficial"
+              "status": "Informado; pendiente de confirmación oficial",
+              "photo": "https://media.unosantafe.com.ar/p/432a20f8b20220ba5791ffffb763091c/adjuntos/204/imagenes/030/551/0030551876/642x0/smart/alejandro-limia-1jpg.jpg",
+              "photoSource": "https://www.unosantafe.com.ar/union/limia-esta-santa-fe-escuchar-la-propuesta-union-n2685651.html"
             },
             {
               "name": "Marcelo Figueroa",
@@ -490,7 +596,9 @@
             {
               "name": "Federico Mancuello",
               "role": "Director técnico",
-              "status": "Anunciado por la prensa"
+              "status": "Anunciado por la prensa",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/1._mancuello.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/federicomancuello"
             },
             {
               "name": "Iván Esrequis",
@@ -506,7 +614,9 @@
               "name": "Germán Zylberberg",
               "role": "Ayudante de campo",
               "status": "Informado",
-              "note": "Procedente de Sexta."
+              "note": "Procedente de Sexta.",
+              "photo": "https://www.soloascenso.com.ar/Noticias/nzylberberg.jpg",
+              "photoSource": "https://www.soloascenso.com.ar/notas/deportivo-laferrere/el-marron-tiene-nuevo-entrenador-para-lo-que-viene/204138"
             },
             {
               "name": "Mariano Fanessi",
@@ -522,13 +632,17 @@
             {
               "name": "Hermes Desio",
               "role": "Coordinador general de juveniles",
-              "status": "Asumió"
+              "status": "Asumió",
+              "photo": "https://media.tycsports.com/files/2022/11/08/502840/hermes-desio_w862.webp",
+              "photoSource": "https://www.tycsports.com/independiente/hermes-desio-el-campeon-con-independiente-en-1994-que-se-postulo-como-entrenador-id476487.html"
             },
             {
               "name": "Leonel Ríos",
               "role": "Colaborador de coordinación juvenil",
               "status": "Previsto",
-              "note": "Cargo específico pendiente de confirmación."
+              "note": "Cargo específico pendiente de confirmación.",
+              "photo": "https://media.c5n.com/p/a84002776f28f9a9085dc9e0f68db1e2/adjuntos/326/imagenes/000/298/0000298735/790x0/smart/toti-rios.jpeg",
+              "photoSource": "https://www.c5n.com/deportes/el-futbolista-que-salio-campeon-independiente-jugo-europa-y-ahora-vende-hamburguesas-n179391"
             }
           ]
         },
@@ -538,7 +652,9 @@
             {
               "name": "Fabián Assmann",
               "role": "Director técnico 2027",
-              "status": "Informado"
+              "status": "Informado",
+              "photo": "https://static.flashscore.com/res/image/data/U5pT6RBr-MghlmPdH.png",
+              "photoSource": "https://www.soccerway.com/player/assmann-fabian/IHRs5q6P/"
             },
             {
               "name": "Maximiliano Martín Sequera",
@@ -585,12 +701,16 @@
             {
               "name": "Germán Zylberberg",
               "role": "DT del registro 2026",
-              "status": "Pasa a Reserva según información publicada"
+              "status": "Pasa a Reserva según información publicada",
+              "photo": "https://www.soloascenso.com.ar/Noticias/nzylberberg.jpg",
+              "photoSource": "https://www.soloascenso.com.ar/notas/deportivo-laferrere/el-marron-tiene-nuevo-entrenador-para-lo-que-viene/204138"
             },
             {
               "name": "Cristian Menín",
               "role": "Ayudante de campo",
-              "status": "Registro 2026 · continuidad 2027 pendiente"
+              "status": "Registro 2026 · continuidad 2027 pendiente",
+              "photo": "https://diarioelnorte.com.ar/wp-content/uploads/2025/09/menin-independiente-849x1024.jpg",
+              "photoSource": "https://diarioelnorte.com.ar/cristian-menin-en-la-reserva-de-independiente/"
             },
             {
               "name": "Mariano Gaglione",
@@ -1185,12 +1305,16 @@
             {
               "name": "Daniel Poggi",
               "role": "Asistente",
-              "status": "Antecedente 2023 · vigencia no confirmada"
+              "status": "Antecedente 2023 · vigencia no confirmada",
+              "photo": "https://eterdigital.com.ar/wp-content/uploads/2019/06/img_20190520_110925594_3.jpg",
+              "photoSource": "https://eterdigital.com.ar/daniel-poggi-clasificar-a-tokio-2020-es-un-deseo-muy-lejano-nuestro-objetivo-es-un-podio-en-los-panamericanos/"
             },
             {
               "name": "Guido Poggi",
               "role": "Colaborador",
-              "status": "Antecedente 2023 · vigencia no confirmada"
+              "status": "Antecedente 2023 · vigencia no confirmada",
+              "photo": "https://resources.fina.org/photo-resources/2024/05/20/abf0cbc6-7d39-4c6e-bc4e-0508890bb2ba/fb684f5a-9ae7-4722-8541-793007480aa1?width=350",
+              "photoSource": "https://www.worldaquatics.com/athletes/1057864/guido-poggi"
             }
           ],
           "description": "Actividad competitiva masculina y Sub-13 corroborada en 2026."
@@ -1464,7 +1588,9 @@
           "people": [
             {
               "name": "Luciano Miguel Nakis",
-              "role": "Presidente"
+              "role": "Presidente",
+              "photo": "https://www.newsdigitales.com/uploads/noticias/5/2026/02/c6f1cba216120b51d50e1c788a9489e27201748b.jpg",
+              "photoSource": "https://www.newsdigitales.com/nota/325889/arranco-el-ano-electoral-en-independiente-el-pedido-de-luciano-nakis-y-la-lista-roja/"
             },
             {
               "name": "Federico Aldo Di Pace",
@@ -1472,7 +1598,9 @@
             },
             {
               "name": "Ricardo Daniel Bertoni",
-              "role": "Vicepresidente 2°"
+              "role": "Vicepresidente 2°",
+              "photo": "https://www.newsdigitales.com/uploads/noticias/5/2026/09/20260905013103_jzikenuzu-2000x1500-1.webp",
+              "photoSource": "https://www.newsdigitales.com/nota/344081/grindetti-se-bajo-y-bertoni-se-subio-como-queda-el-mapa-de-candidatos-en-independiente/"
             },
             {
               "name": "Matías Emilio Fuentes",
@@ -1492,7 +1620,9 @@
             },
             {
               "name": "Guido Stochyk",
-              "role": "Secretario de Relaciones Públicas e Institucionales"
+              "role": "Secretario de Relaciones Públicas e Institucionales",
+              "photo": "https://assets.eter.edu.ar/novedades/5100/conversions/01HX7YPTH2R5GA220JBKX5XPJ9-medium.jpg",
+              "photoSource": "https://eter.edu.ar/pasa-en-eter/guido-stochyk-para-mi-ser-contracultural-es-abrazarme-a-una-institucion"
             },
             {
               "name": "María Laura De Vicenti",
@@ -1500,7 +1630,9 @@
             },
             {
               "name": "Juan Cruz Filgueira",
-              "role": "Secretario de Promoción y Comercialización de Imagen Institucional"
+              "role": "Secretario de Promoción y Comercialización de Imagen Institucional",
+              "photo": "https://youthfootballamericas.insportseurolatam.com/wp-content/uploads/2020/11/YFS-Juan-Cruz-Filgueira.png",
+              "photoSource": "https://youthfootballamericas.insportseurolatam.com/"
             },
             {
               "name": "Juan José Morelli",

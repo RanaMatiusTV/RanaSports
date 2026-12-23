@@ -33,7 +33,7 @@
  #rrPlantel .rrpl-person{display:flex;align-items:flex-start;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
  #rrPlantel .rrpl-person:first-child{border-top:0;padding-top:0}
  #rrPlantel .rrpl-person:last-child{padding-bottom:0}
- #rrPlantel .rrpl-ident{flex:1;min-width:0}
+ #rrPlantel .rrpl-portrait{position:relative;flex:none;width:48px;height:56px;border-radius:7px;overflow:hidden;display:grid;place-items:center;background:var(--panel);border:1px solid var(--line);color:var(--muted);font-size:13px;font-weight:800;box-sizing:border-box;text-decoration:none}\n #rrPlantel .rrpl-portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 24%;display:block}\n @media(max-width:400px){#rrPlantel .rrpl-portrait{width:42px;height:50px}}\n #rrPlantel .rrpl-portrait:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}\n #rrPlantel .rrpl-person .rrpl-portrait+.rrpl-number{min-width:22px;padding:5px 3px}\n #rrPlantel .rrpl-ident{flex:1;min-width:0}
  #rrPlantel .rrpl-name{font-size:13px;line-height:1.4;font-weight:800;overflow-wrap:anywhere}
  #rrPlantel .rrpl-role,#rrPlantel .rrpl-note{display:block;color:var(--muted);font-size:11px;line-height:1.4;margin-top:2px;overflow-wrap:anywhere}
  #rrPlantel .rrpl-status{display:inline-block;color:var(--text);font-size:10px;line-height:1.35;border:1px solid var(--line);border-radius:4px;padding:2px 5px;margin:4px 0 0;overflow-wrap:anywhere}
@@ -104,6 +104,15 @@
     for(const person of sub.people||[]){
      const li=add(ul,'li','rrpl-person');
      if(['negotiation','incoming','outgoing'].includes(person.transfer))li.dataset.transfer=person.transfer;
+     if(person.photo||(person.name&&/\s/.test(person.name)&&!/pendiente|sin confirmar|por confirmar|no informado|no identificado|^categoría|^baby fútbol|^reserva femenina/i.test(person.name))){
+      const photoURL=sourceURL(person.photo),photoSource=sourceURL(person.photoSource);
+      const initials=String(person.name||'').trim().split(/\s+/).filter(Boolean).slice(0,2).map(s=>s.charAt(0).toUpperCase()).join('');
+      const portrait=add(li,photoURL&&photoSource?'a':'span','rrpl-portrait',initials||'—');
+      portrait.title=photoURL?'Foto de '+person.name:'Foto todavía no disponible';
+      if(photoURL&&photoSource){portrait.href=photoSource;portrait.target='_blank';portrait.rel='noopener noreferrer';portrait.setAttribute('aria-label','Fuente de la foto de '+person.name);}
+      else portrait.setAttribute('aria-hidden','true');
+      if(photoURL){const image=el('img');image.alt='';image.loading='lazy';image.decoding='async';image.referrerPolicy='no-referrer';image.addEventListener('error',()=>{image.remove();portrait.title='Foto todavía no disponible';if(portrait.tagName==='A'){portrait.removeAttribute('href');portrait.removeAttribute('aria-label');portrait.setAttribute('aria-hidden','true')}});image.src=photoURL;portrait.append(image);}
+     }
      if(person.number!==undefined&&person.number!==null&&person.number!==''){
       const number=add(li,'span','rrpl-number',person.number);
       number.setAttribute('aria-label','Dorsal '+person.number);
