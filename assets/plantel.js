@@ -33,7 +33,14 @@
  #rrPlantel .rrpl-group-head{padding:14px 16px;border-top:3px solid var(--red,#d50027);border-bottom:1px solid var(--line)}
  #rrPlantel .rrpl-sections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px}
  #rrPlantel .rrpl-subsection{min-width:0;border:1px solid var(--line);border-radius:8px;padding:12px;background:var(--panel2)}
- #rrPlantel .rrpl-subsection summary{font-weight:800;font-size:14px;line-height:1.4;cursor:pointer;min-height:24px;overflow-wrap:anywhere}\n #rrPlantel details.rrpl-subsection[open] summary{margin-bottom:8px}\n #rrPlantel .rrpl-subsection summary:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:3px}\n #rrPlantel .rrpl-people{list-style:none;margin:0;padding:0}
+ #rrPlantel .rrpl-subsection summary{font-weight:800;font-size:14px;line-height:1.4;cursor:pointer;min-height:24px;overflow-wrap:anywhere}\n #rrPlantel details.rrpl-subsection[open] summary{margin-bottom:8px}\n #rrPlantel .rrpl-subsection summary:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:3px}\n #rrPlantel .rrpl-team-label{font-size:11px;font-weight:800;letter-spacing:.04em;color:var(--muted);margin:8px 0;line-height:1.35}
+ #rrPlantel .rrpl-team-staff{border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+ #rrPlantel .rrpl-main-staff{grid-column:1/-1}
+ #rrPlantel .rrpl-main-staff .rrpl-team-staff{border:0;margin:0;padding:0}
+ #rrPlantel .rrpl-main-staff .rrpl-team-label{font-size:14px;color:var(--text);margin:0 0 10px}
+ #rrPlantel .rrpl-staff-label{font-size:11px;color:var(--muted);margin:13px 0 7px}
+ #rrPlantel .rrpl-empty-team{font-size:11px;color:var(--muted)}
+ #rrPlantel .rrpl-people{list-style:none;margin:0;padding:0}
  #rrPlantel .rrpl-person{display:flex;align-items:flex-start;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
  #rrPlantel .rrpl-person:first-child{border-top:0;padding-top:0}
  #rrPlantel .rrpl-person:last-child{padding-bottom:0}
@@ -103,28 +110,9 @@
  const sourceURL=value=>{
   try{const u=new URL(value);return /^(https?):$/.test(u.protocol)?u.href:null}catch{return null}
  };
- function render(data){
-  if(!Array.isArray(data?.groups)||!data.groups.length)throw new Error('Listado inválido');
-  description.textContent=data.intro||'';generalNote.hidden=!data.intro;
-  update.textContent=data.updated?'Actualizado: '+data.updated:'';
-  jumps.replaceChildren();contents.replaceChildren();
-  data.groups.forEach((group,index)=>{
-   const section=el('section','rrpl-group');
-   const id='rrpl-grupo-'+index;
-   const head=add(section,'div','rrpl-group-head');
-   const heading=add(head,'h3',null,group.title||'Listado');
-   heading.id=id;heading.tabIndex=-1;
-   section.setAttribute('aria-labelledby',id);
-   const jump=add(jumps,'button',null,group.title||'Listado');
-   jump.type='button';
-   jump.addEventListener('click',()=>{section.scrollIntoView({block:'start',behavior:'smooth'});heading.focus({preventScroll:true})});
-   const list=add(section,'div','rrpl-sections');
-   for(const sub of group.sections||[]){
-    const collapsible=group.title==='Deportistas por disciplina';
-    const box=add(list,collapsible?'details':'section','rrpl-subsection');
-    if(sub.title){if(collapsible)add(box,'summary',null,sub.title+((sub.people||[]).length?' ('+sub.people.length+')':''));else add(box,'h4',null,sub.title);}
+ function renderPeople(box,people){
     const ul=add(box,'ul','rrpl-people');
-    for(const person of sub.people||[]){
+    for(const person of people||[]){
      const li=add(ul,'li','rrpl-person');
      if(['negotiation','incoming','outgoing'].includes(person.transfer))li.dataset.transfer=person.transfer;
      if(person.photo||(person.name&&/\s/.test(person.name)&&!/pendiente|sin confirmar|por confirmar|no informado|no identificado|^categoría|^baby fútbol|^reserva femenina/i.test(person.name))){
@@ -151,7 +139,52 @@
      if(person.status)add(ident,'span','rrpl-status',person.status);
      if(person.note)add(ident,'span','rrpl-note',person.note);
     }
+ }
+ function renderStaff(box,refs,data){
+  const holder=add(box,'section','rrpl-team-staff');
+  add(holder,'h4','rrpl-team-label','CUERPO TÉCNICO');
+  let total=0;
+  for(const ref of refs||[]){
+   const group=data.groups.find(g=>g.title===ref.group);
+   const section=group?.sections?.find(s=>s.title===ref.section);
+   let people=(section?.people||[]).filter(p=>!Array.isArray(ref.names)||ref.names.includes(p.name));
+   if(ref.roles)people=people.map(p=>ref.roles[p.name]?{...p,role:ref.roles[p.name]}:p);
+   if(!people.length)continue;
+   if(ref.label)add(holder,'h5','rrpl-staff-label',ref.label);
+   renderPeople(holder,people);total+=people.length;
+  }
+  if(!total)add(holder,'p','rrpl-sub-note','Nómina del cuerpo técnico pendiente de confirmación.');
+ }
+ function render(data){
+  if(!Array.isArray(data?.groups)||!data.groups.length)throw new Error('Listado inválido');
+  description.textContent=data.intro||'';generalNote.hidden=!data.intro;
+  update.textContent=data.updated?'Actualizado: '+data.updated:'';
+  jumps.replaceChildren();contents.replaceChildren();
+  data.groups.forEach((group,index)=>{
+   const section=el('section','rrpl-group');
+   const id='rrpl-grupo-'+index;
+   const head=add(section,'div','rrpl-group-head');
+   const heading=add(head,'h3',null,group.title||'Listado');
+   heading.id=id;heading.tabIndex=-1;
+   section.setAttribute('aria-labelledby',id);
+   const jump=add(jumps,'button',null,group.title||'Listado');
+   jump.type='button';
+   jump.addEventListener('click',()=>{section.scrollIntoView({block:'start',behavior:'smooth'});heading.focus({preventScroll:true})});
+   const list=add(section,'div','rrpl-sections');
+   for(const sub of group.sections||[]){
+    const collapsible=group.kind==='teams'||group.title==='Deportistas por disciplina'||group.title==='Equipos por disciplina';
+    const box=add(list,collapsible?'details':'section','rrpl-subsection');
+    if(sub.title){if(collapsible)add(box,'summary',null,sub.title+((sub.people||[]).length?' ('+sub.people.length+')':''));else add(box,'h4',null,sub.title);}
+    if(collapsible){
+     add(box,'h4','rrpl-team-label','DEPORTISTAS');
+     if((sub.people||[]).length)renderPeople(box,sub.people);else add(box,'p','rrpl-empty-team','Nómina pendiente de confirmación.');
+     renderStaff(box,sub.staffRefs,data);
+    }else renderPeople(box,sub.people);
     if(sub.description)add(box,'p','rrpl-sub-note',sub.description);
+   }
+   if(Array.isArray(group.staffRefs)&&group.staffRefs.length){
+    const staffBox=add(list,'section','rrpl-subsection rrpl-main-staff');
+    renderStaff(staffBox,group.staffRefs,data);
    }
    if(group.description||(Array.isArray(group.legend)&&group.legend.length)){
     const note=add(section,'div','rrpl-group-note');

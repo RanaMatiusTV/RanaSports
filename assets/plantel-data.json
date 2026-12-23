@@ -799,6 +799,16 @@
           "type": "outgoing",
           "label": "Salida prevista o confirmada"
         }
+      ],
+      "staffRefs": [
+        {
+          "group": "Cuerpo técnico",
+          "section": "Primera masculina · nuevo cuerpo técnico"
+        },
+        {
+          "group": "Cuerpo técnico",
+          "section": "Primera masculina · otros integrantes pendientes"
+        }
       ]
     },
     {
@@ -1508,6 +1518,11 @@
               "name": "Bárbara Rojas",
               "role": "Delegada registrada FMV",
               "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Jonathan Loyola",
+              "role": "Auxiliar de Superiores B",
+              "status": "Planilla FMV 23/11/2026 · continuidad 2027 pendiente"
             }
           ],
           "description": "32 equipos femeninos de superiores y Sub-11, Sub-12, Sub-13, Sub-14, Sub-15, Sub-16, Sub-18 y Sub-21. La federación no asigna públicamente cada cargo por categoría; no se encontró equipo masculino federado."
@@ -1875,6 +1890,14 @@
         {
           "label": "Waterpolo DT y equipo agosto 2026",
           "url": "https://www.unosantafe.com.ar/ovacion/regatas-santa-fe-consiguio-festejar-como-visitante-buenos-aires-n10274383.html/amp"
+        },
+        {
+          "label": "Planilla vóley femenino Superiores B (23/11/2026)",
+          "url": "https://metrovoley.com.ar/matches/298652/players"
+        },
+        {
+          "label": "Planilla vóley femenino Superiores (13/11/2026)",
+          "url": "https://metrovoley.com.ar/matches/276330/players"
         }
       ]
     },
@@ -2056,8 +2079,8 @@
       ]
     },
     {
-      "title": "Deportistas por disciplina",
-      "description": "Nóminas oficiales y registros de competencias del club. Cuando solo se dispone de una convocatoria o participación, se indican fecha y alcance. No implica que las listas sean planteles definitivos para 2027.",
+      "title": "Equipos por disciplina",
+      "description": "Nóminas oficiales y registros de competencias del club, junto a los cuerpos técnicos de cada equipo. Cuando solo se dispone de una convocatoria o participación, se indican fecha y alcance. Los planteles y cuerpos técnicos de 2027 pueden sufrir modificaciones.",
       "sections": [
         {
           "title": "Fútbol masculino · Reserva",
@@ -2410,6 +2433,13 @@
                 50
               ]
             }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Reserva · nuevo cuerpo técnico 2027",
+              "label": "Cuerpo técnico informado para 2027"
+            }
           ]
         },
         {
@@ -2496,6 +2526,12 @@
               "name": "Taína Fernández",
               "role": "Delantera"
             }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Fútbol femenino · Primera"
+            }
           ]
         },
         {
@@ -2579,6 +2615,15 @@
             },
             {
               "name": "Hernán Valles"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Fútbol Senior",
+              "names": [
+                "Oscar Olivera"
+              ]
             }
           ]
         },
@@ -2710,6 +2755,15 @@
               "photo": "https://media.tycsports.com/files/2021/05/10/279924/surgio-de-boca-y-dejo-el-futbol-para-acompanar-a-su-familia-mi-sueno-es-que-mi-hijo-pueda-tener-una-vida-lo-mas-normal-posible_862x485.jpg",
               "photoSource": "https://www.tycsports.com/primera-c/boca-villafane-jj-urquiza-familia-id341054.html"
             }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Fútbol Senior",
+              "names": [
+                "Pendiente de confirmación"
+              ]
+            }
           ]
         },
         {
@@ -2790,6 +2844,12 @@
               "name": "Evelyn Fernández",
               "number": "25",
               "role": "Arquera"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Futsal femenino · Primera"
             }
           ]
         },
@@ -2874,6 +2934,12 @@
               "status": "Incorporado durante 2026",
               "note": "Participación en crónica oficial de noviembre."
             }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Futsal masculino · Primera"
+            }
           ]
         },
         {
@@ -2949,6 +3015,17 @@
             {
               "name": "Tobías Ezequiel Polo",
               "number": "14"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Básquet masculino · Primera y formativas",
+              "names": [
+                "Jorge Alberto Seoane",
+                "Osar Fernández",
+                "Sol Miranda"
+              ]
             }
           ]
         },
@@ -3036,6 +3113,15 @@
             {
               "name": "Francisco León Barrere Rañal"
             }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Básquet masculino · Primera y formativas",
+              "names": [
+                "Martín Nunzio"
+              ]
+            }
           ]
         },
         {
@@ -3100,6 +3186,22 @@
             {
               "name": "Alma Isabella Villafañe",
               "number": "28"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Martín Ariel Rojas",
+                "Tatiana Antonella Ychasi",
+                "Alejo Nahuel Toretta"
+              ],
+              "roles": {
+                "Martín Ariel Rojas": "Director técnico · planilla 13/11/26",
+                "Tatiana Antonella Ychasi": "Primera asistente · planilla 13/11/26",
+                "Alejo Nahuel Toretta": "Segundo asistente · planilla 13/11/26"
+              }
             }
           ]
         },
@@ -3166,6 +3268,20 @@
               "number": "23",
               "role": "Líbero"
             }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Ariel Soria",
+                "Jonathan Loyola"
+              ],
+              "roles": {
+                "Ariel Soria": "Director técnico · planilla 23/11/26",
+                "Jonathan Loyola": "Auxiliar · planilla 23/11/26"
+              }
+            }
           ]
         },
         {
@@ -3213,6 +3329,15 @@
             {
               "name": "Gianluca Zupone"
             }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Waterpolo",
+              "names": [
+                "Gabriel Ramírez"
+              ]
+            }
           ]
         },
         {
@@ -3229,6 +3354,12 @@
               "name": "Leandro Ferreiro",
               "role": "S6 / SB5"
             }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Natación paralímpica"
+            }
           ]
         },
         {
@@ -3237,6 +3368,12 @@
           "people": [
             {
               "name": "Luis Ramos de la Cruz"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Ajedrez"
             }
           ]
         },
@@ -3305,6 +3442,12 @@
               "name": "Marianela Elizabeth Cardama",
               "role": "Recurvo Femenino Senior"
             }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Tiro con arco"
+            }
           ]
         },
         {
@@ -3341,6 +3484,12 @@
             },
             {
               "name": "Jesica Liliana Michelini"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Tenis"
             }
           ]
         },
@@ -3379,6 +3528,12 @@
             {
               "name": "Martín Scott"
             }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Tenis"
+            }
           ]
         },
         {
@@ -3409,6 +3564,12 @@
             },
             {
               "name": "Tomás Elías Zimmermann"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Tenis"
             }
           ]
         },
@@ -3452,6 +3613,12 @@
             },
             {
               "name": "Víctor Omar Corsinte Quintero"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Tenis"
             }
           ]
         },
@@ -3501,6 +3668,12 @@
             {
               "name": "Thomas Gonzalo Villalba"
             }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Tenis"
+            }
           ]
         },
         {
@@ -3518,67 +3691,220 @@
                 35
               ]
             }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Patín artístico"
+            }
           ]
         },
         {
           "title": "Fútbol masculino · Inferiores AFA (Cuarta a Novena)",
           "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": []
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Coordinación de Inferiores",
+              "label": "Coordinación de Inferiores"
+            },
+            {
+              "group": "Cuerpo técnico",
+              "section": "Cuarta División",
+              "label": "Cuarta División"
+            },
+            {
+              "group": "Cuerpo técnico",
+              "section": "Quinta División",
+              "label": "Quinta División"
+            },
+            {
+              "group": "Cuerpo técnico",
+              "section": "Sexta División",
+              "label": "Sexta División"
+            },
+            {
+              "group": "Cuerpo técnico",
+              "section": "Séptima División",
+              "label": "Séptima División"
+            },
+            {
+              "group": "Cuerpo técnico",
+              "section": "Octava División",
+              "label": "Octava División"
+            },
+            {
+              "group": "Cuerpo técnico",
+              "section": "Novena División",
+              "label": "Novena División"
+            }
+          ]
         },
         {
           "title": "Fútbol femenino · Juveniles",
           "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": []
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Fútbol femenino · juveniles y formativas"
+            }
+          ]
         },
         {
           "title": "Futsal · Divisiones formativas",
           "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": []
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Futsal · divisiones formativas"
+            }
+          ]
         },
         {
           "title": "Básquet femenino",
           "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": []
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Básquet femenino"
+            }
+          ]
         },
         {
-          "title": "Handball femenino y masculino",
-          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": []
+          "title": "Handball femenino",
+          "description": "No se encontró una nómina de deportistas vigente y pública suficientemente identificada. Pendiente de actualización.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Handball femenino"
+            }
+          ]
+        },
+        {
+          "title": "Handball masculino",
+          "description": "No se encontró una nómina de deportistas vigente y pública suficientemente identificada. Pendiente de actualización.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Handball masculino"
+            }
+          ]
         },
         {
           "title": "Natación convencional",
           "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": []
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Natación"
+            }
+          ]
         },
         {
           "title": "Atletismo y running",
           "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": []
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Atletismo y running"
+            }
+          ]
         },
         {
           "title": "Artes marciales y taekwondo",
           "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": []
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Artes marciales y taekwondo"
+            }
+          ]
         },
         {
           "title": "Gimnasia artística",
           "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": []
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Gimnasia artística"
+            }
+          ]
         },
         {
           "title": "Levantamiento de pesas",
           "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": []
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Levantamiento de pesas"
+            }
+          ]
         },
         {
           "title": "Lucha olímpica",
           "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": []
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Lucha olímpica"
+            }
+          ]
         },
         {
           "title": "eSports",
           "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": []
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "eSports"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol infantil AFA y Baby Fútbol",
+          "description": "No se encontró una nómina de deportistas vigente y pública suficientemente identificada. Pendiente de actualización.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Infantiles AFA y Baby Fútbol"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol inclusivo y adaptado",
+          "description": "No se encontró una nómina de deportistas vigente y pública suficientemente identificada. Pendiente de actualización.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Fútbol inclusivo y adaptado"
+            }
+          ]
+        },
+        {
+          "title": "Futsal veteranos · Senior, Máster, Promáster y Leyendas",
+          "description": "No se encontró una nómina de deportistas vigente y pública suficientemente identificada. Pendiente de actualización.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Futsal veteranos · Senior, Máster, Promáster y Leyendas"
+            }
+          ]
         }
       ],
       "sources": [
@@ -3710,7 +4036,8 @@
           "label": "Premios AFA Futsal formativo 2026",
           "url": "https://www.afa.com.ar/es/posts/entrega-de-premios-para-las-categorias-formativas-del-futsal-2026"
         }
-      ]
+      ],
+      "kind": "teams"
     }
   ]
 }
