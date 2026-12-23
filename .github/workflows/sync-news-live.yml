@@ -19,6 +19,7 @@ on:
       - 'assets/news-feed.js'
       - 'scripts/build_football_directory.js'
       - 'scripts/build_news_history.js'
+      - 'scripts/build_home_feeds.py'
 
 permissions:
   contents: write
@@ -304,6 +305,16 @@ jobs:
               fi
             else
               echo "::warning::Pretty pages skipped; legacy links stay valid."
+            fi
+            # Compact portal snapshots share the same accepted CSV and route map.
+            if python3 scripts/build_home_feeds.py; then
+              git add -- assets/home-sports.json assets/home-rojo.json assets/home-f1.json assets/news-archive-rojo.csv assets/news-archive-f1.csv
+            else
+              echo "::warning::Home snapshot generation failed; clients fall back to the complete feed."
+              for portal in sports rojo f1; do
+                printf '{"version":0}\n' > "assets/home-${portal}.json"
+              done
+              git add -- assets/home-sports.json assets/home-rojo.json assets/home-f1.json
             fi
             if python3 scripts/build_sitemaps.py; then
               git add sitemap.xml sitemap-news.xml
