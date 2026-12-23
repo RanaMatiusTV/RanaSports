@@ -101,6 +101,19 @@
  #rrPlantel .rrpl-contract a{display:inline;color:var(--muted);font-size:10px;text-decoration:underline}
  @media(max-width:660px){#rrPlantel .rrpl-sections{grid-template-columns:minmax(0,1fr)}#rrPlantel .rrpl-intro{padding:14px 12px}#rrPlantel .rrpl-jump{grid-template-columns:repeat(2,minmax(0,1fr))}#rrPlantel .rrpl-group-head{padding:12px 14px}}
  `;
+ style.textContent+=`
+ #rrPlantel .rrpl-search{display:flex;align-items:center;gap:8px;margin:12px 0 0;min-width:0}
+ #rrPlantel .rrpl-search-input{box-sizing:border-box;width:100%;min-width:0;padding:12px 13px;font:inherit;font-size:16px;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:8px}
+ #rrPlantel .rrpl-search-input:focus-visible,#rrPlantel .rrpl-search-clear:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}
+ #rrPlantel .rrpl-search-clear{flex-shrink:0;border:1px solid var(--line);border-radius:8px;padding:12px;font:inherit;font-size:13px;font-weight:700;background:var(--panel2);color:var(--text);cursor:pointer}
+ #rrPlantel .rrpl-search-clear[hidden],#rrPlantel .rrpl-search-results[hidden],#rrPlantel .rrpl-search-browse[hidden],#rrPlantel .rrpl-jump[hidden]{display:none!important}
+ #rrPlantel .rrpl-search-results{display:grid;gap:10px;margin-bottom:16px}
+ #rrPlantel .rrpl-search-result{padding:12px;min-width:0;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+ #rrPlantel .rrpl-search-result h3{font-size:14px;margin-bottom:8px;color:var(--muted)}
+ #rrPlantel .rrpl-search-result .rrpl-people{margin:0}
+ #rrPlantel .rrpl-search-summary{font-size:12px;margin:7px 0 0;min-height:1.1em}
+ #rrPlantel .rrpl-search-summary:empty{display:none}
+`;
  document.head.append(style);
  const panel=el('section');
  panel.id='rrPlantel';panel.hidden=true;
@@ -109,9 +122,14 @@
  add(intro,'span','eyebrow','RANAROJO · PRIMERA');
  const title=add(intro,'h2',null,'PLANTEL');title.id='rrpl-title';
  const update=add(intro,'p',null,'');
+ const searchForm=add(intro,'div','rrpl-search');searchForm.setAttribute('role','search');searchForm.setAttribute('aria-label','Buscar integrantes del club');
+ const searchInput=add(searchForm,'input','rrpl-search-input');searchInput.type='search';searchInput.placeholder='Buscar integrante por nombre o apellido…';searchInput.setAttribute('aria-label','Buscar integrante por nombre o apellido');searchInput.autocomplete='off';searchInput.setAttribute('enterkeyhint','search');searchInput.disabled=true;
+ const searchClear=add(searchForm,'button','rrpl-search-clear','Limpiar');searchClear.type='button';searchClear.hidden=true;searchClear.setAttribute('aria-label','Limpiar búsqueda de integrantes');
+ const searchSummary=add(intro,'p','rrpl-search-summary');searchSummary.setAttribute('role','status');searchSummary.setAttribute('aria-live','polite');
  const jumps=add(intro,'nav','rrpl-jump');
  jumps.setAttribute('aria-label','Ir a un listado');
- const contents=add(panel,'div');
+ const results=add(panel,'section','rrpl-search-results');results.hidden=true;results.setAttribute('aria-label','Resultados de búsqueda de integrantes');
+ const contents=add(panel,'div','rrpl-search-browse');
  const generalNote=add(panel,'div','rrpl-general-note');generalNote.hidden=true;
  const description=add(generalNote,'p');
  const viewer=add(panel,'dialog','rrpl-photo-viewer');viewer.setAttribute('aria-labelledby','rrpl-photo-title');
@@ -244,6 +262,58 @@
   if(cd)out.push(cd);
   return out;
  }
+
+ function normalizedSearch(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('es').replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
+ function buildSearchIndex(data,groups){
+  const entries=[],seen=new Set(),staffSeen=new Set();
+  function record(person,context,staff){
+   const name=normalizedSearch(person?.name);if(!name||!name.includes(' ')||/^(pendiente|sin confirmar|por confirmar|no informado|no identificado|categoria|nomina|equipo|cuerpo tecnico|plantel|baby futbol|reserva femenina)\b/.test(name))return;
+   const key=name+'|'+context;
+   if(seen.has(key))return;seen.add(key);
+   if(staff)staffSeen.add(name);
+   entries.push({person,context,name,search:normalizedSearch([person.name,person.role,context].filter(Boolean).join(' '))});
+  }
+  for(const group of groups){
+   for(const sub of group.sections||[]){
+    const label=[group.title,sub.category||sub.title].filter(Boolean).join(' · ');
+    if(!sub.hidePlayers){
+     if(Array.isArray(sub.subsections)&&sub.subsections.length){for(const pos of sub.subsections)for(const person of pos.people||[])record(person,label+' · '+pos.title,false);}
+     else for(const person of sub.people||[])record(person,label,false);
+    }
+    for(const ref of sub.staffRefs||[]){
+     const section=data.groups.find(g=>g.title===ref.group)?.sections?.find(s=>s.title===ref.section);
+     for(const person of section?.people||[]){
+      if(Array.isArray(ref.names)&&!ref.names.includes(person.name))continue;
+      const p=ref.roles?.[person.name]?{...person,role:ref.roles[person.name]}:person;
+      record(p,label+' · Cuerpo técnico',true);
+     }
+    }
+   }
+  }
+  for(const group of data.groups.filter(g=>['Cuerpo técnico','Otros deportes'].includes(g.title))){
+   for(const sub of group.sections||[])for(const person of sub.people||[])if(!staffSeen.has(normalizedSearch(person.name)))record(person,group.title+' · '+sub.title,true);
+  }
+  return entries;
+ }
+ function findSearch(entries,query){const terms=normalizedSearch(query).split(' ').filter(Boolean);if(!terms.length)return [];return entries.filter(e=>terms.every(t=>e.search.includes(t))).sort((a,b)=>Number(terms.every(t=>b.name.includes(t)))-Number(terms.every(t=>a.name.includes(t))));}
+ let searchIndex=[],searchTimer;
+ function updateSearch(){
+  clearTimeout(searchTimer);
+  const q=searchInput.value.trim(),usable=normalizedSearch(q).length>=2;
+  searchClear.hidden=!q;results.hidden=!usable;contents.hidden=usable;jumps.hidden=usable;results.replaceChildren();
+  if(!usable){searchSummary.textContent=q?'Escribí al menos dos caracteres para buscar.':'';return;}
+  const matches=findSearch(searchIndex,q);
+  searchSummary.textContent=matches.length?(matches.length+' '+(matches.length===1?'resultado':'resultados')+(matches.length>80?' · Se muestran los primeros 80; afiná la búsqueda.':'')):'No hay coincidencias. Probá con otro nombre o apellido.';
+  if(!matches.length)return;
+  const grouped=new Map();
+  for(const item of matches.slice(0,80)){if(!grouped.has(item.context))grouped.set(item.context,[]);grouped.get(item.context).push(item.person);}
+  for(const [context,people] of grouped){const card=add(results,'section','rrpl-search-result');add(card,'h3',null,context);renderPeople(card,people);}
+ }
+ searchInput.addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(updateSearch,90);});
+ searchInput.addEventListener('search',updateSearch);
+ searchInput.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();searchInput.value='';updateSearch();}});
+ searchClear.addEventListener('click',()=>{searchInput.value='';updateSearch();searchInput.focus();});
+
  function render(data){
   if(!Array.isArray(data?.groups)||!data.groups.length)throw new Error('Listado inválido');
   description.textContent=data.intro||'';generalNote.hidden=!data.intro;
@@ -251,6 +321,7 @@
   jumps.replaceChildren();contents.replaceChildren();
   const select=add(jumps,'select','rrpl-discipline-select');select.setAttribute('aria-label','Ir a un deporte o disciplina');const choose=add(select,'option',null,'Ir a un deporte o disciplina');choose.value='';
   const groups=displayGroups(data);
+  searchIndex=buildSearchIndex(data,groups);searchInput.disabled=false;
   groups.forEach((group,index)=>{
    const section=el('section','rrpl-group');
    const id='rrpl-grupo-'+index;
@@ -309,6 +380,7 @@
    contents.append(section);
   });
   select.addEventListener('change',()=>{const h=document.getElementById(select.value);if(h){h.closest('.rrpl-group')?.scrollIntoView({block:'start',behavior:'smooth'});h.focus({preventScroll:true});}});
+  updateSearch();
  }
  let loaded=false,pending=false;
  async function load(){
@@ -338,3 +410,4 @@
  addEventListener('hashchange',route);addEventListener('popstate',route);
  addEventListener('pageshow',route);route();
 })();
+
