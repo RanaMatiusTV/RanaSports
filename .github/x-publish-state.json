@@ -8,7 +8,8 @@
       "dueAt": "2026-12-24T00:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2c588a19ced2050a7b22ae",
-      "createdAt": "2026-12-23T23:26:02.791Z"
+      "createdAt": "2026-12-23T23:26:02.791Z",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/luciano-nakis-se-reunio-con-jorge-ferraresi-tras-asumir-en-independiente/"
     },
     "https://ranasports.com.ar/futbol/franco-paredes-volveria-a-independiente-tras-su-prestamo-en-argentinos-juniors/": {
       "account": "main",
@@ -17,7 +18,8 @@
       "dueAt": "2026-12-24T00:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2c5889a67e7d5caa594966",
-      "createdAt": "2026-12-23T23:26:01.612Z"
+      "createdAt": "2026-12-23T23:26:01.612Z",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/franco-paredes-volveria-a-independiente-tras-su-prestamo-en-argentinos-juniors/"
     },
     "https://ranasports.com.ar/f1/binotto-puso-el-foco-en-la-fiabilidad-de-audi-para-su-segundo-ano-en-formula-1/": {
       "account": "f1",
@@ -26,7 +28,8 @@
       "dueAt": "2026-12-23T23:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2c58882880381f191eb150",
-      "createdAt": "2026-12-23T23:26:00.937Z"
+      "createdAt": "2026-12-23T23:26:00.937Z",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/binotto-puso-el-foco-en-la-fiabilidad-de-audi-para-su-segundo-ano-en-formula-1/"
     },
     "https://ranasports.com.ar/futbol/rodrigo-rey-se-despidio-de-independiente-gracias-por-estos-cuatro-anos-inolvidables/": {
       "account": "main",
@@ -35,7 +38,8 @@
       "dueAt": "2026-12-24T00:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2c5887cf4001168b3e3743",
-      "createdAt": "2026-12-23T23:25:59.891Z"
+      "createdAt": "2026-12-23T23:25:59.891Z",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/rodrigo-rey-se-despidio-de-independiente-gracias-por-estos-cuatro-anos-inolvidables/"
     },
     "https://ranasports.com.ar/futbol/independiente-no-les-haria-contrato-a-joshua-velardez-y-tiago-franco/": {
       "account": "main",
@@ -44,7 +48,8 @@
       "dueAt": "2026-12-24T00:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2c58862880381f191eb12d",
-      "createdAt": "2026-12-23T23:25:58.886Z"
+      "createdAt": "2026-12-23T23:25:58.886Z",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-no-les-haria-contrato-a-joshua-velardez-y-tiago-franco/"
     },
     "https://ranasports.com.ar/f1/colapinto-recibio-un-mate-de-stroll-y-sorprendio-a-antonelli-en-el-amigo-invisible-de-la-f1/": {
       "account": "f1",
@@ -53,7 +58,8 @@
       "dueAt": "2026-12-23T23:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2c5885a67e7d5caa5948d8",
-      "createdAt": "2026-12-23T23:25:57.908Z"
+      "createdAt": "2026-12-23T23:25:57.908Z",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/colapinto-recibio-un-mate-de-stroll-y-sorprendio-a-antonelli-en-el-amigo-invisible-de-la-f1/"
     },
     "https://ranasports.com.ar/futbol/independiente-abrio-su-estadio-para-la-noche-roja-de-fin-de-ano/": {
       "account": "main",
@@ -62,7 +68,8 @@
       "dueAt": "2026-12-23T23:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2c5884f4651c6202c0035e",
-      "createdAt": "2026-12-23T23:25:56.872Z"
+      "createdAt": "2026-12-23T23:25:56.872Z",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-abrio-su-estadio-para-la-noche-roja-de-fin-de-ano/"
     },
     "https://ranasports.com.ar/futbol/arrayago-podria-perderse-las-primeras-tres-fechas-del-apertura-por-el-sudamericano-sub-20/": {
       "account": "main",
@@ -71,7 +78,8 @@
       "dueAt": "2026-12-23T23:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2c5883f4651c6202c0035c",
-      "createdAt": "2026-12-23T23:25:55.868Z"
+      "createdAt": "2026-12-23T23:25:55.868Z",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/arrayago-podria-perderse-las-primeras-tres-fechas-del-apertura-por-el-sudamericano-sub-20/"
     },
     "https://ranasports.com.ar/f1/colapinto-seguira-con-el-43-y-antonelli-no-usara-el-1-en-la-formula-1-de-2027/": {
       "account": "f1",
@@ -80,7 +88,9 @@
       "dueAt": "2026-12-23T23:25:52.714Z",
       "mode": "shareNow",
       "bufferPostId": "6b2c5880cf4001168b3e3641",
-      "createdAt": "2026-12-23T23:25:54.802Z"
+      "createdAt": "2026-12-23T23:25:54.802Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2135879599321989124",
+      "sentAt": "2026-12-23T23:25:54.140Z"
     },
     "https://ranasports.com.ar/futbol/gustavo-alvarez-habria-pedido-retener-a-santiago-montiel-en-independiente/": {
       "account": "main",
@@ -89,7 +99,9 @@
       "dueAt": "2026-12-23T23:25:50.094Z",
       "mode": "shareNow",
       "bufferPostId": "6b2c587eb187c1e57c857a13",
-      "createdAt": "2026-12-23T23:25:51.193Z"
+      "createdAt": "2026-12-23T23:25:51.193Z",
+      "externalLink": "https://x.com/768913759301754880/status/2135879586348937537",
+      "sentAt": "2026-12-23T23:25:51.071Z"
     },
     "https://ranasports.com.ar/futbol/la-sede-social-de-independiente-en-avellaneda-cumplio-90-anos/": {
       "account": "main",
