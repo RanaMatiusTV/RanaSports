@@ -33,7 +33,15 @@
  #rrPlantel .rrpl-person{display:flex;align-items:flex-start;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
  #rrPlantel .rrpl-person:first-child{border-top:0;padding-top:0}
  #rrPlantel .rrpl-person:last-child{padding-bottom:0}
- #rrPlantel .rrpl-portrait{position:relative;flex:none;width:48px;height:56px;border-radius:7px;overflow:hidden;display:grid;place-items:center;background:var(--panel);border:1px solid var(--line);color:var(--muted);font-size:13px;font-weight:800;box-sizing:border-box;text-decoration:none}\n #rrPlantel .rrpl-portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 24%;display:block}\n @media(max-width:400px){#rrPlantel .rrpl-portrait{width:42px;height:50px}}\n #rrPlantel .rrpl-portrait:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}\n #rrPlantel .rrpl-person .rrpl-portrait+.rrpl-number{min-width:22px;padding:5px 3px}\n #rrPlantel .rrpl-ident{flex:1;min-width:0}
+ #rrPlantel .rrpl-portrait{position:relative;flex:none;width:48px;height:56px;border-radius:7px;overflow:hidden;display:grid;place-items:center;background:var(--panel);border:1px solid var(--line);color:var(--muted);font-size:13px;font-weight:800;box-sizing:border-box;text-decoration:none}\n #rrPlantel .rrpl-portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 24%;display:block}\n @media(max-width:400px){#rrPlantel .rrpl-portrait{width:42px;height:50px}}\n #rrPlantel button.rrpl-portrait{cursor:zoom-in;padding:0;font-family:inherit}
+ #rrPlantel .rrpl-photo-viewer{box-sizing:border-box;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;width:min(92vw,600px);max-width:92vw;max-height:90dvh;overflow:auto}
+ #rrPlantel .rrpl-photo-viewer::backdrop{background:#000b}
+ #rrPlantel .rrpl-photo-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 10px}
+ #rrPlantel .rrpl-photo-head h3{font-size:16px;flex:1;margin:0}
+ #rrPlantel .rrpl-photo-close{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:6px;min-width:42px;min-height:42px;font-size:27px;line-height:1;cursor:pointer}
+ #rrPlantel .rrpl-photo-viewer img{display:block;max-width:100%;max-height:68dvh;width:auto;height:auto;margin:0 auto;object-fit:contain;border-radius:6px}
+ #rrPlantel .rrpl-photo-viewer a{display:inline-block;margin-top:10px;color:var(--text);font-size:12px;text-decoration:underline}
+ #rrPlantel .rrpl-portrait:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}\n #rrPlantel .rrpl-person .rrpl-portrait+.rrpl-number{min-width:22px;padding:5px 3px}\n #rrPlantel .rrpl-ident{flex:1;min-width:0}
  #rrPlantel .rrpl-name{font-size:13px;line-height:1.4;font-weight:800;overflow-wrap:anywhere}
  #rrPlantel .rrpl-role,#rrPlantel .rrpl-note{display:block;color:var(--muted);font-size:11px;line-height:1.4;margin-top:2px;overflow-wrap:anywhere}
  #rrPlantel .rrpl-status{display:inline-block;color:var(--text);font-size:10px;line-height:1.35;border:1px solid var(--line);border-radius:4px;padding:2px 5px;margin:4px 0 0;overflow-wrap:anywhere}
@@ -70,6 +78,21 @@
  const jumps=add(intro,'nav','rrpl-jump');
  jumps.setAttribute('aria-label','Ir a un listado');
  const contents=add(panel,'div');
+ const viewer=add(panel,'dialog','rrpl-photo-viewer');viewer.setAttribute('aria-labelledby','rrpl-photo-title');
+ const vHead=add(viewer,'div','rrpl-photo-head');
+ const vTitle=add(vHead,'h3');vTitle.id='rrpl-photo-title';
+ const vClose=add(vHead,'button','rrpl-photo-close','×');vClose.type='button';vClose.setAttribute('aria-label','Cerrar foto');
+ const vImage=add(viewer,'img');vImage.referrerPolicy='no-referrer';
+ const vSource=add(viewer,'a',null,'Ver fuente de la foto');vSource.target='_blank';vSource.rel='noopener noreferrer';
+ let vTrigger=null;
+ function showPhoto(name,url,source,trigger){
+  vTrigger=trigger;vTitle.textContent=name;vImage.alt='Foto de '+name;vImage.src=url;
+  vSource.hidden=!source;if(source)vSource.href=source;else vSource.removeAttribute('href');
+  if(!viewer.open)viewer.showModal();vClose.focus();
+ }
+ vClose.addEventListener('click',()=>viewer.close());
+ viewer.addEventListener('click',e=>{if(e.target===viewer){const r=viewer.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)viewer.close();}});
+ viewer.addEventListener('close',()=>{vImage.removeAttribute('src');vTrigger?.focus();vTrigger=null;});
  feed.insertBefore(panel,anchor);
 
  const sourceURL=value=>{
@@ -108,11 +131,11 @@
      if(person.photo||(person.name&&/\s/.test(person.name)&&!/pendiente|sin confirmar|por confirmar|no informado|no identificado|^categoría|^baby fútbol|^reserva femenina/i.test(person.name))){
       const photoURL=sourceURL(person.photo),photoSource=sourceURL(person.photoSource);
       const initials=String(person.name||'').trim().split(/\s+/).filter(Boolean).slice(0,2).map(s=>s.charAt(0).toUpperCase()).join('');
-      const portrait=add(li,photoURL&&photoSource?'a':'span','rrpl-portrait',initials||'—');
+      const portrait=add(li,photoURL?'button':'span','rrpl-portrait',initials||'—');
       portrait.title=photoURL?'Foto de '+person.name:'Foto todavía no disponible';
-      if(photoURL&&photoSource){portrait.href=photoSource;portrait.target='_blank';portrait.rel='noopener noreferrer';portrait.setAttribute('aria-label','Fuente de la foto de '+person.name);}
+      if(photoURL){portrait.type='button';portrait.setAttribute('aria-label','Ampliar foto de '+person.name);portrait.setAttribute('aria-haspopup','dialog');portrait.addEventListener('click',()=>showPhoto(person.name,photoURL,photoSource,portrait));}
       else portrait.setAttribute('aria-hidden','true');
-      if(photoURL){const image=el('img');image.alt='';image.loading='lazy';image.decoding='async';image.referrerPolicy='no-referrer';image.addEventListener('error',()=>{image.remove();portrait.title='Foto todavía no disponible';if(portrait.tagName==='A'){portrait.removeAttribute('href');portrait.removeAttribute('aria-label');portrait.setAttribute('aria-hidden','true')}});if(Array.isArray(person.photoCrop)&&person.photoCrop.length===3){const [x,y,w]=person.photoCrop.map(Number);if(x>=0&&x<=100&&y>=0&&y<=100&&w>=12&&w<=100){image.style.width=(10000/w)+'%';image.style.height='auto';image.style.left='50%';image.style.top='50%';image.style.right='auto';image.style.bottom='auto';image.style.transform='translate(-'+x+'%,-'+y+'%)';}}image.src=photoURL;portrait.append(image);}
+      if(photoURL){const image=el('img');image.alt='';image.loading='lazy';image.decoding='async';image.referrerPolicy='no-referrer';image.addEventListener('error',()=>{image.remove();portrait.title='Foto todavía no disponible';if(portrait.tagName==='BUTTON'){portrait.disabled=true;portrait.removeAttribute('aria-haspopup');portrait.setAttribute('aria-label','Foto no disponible de '+person.name);portrait.style.cursor='default'}});if(Array.isArray(person.photoCrop)&&person.photoCrop.length===3){const [x,y,w]=person.photoCrop.map(Number);if(x>=0&&x<=100&&y>=0&&y<=100&&w>=12&&w<=100){image.style.width=(10000/w)+'%';image.style.height='auto';image.style.left='50%';image.style.top='50%';image.style.right='auto';image.style.bottom='auto';image.style.transform='translate(-'+x+'%,-'+y+'%)';}}image.src=photoURL;portrait.append(image);}
      }
      if(person.number!==undefined&&person.number!==null&&person.number!==''){
       const number=add(li,'span','rrpl-number',person.number);
@@ -163,7 +186,7 @@
   let hash=location.hash;
   try{hash=decodeURIComponent(hash)}catch{}
   const active=hash.toLowerCase()==='#independiente:plantel';
-  panel.hidden=!active;
+  if(!active&&viewer.open)viewer.close();panel.hidden=!active;
   document.body.classList.toggle('rr-plantel-open',active);
   if(active)load();
  }
