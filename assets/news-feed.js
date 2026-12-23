@@ -369,8 +369,8 @@
   if(item.title==='ELECCIONES EN INDEPENDIENTE 2026: INFORME ESPECIAL'&&item.note)return item.note;
   // Local article URL on RanaRojo.
   const route=articleRoute(item);
-  if(/^\/futbol\/[a-z0-9-]{1,41}\/$/.test(route))return new URL(route.slice(1),siteBase).href;
-  return new URL('futbol/'+readableArticleId(item)+'/',siteBase).href;
+  if(/^\/futbol\/[a-z0-9-]{1,41}\/$/.test(route))return new URL('nota/'+route.split('/')[2]+'/',siteBase).href;
+  return new URL('nota/'+readableArticleId(item)+'/',siteBase).href;
  }
  // Defer expensive third-party widgets until their reserved slot approaches the viewport.
  function nearArticleViewport(node,load){
@@ -572,7 +572,7 @@
  function requestedArticleId(){
   const query=new URL(location.href).searchParams.get('n');
   if(query||window.RS_ARTICLE_ID)return expandCompactId(stripReadableId(query||window.RS_ARTICLE_ID));
-  const route=location.pathname.replace(/\/?$/,'/');
+  const route=location.pathname.replace(/^\/nota\//,'/futbol/').replace(/\/?$/,'/');
   const slug=/^\/futbol\/([a-z0-9-]+)\/$/.exec(route)?.[1]||'';
   if(!slug)return '';
   const compact=stripReadableId(slug);
