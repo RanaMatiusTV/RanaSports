@@ -9,7 +9,7 @@ on:
       - 'config/x-distribution.json'
       - '.github/workflows/distribute-x.yml'
   schedule:
-    - cron: '15 * * * *'
+    - cron: '*/15 * * * *'
   workflow_dispatch:
 permissions:
   contents: write

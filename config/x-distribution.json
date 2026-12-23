@@ -11,20 +11,26 @@
   },
   "accounts": {
     "main": {
-      "label": "Independiente: sin tope diario interno",
+      "label": "RanaRojo: todas las noticias sin caducidad",
       "dailyTarget": null,
       "dailyMax": null,
-      "hourlyMax": 1,
-      "minGapMinutes": 60,
-      "activationAt": "2026-10-13T10:00:00.000Z"
+      "hourlyMax": 6,
+      "minGapMinutes": 10,
+      "activationAt": "2026-10-13T10:00:00.000Z",
+      "publishImmediately": true,
+      "backlogFrom": "2026-12-23T03:00:00.000Z",
+      "maxFutureQueued": 6
     },
     "f1": {
-      "label": "F1/F2/F3: sin tope diario interno",
+      "label": "RanaF1: todas las noticias sin caducidad",
       "dailyTargetMin": null,
       "dailyMax": null,
-      "hourlyMax": 1,
-      "minGapMinutes": 60,
-      "activationAt": "2026-10-12T20:52:00.000Z"
+      "hourlyMax": 6,
+      "minGapMinutes": 10,
+      "activationAt": "2026-10-12T20:52:00.000Z",
+      "publishImmediately": true,
+      "backlogFrom": "2026-12-23T03:00:00.000Z",
+      "maxFutureQueued": 6
     },
     "sports": {
       "label": "Resto del deporte",

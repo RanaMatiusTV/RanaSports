@@ -162,10 +162,18 @@ function readNews(text) {
   }).sort((a, b) => a.date - b.date);
 }
 
+const ROJO_ROUTE_IDS = (() => {
+  try { return new Set(Object.keys(JSON.parse(fs.readFileSync('assets/home-rojo.json','utf8')).routes || {})); }
+  catch { return new Set(); }
+})();
+const F1_ROUTE_IDS = (() => {
+  try { return new Set(Object.keys(JSON.parse(fs.readFileSync('assets/home-f1.json','utf8')).routes || {})); }
+  catch { return new Set(); }
+})();
 function accountFor(item) {
   const c = item.category, name=normalize(item.sport), headline=normalize(item.title);
-  if (c === 'independiente' || name === 'independiente') return 'main';
-  if (['f1','f2','f3','formula 1','formula 2','formula 3'].includes(c) || /\bformula [123]\b/.test(name)) return 'f1';
+  if (ROJO_ROUTE_IDS.has(articleId(item)) || c === 'independiente' || name === 'independiente') return 'main';
+  if (F1_ROUTE_IDS.has(articleId(item)) || ['f1','f2','f3','formula 1','formula 2','formula 3'].includes(c) || /\bformula [123]\b/.test(name)) return 'f1';
   // For mixed football categories, identify CAI only by unambiguous references.
   if (/\bindependiente\b/.test(headline) && !/\bindependiente rivadavia\b/.test(headline) &&
       /\b(cai|avellaneda|rojo|vaccari|quinteros)\b/.test(headline)) return 'main';
@@ -271,7 +279,8 @@ function postText(item, account, url) {
   const linkEmoji = linkEmojiFor(item, account);
   let title = item.title.trim();
   if (title.length > 190) title = title.slice(0, 187).trimEnd() + '…';
-  return `${linkEmoji} ${title}\n${account === 'f1' && hashtag !== '#F1' ? hashtag+' #F1' : hashtag}\n\n🔗 ${url}`;
+  const link = account==='main' && ROJO_ROUTE_IDS.has(articleId(item)) ? url.replace(SITE_BASE,'https://rojo.ranasports.com.ar/') : account==='f1' && F1_ROUTE_IDS.has(articleId(item)) ? url.replace(SITE_BASE,'https://f1.ranasports.com.ar/') : url;
+  return `${linkEmoji} ${title}\n${account === 'main' ? '#Independiente' : account === 'f1' && hashtag !== '#F1' ? hashtag+' #F1' : hashtag}\n\n🔗 ${link}`;
 }
 
 async function validateImage(url) {
@@ -407,7 +416,9 @@ function readState() {
 }
 
 function writeState(state) {
-  const entries = Object.entries(state.processed || {}).sort((a, b) => Date.parse(b[1].createdAt || 0) - Date.parse(a[1].createdAt || 0)).slice(0, 600);
+  const all = Object.entries(state.processed || {}).sort((a, b) => Date.parse(b[1].createdAt || 0) - Date.parse(a[1].createdAt || 0));
+  // Never forget a RanaRojo delivery while its backlog remains eligible.
+  const entries = [...all.filter(([,e])=>e.account==='main'||e.account==='f1'), ...all.filter(([,e])=>e.account==='sports').slice(0,600)];
   state.processed = Object.fromEntries(entries);
   fs.writeFileSync(STATE_PATH, JSON.stringify(state, null, 2) + '\n');
 }
@@ -595,6 +606,8 @@ async function main() {
  const now=Date.now(),activation=Date.parse(cfg.activationAt);
  const news=readNews(fs.readFileSync(NEWS_PATH,'utf8'));
  await discoverChannels(key,state);
+ await refreshPublishedLinks(key,state);
+ writeState(state);
  await reformatQueuedPosts(key,state,news,now);
  await promoteQueuedBreaking(key,state,cfg,now);
  // Verify exact handles before any write. DiscoverChannels must always refresh on start.
@@ -603,19 +616,24 @@ async function main() {
  // Preserve all prior links and deduplication state.
  const candidates=[];
  for(const item of news){
-  const maxAge=Math.min(cfg.selection.maxAgeHours,6)*3600000;
-  if(item.date<activation || item.date>now || now-item.date>maxAge)continue;
   const account=accountFor(item);
+  const maxAge=Math.min(cfg.selection.maxAgeHours,6)*3600000;
+  const full=Boolean(cfg.accounts[account]?.backlogFrom);
+  const start=full ? Date.parse(cfg.accounts[account].backlogFrom) : activation;
+  if(item.date<start || item.date>now || (!full && now-item.date>maxAge))continue;
   const accountActivation=Date.parse(cfg.accounts[account]?.activationAt || cfg.activationAt);
   if(!Number.isFinite(accountActivation) || now < accountActivation || item.date < accountActivation)continue;
   const url=articleURL(item),legacy=legacyArticleURL(item),previous=previousArticleURL(item);
    if (!url) { console.log('WAITING_PRETTY_ARTICLE_URL '+item.title); continue; }
-   if(state.processed[url]||state.processed[legacy]||state.processed[previous])continue;
-  candidates.push({item,url,account,score:score(item)});
+   const keys=[url,legacy,previous,url.replace(SITE_BASE,account==='f1'?'https://f1.ranasports.com.ar/':'https://rojo.ranasports.com.ar/')];
+   if(keys.some(k=>state.processed[k]?.account===account))continue;
+   if(!full && keys.some(k=>state.processed[k]))continue;
+  const stateKey=state.processed[url] && state.processed[url].account!==account ? keys[3] : url;
+  candidates.push({item,url,stateKey,account,score:score(item)});
  }
  // A fresh high-impact event outranks old backlog, including in F1 and Independiente.
  const freshPriority=x=>now-x.item.date<=90*60000 && (x.item.featured||isBreakingNews(x.item)) ? 1 : 0;
- candidates.sort((a,b)=>freshPriority(b)-freshPriority(a) || b.item.date-a.item.date || b.score-a.score);
+ candidates.sort((a,b)=>a.account!=='sports' && b.account!=='sports' ? a.item.date-b.item.date : a.account!=='sports' ? -1 : b.account!=='sports' ? 1 : freshPriority(b)-freshPriority(a) || b.item.date-a.item.date || b.score-a.score);
  const errors=await recentBufferErrors(key,state,activation);
  state.lockedUntil ||= {};
  const scheduled={main:0,f1:0,sports:0};
@@ -623,32 +641,34 @@ async function main() {
  for (const x of candidates) {
   const account=x.account,pol=cfg.accounts[account];
   // Respect the existing shareNow policy (including the existing sports exception).
-  const sendNow=(cfg.safety.shareNow===true||account==='sports') && isBreakingNews(x.item) && canShareNow(state,account,now,pol);
+  const sendNow=(pol.publishImmediately===true || (cfg.safety.shareNow===true||account==='sports') && isBreakingNews(x.item)) && canShareNow(state,account,now,pol);
   // Recompute after every accepted Buffer post: a shareNow must consume its gap too.
   const slot=sendNow ? now : targets({...cfg,_state:state},now)[account]?.[0];
   if(!slot || failed.has(account) || errors.has(account) || Date.parse(state.lockedUntil[account]||0)>now)continue;
-  if(slot-x.item.date>Math.min(cfg.selection.maxAgeHours,6)*3600000)continue;
+  if(!pol.backlogFrom && slot-x.item.date>Math.min(cfg.selection.maxAgeHours,6)*3600000)continue;
   // Catch changed article routes for the same recent headline without another API call.
   const repeated=Object.values(state.processed).some(e=>e.account===account && e.bufferPostId && normalize(e.title||'')===normalize(x.item.title) && Math.abs(Date.parse(e.articleDate||e.createdAt||'')-x.item.date)<=24*3600000);
   if(repeated){console.log('SKIP_DUPLICATE_RECENT_HEADLINE '+account+' '+x.item.title);continue;}
   const day=localParts(slot).day;
   if(pol.dailyMax!=null && sameDayPublishedCount(state,account,day)>=pol.dailyMax)continue;
-  if(!sendNow && futureCount(state,account,now)>=(account==='sports' ? 3 : MAX_FUTURE_PER_CHANNEL))continue;
-  const image=await validateImage(x.item.image);
+  if(!sendNow && futureCount(state,account,now)>=(pol.maxFutureQueued || (account==='sports' ? 3 : MAX_FUTURE_PER_CHANNEL)))continue;
+  let image=await validateImage(x.item.image);
   const imgPath = (()=>{try{return decodeURIComponent(new URL(image).pathname).toLowerCase()}catch{return ''}})();
   const genericImage = /(?:^|[\/_.-])(logo|avatar|placeholder|default|icono|favicon|escudo)(?:[\/_.-]|$)/i.test(imgPath);
   if (!image || genericImage) {
-   console.log('SKIP_NO_VALID_ARTICLE_PHOTO '+account+' '+x.item.title);
-   continue;
+   if(!pol.backlogFrom){console.log('SKIP_NO_VALID_ARTICLE_PHOTO '+account+' '+x.item.title);continue;}
+   // A verified article link can generate its own preview; don't drop a news post for absent media.
+   console.warn('LINK_PREVIEW_ONLY '+account+' '+x.item.title); image='';
   }
   try{
    const post=await createBufferPost(key,ids[account],postText(x.item,account,x.url),image,new Date(slot).toISOString(),sendNow);
-   state.processed[x.url]={account,title:x.item.title,articleDate:new Date(x.item.date).toISOString(),dueAt:post.dueAt||new Date(slot).toISOString(),mode:sendNow?'shareNow':'customScheduled',bufferPostId:post.id,createdAt:new Date().toISOString()};
+   state.processed[x.stateKey]={account,title:x.item.title,articleDate:new Date(x.item.date).toISOString(),dueAt:post.dueAt||new Date(slot).toISOString(),mode:sendNow?'shareNow':'customScheduled',bufferPostId:post.id,createdAt:new Date().toISOString()};
    console.log((sendNow?'SHARE_NOW ':'QUEUED ')+account+' '+x.item.title);
    scheduled[account]++;writeState(state);
-  }catch(err){ console.error('HALT '+account+' '+err.message);failed.add(account);state.lockedUntil[account]=new Date(now+12*3600000).toISOString();writeState(state); }
+  }catch(err){ console.error('HALT '+account+' '+err.message);failed.add(account);state.lockedUntil[account]=new Date(now+(pol.backlogFrom && !/rate.?limit|429|quota|daily limit/i.test(err.message)?15*60000:12*3600000)).toISOString();writeState(state); }
  }
- console.log(JSON.stringify({scheduled,failed:[...failed],previousBufferErrors:[...errors],candidates:candidates.length,channels:ids}));
+ const fullPending=candidates.filter(x=>x.account!=='sports' && !state.processed[x.stateKey]?.bufferPostId);
+ console.log(JSON.stringify({scheduled,failed:[...failed],previousBufferErrors:[...errors],candidates:candidates.length,fullPending:fullPending.map(x=>({account:x.account,title:x.item.title,ageHours:+((now-x.item.date)/3600000).toFixed(2)})),channels:ids}));
  if(failed.size)process.exitCode=1;
 }
 main().catch(e=>{console.error(e);process.exitCode=1});
