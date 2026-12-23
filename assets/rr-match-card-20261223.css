@@ -1,0 +1,39 @@
+#rrMatchCard[hidden]{display:none!important}
+#rrMatchCard:not([hidden])+#rrFixtureShortcut{display:none!important}
+#rrMatchCard{box-sizing:border-box;margin:0 0 15px;padding:0;min-width:0;color:var(--text,#eee);font-family:inherit}
+#rrMatchCard .rrm-inner{background:var(--panel,#151a20);border:1px solid var(--line,#35373d);border-left:4px solid #b70b2c;border-radius:12px;padding:12px 15px 8px;box-shadow:0 3px 9px #0002}
+#rrMatchCard .rrm-top,#rrMatchCard .rrm-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+#rrMatchCard .rrm-state{font-size:12px;font-weight:900;letter-spacing:.055em;color:var(--muted,#aeb4bd)}
+#rrMatchCard .rrm-state.rrm-live{color:#fb3155}
+#rrMatchCard .rrm-date{font-size:12px;line-height:1.3;font-weight:800;color:var(--text,#f5f5f5);text-align:right}
+#rrMatchCard .rrm-scoreboard{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;margin:12px 0 6px;text-align:center}
+#rrMatchCard .rrm-team{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;gap:5px;text-align:center;font-size:14px;line-height:1.2}
+#rrMatchCard .rrm-team>strong{max-width:100%;overflow-wrap:anywhere;color:var(--text,#fff)}
+#rrMatchCard .rrm-team>strong.rrm-rojo{color:#ef3151}
+#rrMatchCard .rrm-logo{display:block;width:46px;height:46px;object-fit:contain;flex-shrink:0}
+#rrMatchCard .rrm-no-logo{display:grid;place-content:center;width:46px;height:46px;font-size:30px}
+#rrMatchCard .rrm-middle{min-width:52px;display:flex;flex-direction:column;gap:3px;align-items:center}
+#rrMatchCard .rrm-score{font-weight:900;font-variant-numeric:tabular-nums;font-size:clamp(17px,4vw,25px);line-height:1;background:var(--panel2,#292b30);border:1px solid var(--line,#3b3e44);border-radius:9px;min-width:40px;padding:9px 10px;white-space:nowrap}
+#rrMatchCard .rrm-penalties{font-size:10px;font-weight:700;color:var(--muted,#aeb4bd)}
+#rrMatchCard .rrm-competition{text-align:center;color:var(--muted,#aeb4bd);font-size:11px;line-height:1.4}
+#rrMatchCard p.rrm-note,#rrMatchCard p.rrm-latest{font-size:11px;font-weight:600;line-height:1.4;margin:6px 0;color:var(--muted,#aeb4bd)}
+#rrMatchCard p.rrm-note{text-align:center}
+#rrMatchCard p.rrm-latest{border-left:2px solid #f03a59;padding:3px 7px;margin:8px 0;color:var(--text,#eee);font-size:12px}
+#rrMatchCard .rrm-bottom{border-top:1px solid var(--line,#363941);padding-top:8px;margin-top:9px}
+#rrMatchCard .rrm-last{flex:1 1 140px;font-size:11px;color:var(--muted,#aeb4bd);line-height:1.4}
+#rrMatchCard .rrm-link{font-size:12px;font-weight:850;white-space:nowrap;color:var(--text,#fff);background:var(--panel2,#272d34);border:1px solid var(--line,#484b51);padding:5px 8px;text-decoration:none;border-radius:5px;flex:0 0 auto}
+#rrMatchCard .rrm-link:focus-visible,#rrMatchCard summary:focus-visible{outline:2px solid #e72647;outline-offset:2px}
+#rrMatchCard .rrm-credit{display:block;margin-top:4px;color:var(--muted,#aeb4bd);font-size:9px;line-height:1.3}
+#rrMatchCard .rrm-credit a{color:inherit;text-decoration:underline}
+#rrMatchCard .rrm-detail{margin:8px 0 0;border:1px solid var(--line,#41434b);border-radius:6px;background:var(--panel2,#25272c)}
+#rrMatchCard .rrm-summary{cursor:pointer;list-style-position:inside;padding:8px 10px;font-weight:800;font-size:12px;line-height:1.4}
+#rrMatchCard .rrm-count{font-weight:700;color:var(--muted,#aeb4bd);float:right}
+#rrMatchCard ol.rrm-events{padding:0;margin:0;list-style:none;max-height:220px;overflow:auto;overscroll-behavior:contain}
+#rrMatchCard .rrm-event{display:grid;grid-template-columns:40px 17px minmax(0,1fr);gap:7px;align-items:center;padding:7px 10px;border-top:1px solid var(--line,#3b3d42);font-size:12px;line-height:1.3}
+#rrMatchCard .rrm-minute{font-variant-numeric:tabular-nums;font-size:11px}
+#rrMatchCard .rrm-event-icon{text-align:center;font-size:10px;font-weight:800;justify-self:center}
+#rrMatchCard .rrm-event-icon.rrm-yellow,#rrMatchCard .rrm-event-icon.rrm-red{width:9px;height:13px;border-radius:2px;background:#e5c632;display:block;box-shadow:0 0 0 1px #0003}
+#rrMatchCard .rrm-event-icon.rrm-red{background:#e22f4c}
+#rrMatchCard .rrm-event-team{display:block;color:var(--muted,#aeb4bd);font-size:10px}
+@media(max-width:460px){#rrMatchCard .rrm-inner{padding:10px 11px 7px}#rrMatchCard .rrm-logo,#rrMatchCard .rrm-no-logo{width:40px;height:40px}#rrMatchCard .rrm-team{font-size:12px}#rrMatchCard .rrm-date{font-size:11px;max-width:65%}#rrMatchCard .rrm-state{font-size:11px}#rrMatchCard .rrm-top{gap:5px}#rrMatchCard .rrm-scoreboard{margin:9px 0 4px;gap:5px}#rrMatchCard .rrm-score{padding:8px 7px}#rrMatchCard .rrm-competition{font-size:10px}}
+html[data-theme="light"] #rrMatchCard .rrm-state.rrm-live,html[data-theme="light"] #rrMatchCard .rrm-rojo{color:#b70b2c}
