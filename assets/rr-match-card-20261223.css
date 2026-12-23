@@ -37,3 +37,17 @@
 #rrMatchCard .rrm-event-team{display:block;color:var(--muted,#aeb4bd);font-size:10px}
 @media(max-width:460px){#rrMatchCard .rrm-inner{padding:10px 11px 7px}#rrMatchCard .rrm-logo,#rrMatchCard .rrm-no-logo{width:40px;height:40px}#rrMatchCard .rrm-team{font-size:12px}#rrMatchCard .rrm-date{font-size:11px;max-width:65%}#rrMatchCard .rrm-state{font-size:11px}#rrMatchCard .rrm-top{gap:5px}#rrMatchCard .rrm-scoreboard{margin:9px 0 4px;gap:5px}#rrMatchCard .rrm-score{padding:8px 7px}#rrMatchCard .rrm-competition{font-size:10px}}
 html[data-theme="light"] #rrMatchCard .rrm-state.rrm-live,html[data-theme="light"] #rrMatchCard .rrm-rojo{color:#b70b2c}
+
+/* Desktop: a low-profile match bar, leaving the news above the fold. */
+@media(min-width:900px){
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)){display:grid;grid-template-columns:minmax(170px,.95fr) minmax(320px,1.55fr) minmax(185px,.9fr);grid-template-rows:auto auto auto;align-items:center;column-gap:18px;row-gap:5px;padding:11px 15px}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-top{grid-column:1;grid-row:1;flex-direction:column;align-items:flex-start;gap:4px}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-date{text-align:left;font-size:12px}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-scoreboard{grid-column:2;grid-row:1/4;margin:0;gap:14px}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-competition{grid-column:3;grid-row:1;text-align:left;font-size:11px}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) p.rrm-note{grid-column:1;grid-row:2;text-align:left;margin:0}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-bottom{grid-column:3;grid-row:2/4;border-top:0;padding-top:0;margin-top:0;gap:5px}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-last{flex-basis:100%}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-credit{grid-column:1;grid-row:3;margin:0}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-link{font-size:11px}
+}
