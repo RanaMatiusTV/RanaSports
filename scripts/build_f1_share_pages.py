@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""Generate crawler-readable RanaF1 article entry points from the published editorial archive.
+The live app still renders the article (including embeds). No feed rows are altered.
+"""
+import base64, csv, datetime as dt, html, json, re, sys, unicodedata
+from pathlib import Path
+from urllib.parse import quote, urlparse
+BASE='https://f1.ranasports.com.ar'
+MARKER='<!-- RanaF1 social preview v1; generated from published news -->'
+SERIES={'f1':'F1','formula 1':'F1','formula uno':'F1','f2':'F2','formula 2':'F2','formula dos':'F2','f3':'F3','formula 3':'F3','formula tres':'F3'}
+def norm(s):
+    return ''.join(c for c in unicodedata.normalize('NFD',str(s or '')) if not '\u0300'<=c<='\u036f').strip().lower()
+def token(category,stamp,title):
+    return base64.urlsafe_b64encode(json.dumps([category,stamp,title],ensure_ascii=False,separators=(',',':')).encode()).decode().rstrip('=')
+def b36(n):
+    s='';chars='0123456789abcdefghijklmnopqrstuvwxyz'
+    while n:s=chars[n%36]+s;n//=36
+    return s or '0'
+def valid_url(url):
+    try:return url if urlparse(url).scheme in ('http','https') and urlparse(url).netloc else ''
+    except ValueError:return ''
+def format_date(day,hour):
+    for fmt in ('%d/%m/%Y %H:%M:%S','%d/%m/%Y %H:%M','%Y-%m-%d %H:%M:%S','%Y-%m-%d %H:%M'):
+        try:return dt.datetime.strptime(day+' '+hour,fmt).replace(tzinfo=dt.timezone(dt.timedelta(hours=-3)))
+        except ValueError:pass
+    return None
+def main():
+    source,archive,dest=map(Path,sys.argv[1:4])
+    payload=source.read_text(encoding='utf-8').strip()
+    routes=json.loads(payload[payload.index('{'):payload.rindex('}')+1])
+    e=lambda x:html.escape(str(x),quote=True)
+    count=0;existing=0;seen=set()
+    with archive.open(encoding='utf-8-sig',newline='') as f:
+        for row in csv.DictReader(f):
+            get=lambda k:str(row.get(k) or '').strip()
+            category=get('Categoría');s=SERIES.get(norm(category))
+            if norm(get('Publicar'))!='si' or not s:continue
+            title=get('Título');summary=get('Resumen');when=format_date(get('Fecha'),get('Hora'))
+            if not title or not summary or not when:continue
+            stamp=int(when.timestamp()*1000)
+            route=next((routes.get(token(c,stamp,title)) for c in [s.lower(),norm(category),'formula '+s[-1]] if isinstance(routes.get(token(c,stamp,title)),str) and re.fullmatch(r'/[a-z0-9-]+/[a-z0-9-]+/',routes[token(c,stamp,title)])),None)
+            # Match the route selection used by assets/f1-20261223-fast-home-v1.js.
+            if not route or not re.fullmatch(r'/f1/[a-z0-9-]+/',route):
+                slug=re.sub(r'[^a-z0-9]+','-',norm(title)).strip('-')[:72]+'-'+b36(stamp)
+                route='/f1/'+('' if s=='F1' else s.lower()+'-')+slug+'/'
+                canonical=BASE+route
+            else:canonical='https://ranasports.com.ar'+route
+            if route in seen:continue
+            seen.add(route)
+            path=dest/route.strip('/')/'index.html'
+            if path.is_file() and MARKER not in path.read_text(encoding='utf-8'):
+                existing+=1;continue
+            url=BASE+route;image=valid_url(get('URL imagen')) or BASE+'/assets/share-cards/todas.jpg'
+            desc=' '.join(summary.split())[:180];title_full=title+' | RanaF1'
+            target='/?nota='+quote(route,safe='')
+            paragraphs=''.join('<p>'+e(p)+'</p>' for p in re.split(r'\r?\n\s*\r?\n',summary) if p.strip())
+            content=f'''<!doctype html>{MARKER}<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title_full)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(canonical)}"><meta property="og:type" content="article"><meta property="og:site_name" content="RanaF1"><meta property="og:locale" content="es_AR"><meta property="og:title" content="{e(title_full)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(url)}"><meta property="og:image" content="{e(image)}"><meta property="og:image:alt" content="{e(title)}"><meta property="article:published_time" content="{when.isoformat()}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title_full)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{e(image)}"><link rel="icon" href="/assets/icon-192.png"><style>body{{background:#171717;color:#eee;font:16px/1.6 Arial,sans-serif;margin:0}}main{{max-width:800px;margin:auto;padding:24px}}img{{width:100%;height:auto}}a{{color:#e4bd66}}</style></head><body><main><a href="/">RanaF1</a><article><h1>{e(title)}</h1><time datetime="{when.isoformat()}">{when.strftime('%d/%m/%Y %H:%M')} (ARG)</time><img src="{e(image)}" alt="{e(title)}">{paragraphs}<p><a href="{e(target)}">Abrir noticia completa en RanaF1</a></p></article></main><script>location.replace({json.dumps(target)});</script></body></html>'''
+            if not path.exists() or path.read_text(encoding='utf-8')!=content:
+                path.parent.mkdir(parents=True,exist_ok=True);path.write_text(content,encoding='utf-8');count+=1
+    print(f'RanaF1: {len(seen)} URLs, {count} actualizadas, {existing} páginas históricas conservadas.')
+if __name__=='__main__':main()
