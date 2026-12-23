@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:44:34.016Z",
+  "updated": "2026-12-23T22:49:49.480Z",
   "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes. En fútbol masculino, una ficha por futbolista de Primera o Reserva; los primeros contratos sin ascenso confirmado permanecen en su categoría. Los registros históricos de Primera se conservan al cambiar de categoría.",
   "groups": [
     {
@@ -446,8 +446,8 @@
             {
               "name": "Joshua Velardez",
               "number": "40",
-              "contract": "Juvenil del club. Sin confirmación pública reciente de primer contrato profesional.",
-              "contractSource": "https://elcrackdeportivo.com.ar/independiente/quinteros-le-quiere-dar-rodaje-en-independiente-quien-es-joshua-velardez-20260327-0007.html",
+              "contract": "Salida informada (23/12/2026): no se le ofrecerá primer contrato profesional. Atlético Tucumán lo busca; sin fichaje confirmado.",
+              "contractSource": "https://x.com/Mati_Martinez/status/2135783805088608673",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/40_velardez_joshua.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
               "photoCrop": [
@@ -467,7 +467,8 @@
                 "note": "Sin debut oficial registrado en las planillas consultadas.",
                 "source": "https://es.besoccer.com/jugador/joshua-velardez-3686943",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "transfer": "outgoing"
             },
             {
               "name": "Nahuel Banegas",
@@ -3010,7 +3011,10 @@
             {
               "name": "Tiago Franco",
               "role": "Defensor",
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Salida informada (23/12/2026): no se le ofrecerá primer contrato profesional.",
+              "contract": "Sin primer contrato profesional según información periodística del 23/12/2026.",
+              "contractSource": "https://x.com/Mati_Martinez/status/2135783805088608673",
+              "transfer": "outgoing"
             },
             {
               "name": "Nicolás Garrido Aparicio",
