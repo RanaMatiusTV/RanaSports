@@ -1532,6 +1532,61 @@
               "name": "Jonathan Loyola",
               "role": "Auxiliar de Superiores B",
               "status": "Planilla FMV 23/11/2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Camila Freira",
+              "role": "Auxiliar de formativas",
+              "status": "Actas FMV noviembre 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Loyola Jonathan",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro oficial de noviembre 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "victoria Abalo",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro oficial de noviembre 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Barbara Sabrina Rojas",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro oficial de noviembre 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Rinaldi Avril",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro oficial de noviembre 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Avril Rinaldi",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro oficial de noviembre 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Freira Camila",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro oficial de noviembre 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Brenda Pilar Firpo",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro oficial de noviembre 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Rosin Manzi Jazmin",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro oficial de noviembre 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Lusianzoff Daniel",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro oficial de noviembre 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Dreher Maria",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro oficial de noviembre 2026 · continuidad 2027 pendiente"
             }
           ],
           "description": "32 equipos femeninos de superiores y Sub-11, Sub-12, Sub-13, Sub-14, Sub-15, Sub-16, Sub-18 y Sub-21. La federación no asigna públicamente cada cargo por categoría; no se encontró equipo masculino federado."
@@ -3275,170 +3330,6 @@
           ],
           "discipline": "Básquet",
           "category": "Masculino · Mayores"
-        },
-        {
-          "title": "Vóley femenino · Superiores",
-          "description": "Planilla FMV del 13/11/2026 (Segunda); dorsales de ese encuentro, no del plantel definitivo.",
-          "people": [
-            {
-              "name": "María José Godas Willems",
-              "number": "1"
-            },
-            {
-              "name": "Paloma Caligiuri",
-              "number": "2",
-              "role": "Líbero"
-            },
-            {
-              "name": "Lourdes Abril Ramírez Grassi",
-              "number": "3"
-            },
-            {
-              "name": "Ana Brenda Ñamo Changa",
-              "number": "4"
-            },
-            {
-              "name": "Pilar Estefanía López",
-              "number": "6"
-            },
-            {
-              "name": "Malena Irina Gorga",
-              "number": "7",
-              "role": "Capitana"
-            },
-            {
-              "name": "María De Simone Leguizamón",
-              "number": "8"
-            },
-            {
-              "name": "Valentina Gutiérrez",
-              "number": "9"
-            },
-            {
-              "name": "Belén Abigail Moreno",
-              "number": "10"
-            },
-            {
-              "name": "Luna Ariadna Ferrera",
-              "number": "12"
-            },
-            {
-              "name": "Camila Straface",
-              "number": "14"
-            },
-            {
-              "name": "Lucila Maira Acilu",
-              "number": "15"
-            },
-            {
-              "name": "Andrea Celeste Cattena",
-              "number": "18",
-              "role": "Líbero"
-            },
-            {
-              "name": "Alma Isabella Villafañe",
-              "number": "28"
-            }
-          ],
-          "staffRefs": [
-            {
-              "group": "Otros deportes",
-              "section": "Vóley femenino · mayores e inferiores",
-              "names": [
-                "Martín Ariel Rojas",
-                "Tatiana Antonella Ychasi",
-                "Alejo Nahuel Toretta"
-              ],
-              "roles": {
-                "Martín Ariel Rojas": "Director técnico · planilla 13/11/26",
-                "Tatiana Antonella Ychasi": "Primera asistente · planilla 13/11/26",
-                "Alejo Nahuel Toretta": "Segundo asistente · planilla 13/11/26"
-              }
-            }
-          ],
-          "discipline": "Vóley",
-          "category": "Femenino · Superiores"
-        },
-        {
-          "title": "Vóley femenino · Superiores B",
-          "description": "Planilla FMV del 23/11/2026 (octavos); dorsales del encuentro.",
-          "people": [
-            {
-              "name": "Valentina Martínez",
-              "number": "1"
-            },
-            {
-              "name": "Mailén Roa",
-              "number": "2"
-            },
-            {
-              "name": "Célica Mariel Borraz",
-              "number": "4"
-            },
-            {
-              "name": "María Paula Garofalo",
-              "number": "5"
-            },
-            {
-              "name": "Abril Rocío Debelli",
-              "number": "6"
-            },
-            {
-              "name": "Brenda Sofía Pérez Bustios",
-              "number": "7"
-            },
-            {
-              "name": "Daiana Gabriela Carranza",
-              "number": "8",
-              "role": "Líbero"
-            },
-            {
-              "name": "Silvia Mariela Juárez",
-              "number": "9"
-            },
-            {
-              "name": "María Stephanie Cabrera",
-              "number": "10"
-            },
-            {
-              "name": "María Jimena Savarte",
-              "number": "11"
-            },
-            {
-              "name": "Roxana Monzón",
-              "number": "12"
-            },
-            {
-              "name": "Bárbara Sabrina Rojas",
-              "number": "13",
-              "role": "Capitana"
-            },
-            {
-              "name": "Pilar Jara",
-              "number": "15"
-            },
-            {
-              "name": "Priscila Lucero",
-              "number": "23",
-              "role": "Líbero"
-            }
-          ],
-          "staffRefs": [
-            {
-              "group": "Otros deportes",
-              "section": "Vóley femenino · mayores e inferiores",
-              "names": [
-                "Ariel Soria",
-                "Jonathan Loyola"
-              ],
-              "roles": {
-                "Ariel Soria": "Director técnico · planilla 23/11/26",
-                "Jonathan Loyola": "Auxiliar · planilla 23/11/26"
-              }
-            }
-          ],
-          "discipline": "Vóley",
-          "category": "Femenino · Superiores B"
         },
         {
           "title": "Waterpolo masculino · Liga de Honor",
@@ -5665,6 +5556,2807 @@
             {
               "label": "Fixture oficial formativas 2026",
               "url": "https://www.femebal.com/wp-content/uploads/2026/09/Fecha-6-Domingo-con-Arbitros.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Superiores B",
+          "discipline": "Vóley",
+          "category": "Femenino · Superiores B (Sexta)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027. Los dorsales indicados son los de la planilla de referencia del 23/11/2026.",
+          "people": [
+            {
+              "name": "Valentina Martínez",
+              "number": "1"
+            },
+            {
+              "name": "Mailén Roa",
+              "number": "2"
+            },
+            {
+              "name": "Célica Mariel Borraz",
+              "number": "4"
+            },
+            {
+              "name": "María Paula Garofalo",
+              "number": "5"
+            },
+            {
+              "name": "Abril Rocío Debelli",
+              "number": "6"
+            },
+            {
+              "name": "Brenda Sofía Pérez Bustios",
+              "number": "7"
+            },
+            {
+              "name": "Daiana Gabriela Carranza",
+              "number": "8",
+              "role": "Líbero"
+            },
+            {
+              "name": "Silvia Mariela Juárez",
+              "number": "9"
+            },
+            {
+              "name": "María Stephanie Cabrera",
+              "number": "10"
+            },
+            {
+              "name": "María Jimena Savarte",
+              "number": "11"
+            },
+            {
+              "name": "Roxana Monzón",
+              "number": "12"
+            },
+            {
+              "name": "Bárbara Sabrina Rojas",
+              "number": "13",
+              "role": "Capitana"
+            },
+            {
+              "name": "Pilar Jara",
+              "number": "15"
+            },
+            {
+              "name": "Priscila Lucero",
+              "number": "23",
+              "role": "Líbero"
+            },
+            {
+              "name": "Maria Soledad Dreher"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Ariel Soria",
+                "Loyola Jonathan"
+              ],
+              "roles": {
+                "Ariel Soria": "Director/a técnico/a · acta 23/11/2026",
+                "Loyola Jonathan": "Auxiliar · acta 23/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 23/11/2026",
+              "url": "https://metrovoley.com.ar/matches/298652/players"
+            },
+            {
+              "label": "Acta FMV 13/11/2026",
+              "url": "https://metrovoley.com.ar/matches/277316/players"
+            },
+            {
+              "label": "Acta FMV 30/10/2026",
+              "url": "https://metrovoley.com.ar/matches/277315/players"
+            },
+            {
+              "label": "Acta FMV 16/10/2026",
+              "url": "https://metrovoley.com.ar/matches/277309/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Superiores A",
+          "discipline": "Vóley",
+          "category": "Femenino · Superiores A (Segunda)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027. Los dorsales indicados son los de la planilla de referencia del 13/11/2026.",
+          "people": [
+            {
+              "name": "María José Godas Willems",
+              "number": "1"
+            },
+            {
+              "name": "Paloma Caligiuri",
+              "number": "2",
+              "role": "Líbero"
+            },
+            {
+              "name": "Lourdes Abril Ramírez Grassi",
+              "number": "3"
+            },
+            {
+              "name": "Ana Brenda Ñamo Changa",
+              "number": "4"
+            },
+            {
+              "name": "Pilar Estefanía López",
+              "number": "6"
+            },
+            {
+              "name": "Malena Irina Gorga",
+              "number": "7",
+              "role": "Capitana"
+            },
+            {
+              "name": "María De Simone Leguizamón",
+              "number": "8"
+            },
+            {
+              "name": "Valentina Gutiérrez",
+              "number": "9"
+            },
+            {
+              "name": "Belén Abigail Moreno",
+              "number": "10"
+            },
+            {
+              "name": "Luna Ariadna Ferrera",
+              "number": "12"
+            },
+            {
+              "name": "Camila Straface",
+              "number": "14"
+            },
+            {
+              "name": "Lucila Maira Acilu",
+              "number": "15"
+            },
+            {
+              "name": "Andrea Celeste Cattena",
+              "number": "18",
+              "role": "Líbero"
+            },
+            {
+              "name": "Alma Isabella Villafañe",
+              "number": "28"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Martín Ariel Rojas",
+                "Tatiana Antonella Ychasi",
+                "Alejo Nahuel Toretta",
+                "victoria Abalo"
+              ],
+              "roles": {
+                "Martín Ariel Rojas": "Director/a técnico/a · acta 13/11/2026",
+                "Tatiana Antonella Ychasi": "Primer/a asistente · acta 13/11/2026",
+                "Alejo Nahuel Toretta": "Segundo/a asistente · acta 13/11/2026",
+                "victoria Abalo": "Auxiliar · acta 13/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 13/11/2026",
+              "url": "https://metrovoley.com.ar/matches/276330/players"
+            },
+            {
+              "label": "Acta FMV 30/10/2026",
+              "url": "https://metrovoley.com.ar/matches/276323/players"
+            },
+            {
+              "label": "Acta FMV 23/10/2026",
+              "url": "https://metrovoley.com.ar/matches/276322/players"
+            },
+            {
+              "label": "Acta FMV 16/10/2026",
+              "url": "https://metrovoley.com.ar/matches/276316/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-21 B",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-21 B (Nivel C)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Mailen Roa"
+            },
+            {
+              "name": "Valentina Martinez"
+            },
+            {
+              "name": "Ambar Selene Lubrano"
+            },
+            {
+              "name": "Lara Agostina Coronel"
+            },
+            {
+              "name": "Priscila Lucero"
+            },
+            {
+              "name": "Uma Roman"
+            },
+            {
+              "name": "Guillermina Valiante"
+            },
+            {
+              "name": "Valentina Iara Fleitas"
+            },
+            {
+              "name": "Pilar Jara"
+            },
+            {
+              "name": "Luisana Velazquez"
+            },
+            {
+              "name": "Brenda Sofia Perez Bustios"
+            },
+            {
+              "name": "Martina Audisio"
+            },
+            {
+              "name": "Martina Lara Miño"
+            },
+            {
+              "name": "Martina Lucia Borgarello Cohene"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Ariel Soria",
+                "Barbara Sabrina Rojas",
+                "Loyola Jonathan"
+              ],
+              "roles": {
+                "Ariel Soria": "Director/a técnico/a · acta 28/11/2026",
+                "Barbara Sabrina Rojas": "Primer/a asistente · acta 28/11/2026",
+                "Loyola Jonathan": "Auxiliar · acta 28/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/258426/players"
+            },
+            {
+              "label": "Acta FMV 14/11/2026",
+              "url": "https://metrovoley.com.ar/matches/258421/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/258415/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/258408/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-21 C",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-21 C (Nivel E)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Waleska Isabella Maldonado Azuaje"
+            },
+            {
+              "name": "Ludmila Aryana Lopez"
+            },
+            {
+              "name": "Morena Procachini"
+            },
+            {
+              "name": "Iturriaga Rodriguez Lucero Azul"
+            },
+            {
+              "name": "Malena Alvarez Tejada"
+            },
+            {
+              "name": "Martina Iamonico"
+            },
+            {
+              "name": "Grosso Amelie"
+            },
+            {
+              "name": "Sofia Taiel Acosta"
+            },
+            {
+              "name": "Luciana Erica Vargas"
+            },
+            {
+              "name": "Paloma Noel Diaz"
+            },
+            {
+              "name": "Luna Bernardita Fernandez Ponce"
+            },
+            {
+              "name": "Sofia Anabel Romero Choque"
+            },
+            {
+              "name": "Lourdes Nicole Trovato"
+            },
+            {
+              "name": "Juana Marsero"
+            },
+            {
+              "name": "Vanessa Wu"
+            },
+            {
+              "name": "Alma Azul Barrera"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Owen Valentín Sambade"
+              ],
+              "roles": {
+                "Owen Valentín Sambade": "Director/a técnico/a · acta 22/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 22/11/2026",
+              "url": "https://metrovoley.com.ar/matches/238586/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/238578/players"
+            },
+            {
+              "label": "Acta FMV 08/11/2026",
+              "url": "https://metrovoley.com.ar/matches/238573/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/238567/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-21 D",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-21 D (Nivel E)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Alvarez Emilia Glinka"
+            },
+            {
+              "name": "Victoria Ontiveros"
+            },
+            {
+              "name": "Sofia Pilar Arevalo"
+            },
+            {
+              "name": "Angeles Alejandra Cabezas Delvalle"
+            },
+            {
+              "name": "Mia Giuliana Pace"
+            },
+            {
+              "name": "Salma Belen Morales"
+            },
+            {
+              "name": "Maira Ailin Nogueira"
+            },
+            {
+              "name": "Julieta Agustina Ricardo"
+            },
+            {
+              "name": "Maria Alvarellos"
+            },
+            {
+              "name": "Rocio Delfina Saez"
+            },
+            {
+              "name": "Avril Agustina Sosa"
+            },
+            {
+              "name": "Bulacios Ariadna Troche"
+            },
+            {
+              "name": "Nahiara Aime Aldana"
+            },
+            {
+              "name": "Nicole Morena Navia"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Barbara Sabrina Rojas",
+                "Abril Rocío Debelli",
+                "Jonathan Loyola"
+              ],
+              "roles": {
+                "Barbara Sabrina Rojas": "Director/a técnico/a · acta 28/11/2026",
+                "Abril Rocío Debelli": "Primer/a asistente · acta 28/11/2026",
+                "Jonathan Loyola": "Auxiliar · acta 28/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/238454/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/238446/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/238441/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/238435/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-21 A",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-21 A (Nivel B)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Jazmin Ailen Rozin Manzi"
+            },
+            {
+              "name": "Brenda Pilar Firpo"
+            },
+            {
+              "name": "Lourdes Abril Ramirez Grassi"
+            },
+            {
+              "name": "Luna Ariadna Ferrera"
+            },
+            {
+              "name": "Lucila Maira Acilu"
+            },
+            {
+              "name": "Valentina Gutierrez"
+            },
+            {
+              "name": "Ortiz Abril Martinez"
+            },
+            {
+              "name": "Mia Valentina Franco"
+            },
+            {
+              "name": "Luciana Shaiel Young Di Loreto"
+            },
+            {
+              "name": "Castro Victoria Luise"
+            },
+            {
+              "name": "Naomi Sabrina Yonamine"
+            },
+            {
+              "name": "Maria Abril Hernandez Babich"
+            },
+            {
+              "name": "Martina Jazmin Aballay"
+            },
+            {
+              "name": "Agustina Garavano"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Martín Ariel Rojas",
+                "Tatiana Antonella Ychasi",
+                "Alejo Nahuel Toretta",
+                "Camila Freira"
+              ],
+              "roles": {
+                "Martín Ariel Rojas": "Director/a técnico/a · acta 29/11/2026",
+                "Tatiana Antonella Ychasi": "Primer/a asistente · acta 29/11/2026",
+                "Alejo Nahuel Toretta": "Segundo/a asistente · acta 29/11/2026",
+                "Camila Freira": "Auxiliar · acta 29/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 29/11/2026",
+              "url": "https://metrovoley.com.ar/matches/231632/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/231627/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/231621/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/231614/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-18 B",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-18 B (Nivel C)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Martina Lucia Borgarello Cohene"
+            },
+            {
+              "name": "Zahira Naomi Pucheta"
+            },
+            {
+              "name": "Fazio Martina Ficazzola"
+            },
+            {
+              "name": "Lola Varela"
+            },
+            {
+              "name": "Luisana Velazquez"
+            },
+            {
+              "name": "Morena Aiara Fernandez"
+            },
+            {
+              "name": "Alma Juana Gutierrez"
+            },
+            {
+              "name": "Pilar Jara"
+            },
+            {
+              "name": "Victoria Candela Ciciro"
+            },
+            {
+              "name": "Valentina Lujan Torres"
+            },
+            {
+              "name": "Ambar Berenice Silvan Budko"
+            },
+            {
+              "name": "Ambar Selene Lubrano"
+            },
+            {
+              "name": "Nicole Gonzalez Abigail"
+            },
+            {
+              "name": "Mia Morena Quiroga"
+            },
+            {
+              "name": "Martina Audisio"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Ariel Soria",
+                "Barbara Sabrina Rojas",
+                "Jonathan Loyola"
+              ],
+              "roles": {
+                "Ariel Soria": "Director/a técnico/a · acta 28/11/2026",
+                "Barbara Sabrina Rojas": "Primer/a asistente · acta 28/11/2026",
+                "Jonathan Loyola": "Auxiliar · acta 28/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/258162/players"
+            },
+            {
+              "label": "Acta FMV 14/11/2026",
+              "url": "https://metrovoley.com.ar/matches/258157/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/258151/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/258144/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-18 C",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-18 C (Nivel E)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Waleska Isabella Maldonado Azuaje"
+            },
+            {
+              "name": "Morena Procachini"
+            },
+            {
+              "name": "Alma Azul Barrera"
+            },
+            {
+              "name": "Malena Alvarez Tejada"
+            },
+            {
+              "name": "Martina Iamonico"
+            },
+            {
+              "name": "Grosso Amelie"
+            },
+            {
+              "name": "Sofia Taiel Acosta"
+            },
+            {
+              "name": "Sanchez Virginia Tamole"
+            },
+            {
+              "name": "Paloma Noel Diaz"
+            },
+            {
+              "name": "Lucia Paz Vezzulla"
+            },
+            {
+              "name": "Avril Rinaldi Zitelli"
+            },
+            {
+              "name": "Luna Bernardita Fernandez Ponce"
+            },
+            {
+              "name": "Lourdes Nicole Trovato"
+            },
+            {
+              "name": "Vanessa Wu"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Owen Valentín Sambade"
+              ],
+              "roles": {
+                "Owen Valentín Sambade": "Director/a técnico/a · acta 22/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 22/11/2026",
+              "url": "https://metrovoley.com.ar/matches/238058/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/238050/players"
+            },
+            {
+              "label": "Acta FMV 08/11/2026",
+              "url": "https://metrovoley.com.ar/matches/238045/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/238039/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-18 D",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-18 D (Nivel E)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Mia Giuliana Pace"
+            },
+            {
+              "name": "Luca Morena De"
+            },
+            {
+              "name": "Martina Selene Villalva"
+            },
+            {
+              "name": "Victoria Ontiveros"
+            },
+            {
+              "name": "Sofia Pilar Arevalo"
+            },
+            {
+              "name": "Maira Ailin Nogueira"
+            },
+            {
+              "name": "Julieta Agustina Ricardo"
+            },
+            {
+              "name": "Catalina Minotti"
+            },
+            {
+              "name": "Luana Capovila"
+            },
+            {
+              "name": "Bulacios Ariadna Troche"
+            },
+            {
+              "name": "Angeles Alejandra Cabezas Delvalle"
+            },
+            {
+              "name": "Alvarez Emilia Glinka"
+            },
+            {
+              "name": "D´Amico Clara Gonzalez"
+            },
+            {
+              "name": "Julieta Silvana Ramirez"
+            },
+            {
+              "name": "Selene Taiana Marulis"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Barbara Sabrina Rojas",
+                "Abril Rocío Debelli",
+                "Jonathan Loyola"
+              ],
+              "roles": {
+                "Barbara Sabrina Rojas": "Director/a técnico/a · acta 28/11/2026",
+                "Abril Rocío Debelli": "Primer/a asistente · acta 28/11/2026",
+                "Jonathan Loyola": "Auxiliar · acta 28/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/238190/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/238182/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/238177/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/238171/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-18 A",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-18 A (Nivel B)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Jazmin Ailen Rozin Manzi"
+            },
+            {
+              "name": "Catalina Vazquez"
+            },
+            {
+              "name": "Luna Ariadna Ferrera"
+            },
+            {
+              "name": "Luna Espina"
+            },
+            {
+              "name": "Valentina Gutierrez"
+            },
+            {
+              "name": "Ortiz Abril Martinez"
+            },
+            {
+              "name": "Alma Nahir Espindola"
+            },
+            {
+              "name": "Mia Valentina Franco"
+            },
+            {
+              "name": "Luciana Shaiel Young Di Loreto"
+            },
+            {
+              "name": "Castro Victoria Luise"
+            },
+            {
+              "name": "Naomi Sabrina Yonamine"
+            },
+            {
+              "name": "Katia Josefina Turovetzky"
+            },
+            {
+              "name": "Maria Abril Hernandez Babich"
+            },
+            {
+              "name": "Martina Jazmin Aballay"
+            },
+            {
+              "name": "Guadalupe Lola Carrera"
+            },
+            {
+              "name": "Agustina Garavano"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Martín Ariel Rojas",
+                "Tatiana Antonella Ychasi",
+                "Alejo Nahuel Toretta",
+                "Camila Freira"
+              ],
+              "roles": {
+                "Martín Ariel Rojas": "Director/a técnico/a · acta 29/11/2026",
+                "Tatiana Antonella Ychasi": "Primer/a asistente · acta 29/11/2026",
+                "Alejo Nahuel Toretta": "Segundo/a asistente · acta 29/11/2026",
+                "Camila Freira": "Auxiliar · acta 29/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 29/11/2026",
+              "url": "https://metrovoley.com.ar/matches/231368/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/231363/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/231357/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/231350/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-16 B",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-16 B (Nivel C)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Zahira Naomi Pucheta"
+            },
+            {
+              "name": "Ambar Berenice Silvan Budko"
+            },
+            {
+              "name": "Lucienne Ribeiro"
+            },
+            {
+              "name": "Ema Leiva"
+            },
+            {
+              "name": "Victoria Candela Ciciro"
+            },
+            {
+              "name": "Paula Liliana Lencina Murua"
+            },
+            {
+              "name": "Valentina Lujan Torres"
+            },
+            {
+              "name": "Julieta Sosa Fabregat"
+            },
+            {
+              "name": "Ambar Selene Lubrano"
+            },
+            {
+              "name": "Nicole Gonzalez Abigail"
+            },
+            {
+              "name": "Valentina Lara Gonzalez"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Ariel Soria",
+                "Barbara Sabrina Rojas",
+                "Loyola Jonathan"
+              ],
+              "roles": {
+                "Ariel Soria": "Director/a técnico/a · acta 28/11/2026",
+                "Barbara Sabrina Rojas": "Primer/a asistente · acta 28/11/2026",
+                "Loyola Jonathan": "Auxiliar · acta 28/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/257766/players"
+            },
+            {
+              "label": "Acta FMV 14/11/2026",
+              "url": "https://metrovoley.com.ar/matches/257761/players"
+            },
+            {
+              "label": "Acta FMV 05/11/2026",
+              "url": "https://metrovoley.com.ar/matches/257755/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/257748/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-16 C",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-16 C (Nivel E)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Julieta Valdez Salagoity"
+            },
+            {
+              "name": "Fabiana Valentina Ramos Rodriguez"
+            },
+            {
+              "name": "Alma Azul Barrera"
+            },
+            {
+              "name": "Sol Garcia Gevorgyan"
+            },
+            {
+              "name": "Catalina Desiree Pelizza"
+            },
+            {
+              "name": "Sofia Luana Buñay Reyes"
+            },
+            {
+              "name": "Isabella Valeria Orda"
+            },
+            {
+              "name": "Martina Niksic"
+            },
+            {
+              "name": "Morena Barrionuevo"
+            },
+            {
+              "name": "Victoria Eira"
+            },
+            {
+              "name": "Zoe Valentina Quipildor"
+            },
+            {
+              "name": "Julieta Lourdes Ramirez Masutti"
+            },
+            {
+              "name": "Lola Julieta Devoto"
+            },
+            {
+              "name": "Camila Abigail Yong Rioja"
+            },
+            {
+              "name": "Saray Sofia Salon Santiago"
+            },
+            {
+              "name": "Lucia Yasmin Romero"
+            },
+            {
+              "name": "Barbara Sofia Solorzano Briceño"
+            },
+            {
+              "name": "Aylin Candela Oyola Ore"
+            },
+            {
+              "name": "Micaela Alanis Romero"
+            },
+            {
+              "name": "Priscila Noemi Morel Meza"
+            },
+            {
+              "name": "Dalila Jazmin Lopez"
+            },
+            {
+              "name": "Uma Mikaela Rossi Gonzalez"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Owen Valentín Sambade",
+                "Rinaldi Avril"
+              ],
+              "roles": {
+                "Owen Valentín Sambade": "Director/a técnico/a · acta 29/11/2026",
+                "Rinaldi Avril": "Auxiliar · acta 01/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 29/11/2026",
+              "url": "https://metrovoley.com.ar/matches/237530/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/237522/players"
+            },
+            {
+              "label": "Acta FMV 08/11/2026",
+              "url": "https://metrovoley.com.ar/matches/237517/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/237511/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-16 D",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-16 D (Nivel E)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Victoria Montserrat Martinez Velasquez"
+            },
+            {
+              "name": "Nicole Tiana Rodriguez"
+            },
+            {
+              "name": "Fiamma Yanet Corvalan Zoe"
+            },
+            {
+              "name": "Mia Aimara Loza"
+            },
+            {
+              "name": "Sofia Pilar Arevalo"
+            },
+            {
+              "name": "Lola Drosi"
+            },
+            {
+              "name": "Maira Ailin Nogueira"
+            },
+            {
+              "name": "Selene Taiana Marulis"
+            },
+            {
+              "name": "Luca Morena De"
+            },
+            {
+              "name": "D´Amico Clara Gonzalez"
+            },
+            {
+              "name": "Luana Capovila"
+            },
+            {
+              "name": "Bulacios Ariadna Troche"
+            },
+            {
+              "name": "Guadalupe Ramirez"
+            },
+            {
+              "name": "Angeles Alejandra Cabezas Delvalle"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Abril Rocío Debelli",
+                "Barbara Sabrina Rojas",
+                "Jonathan Loyola"
+              ],
+              "roles": {
+                "Abril Rocío Debelli": "Director/a técnico/a · acta 28/11/2026",
+                "Barbara Sabrina Rojas": "Primer/a asistente · acta 28/11/2026",
+                "Jonathan Loyola": "Auxiliar · acta 28/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/237662/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/237654/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/237649/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/237643/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-16 A",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-16 A (Nivel B)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Luna Espina"
+            },
+            {
+              "name": "Alma Isabella Villafañe"
+            },
+            {
+              "name": "Davila Abril"
+            },
+            {
+              "name": "Maiara Nicole Gorostegui"
+            },
+            {
+              "name": "Catalina Vazquez"
+            },
+            {
+              "name": "Valentina Gutierrez"
+            },
+            {
+              "name": "Marialis Yetzal Meza Perez"
+            },
+            {
+              "name": "Alma Nahir Espindola"
+            },
+            {
+              "name": "Catalina Suarez Parrillo"
+            },
+            {
+              "name": "Castro Victoria Luise"
+            },
+            {
+              "name": "Lucia Camila Bozzetti"
+            },
+            {
+              "name": "Milagros Escobar Martina"
+            },
+            {
+              "name": "Katia Josefina Turovetzky"
+            },
+            {
+              "name": "Candela Abril Rodriguez"
+            },
+            {
+              "name": "Guadalupe Lola Carrera"
+            },
+            {
+              "name": "Agustina Garavano"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Tatiana Antonella Ychasi",
+                "Martín Ariel Rojas",
+                "Alejo Nahuel Toretta",
+                "Camila Freira"
+              ],
+              "roles": {
+                "Tatiana Antonella Ychasi": "Director/a técnico/a · acta 29/11/2026",
+                "Martín Ariel Rojas": "Primer/a asistente · acta 29/11/2026",
+                "Alejo Nahuel Toretta": "Segundo/a asistente · acta 29/11/2026",
+                "Camila Freira": "Auxiliar · acta 29/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 29/11/2026",
+              "url": "https://metrovoley.com.ar/matches/231236/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/231231/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/231225/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/231218/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-15 B",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-15 B (Nivel C)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Tatiana Elizabeth Jara Arroquia"
+            },
+            {
+              "name": "Giuliana Zoe Bais"
+            },
+            {
+              "name": "Valentina Lara Gonzalez"
+            },
+            {
+              "name": "Ema Leiva"
+            },
+            {
+              "name": "Alma Victoria Montane"
+            },
+            {
+              "name": "Antonela Ana Rio"
+            },
+            {
+              "name": "Zahira Nahir Cabrera"
+            },
+            {
+              "name": "Jazmin Antonella Pezzelato"
+            },
+            {
+              "name": "Julieta Sosa Fabregat"
+            },
+            {
+              "name": "Mia Lujan Muñoz"
+            },
+            {
+              "name": "Kharla Victoria Rangel Becerra"
+            },
+            {
+              "name": "Lucienne Ribeiro"
+            },
+            {
+              "name": "Catalina Geniuk"
+            },
+            {
+              "name": "Olivia Rubio"
+            },
+            {
+              "name": "Antonela Lucia Vay Guzman"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Barbara Sabrina Rojas",
+                "Ariel Soria",
+                "Abril Rocío Debelli",
+                "Loyola Jonathan"
+              ],
+              "roles": {
+                "Barbara Sabrina Rojas": "Director/a técnico/a · acta 28/11/2026",
+                "Ariel Soria": "Primer/a asistente · acta 28/11/2026",
+                "Abril Rocío Debelli": "Segundo/a asistente · acta 28/11/2026",
+                "Loyola Jonathan": "Auxiliar · acta 28/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/257370/players"
+            },
+            {
+              "label": "Acta FMV 14/11/2026",
+              "url": "https://metrovoley.com.ar/matches/257365/players"
+            },
+            {
+              "label": "Acta FMV 05/11/2026",
+              "url": "https://metrovoley.com.ar/matches/257359/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/257352/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-15 C",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-15 C (Nivel E)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Barbara Sofia Solorzano Briceño"
+            },
+            {
+              "name": "Lola Guzman"
+            },
+            {
+              "name": "Uma Mikaela Rossi Gonzalez"
+            },
+            {
+              "name": "Sofia Daiana Tayoglous"
+            },
+            {
+              "name": "Sol Garcia Gevorgyan"
+            },
+            {
+              "name": "Aylin Candela Oyola Ore"
+            },
+            {
+              "name": "Micaela Alanis Romero"
+            },
+            {
+              "name": "Camila Abigail Yong Rioja"
+            },
+            {
+              "name": "Martina Niksic"
+            },
+            {
+              "name": "Lucia Yasmin Romero"
+            },
+            {
+              "name": "Victoria Eira"
+            },
+            {
+              "name": "Abril Lynch"
+            },
+            {
+              "name": "Trinidad Emma Maidana"
+            },
+            {
+              "name": "Luz Cecilia Santillan"
+            },
+            {
+              "name": "Julieta Lourdes Ramirez Masutti"
+            },
+            {
+              "name": "Tiziana Malena Larrea"
+            },
+            {
+              "name": "Saray Sofia Salon Santiago"
+            },
+            {
+              "name": "Naihara Leticia Genott Aquino"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Owen Valentín Sambade",
+                "Avril Rinaldi"
+              ],
+              "roles": {
+                "Owen Valentín Sambade": "Director/a técnico/a · acta 29/11/2026",
+                "Avril Rinaldi": "Auxiliar · acta 01/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 29/11/2026",
+              "url": "https://metrovoley.com.ar/matches/236870/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/236862/players"
+            },
+            {
+              "label": "Acta FMV 08/11/2026",
+              "url": "https://metrovoley.com.ar/matches/236857/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/236851/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-15 D",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-15 D (Nivel E)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Gentile Isabella Bruno"
+            },
+            {
+              "name": "Fiamma Yanet Corvalan Zoe"
+            },
+            {
+              "name": "Mia Aimara Loza"
+            },
+            {
+              "name": "Alma Valentina Gonzalez"
+            },
+            {
+              "name": "Delfina Jazmin Morales"
+            },
+            {
+              "name": "Nicole Tiana Rodriguez"
+            },
+            {
+              "name": "Victoria Montserrat Martinez Velasquez"
+            },
+            {
+              "name": "Angeles Alejandra Cabezas Delvalle"
+            },
+            {
+              "name": "Guadalupe Ramirez"
+            },
+            {
+              "name": "Diamela Jazmin Gomez Maidana"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Abril Rocío Debelli",
+                "Barbara Sabrina Rojas",
+                "Jonathan Loyola"
+              ],
+              "roles": {
+                "Abril Rocío Debelli": "Director/a técnico/a · acta 28/11/2026",
+                "Barbara Sabrina Rojas": "Primer/a asistente · acta 28/11/2026",
+                "Jonathan Loyola": "Auxiliar · acta 28/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/237134/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/237126/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/237121/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/237115/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-15 A",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-15 A (Nivel B)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Luna Espina"
+            },
+            {
+              "name": "Alma Isabella Villafañe"
+            },
+            {
+              "name": "Davila Abril"
+            },
+            {
+              "name": "Maiara Nicole Gorostegui"
+            },
+            {
+              "name": "Guadalupe Lola Carrera"
+            },
+            {
+              "name": "Marialis Yetzal Meza Perez"
+            },
+            {
+              "name": "Alma Nahir Espindola"
+            },
+            {
+              "name": "Noelia Valentina Franco Bernal"
+            },
+            {
+              "name": "Lucia Camila Bozzetti"
+            },
+            {
+              "name": "Mora Garcia"
+            },
+            {
+              "name": "Emma Scarpa"
+            },
+            {
+              "name": "Gomez, Agustina Garcia"
+            },
+            {
+              "name": "Candela Abril Rodriguez"
+            },
+            {
+              "name": "Daniela Emma Fels"
+            },
+            {
+              "name": "Narumi Naomi Castillo Arbieto"
+            },
+            {
+              "name": "Mia Lugo"
+            },
+            {
+              "name": "Azul Florencia Carrillo Perez"
+            },
+            {
+              "name": "Julieta Ludmila Alizandro"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Tatiana Antonella Ychasi",
+                "Martín Ariel Rojas",
+                "Alejo Nahuel Toretta",
+                "Camila Freira"
+              ],
+              "roles": {
+                "Tatiana Antonella Ychasi": "Director/a técnico/a · acta 29/11/2026",
+                "Martín Ariel Rojas": "Primer/a asistente · acta 29/11/2026",
+                "Alejo Nahuel Toretta": "Segundo/a asistente · acta 29/11/2026",
+                "Camila Freira": "Auxiliar · acta 29/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 29/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230840/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230835/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230829/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230822/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-14 B",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-14 B (Nivel C)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Giuliana Zoe Bais"
+            },
+            {
+              "name": "Emma Cardone"
+            },
+            {
+              "name": "Zoe Martina Da Rosa"
+            },
+            {
+              "name": "Isabella Luz Valdevenito"
+            },
+            {
+              "name": "Gonzalez Francesca Tapia"
+            },
+            {
+              "name": "Celeste Ailen Estrada"
+            },
+            {
+              "name": "Jazmin Antonella Pezzelato"
+            },
+            {
+              "name": "Antonela Ana Rio"
+            },
+            {
+              "name": "Mia Lujan Muñoz"
+            },
+            {
+              "name": "Zahira Nahir Cabrera"
+            },
+            {
+              "name": "Taisa Janaina Sagol Correia"
+            },
+            {
+              "name": "Olivia Rubio"
+            },
+            {
+              "name": "Isabella Jazmin Escalante"
+            },
+            {
+              "name": "Maira Jazmin Antunez"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Barbara Sabrina Rojas",
+                "Ariel Soria",
+                "Abril Rocío Debelli",
+                "Loyola Jonathan"
+              ],
+              "roles": {
+                "Barbara Sabrina Rojas": "Director/a técnico/a · acta 28/11/2026",
+                "Ariel Soria": "Primer/a asistente · acta 28/11/2026",
+                "Abril Rocío Debelli": "Segundo/a asistente · acta 28/11/2026",
+                "Loyola Jonathan": "Auxiliar · acta 28/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/256974/players"
+            },
+            {
+              "label": "Acta FMV 14/11/2026",
+              "url": "https://metrovoley.com.ar/matches/256969/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/256963/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/256956/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-14 C",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-14 C (Nivel E)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Guadalupe Tossi"
+            },
+            {
+              "name": "Nataly Alcocer"
+            },
+            {
+              "name": "Lamas Delfina Guacci"
+            },
+            {
+              "name": "Naiquen Milena Rojas"
+            },
+            {
+              "name": "Nahiara Sasha Ruiz Paz"
+            },
+            {
+              "name": "Priscila Guadalupe Higa"
+            },
+            {
+              "name": "Naihara Leticia Genott Aquino"
+            },
+            {
+              "name": "Lucia Yasmin Romero"
+            },
+            {
+              "name": "Micaela Alanis Romero"
+            },
+            {
+              "name": "Camila Abigail Yong Rioja"
+            },
+            {
+              "name": "Sara Belen Velez"
+            },
+            {
+              "name": "Luz Cecilia Santillan"
+            },
+            {
+              "name": "Luna Catalina Leal"
+            },
+            {
+              "name": "Trinidad Emma Maidana"
+            },
+            {
+              "name": "Sebastiana Nair Sanrame Funes"
+            },
+            {
+              "name": "Helena Victoria Torres Angulo"
+            },
+            {
+              "name": "Lara Antonella Cabezas"
+            },
+            {
+              "name": "Brianna Ruiz Paz"
+            },
+            {
+              "name": "Mariana Ruiz Paz"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Owen Valentín Sambade",
+                "Tatiana Antonella Ychasi",
+                "Freira Camila",
+                "Brenda Pilar Firpo",
+                "Rosin Manzi Jazmin"
+              ],
+              "roles": {
+                "Owen Valentín Sambade": "Director/a técnico/a · acta 29/11/2026",
+                "Tatiana Antonella Ychasi": "Primer/a asistente · acta 29/11/2026",
+                "Freira Camila": "Auxiliar · acta 29/11/2026",
+                "Brenda Pilar Firpo": "Director/a técnico/a · acta 08/11/2026",
+                "Rosin Manzi Jazmin": "Auxiliar · acta 08/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 29/11/2026",
+              "url": "https://metrovoley.com.ar/matches/236342/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/236334/players"
+            },
+            {
+              "label": "Acta FMV 08/11/2026",
+              "url": "https://metrovoley.com.ar/matches/236329/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/236323/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-14 D",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-14 D (Nivel E)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Gentile Isabella Bruno"
+            },
+            {
+              "name": "Valentina Luana Chavez Frediani"
+            },
+            {
+              "name": "Diamela Jazmin Gomez Maidana"
+            },
+            {
+              "name": "Alma Valentina Gonzalez"
+            },
+            {
+              "name": "Lara Martina Rodriguez"
+            },
+            {
+              "name": "Emma Ambar Fernandez Michalczuk"
+            },
+            {
+              "name": "Isabella Angela Freire Leoni"
+            },
+            {
+              "name": "Barbara Antonella Martinez Meza"
+            },
+            {
+              "name": "Zoe Martina Gigliotti"
+            },
+            {
+              "name": "Valentina Bozzini Aguirrezabal"
+            },
+            {
+              "name": "Mia Morena Franco Delgado"
+            },
+            {
+              "name": "Sol Geraldine Panelo Montania"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Abril Rocío Debelli",
+                "Barbara Sabrina Rojas",
+                "Jonathan Loyola"
+              ],
+              "roles": {
+                "Abril Rocío Debelli": "Director/a técnico/a · acta 28/11/2026",
+                "Barbara Sabrina Rojas": "Primer/a asistente · acta 28/11/2026",
+                "Jonathan Loyola": "Auxiliar · acta 28/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/236606/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/236598/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/236593/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/236587/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-14 A",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-14 A (Nivel B)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Alma Isabella Villafañe"
+            },
+            {
+              "name": "De Jesus Grimaldos Baute Ehrassad"
+            },
+            {
+              "name": "Galia Ilana Aguinaco Prieto"
+            },
+            {
+              "name": "Emma Scarpa"
+            },
+            {
+              "name": "Bianca Paola Lopez Seperak"
+            },
+            {
+              "name": "Victoria Lucia Roca Gouarderes"
+            },
+            {
+              "name": "Azul Florencia Carrillo Perez"
+            },
+            {
+              "name": "Gomez, Agustina Garcia"
+            },
+            {
+              "name": "Noelia Valentina Franco Bernal"
+            },
+            {
+              "name": "Guadalupe Milagros Alegre Muñoz"
+            },
+            {
+              "name": "Lola Carnabuci"
+            },
+            {
+              "name": "Narumi Naomi Castillo Arbieto"
+            },
+            {
+              "name": "Antonella Gonzalez Contreras"
+            },
+            {
+              "name": "Daniela Emma Fels"
+            },
+            {
+              "name": "Julieta Ludmila Alizandro"
+            },
+            {
+              "name": "Mia Lugo"
+            },
+            {
+              "name": "Otamendi, Ema Caruso"
+            },
+            {
+              "name": "Zoe Valentina Santacruz Fernandez"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Tatiana Antonella Ychasi",
+                "Martín Ariel Rojas",
+                "Alejo Nahuel Toretta",
+                "Camila Freira"
+              ],
+              "roles": {
+                "Tatiana Antonella Ychasi": "Director/a técnico/a · acta 29/11/2026",
+                "Martín Ariel Rojas": "Primer/a asistente · acta 29/11/2026",
+                "Alejo Nahuel Toretta": "Segundo/a asistente · acta 29/11/2026",
+                "Camila Freira": "Auxiliar · acta 29/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 29/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230576/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230571/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230565/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230558/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-13 B",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-13 B (Nivel C)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Zoe Martina Da Rosa"
+            },
+            {
+              "name": "Emma Cardone"
+            },
+            {
+              "name": "Gonzalez Francesca Tapia"
+            },
+            {
+              "name": "Celeste Ailen Estrada"
+            },
+            {
+              "name": "Sofia Anabella Gomez Spagnolo"
+            },
+            {
+              "name": "Antonela Ana Rio"
+            },
+            {
+              "name": "Isabella Luz Valdevenito"
+            },
+            {
+              "name": "Zahira Nahir Cabrera"
+            },
+            {
+              "name": "Taisa Janaina Sagol Correia"
+            },
+            {
+              "name": "Valente Malena Alanis"
+            },
+            {
+              "name": "Lucía María Rizzo Arizcun Leire"
+            },
+            {
+              "name": "Isabella Jazmin Escalante"
+            },
+            {
+              "name": "Milay Piuque Owdiejczuk"
+            },
+            {
+              "name": "Camila Belen Antunez"
+            },
+            {
+              "name": "Francesca Ocampo Fernandez"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Barbara Sabrina Rojas",
+                "Ariel Soria",
+                "Abril Rocío Debelli",
+                "Loyola Jonathan"
+              ],
+              "roles": {
+                "Barbara Sabrina Rojas": "Director/a técnico/a · acta 28/11/2026",
+                "Ariel Soria": "Primer/a asistente · acta 28/11/2026",
+                "Abril Rocío Debelli": "Segundo/a asistente · acta 28/11/2026",
+                "Loyola Jonathan": "Auxiliar · acta 28/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/256446/players"
+            },
+            {
+              "label": "Acta FMV 14/11/2026",
+              "url": "https://metrovoley.com.ar/matches/256441/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/256435/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/256428/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-13 C",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-13 C (Nivel E)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Helena Suarez Parrillo"
+            },
+            {
+              "name": "Brianna Ruiz Paz"
+            },
+            {
+              "name": "Ambar Uchupi"
+            },
+            {
+              "name": "Cloe Lisbeth Petralia Ordiz"
+            },
+            {
+              "name": "Brittany Marisol Ruiz Paz"
+            },
+            {
+              "name": "Trinidad Emma Maidana"
+            },
+            {
+              "name": "Sara Belen Velez"
+            },
+            {
+              "name": "Isabella Eva Veliz Massonnat"
+            },
+            {
+              "name": "Mariana Ruiz Paz"
+            },
+            {
+              "name": "Danna Maria Araujo Culanto"
+            },
+            {
+              "name": "Nayla Casandra Savinell"
+            },
+            {
+              "name": "Araceli Maria Fernandez Procacci"
+            },
+            {
+              "name": "Isabella Sofia Ricci"
+            },
+            {
+              "name": "Lia Valentina Guillermo Rios"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Owen Valentín Sambade",
+                "Tatiana Antonella Ychasi",
+                "Freira Camila",
+                "Brenda Pilar Firpo",
+                "Rosin Manzi Jazmin"
+              ],
+              "roles": {
+                "Owen Valentín Sambade": "Director/a técnico/a · acta 29/11/2026",
+                "Tatiana Antonella Ychasi": "Primer/a asistente · acta 29/11/2026",
+                "Freira Camila": "Auxiliar · acta 29/11/2026",
+                "Brenda Pilar Firpo": "Director/a técnico/a · acta 08/11/2026",
+                "Rosin Manzi Jazmin": "Auxiliar · acta 08/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 29/11/2026",
+              "url": "https://metrovoley.com.ar/matches/235814/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/235806/players"
+            },
+            {
+              "label": "Acta FMV 08/11/2026",
+              "url": "https://metrovoley.com.ar/matches/235801/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/235795/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-13 D",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-13 D (Nivel E)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Gentile Isabella Bruno"
+            },
+            {
+              "name": "Valentina Luana Chavez Frediani"
+            },
+            {
+              "name": "Lara Martina Rodriguez"
+            },
+            {
+              "name": "Emma Ambar Fernandez Michalczuk"
+            },
+            {
+              "name": "Isabella Angela Freire Leoni"
+            },
+            {
+              "name": "Azul Alma Burgos"
+            },
+            {
+              "name": "Barbara Antonella Martinez Meza"
+            },
+            {
+              "name": "Zoe Martina Gigliotti"
+            },
+            {
+              "name": "Natsumi Ochoa Rojas"
+            },
+            {
+              "name": "Juana Reina Gutierrez Montero"
+            },
+            {
+              "name": "Mia Morena Franco Delgado"
+            },
+            {
+              "name": "Olivia Manrique"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Abril Rocío Debelli",
+                "Barbara Sabrina Rojas",
+                "Jonathan Loyola"
+              ],
+              "roles": {
+                "Abril Rocío Debelli": "Director/a técnico/a · acta 28/11/2026",
+                "Barbara Sabrina Rojas": "Primer/a asistente · acta 28/11/2026",
+                "Jonathan Loyola": "Auxiliar · acta 28/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/236078/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/236070/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/236065/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/236059/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-13 A",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-13 A (Nivel B)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Helena Libertelli Goldstein"
+            },
+            {
+              "name": "Lourdes Sofia Gonzalez Fernandez"
+            },
+            {
+              "name": "Felicitas Meites Montoya"
+            },
+            {
+              "name": "Malena Pilar Wu"
+            },
+            {
+              "name": "Galia Ilana Aguinaco Prieto"
+            },
+            {
+              "name": "Bianca Paola Lopez Seperak"
+            },
+            {
+              "name": "Victoria Lucia Roca Gouarderes"
+            },
+            {
+              "name": "De Jesus Grimaldos Baute Ehrassad"
+            },
+            {
+              "name": "Ema Caruso Otamendi"
+            },
+            {
+              "name": "Noelia Valentina Franco Bernal"
+            },
+            {
+              "name": "Guadalupe Milagros Alegre Muñoz"
+            },
+            {
+              "name": "Lola Carnabuci"
+            },
+            {
+              "name": "Maura Pilar Bedacarratz"
+            },
+            {
+              "name": "Anasthasia Nieto Acosta"
+            },
+            {
+              "name": "Zoe Valentina Santacruz Fernandez"
+            },
+            {
+              "name": "Antonella Gonzalez Contreras"
+            },
+            {
+              "name": "Martina Villalba Frontera"
+            },
+            {
+              "name": "Julieta Ludmila Alizandro"
+            },
+            {
+              "name": "Mia Lugo"
+            },
+            {
+              "name": "Sofía Riccitelli"
+            },
+            {
+              "name": "Luz Aangeles Violeta Gomez"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Alejo Nahuel Toretta",
+                "Tatiana Antonella Ychasi",
+                "Martín Ariel Rojas",
+                "Camila Freira"
+              ],
+              "roles": {
+                "Alejo Nahuel Toretta": "Director/a técnico/a · acta 29/11/2026",
+                "Tatiana Antonella Ychasi": "Primer/a asistente · acta 29/11/2026",
+                "Martín Ariel Rojas": "Segundo/a asistente · acta 29/11/2026",
+                "Camila Freira": "Auxiliar · acta 29/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 29/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230312/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230307/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230301/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230294/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-12 B",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-12 B (Nivel C)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Lola Irala Fernandez"
+            },
+            {
+              "name": "Rosario Mayram Alcalde Rodriguez"
+            },
+            {
+              "name": "Camila Belen Antunez"
+            },
+            {
+              "name": "Luana Victoria Mosquera"
+            },
+            {
+              "name": "Emma Irala Fernandez"
+            },
+            {
+              "name": "Sofia Anabella Gomez Spagnolo"
+            },
+            {
+              "name": "Isabella Gaeta"
+            },
+            {
+              "name": "Francesca Ocampo Fernandez"
+            },
+            {
+              "name": "Lucía María Rizzo Arizcun Leire"
+            },
+            {
+              "name": "Isabella Luz Valdevenito"
+            },
+            {
+              "name": "Mia Sol Taque Jara"
+            },
+            {
+              "name": "Valente Malena Alanis"
+            },
+            {
+              "name": "Milay Piuque Owdiejczuk"
+            },
+            {
+              "name": "Helena Battista"
+            },
+            {
+              "name": "Gonzalez Francesca Tapia"
+            },
+            {
+              "name": "Ambar Brunella Gonzalez"
+            },
+            {
+              "name": "Taisa Janaina Sagol Correia"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Barbara Sabrina Rojas",
+                "Abril Rocío Debelli",
+                "Ariel Soria",
+                "Lusianzoff Daniel",
+                "Loyola Jonathan"
+              ],
+              "roles": {
+                "Barbara Sabrina Rojas": "Director/a técnico/a · acta 28/11/2026",
+                "Abril Rocío Debelli": "Primer/a asistente · acta 28/11/2026",
+                "Ariel Soria": "Segundo/a asistente · acta 28/11/2026",
+                "Lusianzoff Daniel": "Auxiliar · acta 28/11/2026",
+                "Loyola Jonathan": "Auxiliar · acta 14/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/256182/players"
+            },
+            {
+              "label": "Acta FMV 14/11/2026",
+              "url": "https://metrovoley.com.ar/matches/256177/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/256171/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/256164/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-12 C",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-12 C (Nivel E)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Helena Suarez Parrillo"
+            },
+            {
+              "name": "Ambar Uchupi"
+            },
+            {
+              "name": "Alexia Ainara Barbaran Castillo"
+            },
+            {
+              "name": "Danna Maria Araujo Culanto"
+            },
+            {
+              "name": "Isabella Eva Veliz Massonnat"
+            },
+            {
+              "name": "Brittany Marisol Ruiz Paz"
+            },
+            {
+              "name": "Lia Valentina Guillermo Rios"
+            },
+            {
+              "name": "Zamirha Keyla Luna Castillo"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Owen Valentín Sambade",
+                "Tatiana Antonella Ychasi",
+                "Freira Camila",
+                "Brenda Pilar Firpo",
+                "Rosin Manzi Jazmin"
+              ],
+              "roles": {
+                "Owen Valentín Sambade": "Director/a técnico/a · acta 29/11/2026",
+                "Tatiana Antonella Ychasi": "Primer/a asistente · acta 29/11/2026",
+                "Freira Camila": "Auxiliar · acta 29/11/2026",
+                "Brenda Pilar Firpo": "Director/a técnico/a · acta 08/11/2026",
+                "Rosin Manzi Jazmin": "Auxiliar · acta 08/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 29/11/2026",
+              "url": "https://metrovoley.com.ar/matches/235286/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/235278/players"
+            },
+            {
+              "label": "Acta FMV 08/11/2026",
+              "url": "https://metrovoley.com.ar/matches/287980/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/235267/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-12 D",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-12 D (Nivel E)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Chabela Blanco Palmieri"
+            },
+            {
+              "name": "Olivia Manrique"
+            },
+            {
+              "name": "Zoe Martina Gigliotti"
+            },
+            {
+              "name": "Natsumi Ochoa Rojas"
+            },
+            {
+              "name": "Merlina Anahi Miño Alcaraz"
+            },
+            {
+              "name": "Delfina Lourdes Kaneman"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Abril Rocío Debelli",
+                "Barbara Sabrina Rojas",
+                "Jonathan Loyola"
+              ],
+              "roles": {
+                "Abril Rocío Debelli": "Director/a técnico/a · acta 28/11/2026",
+                "Barbara Sabrina Rojas": "Primer/a asistente · acta 28/11/2026",
+                "Jonathan Loyola": "Auxiliar · acta 28/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/235550/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/235542/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/235537/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/235531/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-12 A",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-12 A (Nivel B)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Helena Libertelli Goldstein"
+            },
+            {
+              "name": "Renata Di Luezzo"
+            },
+            {
+              "name": "Gema Iacono Bauleo"
+            },
+            {
+              "name": "Felicitas Meites Montoya"
+            },
+            {
+              "name": "Malena Pilar Wu"
+            },
+            {
+              "name": "Margarita Manniello"
+            },
+            {
+              "name": "Agostina Helguera Sigampa"
+            },
+            {
+              "name": "Sofía Riccitelli"
+            },
+            {
+              "name": "Maura Pilar Bedacarratz"
+            },
+            {
+              "name": "Jazmin Valentina Benitez Nequi"
+            },
+            {
+              "name": "Martina Villalba Frontera"
+            },
+            {
+              "name": "Lola Jimenez Pagani"
+            },
+            {
+              "name": "Carcano Delfina Gilabert"
+            },
+            {
+              "name": "Martina Julieta Funes Sanrame"
+            },
+            {
+              "name": "Julieta Part"
+            },
+            {
+              "name": "Zoe Valentina Santacruz Fernandez"
+            },
+            {
+              "name": "Martina Mariño Park"
+            },
+            {
+              "name": "Maria Constanza Serrano Diaz"
+            },
+            {
+              "name": "Pilar Valentina Fretes Garcia"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Alejo Nahuel Toretta",
+                "Tatiana Antonella Ychasi",
+                "Martín Ariel Rojas",
+                "Camila Freira"
+              ],
+              "roles": {
+                "Alejo Nahuel Toretta": "Director/a técnico/a · acta 29/11/2026",
+                "Tatiana Antonella Ychasi": "Primer/a asistente · acta 29/11/2026",
+                "Martín Ariel Rojas": "Segundo/a asistente · acta 29/11/2026",
+                "Camila Freira": "Auxiliar · acta 29/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 29/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230048/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230043/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230037/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/230030/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-11 B",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-11 B (Nivel C)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Lola Irala Fernandez"
+            },
+            {
+              "name": "Rosario Mayram Alcalde Rodriguez"
+            },
+            {
+              "name": "Helena Battista"
+            },
+            {
+              "name": "Luana Victoria Mosquera"
+            },
+            {
+              "name": "Emma Irala Fernandez"
+            },
+            {
+              "name": "Isabella Gaeta"
+            },
+            {
+              "name": "Isabella Luz Valdevenito"
+            },
+            {
+              "name": "Mia Sol Taque Jara"
+            },
+            {
+              "name": "Milay Piuque Owdiejczuk"
+            },
+            {
+              "name": "Ambar Brunella Gonzalez"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Barbara Sabrina Rojas",
+                "Abril Rocío Debelli",
+                "Lusianzoff Daniel",
+                "Dreher Maria"
+              ],
+              "roles": {
+                "Barbara Sabrina Rojas": "Director/a técnico/a · acta 28/11/2026",
+                "Abril Rocío Debelli": "Primer/a asistente · acta 28/11/2026",
+                "Lusianzoff Daniel": "Auxiliar · acta 28/11/2026",
+                "Dreher Maria": "Auxiliar · acta 14/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 28/11/2026",
+              "url": "https://metrovoley.com.ar/matches/255786/players"
+            },
+            {
+              "label": "Acta FMV 14/11/2026",
+              "url": "https://metrovoley.com.ar/matches/255781/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/255775/players"
+            },
+            {
+              "label": "Acta FMV 31/10/2026",
+              "url": "https://metrovoley.com.ar/matches/255768/players"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Sub-11 A",
+          "discipline": "Vóley",
+          "category": "Femenino · Sub-11 A (Nivel B)",
+          "description": "Jugadoras registradas en las últimas cuatro actas públicas de FMV de noviembre de 2026. No es una nómina definitiva para 2027.",
+          "people": [
+            {
+              "name": "Renata Di Luezzo"
+            },
+            {
+              "name": "Margarita Manniello"
+            },
+            {
+              "name": "Agostina Helguera Sigampa"
+            },
+            {
+              "name": "Martina Mariño Park"
+            },
+            {
+              "name": "Olivia Lucia Gomez"
+            },
+            {
+              "name": "Priscila Pacheco"
+            },
+            {
+              "name": "Julieta Part"
+            },
+            {
+              "name": "Lola Jimenez Pagani"
+            },
+            {
+              "name": "Martina Julieta Funes Sanrame"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Vóley femenino · mayores e inferiores",
+              "names": [
+                "Alejo Nahuel Toretta",
+                "Tatiana Antonella Ychasi",
+                "Martín Ariel Rojas",
+                "Camila Freira"
+              ],
+              "roles": {
+                "Alejo Nahuel Toretta": "Director/a técnico/a · acta 29/11/2026",
+                "Tatiana Antonella Ychasi": "Primer/a asistente · acta 29/11/2026",
+                "Martín Ariel Rojas": "Segundo/a asistente · acta 29/11/2026",
+                "Camila Freira": "Auxiliar · acta 29/11/2026"
+              }
+            }
+          ],
+          "sources": [
+            {
+              "label": "Acta FMV 29/11/2026",
+              "url": "https://metrovoley.com.ar/matches/229784/players"
+            },
+            {
+              "label": "Acta FMV 15/11/2026",
+              "url": "https://metrovoley.com.ar/matches/229779/players"
+            },
+            {
+              "label": "Acta FMV 07/11/2026",
+              "url": "https://metrovoley.com.ar/matches/229773/players"
+            },
+            {
+              "label": "Acta FMV 01/11/2026",
+              "url": "https://metrovoley.com.ar/matches/229766/players"
             }
           ]
         }
