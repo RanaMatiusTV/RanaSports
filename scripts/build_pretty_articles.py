@@ -199,6 +199,7 @@ def main():
                 used.add(mapping[token])
         # Editorial updates retain their original public URLs.
         editorial_paths = {
+            ("2026-12-23 12:13", "INDEPENDIENTE ACORDÓ LA VENTA DE DIEGO TARZIA AL VITÓRIA"): "/futbol/principio-de-acuerdo-entre-independiente-y-vitoria-por-diego-tarzia/",
             ("2026-12-19 22:05", "OTAMENDI NO SALUDÓ A TAPIA AL RECIBIR LA COPA"): "/trofeo-de-campeones/el-video-de-otamendi-y-tapia-en-la-premiacion-de-river-ante-belgrano/",
             ("2026-12-17 10:10", "MATÍAS ABALDO SE ACERCA AL ARIS SALÓNICA: QUÉ FALTA PARA SU SALIDA DE INDEPENDIENTE"): "/futbol/matias-abaldo-dejara-cb1168a4/",
             ("2026-12-17 16:27", "EDUARDO BERIZZO ACORDÓ SU LLEGADA A NEWELL’S Y FALTA EL ANUNCIO"): "/newell-s/eduardo-berizzo-quedo-como-af95637b/",
