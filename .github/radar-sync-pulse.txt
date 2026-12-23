@@ -2522,3 +2522,10 @@ EXPECTED_TITLE|NO RECONOCIÓ A COLAPINTO EN SU KIOSCO Y EL PILOTO LA SORPRENDIÓ
 H6919|https://tn.com.ar/resizer/v2/gladys-tiene-un-negocio-en-la-localidad-bonaerense-donde-vive-anibal-el-papa-del-piloto-de-alpinefoto-carburando-3IKTV3AYCFEANDU7K5JIK5AXAU.jpg?auth=d0030bba42a95584552c7cd57b57a46139885ad3903819f34fcce076bc76090d&width=767
 K6919|https://x.com/DiarioOle/status/2135526559725560126
 CHRONOLOGY_CHECK|NO RECONOCIÓ A COLAPINTO EN SU KIOSCO Y EL PILOTO LA SORPRENDIÓ CON UN GESTO|22/12/2026|21:03
+
+2026-12-23 | Versiones sobre el traspaso en Independiente, contrastadas con fuentes oficiales
+EXPECTED_TITLE|INDEPENDIENTE: VERSIONES SOBRE DOCUMENTACIÓN DESTRUIDA Y UNA CAJA FUERTE CASI VACÍA
+H6920|https://clubaindependiente.com.ar/img/noticias/2026/img_1349.jpeg
+K6920|https://www.youtube.com/watch?v=aneNxVc7zdU
+S6920|https://x.com/Independiente/status/2133657060625482055
+CHRONOLOGY_CHECK|INDEPENDIENTE: VERSIONES SOBRE DOCUMENTACIÓN DESTRUIDA Y UNA CAJA FUERTE CASI VACÍA|21/12/2026|18:00
