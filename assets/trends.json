@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-23T07:51:21.108Z",
+  "updatedAt": "2026-12-23T15:46:44.410Z",
   "trends": [
     {
-      "query": "clima santa fe",
-      "startedAt": "2026-12-23T07:00:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "clima necochea",
-      "startedAt": "2026-12-23T07:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "clima mar del plata",
-      "startedAt": "2026-12-23T06:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "fixture futbol argentino",
-      "startedAt": "2026-12-23T05:00:00.000Z",
+      "query": "al-ahli saudi - al-nassr",
+      "startedAt": "2026-12-23T15:20:00.000Z",
       "volume": 1000
     },
     {
-      "query": "christmas 2026",
-      "startedAt": "2026-12-23T03:30:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "radar",
-      "startedAt": "2026-12-23T03:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "clima bahia blanca",
-      "startedAt": "2026-12-23T03:20:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "reconquista hoy",
-      "startedAt": "2026-12-23T03:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "reconquista noticias",
-      "startedAt": "2026-12-23T03:20:00.000Z",
+      "query": "álex arce",
+      "startedAt": "2026-12-23T15:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "navidad",
-      "startedAt": "2026-12-23T03:00:00.000Z",
-      "volume": 20000
+      "query": "dia",
+      "startedAt": "2026-12-23T14:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "imputabilidad",
+      "startedAt": "2026-12-23T14:40:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "entre ríos",
+      "startedAt": "2026-12-23T14:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "consejo de la magistratura de la ciudad autónoma de buenos aires",
+      "startedAt": "2026-12-23T14:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "akira santillan",
+      "startedAt": "2026-12-23T14:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "kim jong-un",
+      "startedAt": "2026-12-23T13:30:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "accidente cerebrovascular",
+      "startedAt": "2026-12-23T13:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "perú",
+      "startedAt": "2026-12-23T13:30:00.000Z",
+      "volume": 100
     }
   ]
 }
