@@ -1,6 +1,42 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/la-sede-social-de-independiente-en-avellaneda-cumplio-90-anos/": {
+      "account": "main",
+      "title": "LA SEDE SOCIAL DE INDEPENDIENTE EN AVELLANEDA CUMPLIÓ 90 AÑOS",
+      "articleDate": "2026-12-23T18:30:00.000Z",
+      "dueAt": "2026-12-23T23:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2c52432880381f191c4ab1",
+      "createdAt": "2026-12-23T22:59:15.108Z"
+    },
+    "https://ranasports.com.ar/futbol/mastantuono-habria-pedido-mas-minutos-en-fiorentina-y-su-continuidad-no-esta-definida/": {
+      "account": "sports",
+      "title": "MASTANTUONO HABRÍA PEDIDO MÁS MINUTOS EN FIORENTINA Y SU CONTINUIDAD NO ESTÁ DEFINIDA",
+      "articleDate": "2026-12-23T21:50:00.000Z",
+      "dueAt": "2026-12-23T23:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2c5242f4651c6202bd97fd",
+      "createdAt": "2026-12-23T22:59:14.507Z"
+    },
+    "https://ranasports.com.ar/f1/alex-dunne-explico-por-que-prefirio-correr-en-indycar-antes-que-esperar-un-lugar-en-f1/": {
+      "account": "f1",
+      "title": "ALEX DUNNE EXPLICÓ POR QUÉ PREFIRIÓ CORRER EN INDYCAR ANTES QUE ESPERAR UN LUGAR EN F1",
+      "articleDate": "2026-12-23T21:52:00.000Z",
+      "dueAt": "2026-12-23T23:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2c52413bd26f9f13039b5e",
+      "createdAt": "2026-12-23T22:59:13.756Z"
+    },
+    "https://ranasports.com.ar/basquet/leandro-bolmaro-sufrio-una-conmocion-cerebral-en-la-euroliga/": {
+      "account": "sports",
+      "title": "LEANDRO BOLMARO SUFRIÓ UNA CONMOCIÓN CEREBRAL EN LA EUROLIGA",
+      "articleDate": "2026-12-23T21:47:00.000Z",
+      "dueAt": "2026-12-23T23:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2c52402880381f191c4a93",
+      "createdAt": "2026-12-23T22:59:12.785Z"
+    },
     "https://ranasports.com.ar/futbol/nico-paz-abrazo-a-un-pequeno-hincha-del-como-y-le-enseno-su-festejo/": {
       "account": "sports",
       "title": "NICO PAZ ABRAZÓ A UN PEQUEÑO HINCHA DEL COMO Y LE ENSEÑÓ SU FESTEJO",
@@ -4850,38 +4886,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806aeaa24d6f9a59dc5e",
       "createdAt": "2026-10-31T05:45:14.631Z"
-    },
-    "https://ranasports.com.ar/futbol/el-cuadro-que-messi-eligio-cambio-la-vida-de-una-pintora-cordobesa/": {
-      "account": "sports",
-      "title": "EL CUADRO QUE MESSI ELIGIÓ CAMBIÓ LA VIDA DE UNA PINTORA CORDOBESA",
-      "dueAt": "2026-10-31T06:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae5806ab84259308bbd5159",
-      "createdAt": "2026-10-31T05:45:14.170Z"
-    },
-    "https://ranasports.com.ar/futbol/dibu-revelo-que-le-colocaron-una-placa-y-cuatro-tornillos-en-la-mandibula/": {
-      "account": "sports",
-      "title": "DIBU REVELÓ QUE LE COLOCARON UNA PLACA Y CUATRO TORNILLOS EN LA MANDÍBULA",
-      "dueAt": "2026-10-31T05:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae58069a1145743498a74e1",
-      "createdAt": "2026-10-31T05:45:13.375Z"
-    },
-    "https://ranasports.com.ar/futbol/gimnasia-gano-en-rio-cuarto-y-se-subio-a-la-cima-de-la-zona-b/": {
-      "account": "sports",
-      "title": "GIMNASIA GANÓ EN RÍO CUARTO Y SE SUBIÓ A LA CIMA DE LA ZONA B",
-      "dueAt": "2026-10-31T05:45:10.055Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae58065b84259308bbd50a2",
-      "createdAt": "2026-10-31T05:45:12.217Z"
-    },
-    "https://ranasports.com.ar/f1/tsolov-freno-su-debut-en-f1-porque-dejo-de-sentir-la-pierna/": {
-      "account": "f1",
-      "title": "TSOLOV FRENÓ SU DEBUT EN F1 PORQUE DEJÓ DE SENTIR LA PIERNA",
-      "dueAt": "2026-10-31T00:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae52d00eaa24d6f9a466cd6",
-      "createdAt": "2026-10-30T23:49:20.200Z"
     }
   },
   "nextAt": {
