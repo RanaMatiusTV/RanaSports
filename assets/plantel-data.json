@@ -1,10 +1,10 @@
 {
-  "updated": "23/12/2026",
+  "updated": "2026-12-23T18:21:31.718Z",
   "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes.",
   "groups": [
     {
       "title": "Plantel de Primera",
-      "description": "Nómina oficial del club: 36 futbolistas registrados al cierre de 2026. Dorsales del último registro publicado, contrastados con las planillas del Clausura 2026 cuando hubo diferencias. Bajas y retornos en transición; el plantel vuelve el 26/12 y la lista definitiva 2027 aún no fue confirmada. Situación contractual individual, fechas y porcentajes únicamente cuando hay respaldo público. Los colores distinguen novedades del mercado; una versión informada no constituye una transferencia confirmada. Las estadísticas de Primera corresponden a la Liga Profesional 2026 con Independiente. En las cesiones y los juveniles se indica el club y competencia registrados. Los datos ausentes se muestran como pendientes, no como cero.",
+      "description": "Nómina oficial del club: 36 futbolistas registrados al cierre de 2026. Dorsales del último registro publicado, contrastados con las planillas del Clausura 2026 cuando hubo diferencias. Bajas y retornos en transición; el plantel vuelve el 26/12 y la lista definitiva 2027 aún no fue confirmada. Situación contractual individual, fechas y porcentajes únicamente cuando hay respaldo público. Los colores distinguen novedades del mercado; una versión informada no constituye una transferencia confirmada. Estadísticas acumuladas en Primera de Independiente, todas las competiciones oficiales hasta el cierre de la actividad de 2026. Excluyen amistosos, Reserva y partidos en otros clubes. Minutos reconstruidos de planillas de partido (tiempo reglamentario y alargue, sin descuento); en trayectorias con cobertura histórica incompleta se usa el registro publicado en la ficha individual. Las asistencias y los minutos pueden variar según la fuente. Los datos no conciliados se aclaran en la ficha; los no corroborados no se muestran como cero.",
       "sections": [
         {
           "title": "Arqueros",
@@ -32,16 +32,15 @@
                 "extraSource": "https://clubaindependiente.com.ar/futbol/noticias/1671833945_rodrigo-rey-llego-a-independiente-"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 30,
-                "minutes": 2700,
-                "goals": 0,
-                "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad",
+                "label": "Primera de Independiente · total oficial",
+                "played": 166,
+                "minutes": null,
                 "goalkeeper": true,
-                "goalsAgainst": 36,
-                "cleanSheets": 9,
-                "detailSource": "https://statz.ai/es/player/rodrigo-rey/333870"
+                "goalsAgainst": 144,
+                "cleanSheets": 69,
+                "source": "https://www.tycsports.com/independiente/rodrigo-rey-se-va-de-independiente-que-dijo-nakis-del-mercado-de-pases-id776140.html",
+                "detailSource": "https://es.besoccer.com/jugador/r-rey-111561",
+                "note": "14.850 minutos en 165 planillas disponibles; el total publicado es de 166 partidos, queda uno por conciliar."
               }
             },
             {
@@ -65,16 +64,14 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santiagomele"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 6,
-                "minutes": 570,
-                "goals": 0,
-                "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad",
+                "label": "Primera de Independiente · total oficial",
+                "played": 7,
+                "minutes": 660,
                 "goalkeeper": true,
-                "goalsAgainst": 11,
+                "goalsAgainst": 15,
                 "cleanSheets": 0,
-                "detailSource": "https://www.fotmob.com/es/players/848027/santiago-mele"
+                "source": "https://es.besoccer.com/jugador/s-mele-314836",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -96,8 +93,11 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juancenturion"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
+                "label": "Primera de Independiente · total oficial",
                 "pending": true,
+                "note": "Sin debut oficial registrado en las planillas consultadas.",
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juancenturion",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
                 "goalkeeper": true
               }
             },
@@ -123,15 +123,15 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joaquinblazquez"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 0,
-                "minutes": 0,
-                "goals": null,
-                "assists": null,
-                "source": "https://scoutingstats.ai/es/clubs/10840/independiente/squad",
+                "label": "Primera de Independiente · total oficial",
+                "played": 1,
+                "minutes": 90,
                 "goalkeeper": true,
-                "goalsAgainst": 0,
-                "cleanSheets": 0
+                "goalsAgainst": 2,
+                "cleanSheets": 0,
+                "source": "https://www.copaargentina.org/es/pwa/match/3674_Independiente-vs-Atenas-de-Rio-Cuarto.html",
+                "detailSource": "https://es.besoccer.com/jugador/j-blazquez-638631",
+                "note": "Debut oficial por Copa Argentina ante Atenas de Río Cuarto."
               }
             }
           ]
@@ -158,12 +158,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juanarrayago"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 14,
-                "minutes": 1290,
+                "label": "Primera de Independiente · total oficial",
+                "played": 15,
+                "minutes": 1306,
                 "goals": 1,
                 "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/j-arrayago-3804171",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -185,9 +186,11 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/fernandocloster"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
+                "label": "Primera de Independiente · total oficial",
                 "pending": true,
-                "goalkeeper": false
+                "note": "Sin debut oficial registrado en las planillas consultadas.",
+                "source": "https://es.besoccer.com/jugador/f-closter-3597437",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -209,12 +212,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santiagoarias"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 26,
-                "minutes": 1760,
+                "label": "Primera de Independiente · total oficial",
+                "played": 28,
+                "minutes": 1943,
                 "goals": 0,
                 "assists": 2,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/s-arias-64748",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -236,12 +240,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/leonardogodoy"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 23,
-                "minutes": 1479,
+                "label": "Primera de Independiente · total oficial",
+                "played": 37,
+                "minutes": 2343,
                 "goals": 1,
-                "assists": 1,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "assists": 2,
+                "source": "https://es.besoccer.com/jugador/leonardo-godoy",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -263,12 +268,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/facundozabala"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 28,
-                "minutes": 2055,
+                "label": "Primera de Independiente · total oficial",
+                "played": 43,
+                "minutes": 3185,
                 "goals": 0,
-                "assists": 1,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "assists": 2,
+                "source": "https://es.besoccer.com/jugador/f-zabala-867214",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -290,9 +296,11 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/gonzalobordon"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
+                "label": "Primera de Independiente · total oficial",
                 "pending": true,
-                "goalkeeper": false
+                "note": "Sin debut oficial registrado en las planillas consultadas.",
+                "source": "https://es.besoccer.com/jugador/gonzalo-bordon-3478398",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -314,12 +322,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/sebastianvaldez"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 24,
-                "minutes": 2076,
+                "label": "Primera de Independiente · total oficial",
+                "played": 62,
+                "minutes": 5232,
                 "goals": 1,
                 "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/s-valdez-328933",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -341,12 +350,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/francocalderon"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
+                "label": "Primera de Independiente · total oficial",
                 "played": 3,
                 "minutes": 109,
                 "goals": 0,
                 "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/f-calderon-848060",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -368,12 +378,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/jonathandeirastorza"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 0,
-                "minutes": 0,
+                "label": "Primera de Independiente · total oficial",
+                "played": 7,
+                "minutes": 497,
                 "goals": 0,
-                "assists": 0,
-                "source": "https://scoutingstats.ai/es/clubs/10840/independiente/squad"
+                "assists": 2,
+                "source": "https://es.besoccer.com/jugador/jonathan-de-irastorza-3285838",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -395,12 +406,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ramiromartino"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
+                "label": "Primera de Independiente · total oficial",
                 "played": 4,
-                "minutes": 113,
+                "minutes": 114,
                 "goals": 0,
                 "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/ramiro-martino-3486250",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -422,12 +434,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juanfedorco"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 21,
-                "minutes": 1289,
+                "label": "Primera de Independiente · total oficial",
+                "played": 50,
+                "minutes": 3194,
                 "goals": 1,
                 "assists": 1,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/j-fedorco-848225",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -449,9 +462,11 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joshuavelardez"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
+                "label": "Primera de Independiente · total oficial",
                 "pending": true,
-                "goalkeeper": false
+                "note": "Sin debut oficial registrado en las planillas consultadas.",
+                "source": "https://es.besoccer.com/jugador/joshua-velardez-3686943",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -475,12 +490,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/nahuelbanegas"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
+                "label": "Primera de Independiente · total oficial",
                 "played": 9,
                 "minutes": 716,
                 "goals": 0,
                 "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/n-banegas-822609",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             }
           ]
@@ -507,12 +523,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/facundocruz"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
+                "label": "Primera de Independiente · total oficial",
                 "played": 6,
-                "minutes": 187,
+                "minutes": 186,
                 "goals": 0,
                 "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/f-cruz-3387333",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -534,9 +551,11 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/matheobenitezmachuca"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
+                "label": "Primera de Independiente · total oficial",
                 "pending": true,
-                "goalkeeper": false
+                "note": "Sin debut oficial registrado en las planillas consultadas.",
+                "source": "https://es.besoccer.com/jugador/matheo-machuca-3801032",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -561,12 +580,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ivanmarcone"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 33,
-                "minutes": 2831,
-                "goals": 1,
-                "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "label": "Primera de Independiente · total oficial",
+                "played": 166,
+                "minutes": 13690,
+                "goals": 2,
+                "assists": 4,
+                "source": "https://www.tycsports.com/independiente/ivan-marcone-cerca-de-renovar-en-independiente-id775471.html",
+                "detailSource": "https://es.besoccer.com/jugador/i-marcone-71698"
               }
             },
             {
@@ -588,12 +608,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateoperezcurci"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 27,
-                "minutes": 1906,
+                "label": "Primera de Independiente · total oficial",
+                "played": 33,
+                "minutes": 2205,
                 "goals": 1,
-                "assists": 1,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "assists": 2,
+                "source": "https://es.besoccer.com/jugador/m-perez-3591315",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -617,12 +638,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/davidmartinez"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 7,
-                "minutes": 113,
+                "label": "Primera de Independiente · total oficial",
+                "played": 53,
+                "minutes": 2364,
                 "goals": 0,
                 "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/r-martinez-3256652",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -644,12 +666,14 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/maximilianomeza"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 18,
-                "minutes": 1044,
-                "goals": 6,
-                "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "label": "Primera de Independiente · total oficial",
+                "played": 102,
+                "minutes": 6924,
+                "goals": 17,
+                "assists": 14,
+                "source": "https://www.infiernorojo.com/independiente/meza-y-un-centenar-de-partidos-con-independiente/amp/",
+                "detailSource": "https://es.besoccer.com/jugador/m-meza-159463",
+                "note": "Total histórico de la ficha individual; asistencias contrastadas con el registro de sus primeros 100 partidos."
               }
             },
             {
@@ -671,12 +695,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasparmo"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 3,
-                "minutes": 32,
+                "label": "Primera de Independiente · total oficial",
+                "played": 4,
+                "minutes": 27,
                 "goals": 0,
                 "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/t-parmo-3420243",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -700,12 +725,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/lautaromillan"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 28,
-                "minutes": 1135,
-                "goals": 3,
-                "assists": 1,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "label": "Primera de Independiente · total oficial",
+                "played": 67,
+                "minutes": 3189,
+                "goals": 7,
+                "assists": 2,
+                "source": "https://es.besoccer.com/jugador/l-millan-3378832",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -727,12 +753,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joelmedina"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 0,
-                "minutes": 0,
+                "label": "Primera de Independiente · total oficial",
+                "played": 3,
+                "minutes": 113,
                 "goals": 0,
                 "assists": 0,
-                "source": "https://scoutingstats.ai/es/clubs/10840/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/joel-medina-3541770",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -756,12 +783,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/lucianocabral"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 14,
-                "minutes": 392,
-                "goals": 1,
-                "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "label": "Primera de Independiente · total oficial",
+                "played": 59,
+                "minutes": 3201,
+                "goals": 4,
+                "assists": 5,
+                "source": "https://es.besoccer.com/jugador/l-cabral-166324",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             }
           ]
@@ -788,12 +816,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/imanolmachuca"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
+                "label": "Primera de Independiente · total oficial",
                 "played": 2,
                 "minutes": 62,
                 "goals": 0,
                 "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/i-machuca-857295",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -816,12 +845,13 @@
                 "extraSource": "https://www.transfermarkt.es/ivan-morales/profil/spieler/461608"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
+                "label": "Primera de Independiente · total oficial",
                 "played": 9,
-                "minutes": 222,
+                "minutes": 221,
                 "goals": 0,
                 "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/j-jorge-336608",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -843,12 +873,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ezequielavila"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
+                "label": "Primera de Independiente · total oficial",
                 "played": 9,
                 "minutes": 542,
                 "goals": 0,
                 "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/l-avila-161131",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -870,12 +901,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santiagomontiel"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 30,
-                "minutes": 2229,
-                "goals": 5,
-                "assists": 6,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "label": "Primera de Independiente · total oficial",
+                "played": 84,
+                "minutes": 6127,
+                "goals": 17,
+                "assists": 13,
+                "source": "https://es.besoccer.com/jugador/santiago-montiel-922606",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -897,12 +929,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/felipetempone"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 11,
-                "minutes": 483,
-                "goals": 1,
-                "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "label": "Primera de Independiente · total oficial",
+                "played": 19,
+                "minutes": 567,
+                "goals": 2,
+                "assists": 1,
+                "source": "https://es.besoccer.com/jugador/f-tempone-3667844",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -924,12 +957,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/nahueljunco"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
+                "label": "Primera de Independiente · total oficial",
                 "played": 2,
                 "minutes": 69,
                 "goals": 0,
                 "assists": 0,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/nahuel-junco-3505972",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -951,12 +985,14 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/josiaspalais"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 13,
-                "minutes": 752,
+                "label": "Primera de Independiente · total oficial",
+                "played": 14,
+                "minutes": 761,
                 "goals": 0,
                 "assists": 3,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "source": "https://es.besoccer.com/jugador/josias-palais-3544299",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
+                "note": "Asistencias según planillas ESPN (otro proveedor registra dos)."
               }
             },
             {
@@ -981,12 +1017,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/matiasabaldo"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
-                "played": 33,
-                "minutes": 2097,
-                "goals": 5,
-                "assists": 3,
-                "source": "https://statz.ai/es/team/independiente/squad"
+                "label": "Primera de Independiente · total oficial",
+                "played": 50,
+                "minutes": 3286,
+                "goals": 6,
+                "assists": 4,
+                "source": "https://es.besoccer.com/jugador/m-abaldo-3182723",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -1008,9 +1045,11 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santinoviollaz"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Independiente",
+                "label": "Primera de Independiente · total oficial",
                 "pending": true,
-                "goalkeeper": false
+                "note": "Sin debut oficial registrado en las planillas consultadas.",
+                "source": "https://es.besoccer.com/jugador/s-viollaz-3667841",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             }
           ]
@@ -1040,15 +1079,15 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateomorro"
               },
               "stats": {
-                "label": "Primera B 2026 · Laferrere",
-                "played": 7,
-                "minutes": 630,
-                "goals": null,
-                "assists": null,
-                "source": "https://www.ceroacero.es/jugador/mateo-morro/1408899/resultados",
+                "label": "Primera de Independiente · total oficial",
+                "played": 0,
+                "minutes": 0,
                 "goalkeeper": true,
-                "goalsAgainst": 13,
-                "detailSource": "https://www.soloascenso.com.ar/perfil/mateo-morro/33338"
+                "goalsAgainst": 0,
+                "cleanSheets": 0,
+                "source": "https://www.soloascenso.com.ar/notas/deportivo-laferrere/un-arquero-se-convirtio-en-el-cuarto-refuerzo-de-laferrere/230473",
+                "detailSource": "https://es.besoccer.com/jugador/mateo-morro-3413705",
+                "note": "Sin debut oficial de Primera en Independiente."
               }
             },
             {
@@ -1072,15 +1111,15 @@
                 "extraSource": "https://www.transfermarkt.com.ar/diego-segovia/profil/spieler/876456"
               },
               "stats": {
-                "label": "Competiciones 2026 · Deportivo Maldonado",
-                "played": 28,
-                "minutes": null,
-                "goals": null,
-                "assists": null,
-                "source": "https://www.elpais.com.uy/ovacion/futbol/dura-baja-para-deportivo-maldonado-segovia-no-estara-para-enfrentar-a-nacional-y-se-pierde-lo-que-resta-del-ano",
+                "label": "Primera de Independiente · total oficial",
+                "played": 0,
+                "minutes": 0,
                 "goalkeeper": true,
-                "goalsAgainst": 21,
-                "cleanSheets": 12
+                "goalsAgainst": 0,
+                "cleanSheets": 0,
+                "source": "https://www.tycsports.com/independiente/el-arquero-de-independiente-que-hizo-historia-en-uruguay-y-suena-con-volver-id731471.html",
+                "detailSource": "https://es.besoccer.com/jugador/d-segovia-906971",
+                "note": "Sin debut oficial de Primera en Independiente."
               }
             },
             {
@@ -1104,12 +1143,13 @@
                 "extraSource": "https://cap.org.ar/2024/01/agustin-quiroga-es-el-primer-refuerzo-para-la-temporada-2024/"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Central Córdoba + Estudiantes (RC)",
-                "played": 22,
-                "minutes": 1585,
+                "label": "Primera de Independiente · total oficial",
+                "played": 1,
+                "minutes": 14,
                 "goals": 0,
                 "assists": 0,
-                "source": "https://ballnomics.com/es/jugadores/agustin-quiroga/estadisticas"
+                "source": "https://es.besoccer.com/jugador/a-quiroga-927706",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -1132,12 +1172,14 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/patricioostachuk"
               },
               "stats": {
-                "label": "Temporada 2026 · Atlanta",
-                "played": 18,
-                "minutes": null,
-                "goals": 1,
-                "assists": null,
-                "source": "https://www.soloascenso.com.ar/perfil/patricio-ostachuk/24647"
+                "label": "Primera de Independiente · total oficial",
+                "played": 31,
+                "minutes": 1485,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://es.besoccer.com/jugador/trayectoria/p-ostachuk-928255",
+                "detailSource": "https://es.besoccer.com/jugador/p-ostachuk-928255",
+                "note": "Total histórico publicado por la ficha individual."
               }
             },
             {
@@ -1160,12 +1202,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/francoparedes"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Argentinos",
-                "played": 10,
-                "minutes": 641,
+                "label": "Primera de Independiente · total oficial",
+                "played": 9,
+                "minutes": 470,
                 "goals": 0,
-                "assists": 1,
-                "source": "https://statz.ai/es/team/argentinos-juniors/squad"
+                "assists": 0,
+                "source": "https://es.besoccer.com/jugador/f-paredes-869928",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -1188,12 +1231,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/federicovera"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Huracán",
-                "played": 8,
-                "minutes": 559,
+                "label": "Primera de Independiente · total oficial",
+                "played": 53,
+                "minutes": 3972,
                 "goals": 0,
                 "assists": 0,
-                "source": "https://statz.ai/es/team/huracan/squad"
+                "source": "https://es.besoccer.com/jugador/f-vera-857297",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -1217,13 +1261,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/diegotarzia"
               },
               "stats": {
-                "label": "Competiciones 2026 · Vitória",
-                "played": 45,
-                "minutes": 2045,
+                "label": "Primera de Independiente · total oficial",
+                "played": 64,
+                "minutes": 2934,
                 "goals": 5,
                 "assists": 4,
-                "source": "https://minutelab.com.br/jogadores/diego-tarzia-43d193",
-                "detailSource": "https://atarde.com.br/esportes/ecvitoria/vitoria-acerta-a-compra-em-definitivo-de-diego-tarzia-1413508?_=amp"
+                "source": "https://www.besoccer.com/player/diego-tarzia-3257753",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -1246,12 +1290,14 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/kevinlopez"
               },
               "stats": {
-                "label": "Primera Nacional 2026 · San Martín (T)",
-                "played": 10,
-                "minutes": null,
-                "goals": 1,
-                "assists": 2,
-                "source": "https://www.lagaceta.com.ar/nota/1161019/deportes/bajas-continuidades-urgencias-uno-uno-plantel-definira-proximo-ano"
+                "label": "Primera de Independiente · total oficial",
+                "played": 25,
+                "minutes": 1025,
+                "goals": 0,
+                "assists": 1,
+                "source": "https://es.besoccer.com/jugador/k-lopez-3232414",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
+                "note": "25 partidos registrados en las planillas y ficha individual; otra publicación informó 26."
               }
             },
             {
@@ -1275,12 +1321,13 @@
                 "extraSource": "https://www.sofascore.com/es/football/player/salle-santiago/1461801"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Sarmiento",
-                "played": 30,
-                "minutes": 2006,
+                "label": "Primera de Independiente · total oficial",
+                "played": 26,
+                "minutes": 1124,
                 "goals": 0,
-                "assists": 2,
-                "source": "https://statz.ai/team/sarmiento/squad"
+                "assists": 1,
+                "source": "https://es.besoccer.com/jugador/s-salle-3308738",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -1303,12 +1350,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/jhonnyquinonez"
               },
               "stats": {
-                "label": "Competiciones 2026 · Barcelona SC",
-                "played": 42,
-                "minutes": null,
-                "goals": 7,
-                "assists": 3,
-                "source": "https://www.kovascore.com/player/jhonny-quinonez-56115"
+                "label": "Primera de Independiente · total oficial",
+                "played": 13,
+                "minutes": 515,
+                "goals": 2,
+                "assists": 0,
+                "source": "https://www.besoccer.com/player/r-quinonez-ruiz-j-376837",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -1332,12 +1380,14 @@
                 "extraSource": "https://www.cacentralcordoba.com/alan-laprida-se-sumo-a-central-cordoba/"
               },
               "stats": {
-                "label": "Liga Profesional 2026 · Central Córdoba",
-                "played": 11,
-                "minutes": 411,
+                "label": "Primera de Independiente · total oficial",
+                "played": 0,
+                "minutes": 0,
                 "goals": 0,
                 "assists": 0,
-                "source": "https://statz.ai/es/team/central-cordoba-sde/squad"
+                "source": "https://locoxelrojo.com/independiente/2026/01/26/laprida-a-un-paso-de-central-cordoba/",
+                "detailSource": "https://es.besoccer.com/jugador/alan-laprida-3413704",
+                "note": "Sin debut oficial de Primera en Independiente."
               }
             },
             {
@@ -1360,12 +1410,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/waltermazzantti"
               },
               "stats": {
-                "label": "Temporada 2026 · Newell’s",
-                "played": 26,
-                "minutes": null,
-                "goals": 5,
-                "assists": 3,
-                "source": "https://elintransigente.com/2026/12/22/independiente-recupera-walter-mazzantti-sera-evaluado-gustavo-alvarez/"
+                "label": "Primera de Independiente · total oficial",
+                "played": 19,
+                "minutes": 850,
+                "goals": 0,
+                "assists": 0,
+                "source": "https://es.besoccer.com/jugador/w-mazzantti-352328",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             },
             {
@@ -1388,12 +1439,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/braianmartinez"
               },
               "stats": {
-                "label": "Liga chilena 2026 · Everton (corte 5/12)",
-                "played": 26,
-                "minutes": 970,
-                "goals": 3,
+                "label": "Primera de Independiente · total oficial",
+                "played": 77,
+                "minutes": 3189,
+                "goals": 5,
                 "assists": 3,
-                "source": "https://tactix.football/player/b-martinez"
+                "source": "https://www.tycsports.com/independiente/chaco-martinez-independiente-cedido-tigre-id670008.html",
+                "detailSource": "https://es.besoccer.com/jugador/b-martinez-917260"
               }
             },
             {
@@ -1416,13 +1468,13 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ignaciomaestropuch"
               },
               "stats": {
-                "label": "Apertura 2026 · Puebla",
-                "played": 9,
-                "minutes": 459,
-                "goals": 1,
-                "assists": 1,
-                "source": "https://fbref.com/en/players/3fc0e136/matchlogs/2026-2027/summary",
-                "detailSource": "https://www.fotmob.com/es/players/1221231/ignacio-maestro-puch"
+                "label": "Primera de Independiente · total oficial",
+                "played": 37,
+                "minutes": 787,
+                "goals": 2,
+                "assists": 3,
+                "source": "https://es.besoccer.com/jugador/m-puch-i-1023216",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
             }
           ]
@@ -1452,12 +1504,11 @@
                 "extraSource": "https://titulos.com.ar/nota/423454/primer-contrato-para-molina"
               },
               "stats": {
-                "label": "Torneo Proyección 2026 · Independiente",
-                "played": 12,
-                "minutes": null,
-                "goals": null,
-                "assists": null,
-                "source": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-matias-molina/",
+                "label": "Primera de Independiente · total oficial",
+                "pending": true,
+                "note": "Sin debut oficial registrado en las planillas consultadas.",
+                "source": "https://es.besoccer.com/jugador/matias-molina-3707182",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
                 "goalkeeper": true
               }
             },
@@ -1476,9 +1527,11 @@
                 24
               ],
               "stats": {
-                "label": "Temporada 2026 · Inferiores",
+                "label": "Primera de Independiente · total oficial",
                 "pending": true,
-                "goalkeeper": false
+                "note": "Sin debut oficial registrado en las planillas consultadas.",
+                "source": "https://www.besoccer.com/player/bautista-lo-menzo-3667972",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "bio": {
                 "birth": "2006-06-09",
