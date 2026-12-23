@@ -65,6 +65,50 @@ function buildLatestColumns(latestCards){
  columns.forEach((column,i)=>arrangeChildren(column,latestCards.filter((_,j)=>j%3===i)));
  return wrapper;
 }
+// Sports is a general-interest portal. Rank all three highlighted cards by
+// national/sporting importance, not by the latest publication or club volume.
+// Keep the independent local newsrooms and specialized views unchanged.
+function sportsHighlightScore(card,now=Date.now()){
+ const title=(card.querySelector('h3')?.textContent||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const age=(now-publishedAt(card))/3600000;
+ if(!Number.isFinite(age)||age<0||age>24)return -Infinity;
+ let score=Math.max(0,48-2*age)+(card.dataset.featured==='1'?140:0);
+ const majorAward=/\bolimpia de oro\b|\bbalon de oro\b|\bthe best\b|\bmedalla de oro\b/.test(title);
+ if(majorAward)score+=1000;
+ const achievement=/\b(campeon(?:a|es)?|campeonato|consagro|record|historico|titulo(?:s)?|medalla(?:s)?|clasifico|ascendio)\b/.test(title);
+ if(achievement)score+=220;
+ if(/\b(gano|conquisto|vencio|derroto|se consagro|levanto)\b/.test(title)&&/\b(copa|supercopa|mundial|final|torneo|grand slam|dakar|olimpia)\b/.test(title))score+=260;
+ if(/\b(seleccion argentina|seleccion nacional|argentina|albiceleste|los pumas|las leonas)\b/.test(title))score+=160;
+ if(/\b(messi|colapinto|cristiano ronaldo|dibu martinez|faustino oro|bolmaro|ginobili|julian alvarez)\b/.test(title))score+=95;
+ if(/\b(conmocion cerebral|grave accidente|murio|fallecio|fallecimiento)\b/.test(title))score+=265;
+ if(/\b(libertadores|champions league|mundial|juegos olimpicos|clasico|supercopa|formula 1)\b/.test(title))score+=55;
+ const routine=/\b(habria|podria|tendria|estaria|interes|mira|buscar(?:ia|an)?|negociacion|mercado de pases|representante|contrato|renovacion|refuerzo|prestamo|pretemporada|cuerpo tecnico|presentad[oa]|reunion|entrenamiento|reserva|inferiores|sede social|comision directiva|cogobierno|despedida)\b/.test(title);
+ if(routine&&!majorAward&&!achievement)score-=160;
+ const club=card.dataset.rrClub==='1'||Boolean(card.dataset.clubs);
+ if(club&&!achievement&&!majorAward&&!/\b(messi|seleccion argentina|mundial|libertadores|champions|campeon|fallecio|murio|conmocion cerebral)\b/.test(title))score-=35;
+ return score;
+}
+function sportsHighlightTopic(card){
+ if(card.dataset.rrClub==='1')return 'independiente';
+ if(card.dataset.football==='1')return 'futbol';
+ return card.dataset.sport||card.dataset.sportgroup||card.dataset.category||'otros';
+}
+function pickSportsHighlights(visible,now=Date.now()){
+ const ranked=visible.map((card,index)=>({card,index,score:sportsHighlightScore(card,now),topic:sportsHighlightTopic(card)}))
+  .filter(x=>Number.isFinite(x.score))
+  .sort((a,b)=>b.score-a.score||a.index-b.index);
+ if(!ranked.length)return [];
+ const chosen=[ranked[0]],used=new Set([ranked[0].topic]);
+ // At least two distinct subjects when sufficiently important stories exist.
+ for(const item of ranked){
+  if(chosen.length>=3)break;
+  if(chosen.includes(item)||used.has(item.topic)||item.score<30)continue;
+  chosen.push(item);used.add(item.topic);
+ }
+ for(const item of ranked){if(chosen.length>=3)break;if(!chosen.includes(item))chosen.push(item);}
+ return chosen.map(x=>x.card);
+}
+
 function layoutNews() {
  if(!newsGrid)return;
  const liveOnly=location.hash==='#en-vivo';
@@ -88,13 +132,18 @@ function layoutNews() {
  // Priorizar noticias recientes marcadas editorialmente Destacada=SI, sin fijarlas permanentemente.
  const recentFeatured=visible.find(card=>card.dataset.featured==='1' && publishedAt(card)>Date.now()-24*60*60*1000);
  const hasPhoto=card=>Boolean(card.querySelector('.news-image img'));
- const lead=(recentFeatured||replacement||rona||visible.find(hasPhoto)||visible[0]);
+ const generalHome=active==='todas'&&!/^(rojo|f1)\./i.test(location.hostname);
+ const generalHighlights=generalHome?pickSportsHighlights(visible):[];
+ const lead=generalHome?(generalHighlights[0]||null):(recentFeatured||replacement||rona||visible.find(hasPhoto)||visible[0]);
  const featured=(active==='todas'||active==='independiente')&&!search?.value.trim()&&lead&&visible.length>=3?[lead]:[];
  newsGrid.classList.toggle('no-featured',featured.length===0);newsGrid.classList.toggle('single-featured',featured.length===1);
  const selected=new Set(featured);const latest=visible.filter(card=>!selected.has(card));
  const desktop=matchMedia('(min-width:1050px)').matches;
  const hidden=cards.filter(card=>card.hidden);
- const layoutKey=[active,desktop,featured[0]||null,...latest,null,...hidden];
+ const heroSide=featured.length===1?(generalHome?generalHighlights.slice(1,3):latest.slice(0,2)):[];
+ const sideSet=new Set(heroSide);
+ const feedLatest=latest.filter(card=>!sideSet.has(card));
+ const layoutKey=[active,desktop,featured[0]||null,...heroSide,null,...feedLatest,null,...hidden];
  if(lastLayout&&lastLayout.length===layoutKey.length&&layoutKey.every((v,i)=>v===lastLayout[i]))return;
  lastLayout=layoutKey;
  cards.forEach(card=>{card.classList.remove('lead-story','secondary-story','more-story','hero-side-first','hero-side-second');card.dataset.section=selected.has(card)?'featured':'latest';});
@@ -103,9 +152,7 @@ function layoutNews() {
  const notice=document.querySelector('#featuredNotice');if(notice)notice.hidden=featured.length>0||active!=='todas'||Boolean(search?.value.trim());
  moreTitle.hidden=featured.length===0;moreTitle.textContent='ÚLTIMAS NOTICIAS';
  const modules=isRR()?[]:[standingsModule].filter(Boolean);
- const heroSide=featured.length===1?latest.slice(0,2):[];
  heroSide.forEach((card,index)=>{card.classList.add(index===0?'hero-side-first':'hero-side-second');card.dataset.section='featured'});
- const feedLatest=featured.length===1?latest.slice(2):latest;
  const latestColumns=desktop?buildLatestColumns(feedLatest):null;
  if(latestColumns)arrangeChildren(newsGrid,[...featured,...heroSide,moreTitle,latestColumns,...modules,...hidden]);
  else {arrangeChildren(newsGrid,[...featured,...heroSide,moreTitle,...feedLatest,...modules,...hidden]);newsGrid.querySelector('.latest-columns')?.remove();}
