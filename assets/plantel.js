@@ -21,7 +21,7 @@
  #rrPlantel h3{font-size:18px;margin:0;line-height:1.3}
  #rrPlantel h4{font-size:14px;margin:0 0 9px;line-height:1.3}
  #rrPlantel p{font-size:13px;color:var(--muted);line-height:1.5;margin:6px 0 0}
- #rrPlantel .rrpl-jump{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+ #rrPlantel .rrpl-jump{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;margin-top:14px}
  #rrPlantel .rrpl-jump button,#rrPlantel .rrpl-retry{padding:10px 8px;background:var(--panel2);color:var(--text);font:inherit;font-weight:800;font-size:12px;border:1px solid var(--line);border-radius:7px;cursor:pointer;text-align:center}
  #rrPlantel .rrpl-jump button:focus-visible,#rrPlantel .rrpl-retry:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}
  #rrPlantel .rrpl-jump button:hover{border-color:var(--red,#d50027)}
@@ -29,7 +29,7 @@
  #rrPlantel .rrpl-group-head{padding:14px 16px;border-top:3px solid var(--red,#d50027);border-bottom:1px solid var(--line)}
  #rrPlantel .rrpl-sections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px}
  #rrPlantel .rrpl-subsection{min-width:0;border:1px solid var(--line);border-radius:8px;padding:12px;background:var(--panel2)}
- #rrPlantel .rrpl-people{list-style:none;margin:0;padding:0}
+ #rrPlantel .rrpl-subsection summary{font-weight:800;font-size:14px;line-height:1.4;cursor:pointer;min-height:24px;overflow-wrap:anywhere}\n #rrPlantel details.rrpl-subsection[open] summary{margin-bottom:8px}\n #rrPlantel .rrpl-subsection summary:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:3px}\n #rrPlantel .rrpl-people{list-style:none;margin:0;padding:0}
  #rrPlantel .rrpl-person{display:flex;align-items:flex-start;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
  #rrPlantel .rrpl-person:first-child{border-top:0;padding-top:0}
  #rrPlantel .rrpl-person:last-child{padding-bottom:0}
@@ -97,8 +97,9 @@
    jump.addEventListener('click',()=>{section.scrollIntoView({block:'start',behavior:'smooth'});heading.focus({preventScroll:true})});
    const list=add(section,'div','rrpl-sections');
    for(const sub of group.sections||[]){
-    const box=add(list,'section','rrpl-subsection');
-    if(sub.title)add(box,'h4',null,sub.title);
+    const collapsible=group.title==='Deportistas por disciplina';
+    const box=add(list,collapsible?'details':'section','rrpl-subsection');
+    if(sub.title){if(collapsible)add(box,'summary',null,sub.title+((sub.people||[]).length?' ('+sub.people.length+')':''));else add(box,'h4',null,sub.title);}
     if(sub.description)add(box,'p',null,sub.description);
     const ul=add(box,'ul','rrpl-people');
     for(const person of sub.people||[]){
@@ -111,7 +112,7 @@
       portrait.title=photoURL?'Foto de '+person.name:'Foto todavía no disponible';
       if(photoURL&&photoSource){portrait.href=photoSource;portrait.target='_blank';portrait.rel='noopener noreferrer';portrait.setAttribute('aria-label','Fuente de la foto de '+person.name);}
       else portrait.setAttribute('aria-hidden','true');
-      if(photoURL){const image=el('img');image.alt='';image.loading='lazy';image.decoding='async';image.referrerPolicy='no-referrer';image.addEventListener('error',()=>{image.remove();portrait.title='Foto todavía no disponible';if(portrait.tagName==='A'){portrait.removeAttribute('href');portrait.removeAttribute('aria-label');portrait.setAttribute('aria-hidden','true')}});image.src=photoURL;portrait.append(image);}
+      if(photoURL){const image=el('img');image.alt='';image.loading='lazy';image.decoding='async';image.referrerPolicy='no-referrer';image.addEventListener('error',()=>{image.remove();portrait.title='Foto todavía no disponible';if(portrait.tagName==='A'){portrait.removeAttribute('href');portrait.removeAttribute('aria-label');portrait.setAttribute('aria-hidden','true')}});if(Array.isArray(person.photoCrop)&&person.photoCrop.length===3){const [x,y,w]=person.photoCrop.map(Number);if(x>=0&&x<=100&&y>=0&&y<=100&&w>=12&&w<=100){image.style.width=(10000/w)+'%';image.style.height='auto';image.style.left='50%';image.style.top='50%';image.style.right='auto';image.style.bottom='auto';image.style.transform='translate(-'+x+'%,-'+y+'%)';}}image.src=photoURL;portrait.append(image);}
      }
      if(person.number!==undefined&&person.number!==null&&person.number!==''){
       const number=add(li,'span','rrpl-number',person.number);

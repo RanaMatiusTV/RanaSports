@@ -1,6 +1,6 @@
 {
   "updated": "23/12/2026",
-  "intro": "Plantel de Primera con situación contractual y novedades del mercado, cuerpos técnicos de todas las divisiones y otras disciplinas, y autoridades de Independiente. Datos oficiales y situaciones pendientes se distinguen expresamente. Retratos individuales: se enlazan las fotos identificadas en fuentes públicas; las iniciales indican que todavía no hay una foto verificada.",
+  "intro": "Plantel de Primera con situación contractual y mercado, cuerpos técnicos, otras disciplinas, autoridades y deportistas. Se distinguen nóminas confirmadas, registros de 2026 y pendientes para 2027. Los retratos enlazan a fuentes públicas; las iniciales indican que la foto individual no está disponible o verificada.",
   "groups": [
     {
       "title": "Plantel de Primera",
@@ -18,7 +18,12 @@
               "contractSource": "https://www.tycsports.com/independiente/rodrigo-rey-se-va-de-independiente-que-dijo-nakis-del-mercado-de-pases-id776140.html",
               "transfer": "outgoing",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/33_rey_rodrigo.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                46,
+                17,
+                49
+              ]
             },
             {
               "name": "Santiago Mele",
@@ -28,7 +33,12 @@
               "contract": "Préstamo de Monterrey hasta 30/06/2027. Opción: USD 3 millones por 80% del pase.",
               "contractSource": "https://www.infiernorojo.com/independiente/alla-vamos/",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/mele-web.jpg.jpeg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Juan Centurión",
@@ -36,7 +46,12 @@
               "contract": "Juvenil del club. Vencimiento de contrato profesional y porcentaje del pase no verificados.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juancenturion",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/12_centurion_juan.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Joaquín Blázquez",
@@ -47,7 +62,12 @@
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1767808130_renovaciones-y-mejoras",
               "transfer": "outgoing",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/01_blazquez_joaquin.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             }
           ]
         },
@@ -60,7 +80,12 @@
               "contract": "Propio · contrato hasta 31/12/2028.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1789595527_la-firma-vino-con-gol",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/35_arrayago_juan.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Fernando Closter",
@@ -68,7 +93,12 @@
               "contract": "Propio · contrato hasta 31/12/2028 (renovado en mayo 2026).",
               "contractSource": "https://www.infiernorojo.com/independiente/closter-extendio-su-contrato-con-independiente/",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/21_closter_fernando.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Santiago Arias",
@@ -76,7 +106,12 @@
               "contract": "Propio · llegó libre; contrato hasta 31/12/2027.",
               "contractSource": "https://www.espn.com.ve/futbol/argentina/nota/_/id/16214479/santiago-arias-es-refuerzo-incorporacion-de-independiente",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/arias-web.jpg.jpeg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Leonardo Godoy",
@@ -84,7 +119,12 @@
               "contract": "Propio · 100% del pase; contrato hasta 31/12/2028.",
               "contractSource": "https://locoxelrojo.com/independiente/2026/10/20/independiente-pago-una-cuota-mas-por-godoy/",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/29_godoy_leonardo.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Facundo Zabala",
@@ -92,7 +132,12 @@
               "contract": "Propio · 70% del pase; contrato hasta 31/12/2028.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1754269364_facundo-zabala-2028",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/22_zabala_facundo.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Gonzalo Bordón",
@@ -100,7 +145,12 @@
               "contract": "Propio · contrato hasta 31/12/2029.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1748043628_contrato-para-bordon",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/1000460961.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                47,
+                23,
+                50
+              ]
             },
             {
               "name": "Sebastián Valdéz",
@@ -108,15 +158,25 @@
               "contract": "Propio · contrato hasta 31/12/2027. Llegó libre; porcentaje actualizado no corroborado.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1736688349_bienvenido-campeon",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/36_valdez_sebastian.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Franco Calderón",
               "number": "2",
               "contract": "Préstamo de Universidad de Chile hasta 31/12/2027. Opción: 80% por USD 1,2 millones, según lo informado.",
               "contractSource": "https://www.tycsports.com/independiente/franco-calderon-a-un-paso-de-ser-refuerzo-de-independiente-que-espera-por-chimy-avila-id755310.html",
-              "photo": "https://cdn-img.zerozero.pt/img/jogadores/new/39/92/713992_franco_calderon_20250224193231.jpg",
-              "photoSource": "https://www.playmakerstats.com/player/franco-calderon/713992"
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/calderon-web.jpg.jpeg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                53,
+                22,
+                50
+              ]
             },
             {
               "name": "Jonathan De Irastorza",
@@ -124,7 +184,12 @@
               "contractSource": "https://locoxelrojo.com/independiente/2025/02/20/de-irastorza-estiro-su-contrato/",
               "number": "3",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/03_de_irastorza_jonathan.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Ramiro Martino",
@@ -132,7 +197,12 @@
               "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1793645033_firmas-y-renovaciones",
               "number": "39",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/39_martino_ramiro.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Juan Fedorco",
@@ -140,7 +210,12 @@
               "contract": "Propio · contrato hasta 31/12/2028. Porcentaje actualizado no confirmado oficialmente.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-renovo-tres-contratos-y-detallo-las-opciones-de-compra-id706746.html",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/13_fedorco_juan.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Joshua Velardez",
@@ -148,7 +223,12 @@
               "contract": "Juvenil del club. Sin confirmación pública reciente de primer contrato profesional.",
               "contractSource": "https://elcrackdeportivo.com.ar/independiente/quinteros-le-quiere-dar-rodaje-en-independiente-quien-es-joshua-velardez-20260327-0007.html",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/40_velardez_joshua.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Nahuel Banegas",
@@ -158,7 +238,12 @@
               "contract": "Préstamo de Tigre hasta 30/06/2027. Extensión automática a diciembre 2027 y cláusula de repesca en enero, según lo informado.",
               "contractSource": "https://www.infiernorojo.com/independiente/firma-y-presentacion-oficial-para-nahuel-banegas/",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/banegas-web.jpg.jpeg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             }
           ]
         },
@@ -171,7 +256,12 @@
               "contract": "Propio · primer contrato profesional hasta 31/12/2028.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/reserva/noticias/1781742829_el-capitan-con-contrato",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/20_cruz_facundo.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Matheo Benítez Machuca",
@@ -179,7 +269,12 @@
               "contract": "Propio · contrato hasta 31/12/2028.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1793645033_firmas-y-renovaciones",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/15_benitez_machuca_matheo.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Iván Marcone",
@@ -190,7 +285,12 @@
               "contractSource": "https://www.tycsports.com/independiente/ivan-marcone-cerca-de-renovar-en-independiente-id775471.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/23_marcone_ivan.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Mateo Pérez Curci",
@@ -198,7 +298,12 @@
               "contract": "Propio · renovado hasta 31/12/2028.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1764421081_renovo-mate",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/16_perez_curci_mateo.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "David Martínez",
@@ -207,8 +312,13 @@
               "contractSource": "https://www.delacunaalinfierno.com.ar/2024/03/renovacion-del-contrato-para-el-tata.html",
               "transfer": "outgoing",
               "status": "Salida buscada según versiones; sin acuerdo",
-              "photo": "https://media.tycsports.com/files/2025/07/16/862533/david-martinez_862x485.webp?v=1",
-              "photoSource": "https://www.tycsports.com/independiente/david-tata-martinez-con-chances-de-dejar-independiente-para-irse-a-prestamo-al-exterior-id674045.html"
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/32_martinez_david.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                26,
+                46
+              ]
             },
             {
               "name": "Maximiliano Meza",
@@ -216,7 +326,12 @@
               "contract": "Propio · llegó libre desde River; contrato hasta 31/12/2027.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1782866858_meza-esta-de-regreso",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/08_meza_maximiliano.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Tomás Parmo",
@@ -224,7 +339,12 @@
               "contract": "Propio · renovado hasta 31/12/2028.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1767212380_renovo-parmo",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/30._parmo.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasparmo"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasparmo",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Lautaro Millán",
@@ -234,15 +354,25 @@
               "transfer": "negotiation",
               "status": "Continuidad en evaluación",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/14_millan_lautaro.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Joel Medina",
               "number": "37",
               "contract": "Propio · contrato hasta 31/12/2028.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1774294088_mejora-y-extension",
-              "photo": "https://media.tycsports.com/files/2025/02/12/811602/joel-medina_416x234.webp?v=1",
-              "photoSource": "https://www.tycsports.com/independiente/quien-es-joel-medina-tapado-vaccari-independiente-id634653.html"
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/37_medina_facundo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                51,
+                29,
+                46
+              ]
             },
             {
               "name": "Luciano Cabral",
@@ -252,7 +382,12 @@
               "transfer": "negotiation",
               "status": "Interés informado; no hay negociación confirmada",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/10_cabral_luciano.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             }
           ]
         },
@@ -265,7 +400,12 @@
               "contract": "Propio · 60% del pase; contrato hasta 31/12/2029.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1785544901_imanol-machuca-es-refuerzo-de-independiente",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/machuca-web.jpg.jpeg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Iván Morales",
@@ -273,7 +413,12 @@
               "contract": "Préstamo de Argentinos Juniors hasta junio 2027. Opción: USD 1,5 millones por 50%, según lo informado.",
               "contractSource": "https://locoxelrojo.com/independiente/2026/09/08/ivan-morales-el-sexto-refuerzo-de-independiente/",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/morales-web.jpg.jpeg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Ezequiel Ávila",
@@ -281,7 +426,12 @@
               "contract": "Propio · llegó libre; contrato hasta 31/12/2028.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1788517194_a-ponerle-chimy-avila",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/avila-web.jpg.jpeg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Santiago Montiel",
@@ -289,7 +439,12 @@
               "contract": "Propio · 50% del pase; renovado hasta 31/12/2028.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1767808130_renovaciones-y-mejoras",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/07_montiel_santiago.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Felipe Tempone",
@@ -297,7 +452,12 @@
               "contract": "Propio · contrato hasta diciembre de 2028, con opción de renovación.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1778766364_tempo-me-puso-la-firma",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/34_tempone_felipe.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Nahuel Junco",
@@ -305,7 +465,12 @@
               "contract": "Propio · primer contrato hasta 31/12/2028.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1765396438_tres-mas-con-primer-contrato",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/25_junco_nahuel.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Josías Palais",
@@ -313,7 +478,12 @@
               "contract": "Propio · contrato hasta 31/12/2029, según registro público.",
               "contractSource": "https://www.delacunaalinfierno.com.ar/2026/06/josias-palais-firmo-su-primer-contrato.html",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/24_palais_josias.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Matías Abaldo",
@@ -324,7 +494,12 @@
               "contractSource": "https://www.elgrafico.com.ar/articulo/primera-division/104550/mercado-de-pases-verano-2027",
               "transfer": "outgoing",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/19_abaldo_matias.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Santino Viollaz",
@@ -332,7 +507,12 @@
               "contract": "Propio · contrato hasta 31/12/2027.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1724213801_viollaz-firmo-con-el-rey-de-copas",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/17_viollaz_santino.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             }
           ]
         },
@@ -346,7 +526,12 @@
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/segovia.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Agustín Quiroga",
@@ -355,7 +540,12 @@
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/img/plantel/2023/38_agustin_quiroga.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Patricio Ostachuk",
@@ -364,7 +554,12 @@
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/img/plantel/2023/04_patricio_ostachuk.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Franco Paredes",
@@ -373,7 +568,12 @@
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/1._paredes.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Federico Vera",
@@ -382,7 +582,12 @@
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/1._vera.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Diego Tarzia",
@@ -392,7 +597,12 @@
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "outgoing",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/27._tarzia.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Kevin López",
@@ -401,7 +611,12 @@
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/img/plantel/2023/08_kevin_lopez.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Santiago Salle",
@@ -410,7 +625,12 @@
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/salle.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Jhonny Quiñónez",
@@ -419,7 +639,12 @@
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/quinonez.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Alan Laprida",
@@ -428,7 +653,12 @@
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
               "photo": "https://www.cacentralcordoba.com/wp-content/uploads/2026/01/Alan-Laprida.jpg",
-              "photoSource": "https://www.cacentralcordoba.com/alan-laprida-se-sumo-a-central-cordoba/"
+              "photoSource": "https://www.cacentralcordoba.com/alan-laprida-se-sumo-a-central-cordoba/",
+              "photoCrop": [
+                50,
+                22,
+                40
+              ]
             },
             {
               "name": "Walter Mazzantti",
@@ -437,7 +667,12 @@
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/1._mazzantti.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Braian Martínez",
@@ -446,7 +681,12 @@
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/martinez-b.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             },
             {
               "name": "Ignacio Maestro Puch",
@@ -455,7 +695,12 @@
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/maestro-puch.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
             }
           ]
         },
@@ -470,7 +715,12 @@
               "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1797526360_dos-con-primeros-contratos",
               "transfer": "incoming",
               "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/12/matias-molina-independiente-696x464.jpeg",
-              "photoSource": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-matias-molina/"
+              "photoSource": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-matias-molina/",
+              "photoCrop": [
+                47,
+                24,
+                30
+              ]
             },
             {
               "name": "Bautista Lo Menzo",
@@ -480,7 +730,12 @@
               "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1797526360_dos-con-primeros-contratos",
               "transfer": "incoming",
               "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/12/bautista-lo-menzo-independiente-696x464.jpeg",
-              "photoSource": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-bautista-lo-menzo/"
+              "photoSource": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-bautista-lo-menzo/",
+              "photoCrop": [
+                55,
+                25,
+                24
+              ]
             }
           ]
         }
@@ -586,7 +841,14 @@
               "name": "José Artese",
               "role": "Posible médico del plantel",
               "status": "Trascendido",
-              "note": "No anunciado oficialmente; equipo médico en reestructuración."
+              "note": "No anunciado oficialmente; equipo médico en reestructuración.",
+              "photo": "https://sextafaltablog.wordpress.com/wp-content/uploads/2017/10/artese.jpg?w=960",
+              "photoSource": "https://sextafaltablog.wordpress.com/2017/10/23/una-vida-alrededor-de-la-pelota/",
+              "photoCrop": [
+                57,
+                44,
+                26
+              ]
             }
           ]
         },
@@ -616,7 +878,12 @@
               "status": "Informado",
               "note": "Procedente de Sexta.",
               "photo": "https://www.soloascenso.com.ar/Noticias/nzylberberg.jpg",
-              "photoSource": "https://www.soloascenso.com.ar/notas/deportivo-laferrere/el-marron-tiene-nuevo-entrenador-para-lo-que-viene/204138"
+              "photoSource": "https://www.soloascenso.com.ar/notas/deportivo-laferrere/el-marron-tiene-nuevo-entrenador-para-lo-que-viene/204138",
+              "photoCrop": [
+                50,
+                39,
+                50
+              ]
             },
             {
               "name": "Mariano Fanessi",
@@ -634,7 +901,12 @@
               "role": "Coordinador general de juveniles",
               "status": "Asumió",
               "photo": "https://media.tycsports.com/files/2022/11/08/502840/hermes-desio_w862.webp",
-              "photoSource": "https://www.tycsports.com/independiente/hermes-desio-el-campeon-con-independiente-en-1994-que-se-postulo-como-entrenador-id476487.html"
+              "photoSource": "https://www.tycsports.com/independiente/hermes-desio-el-campeon-con-independiente-en-1994-que-se-postulo-como-entrenador-id476487.html",
+              "photoCrop": [
+                54,
+                32,
+                52
+              ]
             },
             {
               "name": "Leonel Ríos",
@@ -685,7 +957,9 @@
             {
               "name": "Nicolás Iñiguez",
               "role": "Ayudante de campo",
-              "status": "Registro 2026 · continuidad 2027 pendiente"
+              "status": "Registro 2026 · continuidad 2027 pendiente",
+              "photo": "https://elciudadano.com.ar/download/multimedia.normal.bcabb6459a649746.5061672032305f6e6f726d616c2e77656270.webp",
+              "photoSource": "https://elciudadano.com.ar/contenido/7268/de-pasar-toda-una-vida-en-canuelas-al-banco-de-un-club-grande-como-independiente"
             },
             {
               "name": "J. Bevilacqua",
@@ -703,7 +977,12 @@
               "role": "DT del registro 2026",
               "status": "Pasa a Reserva según información publicada",
               "photo": "https://www.soloascenso.com.ar/Noticias/nzylberberg.jpg",
-              "photoSource": "https://www.soloascenso.com.ar/notas/deportivo-laferrere/el-marron-tiene-nuevo-entrenador-para-lo-que-viene/204138"
+              "photoSource": "https://www.soloascenso.com.ar/notas/deportivo-laferrere/el-marron-tiene-nuevo-entrenador-para-lo-que-viene/204138",
+              "photoCrop": [
+                50,
+                39,
+                50
+              ]
             },
             {
               "name": "Cristian Menín",
@@ -750,7 +1029,14 @@
             {
               "name": "Marcos Pizzorno",
               "role": "Director técnico",
-              "status": "Registro 2026 · continuidad 2027 pendiente"
+              "status": "Registro 2026 · continuidad 2027 pendiente",
+              "photo": "https://elequipo-deportea.com/wp-content/uploads/2026/12/IMG_1258.jpg",
+              "photoSource": "https://elequipo-deportea.com/2026/12/09/entrenadores-que-ensenan-sobre-futbol-y-vida-en-el-futbol-infantojuvenil/",
+              "photoCrop": [
+                57,
+                24,
+                24
+              ]
             },
             {
               "name": "E. Tabone",
@@ -890,6 +1176,11 @@
             {
               "name": "Pendiente de confirmación",
               "role": "Nuevo director técnico 2027"
+            },
+            {
+              "name": "Guido Ferrero",
+              "role": "Ayudante de campo",
+              "status": "Listado oficial de inicio de 2026 · continuidad 2027 pendiente"
             },
             {
               "name": "Gabriel Bolo",
@@ -1118,6 +1409,10 @@
         {
           "label": "Reglamento AFA Infantil 2026",
           "url": "https://assets1.afa.com.ar/2025/LEA-2026/ABRIL/Boletin-Especial-6875---Reglamento-de-los-Campeonatos-de-Futbol-Infantil-2026.pdf"
+        },
+        {
+          "label": "Nómina CT Futsal masculino 2026",
+          "url": "https://clubaindependiente.com.ar/futbol/futsal/noticias/1770131215_se-renovaron-los-objetivos"
         }
       ]
     },
@@ -1300,14 +1595,14 @@
             {
               "name": "Gabriel Ramírez",
               "role": "Entrenador",
-              "status": "Antecedente 2023 · vigencia no confirmada"
+              "status": "DT corroborado en Liga de Honor, agosto 2026 · continuidad 2027 pendiente"
             },
             {
               "name": "Daniel Poggi",
               "role": "Asistente",
               "status": "Antecedente 2023 · vigencia no confirmada",
-              "photo": "https://eterdigital.com.ar/wp-content/uploads/2019/06/img_20190520_110925594_3.jpg",
-              "photoSource": "https://eterdigital.com.ar/daniel-poggi-clasificar-a-tokio-2020-es-un-deseo-muy-lejano-nuestro-objetivo-es-un-podio-en-los-panamericanos/"
+              "photo": "https://a06424bc41.clvaw-cdnwnd.com/c5ccda481f390fb7a018d8d45912f19d/200001264-3e3ca3e3cc/baixa.jpeg?ph=a06424bc41",
+              "photoSource": "https://www.biwpa.com/es/coaches-institute/courses/"
             },
             {
               "name": "Guido Poggi",
@@ -1576,6 +1871,10 @@
         {
           "label": "Oferta deportiva 2026",
           "url": "https://clubaindependiente.com.ar/institucion/polideportivo/noticias/1770857791_los-deportes-se-renuevan"
+        },
+        {
+          "label": "Waterpolo DT y equipo agosto 2026",
+          "url": "https://www.unosantafe.com.ar/ovacion/regatas-santa-fe-consiguio-festejar-como-visitante-buenos-aires-n10274383.html/amp"
         }
       ]
     },
@@ -1632,7 +1931,12 @@
               "name": "Juan Cruz Filgueira",
               "role": "Secretario de Promoción y Comercialización de Imagen Institucional",
               "photo": "https://youthfootballamericas.insportseurolatam.com/wp-content/uploads/2020/11/YFS-Juan-Cruz-Filgueira.png",
-              "photoSource": "https://youthfootballamericas.insportseurolatam.com/"
+              "photoSource": "https://youthfootballamericas.insportseurolatam.com/",
+              "photoCrop": [
+                49,
+                31,
+                66
+              ]
             },
             {
               "name": "Juan José Morelli",
@@ -1748,6 +2052,1663 @@
         {
           "label": "Autoridades del club",
           "url": "https://clubaindependiente.com.ar/institucion/autoridades"
+        }
+      ]
+    },
+    {
+      "title": "Deportistas por disciplina",
+      "description": "Nóminas oficiales y registros de competencias del club. Cuando solo se dispone de una convocatoria o participación, se indican fecha y alcance. No implica que las listas sean planteles definitivos para 2027.",
+      "sections": [
+        {
+          "title": "Fútbol masculino · Reserva",
+          "description": "Nómina que publica el sitio oficial del club (diciembre de 2026), con registros que podrían estar desactualizados. Se distinguen los pases y préstamos informados; no se presentó aún el plantel 2027.",
+          "people": [
+            {
+              "name": "Joaquín Blázquez",
+              "role": "Arquero",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/01_blazquez_joaquin.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Mateo Morro",
+              "role": "Arquero",
+              "status": "Préstamo a Laferrere informado",
+              "transfer": "outgoing",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/1._morro.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateomorro",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Lucas Ignacio Lavagnino",
+              "role": "Arquero",
+              "status": "Rescisión y salida a Valladolid informadas",
+              "transfer": "outgoing",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/1._lavagnino.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/reserva/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Matías Gabriel Molina",
+              "role": "Arquero",
+              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/12/matias-molina-independiente-696x464.jpeg",
+              "photoSource": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-matias-molina/",
+              "photoCrop": [
+                47,
+                24,
+                30
+              ]
+            },
+            {
+              "name": "Juan Miguel Arrayago",
+              "role": "Defensor",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/35_arrayago_juan.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Luciano Barros Ayala",
+              "role": "Defensor",
+              "status": "Salida a Plaza Colonia informada",
+              "transfer": "outgoing",
+              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2025/12/luciano-barros-ayala-firma-independiente-696x391.jpeg",
+              "photoSource": "https://locoxelrojo.com/independiente/2025/12/05/primer-contrato-para-luciano-barros-ayala/",
+              "photoCrop": [
+                50,
+                29,
+                28
+              ]
+            },
+            {
+              "name": "Gonzalo Enzo Bordón",
+              "role": "Defensor",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/1000460961.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Tiziano Gabriel Chamma",
+              "role": "Defensor"
+            },
+            {
+              "name": "Fernando Nicolás Closter",
+              "role": "Defensor",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/21_closter_fernando.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Jonathan De Irastorza",
+              "role": "Defensor",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/03_de_irastorza_jonathan.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Nicolás Garrido Aparicio",
+              "role": "Defensor",
+              "status": "Salida a Central Córdoba informada",
+              "transfer": "outgoing",
+              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2025/12/nicolas-garrido-firma-independiente-696x391.jpeg",
+              "photoSource": "https://locoxelrojo.com/independiente/"
+            },
+            {
+              "name": "Bautista Ezequiel González",
+              "role": "Defensor",
+              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/10/Bautista-Gonzalez-renovacion-contrato-2028-Independiente-696x463.jpg",
+              "photoSource": "https://locoxelrojo.com/independiente/",
+              "photoCrop": [
+                42,
+                25,
+                34
+              ]
+            },
+            {
+              "name": "Ramiro Martino",
+              "role": "Defensor",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/39_martino_ramiro.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Joshua Guillermo Velardez",
+              "role": "Defensor",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/40_velardez_joshua.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Matheo Benítez Machuca",
+              "role": "Mediocampista",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/15_benitez_machuca_matheo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "José Miguel Buralli Torales",
+              "role": "Mediocampista"
+            },
+            {
+              "name": "Facundo Lionel Cruz",
+              "role": "Mediocampista",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/20_cruz_facundo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Mirko Iván Díaz",
+              "role": "Mediocampista",
+              "status": "Salida a Juventud Las Piedras informada",
+              "transfer": "outgoing",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/1._mirko.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/reserva/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Julián Folini Palacios",
+              "role": "Mediocampista"
+            },
+            {
+              "name": "Thiago Mastrolorenzo",
+              "role": "Mediocampista",
+              "photo": "https://clubaindependiente.com.ar/img/plantel/2023/__26_mastrolorenzo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/reserva/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Ayrton Joel Medina",
+              "role": "Mediocampista",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/37_medina_facundo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                51,
+                29,
+                46
+              ]
+            },
+            {
+              "name": "Tomás Parmo",
+              "role": "Mediocampista",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/30._parmo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasparmo",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Santiago Varela",
+              "role": "Mediocampista"
+            },
+            {
+              "name": "Thiago Alvez",
+              "role": "Delantero",
+              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/10/Thiago-Alvez-renovacion-contrato-2028-Independiente-696x463.jpg",
+              "photoSource": "https://locoxelrojo.com/independiente/",
+              "photoCrop": [
+                44,
+                34,
+                25
+              ]
+            },
+            {
+              "name": "Simón Bodnar",
+              "role": "Delantero",
+              "photo": "https://media.tycsports.com/files/2026/09/24/990485/simon-bodnar-independiente-hungria_w862.webp",
+              "photoSource": "https://www.tycsports.com/independiente/simon-bodnar-independiente-historia-hungria-videojuego-id762855.html",
+              "photoCrop": [
+                50,
+                23,
+                46
+              ]
+            },
+            {
+              "name": "Santino Cirocco",
+              "role": "Delantero",
+              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/09/santino-cirocco-contrato-696x464.jpeg",
+              "photoSource": "https://locoxelrojo.com/independiente/",
+              "photoCrop": [
+                76,
+                32,
+                23
+              ]
+            },
+            {
+              "name": "Mathias De Las Carreras",
+              "role": "Delantero",
+              "photo": "https://pbs.twimg.com/media/HHLguIMWQAAIHEA.jpg",
+              "photoSource": "https://x.com/Independiente/status/2049947866777485779"
+            },
+            {
+              "name": "Diego Fleitas Vega",
+              "role": "Delantero",
+              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/09/diego-fleitas-firma-independiente-696x464.jpg",
+              "photoSource": "https://locoxelrojo.com/independiente/",
+              "photoCrop": [
+                48,
+                36,
+                34
+              ]
+            },
+            {
+              "name": "Leonel Alejandro Galván",
+              "role": "Delantero",
+              "photo": "https://www.infiernorojo.com/independiente/wp-content/uploads/2025/08/Leonel-Galvan-dimensiones.png",
+              "photoSource": "https://www.infiernorojo.com/independiente/gambetas-y-diablitos-leonel-galvan-llego-como-volante-pero-se-transformo-en-un-delantero-todoterreno/"
+            },
+            {
+              "name": "Horacio Nahuel Junco",
+              "role": "Delantero",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/25_junco_nahuel.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Josías Emanuel Palais",
+              "role": "Delantero",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/24_palais_josias.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Luciano Gael Palo",
+              "role": "Delantero"
+            },
+            {
+              "name": "Felipe Tempone",
+              "role": "Delantero",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/34_tempone_felipe.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Facundo Samuel Valdéz",
+              "role": "Delantero",
+              "status": "Salida a Boston River informada",
+              "transfer": "outgoing",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/18_valdez_facundo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/reserva/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Santino Viollaz",
+              "role": "Delantero",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/17_viollaz_santino.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Fútbol femenino · Primera",
+          "description": "Convocatoria del Clausura 2026 (25 de julio), no es la nómina completa ni confirma continuidad para 2027.",
+          "people": [
+            {
+              "name": "Morena Ochonga",
+              "role": "Arquera"
+            },
+            {
+              "name": "Andrea Utz",
+              "role": "Arquera"
+            },
+            {
+              "name": "Morena Albornoz",
+              "role": "Defensora"
+            },
+            {
+              "name": "Nuria Martínez",
+              "role": "Defensora"
+            },
+            {
+              "name": "Rocío Arrieta",
+              "role": "Defensora"
+            },
+            {
+              "name": "Iris Cardozo",
+              "role": "Defensora"
+            },
+            {
+              "name": "Gisela Alves",
+              "role": "Defensora"
+            },
+            {
+              "name": "Martina Bornia",
+              "role": "Defensora"
+            },
+            {
+              "name": "Selene Marzetti",
+              "role": "Mediocampista"
+            },
+            {
+              "name": "Abigail Romero",
+              "role": "Mediocampista"
+            },
+            {
+              "name": "Oriana Buscalia",
+              "role": "Mediocampista"
+            },
+            {
+              "name": "Ailén Sosa",
+              "role": "Mediocampista"
+            },
+            {
+              "name": "Camila Ochoa",
+              "role": "Mediocampista"
+            },
+            {
+              "name": "Mía Gamarra",
+              "role": "Mediocampista"
+            },
+            {
+              "name": "Fermina Franco",
+              "role": "Mediocampista"
+            },
+            {
+              "name": "Analía Leguizamón",
+              "role": "Delantera"
+            },
+            {
+              "name": "Oriana Villa",
+              "role": "Delantera"
+            },
+            {
+              "name": "Pía Álvarez",
+              "role": "Delantera"
+            },
+            {
+              "name": "Nayla Gallo",
+              "role": "Delantera"
+            },
+            {
+              "name": "Taína Fernández",
+              "role": "Delantera"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol Senior · +45",
+          "description": "Nómina informada al comienzo de la temporada (25/03/2026), sin confirmación de continuidad 2027.",
+          "people": [
+            {
+              "name": "Hernán Águila"
+            },
+            {
+              "name": "Mauricio Almada"
+            },
+            {
+              "name": "Eduardo Arriola"
+            },
+            {
+              "name": "Norberto Avellaneda"
+            },
+            {
+              "name": "Juan Ávila"
+            },
+            {
+              "name": "Sebastián Carrizo",
+              "photo": "https://elterritorio1.cdn.net.ar/252/elterritorio1/images/09/59/95908_a6ee9e0a159e9ad5d533a075a0fb0e23d679397067cfe2288507a35404feac22/md.webp",
+              "photoSource": "https://www.elterritorio.com.ar/noticias/2010/01/15/215217-carrizo-franjeado"
+            },
+            {
+              "name": "Horacio Chiorazzo"
+            },
+            {
+              "name": "René Coronel"
+            },
+            {
+              "name": "Claudio Graf",
+              "photo": "https://politicadelsur.com/uploads/noticias/5/2020/04/20200416205805_claudio-graf.jpg",
+              "photoSource": "https://politicadelsur.com/nota/58956/claudio-graf--los-dos-anos-en-independiente-marcaron-mi-carrera--ahi-empece-a-despegar/"
+            },
+            {
+              "name": "Jorge Martínez"
+            },
+            {
+              "name": "Marcelo Morales"
+            },
+            {
+              "name": "Fernando Núñez"
+            },
+            {
+              "name": "Gustavo Núñez"
+            },
+            {
+              "name": "Leonardo Pekarnik",
+              "photo": "https://enunabaldosa.com/wp-content/uploads/2015/06/pekarnik.jpg?w=520",
+              "photoSource": "https://enunabaldosa.com/2007/07/02/pekarnik-leonardo/"
+            },
+            {
+              "name": "Ramón Penayo"
+            },
+            {
+              "name": "Diego Prado"
+            },
+            {
+              "name": "Livio Prieto",
+              "photo": "https://www.infobae.com/resizer/v2/6Y5RC3CRRBCCXL7DPUMWAKPHLY.jpg?auth=609bd4f533ca1f72880377727b2a1793e85ffef82c442ea4f7a8bb8e11834b28&height=675&quality=85&smart=true&width=1200",
+              "photoSource": "https://www.infobae.com/deportes/2020/05/04/lo-descubrio-pekerman-a-los-15-anos-le-hizo-un-cano-emblematico-a-battaglia-y-una-lesion-que-lo-margino-del-mundial-marco-su-vida-livio-prieto-la-otra-cara-de-ser-una-promesa/"
+            },
+            {
+              "name": "Gabriel Ramón"
+            },
+            {
+              "name": "Leonel Ríos",
+              "photo": "https://media.c5n.com/p/a84002776f28f9a9085dc9e0f68db1e2/adjuntos/326/imagenes/000/298/0000298735/790x0/smart/toti-rios.jpeg",
+              "photoSource": "https://www.c5n.com/deportes/el-futbolista-que-salio-campeon-independiente-jugo-europa-y-ahora-vende-hamburguesas-n179391"
+            },
+            {
+              "name": "Nicolás Roitman"
+            },
+            {
+              "name": "Juan Serrizuela",
+              "photo": "https://pasiongranate.com.ar/wp-content/uploads/2025/10/SERRIZUELA-JUAN-JOSE.webp",
+              "photoSource": "https://pasiongranate.com.ar/serrizuela-juan-jose/"
+            },
+            {
+              "name": "Hernán Valles"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol Senior · +35",
+          "description": "Nómina informada al comienzo de la temporada (25/03/2026), sin confirmación de continuidad 2027.",
+          "people": [
+            {
+              "name": "Sergio Agüero",
+              "photo": "https://media.minutouno.com/p/07cc8fa03964aa2dd43f5c30fe5988ef/adjuntos/150/imagenes/025/479/0025479057/610x0/smart/kun-aguero-la-nueva-camiseta-titular-puma-independiente-2013-que-se-estrenara-este-domingo-1png.png",
+              "photoSource": "https://www.minutouno.com/deportes/independiente/el-kun-aguero-modelo-la-nueva-camiseta-n297720"
+            },
+            {
+              "name": "Ignacio Barcia"
+            },
+            {
+              "name": "Lucas Berns"
+            },
+            {
+              "name": "Sebastián Carrizo",
+              "photo": "https://elterritorio1.cdn.net.ar/252/elterritorio1/images/09/59/95908_a6ee9e0a159e9ad5d533a075a0fb0e23d679397067cfe2288507a35404feac22/md.webp",
+              "photoSource": "https://www.elterritorio.com.ar/noticias/2010/01/15/215217-carrizo-franjeado"
+            },
+            {
+              "name": "Gino Clara"
+            },
+            {
+              "name": "Rodrigo Díaz",
+              "photo": "https://tntsports.cl/__export/1576074495393/sites/cdfchile/img/2019/12/11/rengodiaz1.jpg_1236303636.jpg",
+              "photoSource": "https://tntsports.cl/nacional/Rodrigo-Rengo-Diaz-se-retiro-tras-20-anos-de-carrera-20191211-0012.html"
+            },
+            {
+              "name": "Claudio Graf",
+              "photo": "https://politicadelsur.com/uploads/noticias/5/2020/04/20200416205805_claudio-graf.jpg",
+              "photoSource": "https://politicadelsur.com/nota/58956/claudio-graf--los-dos-anos-en-independiente-marcaron-mi-carrera--ahi-empece-a-despegar/"
+            },
+            {
+              "name": "Ariel Horonoz"
+            },
+            {
+              "name": "Maximiliano Maglione"
+            },
+            {
+              "name": "Rodrigo Malbernat"
+            },
+            {
+              "name": "Jorge Martínez"
+            },
+            {
+              "name": "Brian Nieva",
+              "photo": "https://media.tycsports.com/files/2023/12/30/660514/brian-nieva-independiente_1440x810_wmk.webp",
+              "photoSource": "https://www.tycsports.com/independiente/brian-nieva-goleador-independiente-fabrica-de-pastas-id555752.html"
+            },
+            {
+              "name": "Leonardo Pekarnik",
+              "photo": "https://enunabaldosa.com/wp-content/uploads/2015/06/pekarnik.jpg?w=520",
+              "photoSource": "https://enunabaldosa.com/2007/07/02/pekarnik-leonardo/"
+            },
+            {
+              "name": "Livio Prieto",
+              "photo": "https://www.infobae.com/resizer/v2/6Y5RC3CRRBCCXL7DPUMWAKPHLY.jpg?auth=609bd4f533ca1f72880377727b2a1793e85ffef82c442ea4f7a8bb8e11834b28&height=675&quality=85&smart=true&width=1200",
+              "photoSource": "https://www.infobae.com/deportes/2020/05/04/lo-descubrio-pekerman-a-los-15-anos-le-hizo-un-cano-emblematico-a-battaglia-y-una-lesion-que-lo-margino-del-mundial-marco-su-vida-livio-prieto-la-otra-cara-de-ser-una-promesa/"
+            },
+            {
+              "name": "Leonel Ríos",
+              "photo": "https://media.c5n.com/p/a84002776f28f9a9085dc9e0f68db1e2/adjuntos/326/imagenes/000/298/0000298735/790x0/smart/toti-rios.jpeg",
+              "photoSource": "https://www.c5n.com/deportes/el-futbolista-que-salio-campeon-independiente-jugo-europa-y-ahora-vende-hamburguesas-n179391"
+            },
+            {
+              "name": "Ariel Roperti"
+            },
+            {
+              "name": "Juan Sánchez Miño",
+              "photo": "https://media.tycsports.com/files/2020/09/29/122760/sanchez-mino.jpg",
+              "photoSource": "https://www.tycsports.com/independiente/sanchez-mino-se-despidio-de-independiente-en-sus-redes-sociales-20200929.html",
+              "photoCrop": [
+                50,
+                21,
+                42
+              ]
+            },
+            {
+              "name": "Alan Silva"
+            },
+            {
+              "name": "Emiliano Tabone"
+            },
+            {
+              "name": "Juan Tissera"
+            },
+            {
+              "name": "Marcos Vallejo"
+            },
+            {
+              "name": "Maximiliano Vallejo",
+              "photo": "https://enunabaldosa.com/wp-content/uploads/2015/06/vallejosmaximiliano.jpg?w=520",
+              "photoSource": "https://enunabaldosa.com/2006/07/27/vallejo-maximiliano/"
+            },
+            {
+              "name": "Demián Varela"
+            },
+            {
+              "name": "Mariano Viola"
+            },
+            {
+              "name": "Josué Ayala",
+              "photo": "https://elonce-media.elonce.com/fotos-super/2020/08/13/o_1597334614.jpg",
+              "photoSource": "https://www.elonce.com/deportes/josun-ayala-es-el-candidato-para-ser-el-nuevo-arquero-de-patronato.htm"
+            },
+            {
+              "name": "Fabián Bordagaray",
+              "photo": "https://media.sanjuan8.com/p/cc0442a5c15518072c7b0d72e8435a42/adjuntos/303/imagenes/007/638/0007638715/0016077513jpg.jpg",
+              "photoSource": "https://www.sanjuan8.com/fabian-bordagaray-se-convirtio-el-primer-refuerzo-river-n1110549"
+            },
+            {
+              "name": "Tomás De Vicenti"
+            },
+            {
+              "name": "Ignacio Lachalde"
+            },
+            {
+              "name": "Sebastián Martínez"
+            },
+            {
+              "name": "Gabriel Méndez"
+            },
+            {
+              "name": "Santiago Villafañe",
+              "photo": "https://media.tycsports.com/files/2021/05/10/279924/surgio-de-boca-y-dejo-el-futbol-para-acompanar-a-su-familia-mi-sueno-es-que-mi-hijo-pueda-tener-una-vida-lo-mas-normal-posible_862x485.jpg",
+              "photoSource": "https://www.tycsports.com/primera-c/boca-villafane-jj-urquiza-familia-id341054.html"
+            }
+          ]
+        },
+        {
+          "title": "Futsal femenino · Primera",
+          "description": "Nómina oficial del 12/11/2026. El plantel 2027 aún no fue confirmado.",
+          "people": [
+            {
+              "name": "María Belén Alonso",
+              "number": "2",
+              "role": "Pívot"
+            },
+            {
+              "name": "Candela Moya",
+              "number": "4",
+              "role": "Cierre"
+            },
+            {
+              "name": "Milagros Cabaña",
+              "number": "6",
+              "role": "Cierre"
+            },
+            {
+              "name": "Daniela Panguinao",
+              "number": "7",
+              "role": "Cierre"
+            },
+            {
+              "name": "Mariel Rodríguez",
+              "number": "8",
+              "role": "Ala"
+            },
+            {
+              "name": "Anny Lemes Porto",
+              "number": "9",
+              "role": "Pívot"
+            },
+            {
+              "name": "Daniela Bianco",
+              "number": "10",
+              "role": "Pívot"
+            },
+            {
+              "name": "Melany Correa",
+              "number": "11",
+              "role": "Ala"
+            },
+            {
+              "name": "Victoria Cabrera Castro",
+              "number": "12",
+              "role": "Pívot"
+            },
+            {
+              "name": "Daniela Richter",
+              "number": "13",
+              "role": "Arquera"
+            },
+            {
+              "name": "Camila Saracho",
+              "number": "14",
+              "role": "Ala"
+            },
+            {
+              "name": "Martina Brey",
+              "number": "15",
+              "role": "Ala"
+            },
+            {
+              "name": "Abril Nutkiewicz",
+              "number": "16",
+              "role": "Ala"
+            },
+            {
+              "name": "Morena Pérez",
+              "number": "18",
+              "role": "Pívot"
+            },
+            {
+              "name": "Evelyn Fernández",
+              "number": "25",
+              "role": "Arquera"
+            }
+          ]
+        },
+        {
+          "title": "Futsal masculino · Primera",
+          "description": "Plantel oficial de inicio de temporada (03/02/2026), con movimientos informados durante el año. No es el plantel confirmado para 2027.",
+          "people": [
+            {
+              "name": "Enzo Zorrilla",
+              "role": "Arquero"
+            },
+            {
+              "name": "Joaquín Mardones",
+              "role": "Arquero",
+              "status": "Salida en noviembre de 2026",
+              "transfer": "outgoing"
+            },
+            {
+              "name": "Alejandro Aunchayna",
+              "role": "Cierre"
+            },
+            {
+              "name": "Facundo Bonari",
+              "role": "Cierre"
+            },
+            {
+              "name": "Martín Giménez",
+              "role": "Cierre"
+            },
+            {
+              "name": "Renzo Feito",
+              "role": "Ala"
+            },
+            {
+              "name": "Camilo García Barreto",
+              "role": "Ala"
+            },
+            {
+              "name": "Facundo Gassmann",
+              "role": "Ala"
+            },
+            {
+              "name": "Mateo Flores Iengo",
+              "role": "Ala"
+            },
+            {
+              "name": "Biagio Russo",
+              "role": "Ala"
+            },
+            {
+              "name": "Gonzalo Alarcón",
+              "role": "Ala"
+            },
+            {
+              "name": "Santino Paganini",
+              "role": "Ala"
+            },
+            {
+              "name": "Oscar Fernández",
+              "role": "Pívot"
+            },
+            {
+              "name": "Tomás Fernández",
+              "role": "Pívot"
+            },
+            {
+              "name": "Gabriel Martínez",
+              "role": "Pívot",
+              "status": "Salida en junio de 2026",
+              "transfer": "outgoing"
+            },
+            {
+              "name": "Nicolás Martínez",
+              "role": "Pívot"
+            },
+            {
+              "name": "Luciano Gallardo",
+              "role": "Pívot"
+            },
+            {
+              "name": "Tomás Pescio",
+              "status": "Incorporado durante 2026",
+              "note": "Participación en crónica oficial de noviembre."
+            }
+          ]
+        },
+        {
+          "title": "Básquet masculino · Liga Metro",
+          "description": "Jugadores con actividad registrada en FeBAMBA 2026. Dorsales de esa competencia.",
+          "people": [
+            {
+              "name": "Francisco Tomás Vázquez",
+              "number": "9",
+              "photo": "https://www.argentina.basketball/fotos/318422?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "César Sebastián Chaine",
+              "number": "15",
+              "photo": "https://www.argentina.basketball/fotos/386281?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Tomás Celli",
+              "number": "10"
+            },
+            {
+              "name": "Mauro Franchino",
+              "number": "12",
+              "photo": "https://www.argentina.basketball/fotos/224984",
+              "photoSource": "https://www.argentina.basketball/liga-federal/jugador/94593/224984/franchino-mauro"
+            },
+            {
+              "name": "Juan Pablo Corbera",
+              "number": "8"
+            },
+            {
+              "name": "Facundo Escobar",
+              "number": "13"
+            },
+            {
+              "name": "Ayrton Valdivieso",
+              "number": "7"
+            },
+            {
+              "name": "Juan Valentín Bueno",
+              "number": "19",
+              "photo": "https://www.argentina.basketball/fotos/387471?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Juan Martín Aguas",
+              "number": "11",
+              "photo": "https://www.argentina.basketball/fotos/386280?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Matías Stachiotti",
+              "number": "4",
+              "photo": "https://www.argentina.basketball/fotos/386283?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Lucas Ariel Alonso",
+              "number": "16"
+            },
+            {
+              "name": "Agustín Mastrofilippo",
+              "number": "5",
+              "photo": "https://www.argentina.basketball/fotos/39058?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Miguelangel Eduardo Padilla Guedez",
+              "number": "6"
+            },
+            {
+              "name": "Tobías Ezequiel Polo",
+              "number": "14"
+            }
+          ]
+        },
+        {
+          "title": "Básquet masculino · Mayores",
+          "description": "Jugadores con actividad registrada en FeBAMBA 2026; no se publican dorsales variables.",
+          "people": [
+            {
+              "name": "Luka Benicio Skliar",
+              "photo": "https://www.argentina.basketball/fotos/386282?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Juan Valentín Bueno",
+              "photo": "https://www.argentina.basketball/fotos/387471?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Román Hernán Córdoba Sánchez"
+            },
+            {
+              "name": "Miguelangel Eduardo Padilla Guedez"
+            },
+            {
+              "name": "Santiago Mastrofilippo"
+            },
+            {
+              "name": "Lucas Ariel Alonso"
+            },
+            {
+              "name": "Tobías Ezequiel Polo"
+            },
+            {
+              "name": "Milo Slafer Spritz",
+              "photo": "https://www.argentina.basketball/fotos/387472?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Santiago Juan Briola",
+              "photo": "https://www.argentina.basketball/fotos/71787?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Agustín Mastrofilippo",
+              "photo": "https://www.argentina.basketball/fotos/39058?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Eros Cristian Quimey Rodríguez Sosa"
+            },
+            {
+              "name": "Julián Agustín Dittlof",
+              "photo": "https://www.argentina.basketball/fotos/387237?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/v2FwHla5qAG2rXazmlQa93XKfhPY-itlh4XFxrNOKyQHKVKbhAgndtAA%3D%3D/independiente-avellaneda-vs-midland"
+            },
+            {
+              "name": "Pablo Martín Muños"
+            },
+            {
+              "name": "Facundo Vera"
+            },
+            {
+              "name": "Andrés Mansilla"
+            },
+            {
+              "name": "Lucas Nahuel Zampieri"
+            },
+            {
+              "name": "Sebastián Agustín Funes",
+              "photo": "https://www.argentina.basketball/fotos/74025?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/v2FwHla5qAG2rXazmlQa93XKfhPY-itlh4XFxrNOKyQHKVKbhAgndtAA%3D%3D/independiente-avellaneda-vs-midland"
+            },
+            {
+              "name": "Antonio Joaquín Irigoyen"
+            },
+            {
+              "name": "Emiliano Thiago Pollarolo"
+            },
+            {
+              "name": "Fidel Salvador Cosentino"
+            },
+            {
+              "name": "Aldo Nair Franco Aguilera"
+            },
+            {
+              "name": "Francisco León Barrere Rañal"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Superiores",
+          "description": "Planilla FMV del 13/11/2026 (Segunda); dorsales de ese encuentro, no del plantel definitivo.",
+          "people": [
+            {
+              "name": "María José Godas Willems",
+              "number": "1"
+            },
+            {
+              "name": "Paloma Caligiuri",
+              "number": "2",
+              "role": "Líbero"
+            },
+            {
+              "name": "Lourdes Abril Ramírez Grassi",
+              "number": "3"
+            },
+            {
+              "name": "Ana Brenda Ñamo Changa",
+              "number": "4"
+            },
+            {
+              "name": "Pilar Estefanía López",
+              "number": "6"
+            },
+            {
+              "name": "Malena Irina Gorga",
+              "number": "7",
+              "role": "Capitana"
+            },
+            {
+              "name": "María De Simone Leguizamón",
+              "number": "8"
+            },
+            {
+              "name": "Valentina Gutiérrez",
+              "number": "9"
+            },
+            {
+              "name": "Belén Abigail Moreno",
+              "number": "10"
+            },
+            {
+              "name": "Luna Ariadna Ferrera",
+              "number": "12"
+            },
+            {
+              "name": "Camila Straface",
+              "number": "14"
+            },
+            {
+              "name": "Lucila Maira Acilu",
+              "number": "15"
+            },
+            {
+              "name": "Andrea Celeste Cattena",
+              "number": "18",
+              "role": "Líbero"
+            },
+            {
+              "name": "Alma Isabella Villafañe",
+              "number": "28"
+            }
+          ]
+        },
+        {
+          "title": "Vóley femenino · Superiores B",
+          "description": "Planilla FMV del 23/11/2026 (octavos); dorsales del encuentro.",
+          "people": [
+            {
+              "name": "Valentina Martínez",
+              "number": "1"
+            },
+            {
+              "name": "Mailén Roa",
+              "number": "2"
+            },
+            {
+              "name": "Célica Mariel Borraz",
+              "number": "4"
+            },
+            {
+              "name": "María Paula Garofalo",
+              "number": "5"
+            },
+            {
+              "name": "Abril Rocío Debelli",
+              "number": "6"
+            },
+            {
+              "name": "Brenda Sofía Pérez Bustios",
+              "number": "7"
+            },
+            {
+              "name": "Daiana Gabriela Carranza",
+              "number": "8",
+              "role": "Líbero"
+            },
+            {
+              "name": "Silvia Mariela Juárez",
+              "number": "9"
+            },
+            {
+              "name": "María Stephanie Cabrera",
+              "number": "10"
+            },
+            {
+              "name": "María Jimena Savarte",
+              "number": "11"
+            },
+            {
+              "name": "Roxana Monzón",
+              "number": "12"
+            },
+            {
+              "name": "Bárbara Sabrina Rojas",
+              "number": "13",
+              "role": "Capitana"
+            },
+            {
+              "name": "Pilar Jara",
+              "number": "15"
+            },
+            {
+              "name": "Priscila Lucero",
+              "number": "23",
+              "role": "Líbero"
+            }
+          ]
+        },
+        {
+          "title": "Waterpolo masculino · Liga de Honor",
+          "description": "Alineación registrada vs. Regatas Santa Fe (10/08/2026); no constituye el plantel completo.",
+          "people": [
+            {
+              "name": "Santiago Ventoso"
+            },
+            {
+              "name": "Benjamín Dyachenko"
+            },
+            {
+              "name": "Tomás Núñez"
+            },
+            {
+              "name": "Tomás Poggi"
+            },
+            {
+              "name": "Joaquín Etchagaray"
+            },
+            {
+              "name": "Cristian Malnero"
+            },
+            {
+              "name": "Guido Poggi",
+              "photo": "https://resources.fina.org/photo-resources/2024/05/20/abf0cbc6-7d39-4c6e-bc4e-0508890bb2ba/fb684f5a-9ae7-4722-8541-793007480aa1?width=350",
+              "photoSource": "https://www.worldaquatics.com/athletes/1057864/guido-poggi"
+            },
+            {
+              "name": "Matías Carballo"
+            },
+            {
+              "name": "Thiago Antunes"
+            },
+            {
+              "name": "Valentín Parrone"
+            },
+            {
+              "name": "Gonzalo Mecozzi"
+            },
+            {
+              "name": "Manuel Santos"
+            },
+            {
+              "name": "Gianluca Zupone"
+            }
+          ]
+        },
+        {
+          "title": "Natación paralímpica",
+          "description": "Representantes de CAI en los Parasuramericanos Valledupar 2026.",
+          "people": [
+            {
+              "name": "Analuz Pellitero",
+              "role": "S11 / SM11 / SB11",
+              "photo": "https://www.paralympic.org/sites/default/files/styles/image_crop_1_1_200x200_/public/athlete_sdms_image/20144-Analuz%20Pellitero%20photo.jpg?itok=dsWObxCT",
+              "photoSource": "https://www.paralympic.org/athletes/analuz-pellitero"
+            },
+            {
+              "name": "Leandro Ferreiro",
+              "role": "S6 / SB5"
+            }
+          ]
+        },
+        {
+          "title": "Ajedrez",
+          "description": "Representante identificado en torneo de biblioteca (mayo 2026); nómina completa no publicada.",
+          "people": [
+            {
+              "name": "Luis Ramos de la Cruz"
+            }
+          ]
+        },
+        {
+          "title": "Tiro con arco · participantes y medallistas",
+          "description": "Competencias de 2026: torneo inaugural, homologatorio Field y registro Ianseo 08/03/2026. No es una nómina exhaustiva.",
+          "people": [
+            {
+              "name": "Pablo Jonte",
+              "role": "Medallista torneo inaugural",
+              "photo": "https://infociudad.com.ar/wp-content/uploads/2024/10/pablo-jonte-arqueria.png",
+              "photoSource": "https://infociudad.com.ar/actualidad/pablo-jonte-en-el-mundial-de-arqueria-en-eslovenia/"
+            },
+            {
+              "name": "Marcos Kraft",
+              "role": "Medallista",
+              "photo": "https://liga3d.com/img/equipo/marcos.jpg",
+              "photoSource": "https://liga3d.com/nosotros",
+              "photoCrop": [
+                60,
+                25,
+                53
+              ]
+            },
+            {
+              "name": "Gastón Alfredo Sonego",
+              "role": "Raso Escuela 80"
+            },
+            {
+              "name": "Pablo Rosales",
+              "role": "Oro AMBHR"
+            },
+            {
+              "name": "Charly Garaventa",
+              "role": "Plata AMBHR"
+            },
+            {
+              "name": "Marianela Sofía Berdote",
+              "role": "Raso Escuela 60"
+            },
+            {
+              "name": "María Emilia Cardama",
+              "role": "Raso Senior Femenino"
+            },
+            {
+              "name": "Millaray Bogarin",
+              "role": "Longbow Escuela 80"
+            },
+            {
+              "name": "Candela La Rocca",
+              "role": "Tradicional Escuela 80"
+            },
+            {
+              "name": "Hugo Alfredo Escobar",
+              "role": "Tradicional Escuela 80"
+            },
+            {
+              "name": "Walter Herrero",
+              "role": "Tradicional Escuela 80"
+            },
+            {
+              "name": "Gustavo Daniel Bogarin",
+              "role": "Longbow Masculino Senior"
+            },
+            {
+              "name": "Marianela Elizabeth Cardama",
+              "role": "Recurvo Femenino Senior"
+            }
+          ]
+        },
+        {
+          "title": "Tenis · Damas Libres Primera A",
+          "description": "Lista de buena fe de la Asociación Argentina de Tenis, temporada 2026.",
+          "people": [
+            {
+              "name": "Maitén Garay"
+            },
+            {
+              "name": "Betina Buris",
+              "role": "Capitán/a de la lista"
+            },
+            {
+              "name": "Paula Corbalán"
+            },
+            {
+              "name": "Katherine Ziyi Gao"
+            },
+            {
+              "name": "María del Rosario Paso Díaz"
+            },
+            {
+              "name": "María Florencia Rivolta"
+            },
+            {
+              "name": "Analía López"
+            },
+            {
+              "name": "Elizabeth Jimena Caamaño"
+            },
+            {
+              "name": "Daniela Verónica Menéndez"
+            },
+            {
+              "name": "Jesica Liliana Michelini"
+            }
+          ]
+        },
+        {
+          "title": "Tenis · Caballeros +19 Primera A",
+          "description": "Lista de buena fe de la Asociación Argentina de Tenis, temporada 2026.",
+          "people": [
+            {
+              "name": "Agustín Visokolskis"
+            },
+            {
+              "name": "Damián Iturriaga"
+            },
+            {
+              "name": "Juan Ignac. Centurión Delvalle"
+            },
+            {
+              "name": "Walter Bringas"
+            },
+            {
+              "name": "Facundo Manuel Couso"
+            },
+            {
+              "name": "Yannick Aaron Nil Barbieri"
+            },
+            {
+              "name": "Valentín Oscar Aniceto"
+            },
+            {
+              "name": "Francisco Bazán",
+              "role": "Capitán/a de la lista"
+            },
+            {
+              "name": "Tomás Elías Zimmermann"
+            },
+            {
+              "name": "Martín Scott"
+            }
+          ]
+        },
+        {
+          "title": "Tenis · Caballeros Libres Intermedia A",
+          "description": "Lista de buena fe de la Asociación Argentina de Tenis, temporada 2026.",
+          "people": [
+            {
+              "name": "Agustín Visokolskis"
+            },
+            {
+              "name": "Damián Iturriaga"
+            },
+            {
+              "name": "Juan Ignac. Centurión Delvalle"
+            },
+            {
+              "name": "Walter Bringas"
+            },
+            {
+              "name": "Facundo Manuel Couso"
+            },
+            {
+              "name": "Valentín Oscar Aniceto"
+            },
+            {
+              "name": "Francisco Bazán",
+              "role": "Capitán/a de la lista"
+            },
+            {
+              "name": "Tomás Elías Zimmermann"
+            }
+          ]
+        },
+        {
+          "title": "Tenis · Caballeros +40 Segunda",
+          "description": "Lista de buena fe AAT 2026; no implica continuidad 2027.",
+          "people": [
+            {
+              "name": "Ariel Gustavo Romero"
+            },
+            {
+              "name": "Walter Bringas"
+            },
+            {
+              "name": "Adrián Gustavo Domínguez"
+            },
+            {
+              "name": "Cristian F. Leiva"
+            },
+            {
+              "name": "Darío Javier Arrúa"
+            },
+            {
+              "name": "Ramón Gabriel Leiva"
+            },
+            {
+              "name": "Mariano Fernández"
+            },
+            {
+              "name": "Rodrigo Frenzel"
+            },
+            {
+              "name": "Juan Ignacio Cocaro",
+              "role": "Capitán"
+            },
+            {
+              "name": "Caio Andre Restrivo Gomez"
+            },
+            {
+              "name": "Diego Fernando Guarino"
+            },
+            {
+              "name": "Víctor Omar Corsinte Quintero"
+            }
+          ]
+        },
+        {
+          "title": "Tenis · Caballeros Libres Cuarta",
+          "description": "Lista de buena fe AAT 2026 de la serie 23/08; no implica que todos hayan disputado los partidos.",
+          "people": [
+            {
+              "name": "Santiago Tomás Herner"
+            },
+            {
+              "name": "Juan Ignacio Raimundo Ormeño"
+            },
+            {
+              "name": "Sebastián Solla"
+            },
+            {
+              "name": "Alan García"
+            },
+            {
+              "name": "Agustín Lavolpe"
+            },
+            {
+              "name": "Ivo Tomás Celis Monasterio"
+            },
+            {
+              "name": "Ignacio Raddavero"
+            },
+            {
+              "name": "Juan Cruz Luis Facal"
+            },
+            {
+              "name": "Federico Alejo Llaneza"
+            },
+            {
+              "name": "Santiago Negretti"
+            },
+            {
+              "name": "Ciro Nicolás Giménez"
+            },
+            {
+              "name": "Julián Torrado"
+            },
+            {
+              "name": "Víctor Omar Corsinte Quintero"
+            },
+            {
+              "name": "Thomas Gonzalo Villalba"
+            }
+          ]
+        },
+        {
+          "title": "Patín artístico · deportista vinculada al club",
+          "description": "La fuente oficial identifica a Veljanovich como socia de Independiente y representante de Argentina; no acredita que integre un plantel federado de CAI.",
+          "people": [
+            {
+              "name": "Delfina Veljanovich",
+              "role": "Solo Dance femenino · medalla de bronce 2026",
+              "photo": "https://clubaindependiente.com.ar/img/noticias/2026/img_7291.jpeg",
+              "photoSource": "https://clubaindependiente.com.ar/deportes/patin/noticias/1790029755_una-diablita-en-el-podio",
+              "photoCrop": [
+                62,
+                35,
+                35
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Fútbol masculino · Inferiores AFA (Cuarta a Novena)",
+          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
+          "people": []
+        },
+        {
+          "title": "Fútbol femenino · Juveniles",
+          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
+          "people": []
+        },
+        {
+          "title": "Futsal · Divisiones formativas",
+          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
+          "people": []
+        },
+        {
+          "title": "Básquet femenino",
+          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
+          "people": []
+        },
+        {
+          "title": "Handball femenino y masculino",
+          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
+          "people": []
+        },
+        {
+          "title": "Natación convencional",
+          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
+          "people": []
+        },
+        {
+          "title": "Atletismo y running",
+          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
+          "people": []
+        },
+        {
+          "title": "Artes marciales y taekwondo",
+          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
+          "people": []
+        },
+        {
+          "title": "Gimnasia artística",
+          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
+          "people": []
+        },
+        {
+          "title": "Levantamiento de pesas",
+          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
+          "people": []
+        },
+        {
+          "title": "Lucha olímpica",
+          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
+          "people": []
+        },
+        {
+          "title": "eSports",
+          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
+          "people": []
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reserva masculina (plantel oficial)",
+          "url": "https://clubaindependiente.com.ar/futbol/reserva/plantel"
+        },
+        {
+          "label": "Futsal femenino · nómina oficial 12/11",
+          "url": "https://clubaindependiente.com.ar/futbol/futsal/noticias/1794509654_pinocho-en-cuartos"
+        },
+        {
+          "label": "Futsal masculino · nómina oficial febrero",
+          "url": "https://clubaindependiente.com.ar/futbol/futsal/noticias/1770131215_se-renovaron-los-objetivos"
+        },
+        {
+          "label": "Básquet Liga Metro FeBAMBA",
+          "url": "https://www.febambastats.com/equipo/112663/club-atletico-independiente-de-avellaneda"
+        },
+        {
+          "label": "Básquet Mayores FeBAMBA",
+          "url": "https://www.febambastats.com/equipo/100370/independiente"
+        },
+        {
+          "label": "Vóley FMV Segunda",
+          "url": "https://metrovoley.com.ar/matches/276330/players"
+        },
+        {
+          "label": "Vóley FMV Superiores B",
+          "url": "https://metrovoley.com.ar/matches/298652/players"
+        },
+        {
+          "label": "Waterpolo vs. Regatas",
+          "url": "https://www.unosantafe.com.ar/ovacion/regatas-santa-fe-consiguio-festejar-como-visitante-buenos-aires-n10274383.html/amp"
+        },
+        {
+          "label": "Natación paralímpica (CAI)",
+          "url": "https://www.clubaindependiente.com.ar/socios/rojoinclusivo/noticias/1785007808_presencia-y-medallas"
+        },
+        {
+          "label": "Ajedrez (CAI)",
+          "url": "https://clubaindependiente.com.ar/deportes/ajedrez/noticias/1777908113_super-semana-del-ajedrez-en-el-rojo"
+        },
+        {
+          "label": "Tiro con arco CAI",
+          "url": "https://clubaindependiente.com.ar/deportes/tiroconarco/noticias/1770141806_independiente-inauguro-su-campo-de-tiro-con-un-torneo-social"
+        },
+        {
+          "label": "Medallas AATA",
+          "url": "https://clubaindependiente.com.ar/deportes/tiroconarco/noticias/1770144162_primeras-medallas-para-tiro-con-arco-independiente"
+        },
+        {
+          "label": "Planilla Ianseo",
+          "url": "https://www.ianseo.net/TourData/2026/26891/ENC.php"
+        },
+        {
+          "label": "Movimientos arqueros de Reserva",
+          "url": "https://www.infobae.com/deportes/2026/07/29/independiente-confirmo-el-fichaje-de-santiago-mele-el-arquero-de-la-seleccion-uruguaya-que-pasara-con-rodrigo-rey/"
+        },
+        {
+          "label": "Salida de Barros Ayala",
+          "url": "https://locoxelrojo.com/independiente/2026/08/26/barros-ayala-a-uruguay-habilitacion-para-chimy-avila/"
+        },
+        {
+          "label": "Registro actualizado de contratos",
+          "url": "https://www.numerosrojos.net/contratos/"
+        },
+        {
+          "label": "Plantel Senior 2026, marzo",
+          "url": "https://www.delacunaalinfierno.com.ar/2026/03/el-plantel-senior-2026-todos-los.html"
+        },
+        {
+          "label": "Senior +45 semifinal, diciembre",
+          "url": "https://www.delacunaalinfierno.com.ar/2026/12/el-45-la-final.html"
+        },
+        {
+          "label": "Convocatoria fútbol femenino Clausura 2026",
+          "url": "https://www.delacunaalinfierno.com.ar/2026/07/las-convocadas-para-el-debut-en-el.html"
+        },
+        {
+          "label": "AAT +40 Segunda",
+          "url": "https://deportivoaat.com.ar/sis/app/vEquipo.php?idCategoria=96&idEquipo=259186&idNivel=2&idTorneo=147"
+        },
+        {
+          "label": "AAT Caballeros Libres Cuarta",
+          "url": "https://deportivoaat.com.ar/sis/app/vSerie.php?idCategoria=17&idNivel=4&idSerie=105303&idTorneo=151&idTorneoTipo=2"
+        },
+        {
+          "label": "Salida de Gabriel Martínez",
+          "url": "https://www.delacunaalinfierno.com.ar/2026/06/gabriel-martinez-se-despidio-del-futsal.html"
+        },
+        {
+          "label": "Salida de Joaquín Mardones",
+          "url": "https://www.delacunaalinfierno.com.ar/2026/11/joaco-mardones-se-despide-del-futsal-de.html"
+        },
+        {
+          "label": "Futsal masculino, fase regular noviembre",
+          "url": "https://clubaindependiente.com.ar/futbol/futsal/noticias/1793644914_se-llevo-la-fase-regular"
+        },
+        {
+          "label": "AAT Libres Damas Primera A",
+          "url": "https://www.deportivoaat.com.ar/sis/app/vEquipo.php?idCategoria=18&idEquipo=263341&idNivel=1&idTorneo=154"
+        },
+        {
+          "label": "AAT Caballeros +19 Primera A",
+          "url": "https://www.deportivoaat.com.ar/sis/app/vEquipo.php?idCategoria=93&idEquipo=258893&idNivel=1&idTorneo=147"
+        },
+        {
+          "label": "AAT Libres Caballeros Intermedia A",
+          "url": "https://www.deportivoaat.com.ar/sis/app/vEquipo.php?idCategoria=17&idEquipo=261394&idNivel=7&idTorneo=151"
+        },
+        {
+          "label": "Arquería Copa CUDA 2026",
+          "url": "https://ianseo.net/TourData/2026/29892/ENC.php"
+        },
+        {
+          "label": "Arquería inscripción 2026",
+          "url": "https://www.ianseo.net/TourData/2026/27965/ENC.php"
+        },
+        {
+          "label": "Patín artístico CAI",
+          "url": "https://clubaindependiente.com.ar/deportes/patin/noticias/1790029755_una-diablita-en-el-podio"
+        },
+        {
+          "label": "Cierre de Juveniles CAI",
+          "url": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1797107164_cerraron-la-temporada"
+        },
+        {
+          "label": "Premios AFA Futsal formativo 2026",
+          "url": "https://www.afa.com.ar/es/posts/entrega-de-premios-para-las-categorias-formativas-del-futsal-2026"
         }
       ]
     }
