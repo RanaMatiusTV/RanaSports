@@ -4,7 +4,7 @@
   "groups": [
     {
       "title": "Plantel de Primera",
-      "description": "Nómina oficial del club: 36 futbolistas registrados al cierre de 2026. Dorsales del último registro publicado; dos jugadores con número no inequívoco figuran sin dorsal. Bajas y retornos en transición; el plantel vuelve el 26/12 y la lista definitiva 2027 aún no fue confirmada. Situación contractual individual, fechas y porcentajes únicamente cuando hay respaldo público. Los colores distinguen novedades del mercado; una versión informada no constituye una transferencia confirmada.",
+      "description": "Nómina oficial del club: 36 futbolistas registrados al cierre de 2026. Dorsales del último registro publicado, contrastados con las planillas del Clausura 2026 cuando hubo diferencias. Bajas y retornos en transición; el plantel vuelve el 26/12 y la lista definitiva 2027 aún no fue confirmada. Situación contractual individual, fechas y porcentajes únicamente cuando hay respaldo público. Los colores distinguen novedades del mercado; una versión informada no constituye una transferencia confirmada.",
       "sections": [
         {
           "title": "Arqueros",
@@ -97,12 +97,14 @@
             {
               "name": "Jonathan De Irastorza",
               "contract": "Propio · contrato hasta 31/12/2027, según extensión informada en 2025.",
-              "contractSource": "https://locoxelrojo.com/independiente/2025/02/20/de-irastorza-estiro-su-contrato/"
+              "contractSource": "https://locoxelrojo.com/independiente/2025/02/20/de-irastorza-estiro-su-contrato/",
+              "number": "3"
             },
             {
               "name": "Ramiro Martino",
               "contract": "Propio · contrato hasta 31/12/2029.",
-              "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1793645033_firmas-y-renovaciones"
+              "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1793645033_firmas-y-renovaciones",
+              "number": "39"
             },
             {
               "name": "Juan Fedorco",
@@ -417,6 +419,14 @@
         {
           "label": "Préstamos y salidas evaluadas",
           "url": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html"
+        },
+        {
+          "label": "Dorsal 3 de De Irastorza (Clausura 2026, fecha 3)",
+          "url": "https://www.tycsports.com/liga-profesional-de-futbol/argentina-torneo-clausura-2026-velez-vs-independiente-fecha-3-id752936.html"
+        },
+        {
+          "label": "Dorsal 39 de Martino (Clausura 2026, fecha 11)",
+          "url": "https://www.tycsports.com/liga-profesional-de-futbol/argentina-torneo-clausura-2026-independiente-vs-instituto-fecha-11-id763686.html"
         }
       ],
       "legend": [
