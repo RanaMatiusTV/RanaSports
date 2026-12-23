@@ -1,6 +1,6 @@
 {
   "updated": "23/12/2026",
-  "intro": "Información del primer equipo masculino y las autoridades de Independiente. El plantel está en transición hacia la temporada 2027; las novedades pendientes de oficialización se señalan por separado.",
+  "intro": "Información del plantel de Primera, cuerpos técnicos del fútbol en todas sus divisiones y otras disciplinas, y autoridades de Independiente. Se distinguen datos oficiales, registros previos y novedades pendientes de confirmación para 2027.",
   "groups": [
     {
       "title": "Plantel de Primera",
@@ -287,10 +287,10 @@
     },
     {
       "title": "Cuerpo técnico",
-      "description": "Nuevo ciclo de Gustavo Álvarez. El club todavía no publicó la nómina completa del cuerpo técnico. Los cargos informados y pendientes se distinguen de los anunciados oficialmente.",
+      "description": "Primera, Reserva, fútbol juvenil, infantil, femenino y futsal. Se distingue el nuevo organigrama 2027, las bajas y el último registro de cada categoría durante 2026. No se presentan nombres antiguos como cargos vigentes sin confirmación.",
       "sections": [
         {
-          "title": "Dirección técnica",
+          "title": "Primera masculina · nuevo cuerpo técnico",
           "people": [
             {
               "name": "Gustavo Álvarez",
@@ -310,7 +310,7 @@
           ]
         },
         {
-          "title": "Otros integrantes",
+          "title": "Primera masculina · otros integrantes pendientes",
           "people": [
             {
               "name": "Pendiente de confirmación",
@@ -324,6 +324,435 @@
               "note": "No anunciado oficialmente; equipo médico en reestructuración."
             }
           ]
+        },
+        {
+          "title": "Reserva · nuevo cuerpo técnico 2027",
+          "people": [
+            {
+              "name": "Federico Mancuello",
+              "role": "Director técnico",
+              "status": "Anunciado por la prensa"
+            },
+            {
+              "name": "Iván Esrequis",
+              "role": "Ayudante de campo",
+              "status": "Informado"
+            },
+            {
+              "name": "Jonathan Alvarado",
+              "role": "Ayudante de campo",
+              "status": "Informado"
+            },
+            {
+              "name": "Germán Zylberberg",
+              "role": "Ayudante de campo",
+              "status": "Informado",
+              "note": "Procedente de Sexta."
+            },
+            {
+              "name": "Mariano Fanessi",
+              "role": "Preparador físico",
+              "status": "Informado"
+            }
+          ],
+          "description": "Nueva estructura informada el 21–22/12. Pendientes de oficialización integral."
+        },
+        {
+          "title": "Coordinación de Inferiores",
+          "people": [
+            {
+              "name": "Hermes Desio",
+              "role": "Coordinador general de juveniles",
+              "status": "Asumió"
+            },
+            {
+              "name": "Leonel Ríos",
+              "role": "Colaborador de coordinación juvenil",
+              "status": "Previsto",
+              "note": "Cargo específico pendiente de confirmación."
+            }
+          ]
+        },
+        {
+          "title": "Cuarta División",
+          "people": [
+            {
+              "name": "Fabián Assmann",
+              "role": "Director técnico 2027",
+              "status": "Informado"
+            },
+            {
+              "name": "Maximiliano Martín Sequera",
+              "role": "Director técnico del registro 2026",
+              "status": "Último registro 2026"
+            },
+            {
+              "name": "D. Vicentin",
+              "role": "Ayudante de campo",
+              "status": "Registro 2026 · continuidad 2027 pendiente",
+              "note": "Inicial publicada."
+            },
+            {
+              "name": "Cristian Sidotti",
+              "role": "Preparador físico",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            }
+          ]
+        },
+        {
+          "title": "Quinta División",
+          "people": [
+            {
+              "name": "Franco Parodi",
+              "role": "Director técnico",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Nicolás Iñiguez",
+              "role": "Ayudante de campo",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "J. Bevilacqua",
+              "role": "Preparador físico",
+              "status": "Registro 2026 · continuidad 2027 pendiente",
+              "note": "Inicial publicada."
+            }
+          ]
+        },
+        {
+          "title": "Sexta División",
+          "people": [
+            {
+              "name": "Germán Zylberberg",
+              "role": "DT del registro 2026",
+              "status": "Pasa a Reserva según información publicada"
+            },
+            {
+              "name": "Cristian Menín",
+              "role": "Ayudante de campo",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Mariano Gaglione",
+              "role": "Preparador físico",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Nuevo director técnico 2027"
+            }
+          ]
+        },
+        {
+          "title": "Séptima División",
+          "people": [
+            {
+              "name": "Gabriel Marra",
+              "role": "Director técnico",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "R. Malbernat",
+              "role": "Ayudante de campo",
+              "status": "Registro 2026 · continuidad 2027 pendiente",
+              "note": "Inicial publicada."
+            },
+            {
+              "name": "Mauro Benavente",
+              "role": "Preparador físico",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            }
+          ]
+        },
+        {
+          "title": "Octava División",
+          "people": [
+            {
+              "name": "Marcos Pizzorno",
+              "role": "Director técnico",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "E. Tabone",
+              "role": "Ayudante de campo",
+              "status": "Registro 2026 · continuidad 2027 pendiente",
+              "note": "Inicial publicada."
+            },
+            {
+              "name": "Marcelo Sosa",
+              "role": "Preparador físico",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            }
+          ]
+        },
+        {
+          "title": "Novena División",
+          "people": [
+            {
+              "name": "Damián Quinteros",
+              "role": "Director técnico",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "M. Solis",
+              "role": "Ayudante de campo",
+              "status": "Registro 2026 · continuidad 2027 pendiente",
+              "note": "Inicial publicada."
+            },
+            {
+              "name": "M. Mosqueira",
+              "role": "Preparador físico",
+              "status": "Registro 2026 · continuidad 2027 pendiente",
+              "note": "Inicial publicada."
+            }
+          ]
+        },
+        {
+          "title": "Infantiles AFA y Baby Fútbol",
+          "people": [
+            {
+              "name": "Categoría 2013",
+              "role": "Cuerpo técnico",
+              "status": "Nómina actual pendiente"
+            },
+            {
+              "name": "Categoría 2014",
+              "role": "Cuerpo técnico",
+              "status": "Nómina actual pendiente"
+            },
+            {
+              "name": "Categoría 2015",
+              "role": "Cuerpo técnico",
+              "status": "Nómina actual pendiente"
+            },
+            {
+              "name": "Categoría 2016",
+              "role": "Cuerpo técnico",
+              "status": "Nómina actual pendiente"
+            },
+            {
+              "name": "Baby Fútbol",
+              "role": "Coordinación y cuerpos técnicos",
+              "status": "Sin nómina pública actualizada"
+            }
+          ],
+          "description": "Categorías del torneo 2026; se actualizarán cuando el CAI anuncie la estructura 2027."
+        },
+        {
+          "title": "Fútbol femenino · Primera",
+          "people": [
+            {
+              "name": "Leandro Cappuccio",
+              "role": "Director técnico",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Adrián Báez",
+              "role": "Integrante del cuerpo técnico",
+              "status": "Registro 2026 · continuidad 2027 pendiente",
+              "note": "Cargo específico pendiente de corroboración."
+            },
+            {
+              "name": "Juan Manuel Campos",
+              "role": "Preparador físico",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Nahuel Lefchuc de Zan",
+              "role": "Entrenador de arqueras",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol femenino · juveniles y formativas",
+          "people": [
+            {
+              "name": "Pablo Goglino",
+              "role": "Coordinación de fútbol femenino",
+              "status": "Registro agosto 2026"
+            },
+            {
+              "name": "Alexis Alvarado",
+              "role": "Director técnico Sub-12",
+              "status": "Registro agosto 2026"
+            },
+            {
+              "name": "Sub-14",
+              "role": "Cuerpo técnico",
+              "status": "Sin nómina pública actualizada"
+            },
+            {
+              "name": "Sub-16",
+              "role": "Cuerpo técnico",
+              "status": "Sin nómina pública actualizada"
+            },
+            {
+              "name": "Sub-19",
+              "role": "Cuerpo técnico",
+              "status": "Sin nómina pública actualizada"
+            },
+            {
+              "name": "Reserva femenina",
+              "role": "Cuerpo técnico",
+              "status": "Sin nómina pública actualizada"
+            }
+          ]
+        },
+        {
+          "title": "Futsal masculino · Primera",
+          "people": [
+            {
+              "name": "Diego Pela",
+              "role": "Director técnico del ciclo 2026",
+              "status": "Salida informada el 10/12"
+            },
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Nuevo director técnico 2027"
+            },
+            {
+              "name": "Gabriel Bolo",
+              "role": "Ayudante de campo",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Tomás Mangione",
+              "role": "Preparador físico",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Lihuel Orlando",
+              "role": "Entrenador de arqueros",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Walter Guiragossian",
+              "role": "Kinesiólogo",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            }
+          ]
+        },
+        {
+          "title": "Futsal femenino · Primera",
+          "people": [
+            {
+              "name": "Maximiliano Aprea",
+              "role": "Director técnico del ciclo 2026",
+              "status": "Salida informada el 19/12"
+            },
+            {
+              "name": "Claudio Adrián Parga",
+              "role": "Preparador físico del ciclo 2026",
+              "status": "Salida informada el 19/12"
+            },
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Director técnico y preparador físico 2027"
+            },
+            {
+              "name": "Valeria Otero",
+              "role": "Entrenadora de arqueras",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Nadia Cáseres",
+              "role": "Kinesiología",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Matías Ovelar",
+              "role": "Kinesiología",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Ailén Jaitt",
+              "role": "Nutrición",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Noelia Barrionuevo",
+              "role": "Psicología",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            }
+          ]
+        },
+        {
+          "title": "Futsal · divisiones formativas",
+          "people": [
+            {
+              "name": "Masculino",
+              "role": "Sexta, Séptima y Octava; categorías corroboradas",
+              "status": "Sin nómina pública actualizada"
+            },
+            {
+              "name": "Femenino",
+              "role": "Cuarta, Quinta y Sexta; categorías corroboradas",
+              "status": "Sin nómina pública actualizada"
+            }
+          ]
+        },
+        {
+          "title": "Futsal veteranos · Senior, Máster, Promáster y Leyendas",
+          "people": [
+            {
+              "name": "Rodrigo Galeani",
+              "role": "Director técnico",
+              "status": "Registro oficial agosto 2026"
+            },
+            {
+              "name": "Mariano Ercoreca",
+              "role": "Ayudante de campo",
+              "status": "Registro oficial agosto 2026"
+            },
+            {
+              "name": "Jonathan Jahn",
+              "role": "Ayudante de campo",
+              "status": "Registro oficial agosto 2026"
+            },
+            {
+              "name": "Leonardo Strazzulla",
+              "role": "Preparador físico",
+              "status": "Registro oficial agosto 2026"
+            },
+            {
+              "name": "Diego Garnero",
+              "role": "Entrenador de arqueros",
+              "status": "Registro oficial agosto 2026"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol Senior",
+          "people": [
+            {
+              "name": "Oscar Olivera",
+              "role": "Director técnico +45",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Senior +35",
+              "status": "Sin nómina pública actualizada"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol inclusivo y adaptado",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Cuerpo técnico actual",
+              "status": "Sin nómina pública actualizada"
+            },
+            {
+              "name": "Axel Grasso",
+              "role": "Director técnico",
+              "status": "Antecedente 2021 · vigencia no confirmada"
+            }
+          ],
+          "description": "Actividad de Liga Nacional corroborada en agosto de 2026."
         }
       ],
       "sources": [
@@ -338,6 +767,532 @@
         {
           "label": "Cambios en el cuerpo médico",
           "url": "https://www.delacunaalinfierno.com.ar/2026/12/cambios-en-el-cuerpo-medico-de.html"
+        },
+        {
+          "label": "Reserva 2027 (TyC Sports)",
+          "url": "https://www.tycsports.com/independiente/mancuello-se-retiro-y-vuelve-a-independiente-su-nuevo-rol-id776012.html"
+        },
+        {
+          "label": "Reserva 2027 (LT10)",
+          "url": "https://www.lt10.com.ar/noticia/517072--mancuello-se-retiro-y-dirigira-la-reserva-de-independiente"
+        },
+        {
+          "label": "Cuarta División",
+          "url": "https://www.infiernorojo.com/independiente/otro-campeon-que-se-suma-al-trabajo-de-las-divisiones-inferiores/"
+        },
+        {
+          "label": "Coordinación de juveniles",
+          "url": "https://www.directvsports.com/amp/futbol/hermes-desio-nuevo-coordinador-de-juveniles-en-independiente-el-proyecto-integral-y-la-llegada-de-gustavo-alvarez-como-dt-20261221-0049.html"
+        },
+        {
+          "label": "Estructura de juveniles 2026",
+          "url": "https://basedelfutbol.com.ar/juveniles/cuerpo-tecnico-independiente-inferiores-estructura-juvenil/"
+        },
+        {
+          "label": "Fútbol femenino (registro del cuerpo técnico)",
+          "url": "https://www.delacunaalinfierno.com.ar/2026/01/nuevo-dt-nuevo-ciclo.html"
+        },
+        {
+          "label": "Fútbol femenino Sub-12",
+          "url": "https://www.infiernorojo.com/independiente/debut-historico-para-las-diablitas-sub-12/"
+        },
+        {
+          "label": "Fútbol femenino Sub-14, Sub-16 y Sub-19",
+          "url": "https://estudiantesdelaplata.com/jornada-pareja/"
+        },
+        {
+          "label": "Futsal masculino (registro oficial)",
+          "url": "https://clubaindependiente.com.ar/futbol/futsal/noticias/1793644914_se-llevo-la-fase-regular"
+        },
+        {
+          "label": "Salida de Diego Pela",
+          "url": "https://www.infiernorojo.com/independiente/fin-de-ciclo-pela-dejo-de-ser-el-dt-del-futsal/"
+        },
+        {
+          "label": "Futsal femenino (registro oficial)",
+          "url": "https://clubaindependiente.com.ar/futbol/futsal/noticias/1794509654_pinocho-en-cuartos"
+        },
+        {
+          "label": "Cambios en el futsal femenino",
+          "url": "https://www.infiernorojo.com/independiente/mas-salidas-confirmadas-en-el-futsal-de-independiente/"
+        },
+        {
+          "label": "Futsal veteranos (registro oficial)",
+          "url": "https://www.clubaindependiente.com.ar/futbol/futsal/noticias/1786559264_campeon-de-la-liga-de-honor"
+        },
+        {
+          "label": "Senior +45",
+          "url": "https://www.infiernorojo.com/independiente/diablos-de-seleccion-5-futbolistas-del-senior-fueron-convocados-a-la-seleccion-argentina/"
+        },
+        {
+          "label": "Fútbol inclusivo 2026",
+          "url": "https://www.clubaindependiente.com.ar/socios/rojoinclusivo/noticias/1787510050_independiente-hace-historia"
+        },
+        {
+          "label": "Antecedentes de fútbol inclusivo 2021",
+          "url": "https://clubaindependiente.com.ar/socios/rojoinclusivo/noticias/1635368486_gran-jornada"
+        },
+        {
+          "label": "Colaboración de Leonel Ríos en juveniles",
+          "url": "https://eleconomista.com.ar/deportes/quienes-acompanaran-luciano-nakis-independiente-nombres-lista-roja-n100441"
+        },
+        {
+          "label": "Reglamento AFA Infantil 2026",
+          "url": "https://assets1.afa.com.ar/2025/LEA-2026/ABRIL/Boletin-Especial-6875---Reglamento-de-los-Campeonatos-de-Futbol-Infantil-2026.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Otros deportes",
+      "description": "Cuerpos técnicos de disciplinas polideportivas del Club Atlético Independiente de Avellaneda, ramas masculinas y femeninas. Se incluyen registros federativos y del club; los cargos sin confirmación actual o con fuentes antiguas están identificados. La ausencia de una nómina pública no implica que la disciplina carezca de entrenadores.",
+      "sections": [
+        {
+          "title": "Básquet masculino · Primera y formativas",
+          "people": [
+            {
+              "name": "Jorge Alberto Seoane",
+              "role": "Director técnico Liga Metro / Primera",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Martín Nunzio",
+              "role": "Director técnico Mayores y Sub-21",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Javier Pablo López",
+              "role": "Director técnico Sub-17 y Sub-15",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Lautaro Eceolaza Devoto",
+              "role": "Director técnico Sub-13",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Osar Fernández",
+              "role": "Preparador físico del plantel superior",
+              "status": "Antecedente 2025 · vigencia no confirmada"
+            },
+            {
+              "name": "Sol Miranda",
+              "role": "Kinesióloga",
+              "status": "Antecedente 2025 · vigencia no confirmada"
+            }
+          ]
+        },
+        {
+          "title": "Básquet femenino",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Cuerpo técnico de mayores y categorías formativas",
+              "status": "Sin nómina pública actualizada"
+            }
+          ],
+          "description": "Rama superior femenina registrada en competiciones 2026."
+        },
+        {
+          "title": "Vóley femenino · mayores e inferiores",
+          "people": [
+            {
+              "name": "Abril Rocío Debelli",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Rocío Macarena Ramos",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Martín Ariel Rojas",
+              "role": "Cuerpo técnico registrado FMV / Sub-18 Boyacá",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Owen Valentín Sambade",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Ariel Soria",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Alejo Nahuel Toretta",
+              "role": "Cuerpo técnico registrado FMV",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Tatiana Antonella Ychasi",
+              "role": "Cuerpo técnico registrado FMV / Sub-18 Boyacá",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            },
+            {
+              "name": "Bárbara Rojas",
+              "role": "Delegada registrada FMV",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
+            }
+          ],
+          "description": "32 equipos femeninos de superiores y Sub-11, Sub-12, Sub-13, Sub-14, Sub-15, Sub-16, Sub-18 y Sub-21. La federación no asigna públicamente cada cargo por categoría; no se encontró equipo masculino federado."
+        },
+        {
+          "title": "Handball femenino",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Cuerpo técnico actual de mayores y formativas",
+              "status": "Sin nómina pública actualizada"
+            },
+            {
+              "name": "Gerardo Luguercho",
+              "role": "Entrenador de formativas",
+              "status": "Antecedente 2023 · vigencia no confirmada"
+            },
+            {
+              "name": "Martina Reinoso",
+              "role": "Asistente de formativas",
+              "status": "Antecedente 2023 · vigencia no confirmada"
+            },
+            {
+              "name": "Yasmina San Marco",
+              "role": "Asistente de formativas",
+              "status": "Antecedente 2023 · vigencia no confirmada"
+            }
+          ],
+          "description": "Mayores y menores femeninas, actividad corroborada en 2026."
+        },
+        {
+          "title": "Handball masculino",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Cuerpo técnico y división actual",
+              "status": "Sin nómina pública actualizada"
+            }
+          ],
+          "description": "Actividad masculina mencionada en agenda del club de 2019; sin nómina actual."
+        },
+        {
+          "title": "Natación",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Entrenadores vigentes",
+              "status": "Sin nómina pública actualizada"
+            },
+            {
+              "name": "Norberto López",
+              "role": "Entrenador",
+              "status": "Antecedente 2023 · vigencia no confirmada"
+            },
+            {
+              "name": "Franco Mansi",
+              "role": "Preparador físico",
+              "status": "Antecedente 2022 · vigencia no confirmada"
+            }
+          ]
+        },
+        {
+          "title": "Natación paralímpica",
+          "people": [
+            {
+              "name": "Edith Arraspide",
+              "role": "Entrenadora",
+              "status": "Registro oficial julio 2026"
+            },
+            {
+              "name": "Mauricio Soto",
+              "role": "Entrenador",
+              "status": "Registro oficial julio 2026"
+            }
+          ]
+        },
+        {
+          "title": "Waterpolo",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Cuerpo técnico actual / categorías juveniles",
+              "status": "Sin nómina pública actualizada"
+            },
+            {
+              "name": "Gabriel Ramírez",
+              "role": "Entrenador",
+              "status": "Antecedente 2023 · vigencia no confirmada"
+            },
+            {
+              "name": "Daniel Poggi",
+              "role": "Asistente",
+              "status": "Antecedente 2023 · vigencia no confirmada"
+            },
+            {
+              "name": "Guido Poggi",
+              "role": "Colaborador",
+              "status": "Antecedente 2023 · vigencia no confirmada"
+            }
+          ],
+          "description": "Actividad competitiva masculina y Sub-13 corroborada en 2026."
+        },
+        {
+          "title": "Atletismo y running",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Cuerpo técnico actual",
+              "status": "Sin nómina pública actualizada"
+            },
+            {
+              "name": "Carlos Lamas",
+              "role": "Entrenador",
+              "status": "Antecedente 2023 · vigencia no confirmada"
+            }
+          ]
+        },
+        {
+          "title": "Ajedrez",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Entrenadores vigentes",
+              "status": "Sin nómina pública actualizada"
+            }
+          ],
+          "description": "Equipos Bochini, Usuriaga y Bernao en competencias de 2026."
+        },
+        {
+          "title": "Artes marciales y taekwondo",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Instructores y entrenadores",
+              "status": "Sin nómina pública actualizada"
+            },
+            {
+              "name": "Franco Mansi",
+              "role": "Profesor Karate-Do",
+              "status": "Antecedente 2017 · vigencia no confirmada"
+            }
+          ]
+        },
+        {
+          "title": "Gimnasia artística",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Entrenadores por rama y categoría",
+              "status": "Sin nómina pública actualizada"
+            },
+            {
+              "name": "Leila Timossi",
+              "role": "Integrante del cuerpo técnico",
+              "status": "Antecedente julio 2023 · vigencia no confirmada"
+            },
+            {
+              "name": "Bianca Manolio",
+              "role": "Integrante del cuerpo técnico",
+              "status": "Antecedente julio 2023 · vigencia no confirmada"
+            },
+            {
+              "name": "Pedro Garrido",
+              "role": "Integrante del cuerpo técnico",
+              "status": "Antecedente julio 2023 · vigencia no confirmada"
+            },
+            {
+              "name": "Julieta Bichsel",
+              "role": "Integrante del cuerpo técnico",
+              "status": "Antecedente julio 2023 · vigencia no confirmada"
+            },
+            {
+              "name": "Yazmin Garrido",
+              "role": "Integrante del cuerpo técnico",
+              "status": "Antecedente julio 2023 · vigencia no confirmada"
+            }
+          ]
+        },
+        {
+          "title": "Levantamiento de pesas",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Entrenador actual",
+              "status": "Sin nómina pública actualizada"
+            },
+            {
+              "name": "Guillermo Solito",
+              "role": "Entrenador",
+              "status": "Antecedente 2019 · vigencia no confirmada"
+            }
+          ]
+        },
+        {
+          "title": "Lucha olímpica",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Cuerpo técnico actual",
+              "status": "Sin nómina pública actualizada"
+            }
+          ]
+        },
+        {
+          "title": "Tenis",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Entrenadores y coordinación",
+              "status": "Sin nómina pública actualizada"
+            }
+          ],
+          "description": "Escuela, tenis femenino histórico e iniciativa de tenis inclusivo; no se localizó la nómina técnica actual."
+        },
+        {
+          "title": "eSports",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Entrenadores y coordinación",
+              "status": "Sin nómina pública actualizada"
+            }
+          ]
+        },
+        {
+          "title": "Tiro con arco",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Entrenadores y coordinación",
+              "status": "Sin nómina pública actualizada"
+            }
+          ],
+          "description": "Actividad mixta desde los 8 años, modalidades federadas FATARCO y AATA, en Wilde."
+        },
+        {
+          "title": "Patín artístico",
+          "people": [
+            {
+              "name": "Pendiente de confirmación",
+              "role": "Cuerpo técnico y estructura deportiva",
+              "status": "Sin nómina pública actualizada"
+            }
+          ],
+          "description": "El club publicó logros de una socia en patín artístico en 2026; nómina federada no corroborada."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Deportes oficiales del CAI",
+          "url": "https://www.clubaindependiente.com.ar/deportes"
+        },
+        {
+          "label": "Básquet Liga Metro",
+          "url": "https://www.febambastats.com/equipo/112663/club-atletico-independiente-de-avellaneda"
+        },
+        {
+          "label": "Básquet Mayores",
+          "url": "https://www.febambastats.com/equipo/100370/independiente"
+        },
+        {
+          "label": "Básquet Sub-21",
+          "url": "https://www.febambastats.com/equipo/95322/independiente"
+        },
+        {
+          "label": "Básquet Sub-17",
+          "url": "https://www.febambastats.com/equipo/95321/independiente"
+        },
+        {
+          "label": "Básquet Sub-15",
+          "url": "https://www.febambastats.com/equipo/95320/independiente"
+        },
+        {
+          "label": "Básquet Sub-13",
+          "url": "https://www.febambastats.com/equipo/95319/independiente"
+        },
+        {
+          "label": "Básquet femenino",
+          "url": "https://febamba.com/detalle-torneo/2029/superior-2026"
+        },
+        {
+          "label": "Básquet cuerpo técnico 2025",
+          "url": "https://clubaindependiente.com.ar/deportes/basquet/noticias/1741807115_se-viene-el-debut"
+        },
+        {
+          "label": "Vóley FMV",
+          "url": "https://metrovoley.com.ar/clubs/589"
+        },
+        {
+          "label": "Vóley Sub-18",
+          "url": "https://www.clubaindependiente.com.ar/deportes/voley/noticias/1783711418_diablitas-campeonas"
+        },
+        {
+          "label": "Handball femenino 2026",
+          "url": "https://www.clubaindependiente.com.ar/deportes/handball/noticias/1784321780_las-menores-campeones"
+        },
+        {
+          "label": "Handball formativas 2023",
+          "url": "https://clubaindependiente.com.ar/deportes/handball/noticias/1689636619_el-handball-es-campeon-y-un-titulo-unico-en-su-historia"
+        },
+        {
+          "label": "Natación 2023",
+          "url": "https://www.clubaindependiente.com.ar/deportes/natacion/noticias/1687034869_el-rojo-en-el-podio-"
+        },
+        {
+          "label": "Natación 2022",
+          "url": "https://www.clubaindependiente.com.ar/deportes/natacion/noticias/1646861313_gran-actuacion-en-natacion"
+        },
+        {
+          "label": "Natación paralímpica 2026",
+          "url": "https://www.clubaindependiente.com.ar/socios/rojoinclusivo/noticias/1785007808_presencia-y-medallas"
+        },
+        {
+          "label": "Waterpolo juvenil 2026",
+          "url": "https://cadda.org.ar/regatas-de-santa-fe-salio-campeon-del-nacional-sub-13/"
+        },
+        {
+          "label": "Waterpolo cuerpo técnico 2023",
+          "url": "https://clubaindependiente.com.ar/deportes/waterpolo/noticias/1687617779_guido-poggi-directo-a-japon"
+        },
+        {
+          "label": "Atletismo 2023",
+          "url": "https://clubaindependiente.com.ar/deportes/atletismo/noticias/1684775700_el-atletismo-rojo-presente-en-el-cenard"
+        },
+        {
+          "label": "Levantamiento de pesas 2019",
+          "url": "https://clubaindependiente.com.ar/deportes/levantamiento/noticias/1576181678_gran-ano-para-los-pesistas-del-rojo"
+        },
+        {
+          "label": "Tiro con arco federado 2026",
+          "url": "https://clubaindependiente.com.ar/deportes/tiroconarco/noticias/1770144611_el-cai-es-club-federado-de-tiro-con-arco"
+        },
+        {
+          "label": "Patín artístico 2026",
+          "url": "https://www.clubaindependiente.com.ar/deportes/patin/noticias/1790029755_una-diablita-en-el-podio"
+        },
+        {
+          "label": "Gimnasia artística 2023",
+          "url": "https://clubaindependiente.com.ar/deportes/gimnasia/noticias/1688578708_el-rojo-arriba-del-podio"
+        },
+        {
+          "label": "Karate-Do 2017",
+          "url": "https://www.clubaindependiente.com.ar/deportes/artesmarciales/noticias/1488983318_escuela-de-karate---do-"
+        },
+        {
+          "label": "Lucha olímpica",
+          "url": "https://www.clubaindependiente.com.ar/deportes/luchaolimpica"
+        },
+        {
+          "label": "Tenis",
+          "url": "https://www.clubaindependiente.com.ar/deportes/tenis"
+        },
+        {
+          "label": "eSports",
+          "url": "https://www.clubaindependiente.com.ar/deportes/esports"
+        },
+        {
+          "label": "Oferta deportiva 2026",
+          "url": "https://clubaindependiente.com.ar/institucion/polideportivo/noticias/1770857791_los-deportes-se-renuevan"
         }
       ]
     },
