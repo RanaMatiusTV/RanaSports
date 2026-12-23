@@ -406,7 +406,7 @@ jobs:
             dest="$(mktemp -d)"
             git worktree add --detach "$dest" FETCH_HEAD
             if python3 scripts/build_rojo_share_pages.py assets/article-routes.js assets/news-archive-rojo.csv "$dest"; then
-              git -C "$dest" add -A -- futbol/
+              git -C "$dest" add -A -- futbol/ nota/
               if git -C "$dest" diff --cached --quiet; then
                 git worktree remove "$dest"
                 exit 0

@@ -38,7 +38,7 @@ def main():
             actual_route=route if valid_route and re.fullmatch(r'/futbol/[a-z0-9-]{1,41}/',route) else alias
             canonical='https://ranasports.com.ar'+route if re.fullmatch(r'/[a-z0-9-]+/[a-z0-9-]+/',route) else BASE+actual_route
             articles+=1
-            for p in dict.fromkeys([actual_route,alias]+([route] if valid_route else [])):
+            for p in dict.fromkeys([actual_route,alias,actual_route.replace('/futbol/','/nota/',1)]+([route] if valid_route else [])):
                 if p in seen:continue
                 seen.add(p);path=dest/p.strip('/')/'index.html'
                 if path.exists() and MARKER not in path.read_text(encoding='utf-8'):
