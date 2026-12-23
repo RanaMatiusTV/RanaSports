@@ -21,6 +21,10 @@
  #rrPlantel h3{font-size:18px;margin:0;line-height:1.3}
  #rrPlantel h4{font-size:14px;margin:0 0 9px;line-height:1.3}
  #rrPlantel p{font-size:13px;color:var(--muted);line-height:1.5;margin:6px 0 0}
+ #rrPlantel .rrpl-group-note{padding:0 16px 12px}
+ #rrPlantel .rrpl-general-note{padding:10px 14px;border-top:1px solid var(--line);margin-top:10px}
+ #rrPlantel p.rrpl-sub-note,#rrPlantel .rrpl-group-note p,#rrPlantel .rrpl-general-note p{font-size:11px;line-height:1.5;color:var(--muted)}
+ #rrPlantel p.rrpl-sub-note{margin-top:10px;padding-top:8px;border-top:1px solid var(--line)}
  #rrPlantel .rrpl-jump{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;margin-top:14px}
  #rrPlantel .rrpl-jump button,#rrPlantel .rrpl-retry{padding:10px 8px;background:var(--panel2);color:var(--text);font:inherit;font-weight:800;font-size:12px;border:1px solid var(--line);border-radius:7px;cursor:pointer;text-align:center}
  #rrPlantel .rrpl-jump button:focus-visible,#rrPlantel .rrpl-retry:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}
@@ -73,11 +77,12 @@
  const intro=add(panel,'div','rrpl-intro');
  add(intro,'span','eyebrow','RANAROJO · PRIMERA');
  const title=add(intro,'h2',null,'PLANTEL');title.id='rrpl-title';
- const description=add(intro,'p',null,'Plantel de Primera, cuerpo técnico y comisión directiva.');
  const update=add(intro,'p',null,'');
  const jumps=add(intro,'nav','rrpl-jump');
  jumps.setAttribute('aria-label','Ir a un listado');
  const contents=add(panel,'div');
+ const generalNote=add(panel,'div','rrpl-general-note');generalNote.hidden=true;
+ const description=add(generalNote,'p');
  const viewer=add(panel,'dialog','rrpl-photo-viewer');viewer.setAttribute('aria-labelledby','rrpl-photo-title');
  const vHead=add(viewer,'div','rrpl-photo-head');
  const vTitle=add(vHead,'h3');vTitle.id='rrpl-photo-title';
@@ -100,7 +105,7 @@
  };
  function render(data){
   if(!Array.isArray(data?.groups)||!data.groups.length)throw new Error('Listado inválido');
-  description.textContent=data.intro||'Plantel de Primera, cuerpo técnico y comisión directiva.';
+  description.textContent=data.intro||'';generalNote.hidden=!data.intro;
   update.textContent=data.updated?'Actualizado: '+data.updated:'';
   jumps.replaceChildren();contents.replaceChildren();
   data.groups.forEach((group,index)=>{
@@ -110,11 +115,6 @@
    const heading=add(head,'h3',null,group.title||'Listado');
    heading.id=id;heading.tabIndex=-1;
    section.setAttribute('aria-labelledby',id);
-   if(group.description)add(head,'p',null,group.description);
-   if(Array.isArray(group.legend)&&group.legend.length){
-    const legend=add(head,'div','rrpl-legend');legend.setAttribute('aria-label','Referencia de colores del mercado');
-    group.legend.forEach(item=>{if(!['negotiation','incoming','outgoing'].includes(item.type))return;const badge=add(legend,'span','rrpl-legend-item',item.label);badge.dataset.transfer=item.type;});
-   }
    const jump=add(jumps,'button',null,group.title||'Listado');
    jump.type='button';
    jump.addEventListener('click',()=>{section.scrollIntoView({block:'start',behavior:'smooth'});heading.focus({preventScroll:true})});
@@ -123,7 +123,6 @@
     const collapsible=group.title==='Deportistas por disciplina';
     const box=add(list,collapsible?'details':'section','rrpl-subsection');
     if(sub.title){if(collapsible)add(box,'summary',null,sub.title+((sub.people||[]).length?' ('+sub.people.length+')':''));else add(box,'h4',null,sub.title);}
-    if(sub.description)add(box,'p',null,sub.description);
     const ul=add(box,'ul','rrpl-people');
     for(const person of sub.people||[]){
      const li=add(ul,'li','rrpl-person');
@@ -151,6 +150,15 @@
      }
      if(person.status)add(ident,'span','rrpl-status',person.status);
      if(person.note)add(ident,'span','rrpl-note',person.note);
+    }
+    if(sub.description)add(box,'p','rrpl-sub-note',sub.description);
+   }
+   if(group.description||(Array.isArray(group.legend)&&group.legend.length)){
+    const note=add(section,'div','rrpl-group-note');
+    if(group.description)add(note,'p',null,group.description);
+    if(Array.isArray(group.legend)&&group.legend.length){
+     const legend=add(note,'div','rrpl-legend');legend.setAttribute('aria-label','Referencia de colores del mercado');
+     group.legend.forEach(item=>{if(!['negotiation','incoming','outgoing'].includes(item.type))return;const badge=add(legend,'span','rrpl-legend-item',item.label);badge.dataset.transfer=item.type;});
     }
    }
    const sources=(group.sources||[]).map(s=>({label:s.label,url:sourceURL(s.url)})).filter(s=>s.url);
