@@ -1,0 +1,203 @@
+/* RanaRojo: plantel, cuerpo técnico y comisión directiva. */
+(()=>{
+ 'use strict';
+ const feed=document.querySelector('.main-feed'),anchor=feed?.querySelector('.section-heading');
+ if(!feed||!anchor||document.querySelector('#rrPlantel'))return;
+ const el=(tag,cls,text)=>{
+  const n=document.createElement(tag);
+  if(cls)n.className=cls;
+  if(text!==undefined&&text!==null)n.textContent=String(text);
+  return n;
+ };
+ const add=(parent,tag,cls,text)=>{const n=el(tag,cls,text);parent.append(n);return n};
+ const style=el('style');
+ style.textContent=`
+ #rrPlantel[hidden]{display:none!important}
+ .rr-plantel-open #rrFixtureShortcut{display:none!important}
+ #rrPlantel{min-width:0;margin:0 0 24px;color:var(--text)}
+ #rrPlantel .rrpl-intro,#rrPlantel .rrpl-group{box-sizing:border-box;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}
+ #rrPlantel .rrpl-intro{padding:18px 16px;margin-bottom:14px;border-left:4px solid var(--red,#d50027)}
+ #rrPlantel h2{font-size:clamp(1.25rem,3.5vw,1.65rem);margin:6px 0 8px;line-height:1.3}
+ #rrPlantel h3{font-size:18px;margin:0;line-height:1.3}
+ #rrPlantel h4{font-size:14px;margin:0 0 9px;line-height:1.3}
+ #rrPlantel p{font-size:13px;color:var(--muted);line-height:1.5;margin:6px 0 0}
+ #rrPlantel .rrpl-group-note{padding:0 16px 12px}
+ #rrPlantel .rrpl-general-note{padding:10px 14px;border-top:1px solid var(--line);margin-top:10px}
+ #rrPlantel p.rrpl-sub-note,#rrPlantel .rrpl-group-note p,#rrPlantel .rrpl-general-note p{font-size:11px;line-height:1.5;color:var(--muted)}
+ #rrPlantel p.rrpl-sub-note{margin-top:10px;padding-top:8px;border-top:1px solid var(--line)}
+ #rrPlantel .rrpl-jump{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;margin-top:14px}
+ #rrPlantel .rrpl-jump button,#rrPlantel .rrpl-retry{padding:10px 8px;background:var(--panel2);color:var(--text);font:inherit;font-weight:800;font-size:12px;border:1px solid var(--line);border-radius:7px;cursor:pointer;text-align:center}
+ #rrPlantel .rrpl-jump button:focus-visible,#rrPlantel .rrpl-retry:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}
+ #rrPlantel .rrpl-jump button:hover{border-color:var(--red,#d50027)}
+ #rrPlantel .rrpl-group{margin:0 0 14px;scroll-margin-top:110px}
+ #rrPlantel .rrpl-group-head{padding:14px 16px;border-top:3px solid var(--red,#d50027);border-bottom:1px solid var(--line)}
+ #rrPlantel .rrpl-sections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px}
+ #rrPlantel .rrpl-subsection{min-width:0;border:1px solid var(--line);border-radius:8px;padding:12px;background:var(--panel2)}
+ #rrPlantel .rrpl-subsection summary{font-weight:800;font-size:14px;line-height:1.4;cursor:pointer;min-height:24px;overflow-wrap:anywhere}\n #rrPlantel details.rrpl-subsection[open] summary{margin-bottom:8px}\n #rrPlantel .rrpl-subsection summary:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:3px}\n #rrPlantel .rrpl-people{list-style:none;margin:0;padding:0}
+ #rrPlantel .rrpl-person{display:flex;align-items:flex-start;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
+ #rrPlantel .rrpl-person:first-child{border-top:0;padding-top:0}
+ #rrPlantel .rrpl-person:last-child{padding-bottom:0}
+ #rrPlantel .rrpl-portrait{position:relative;flex:none;width:48px;height:56px;border-radius:7px;overflow:hidden;display:grid;place-items:center;background:var(--panel);border:1px solid var(--line);color:var(--muted);font-size:13px;font-weight:800;box-sizing:border-box;text-decoration:none}\n #rrPlantel .rrpl-portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 24%;display:block}\n @media(max-width:400px){#rrPlantel .rrpl-portrait{width:42px;height:50px}}\n #rrPlantel button.rrpl-portrait{cursor:zoom-in;padding:0;font-family:inherit}
+ #rrPlantel .rrpl-photo-viewer{box-sizing:border-box;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;width:min(92vw,600px);max-width:92vw;max-height:90dvh;overflow:auto}
+ #rrPlantel .rrpl-photo-viewer::backdrop{background:#000b}
+ #rrPlantel .rrpl-photo-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 10px}
+ #rrPlantel .rrpl-photo-head h3{font-size:16px;flex:1;margin:0}
+ #rrPlantel .rrpl-photo-close{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:6px;min-width:42px;min-height:42px;font-size:27px;line-height:1;cursor:pointer}
+ #rrPlantel .rrpl-photo-viewer img{display:block;max-width:100%;max-height:68dvh;width:auto;height:auto;margin:0 auto;object-fit:contain;border-radius:6px}
+ #rrPlantel .rrpl-photo-viewer a{display:inline-block;margin-top:10px;color:var(--text);font-size:12px;text-decoration:underline}
+ #rrPlantel .rrpl-portrait:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}\n #rrPlantel .rrpl-person .rrpl-portrait+.rrpl-number{min-width:22px;padding:5px 3px}\n #rrPlantel .rrpl-ident{flex:1;min-width:0}
+ #rrPlantel .rrpl-name{font-size:13px;line-height:1.4;font-weight:800;overflow-wrap:anywhere}
+ #rrPlantel .rrpl-role,#rrPlantel .rrpl-note{display:block;color:var(--muted);font-size:11px;line-height:1.4;margin-top:2px;overflow-wrap:anywhere}
+ #rrPlantel .rrpl-status{display:inline-block;color:var(--text);font-size:10px;line-height:1.35;border:1px solid var(--line);border-radius:4px;padding:2px 5px;margin:4px 0 0;overflow-wrap:anywhere}
+ #rrPlantel .rrpl-number{flex:none;min-width:25px;box-sizing:border-box;text-align:center;color:#fff;background:#b70b2c;font-size:11px;font-weight:800;padding:5px;border-radius:5px}
+ #rrPlantel .rrpl-sources{margin:0;padding:0 16px 14px;font-size:11px;color:var(--muted);line-height:1.5;overflow-wrap:anywhere}
+ #rrPlantel .rrpl-sources a{color:var(--text);text-decoration:underline}
+ #rrPlantel .rrpl-loading{padding:12px 15px;color:var(--muted);font-size:13px}
+
+ #rrPlantel .rrpl-legend{display:flex;flex-wrap:wrap;gap:5px 8px;margin:12px 0 0}
+ #rrPlantel .rrpl-legend-item{display:inline-flex;align-items:center;gap:6px;padding:5px 8px;font-size:11px;font-weight:700;line-height:1.35;border-radius:5px;text-wrap:wrap}
+ #rrPlantel .rrpl-legend-item[data-transfer="negotiation"]{color:#241a00;background:#f4c441}
+ #rrPlantel .rrpl-legend-item[data-transfer="incoming"]{color:#fff;background:#177b48}
+ #rrPlantel .rrpl-legend-item[data-transfer="outgoing"]{color:#fff;background:#b31336}
+ #rrPlantel .rrpl-person[data-transfer]{border-radius:6px;padding:8px 8px;margin:4px 0 0;border-left:4px solid}
+ #rrPlantel .rrpl-person[data-transfer="negotiation"]{border-left-color:#e5b626;background:rgba(234,179,8,.16)}
+ #rrPlantel .rrpl-person[data-transfer="incoming"]{border-left-color:#24ab62;background:rgba(34,163,94,.16)}
+ #rrPlantel .rrpl-person[data-transfer="outgoing"]{border-left-color:#d1324f;background:rgba(209,50,79,.15)}
+ #rrPlantel .rrpl-person[data-transfer="negotiation"] .rrpl-status{background:#f4c441;color:#241a00;border-color:#f4c441}
+ #rrPlantel .rrpl-person[data-transfer="incoming"] .rrpl-status{background:#177b48;color:#fff;border-color:#177b48}
+ #rrPlantel .rrpl-person[data-transfer="outgoing"] .rrpl-status{background:#b31336;color:#fff;border-color:#b31336}
+ #rrPlantel .rrpl-contract{display:block;font-size:11px;line-height:1.48;margin-top:5px;color:var(--text);overflow-wrap:anywhere}
+ #rrPlantel .rrpl-contract a{display:inline;color:var(--muted);font-size:10px;text-decoration:underline}
+ @media(max-width:660px){#rrPlantel .rrpl-sections{grid-template-columns:minmax(0,1fr)}#rrPlantel .rrpl-intro{padding:14px 12px}#rrPlantel .rrpl-jump{grid-template-columns:repeat(2,minmax(0,1fr))}#rrPlantel .rrpl-group-head{padding:12px 14px}}
+ `;
+ document.head.append(style);
+ const panel=el('section');
+ panel.id='rrPlantel';panel.hidden=true;
+ panel.setAttribute('aria-labelledby','rrpl-title');
+ const intro=add(panel,'div','rrpl-intro');
+ add(intro,'span','eyebrow','RANAROJO · PRIMERA');
+ const title=add(intro,'h2',null,'PLANTEL');title.id='rrpl-title';
+ const update=add(intro,'p',null,'');
+ const jumps=add(intro,'nav','rrpl-jump');
+ jumps.setAttribute('aria-label','Ir a un listado');
+ const contents=add(panel,'div');
+ const generalNote=add(panel,'div','rrpl-general-note');generalNote.hidden=true;
+ const description=add(generalNote,'p');
+ const viewer=add(panel,'dialog','rrpl-photo-viewer');viewer.setAttribute('aria-labelledby','rrpl-photo-title');
+ const vHead=add(viewer,'div','rrpl-photo-head');
+ const vTitle=add(vHead,'h3');vTitle.id='rrpl-photo-title';
+ const vClose=add(vHead,'button','rrpl-photo-close','×');vClose.type='button';vClose.setAttribute('aria-label','Cerrar foto');
+ const vImage=add(viewer,'img');vImage.referrerPolicy='no-referrer';
+ const vSource=add(viewer,'a',null,'Ver fuente de la foto');vSource.target='_blank';vSource.rel='noopener noreferrer';
+ let vTrigger=null;
+ function showPhoto(name,url,source,trigger){
+  vTrigger=trigger;vTitle.textContent=name;vImage.alt='Foto de '+name;vImage.src=url;
+  vSource.hidden=!source;if(source)vSource.href=source;else vSource.removeAttribute('href');
+  if(!viewer.open)viewer.showModal();vClose.focus();
+ }
+ vClose.addEventListener('click',()=>viewer.close());
+ viewer.addEventListener('click',e=>{if(e.target===viewer){const r=viewer.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)viewer.close();}});
+ viewer.addEventListener('close',()=>{vImage.removeAttribute('src');vTrigger?.focus();vTrigger=null;});
+ feed.insertBefore(panel,anchor);
+
+ const sourceURL=value=>{
+  try{const u=new URL(value);return /^(https?):$/.test(u.protocol)?u.href:null}catch{return null}
+ };
+ function render(data){
+  if(!Array.isArray(data?.groups)||!data.groups.length)throw new Error('Listado inválido');
+  description.textContent=data.intro||'';generalNote.hidden=!data.intro;
+  update.textContent=data.updated?'Actualizado: '+data.updated:'';
+  jumps.replaceChildren();contents.replaceChildren();
+  data.groups.forEach((group,index)=>{
+   const section=el('section','rrpl-group');
+   const id='rrpl-grupo-'+index;
+   const head=add(section,'div','rrpl-group-head');
+   const heading=add(head,'h3',null,group.title||'Listado');
+   heading.id=id;heading.tabIndex=-1;
+   section.setAttribute('aria-labelledby',id);
+   const jump=add(jumps,'button',null,group.title||'Listado');
+   jump.type='button';
+   jump.addEventListener('click',()=>{section.scrollIntoView({block:'start',behavior:'smooth'});heading.focus({preventScroll:true})});
+   const list=add(section,'div','rrpl-sections');
+   for(const sub of group.sections||[]){
+    const collapsible=group.title==='Deportistas por disciplina';
+    const box=add(list,collapsible?'details':'section','rrpl-subsection');
+    if(sub.title){if(collapsible)add(box,'summary',null,sub.title+((sub.people||[]).length?' ('+sub.people.length+')':''));else add(box,'h4',null,sub.title);}
+    const ul=add(box,'ul','rrpl-people');
+    for(const person of sub.people||[]){
+     const li=add(ul,'li','rrpl-person');
+     if(['negotiation','incoming','outgoing'].includes(person.transfer))li.dataset.transfer=person.transfer;
+     if(person.photo||(person.name&&/\s/.test(person.name)&&!/pendiente|sin confirmar|por confirmar|no informado|no identificado|^categoría|^baby fútbol|^reserva femenina/i.test(person.name))){
+      const photoURL=sourceURL(person.photo),photoSource=sourceURL(person.photoSource);
+      const initials=String(person.name||'').trim().split(/\s+/).filter(Boolean).slice(0,2).map(s=>s.charAt(0).toUpperCase()).join('');
+      const portrait=add(li,photoURL?'button':'span','rrpl-portrait',initials||'—');
+      portrait.title=photoURL?'Foto de '+person.name:'Foto todavía no disponible';
+      if(photoURL){portrait.type='button';portrait.setAttribute('aria-label','Ampliar foto de '+person.name);portrait.setAttribute('aria-haspopup','dialog');portrait.addEventListener('click',()=>showPhoto(person.name,photoURL,photoSource,portrait));}
+      else portrait.setAttribute('aria-hidden','true');
+      if(photoURL){const image=el('img');image.alt='';image.loading='lazy';image.decoding='async';image.referrerPolicy='no-referrer';image.addEventListener('error',()=>{image.remove();portrait.title='Foto todavía no disponible';if(portrait.tagName==='BUTTON'){portrait.disabled=true;portrait.removeAttribute('aria-haspopup');portrait.setAttribute('aria-label','Foto no disponible de '+person.name);portrait.style.cursor='default'}});if(Array.isArray(person.photoCrop)&&person.photoCrop.length===3){const [x,y,w]=person.photoCrop.map(Number);if(x>=0&&x<=100&&y>=0&&y<=100&&w>=12&&w<=100){image.style.width=(10000/w)+'%';image.style.height='auto';image.style.left='50%';image.style.top='50%';image.style.right='auto';image.style.bottom='auto';image.style.transform='translate(-'+x+'%,-'+y+'%)';}}image.src=photoURL;portrait.append(image);}
+     }
+     if(person.number!==undefined&&person.number!==null&&person.number!==''){
+      const number=add(li,'span','rrpl-number',person.number);
+      number.setAttribute('aria-label','Dorsal '+person.number);
+     }
+     const ident=add(li,'div','rrpl-ident');
+     add(ident,'div','rrpl-name',person.name||'Pendiente de confirmación');
+     if(person.role)add(ident,'span','rrpl-role',person.role);
+     if(person.contract){
+      const contract=add(ident,'span','rrpl-contract',person.contract);
+      const url=sourceURL(person.contractSource);
+      if(url){contract.append(document.createTextNode(' · '));const link=add(contract,'a',null,'Fuente');link.href=url;link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label','Fuente contractual de '+person.name);}
+     }
+     if(person.status)add(ident,'span','rrpl-status',person.status);
+     if(person.note)add(ident,'span','rrpl-note',person.note);
+    }
+    if(sub.description)add(box,'p','rrpl-sub-note',sub.description);
+   }
+   if(group.description||(Array.isArray(group.legend)&&group.legend.length)){
+    const note=add(section,'div','rrpl-group-note');
+    if(group.description)add(note,'p',null,group.description);
+    if(Array.isArray(group.legend)&&group.legend.length){
+     const legend=add(note,'div','rrpl-legend');legend.setAttribute('aria-label','Referencia de colores del mercado');
+     group.legend.forEach(item=>{if(!['negotiation','incoming','outgoing'].includes(item.type))return;const badge=add(legend,'span','rrpl-legend-item',item.label);badge.dataset.transfer=item.type;});
+    }
+   }
+   const sources=(group.sources||[]).map(s=>({label:s.label,url:sourceURL(s.url)})).filter(s=>s.url);
+   if(sources.length){
+    const footer=add(section,'div','rrpl-sources','Fuentes: ');
+    sources.forEach((s,i)=>{
+     if(i)footer.append(document.createTextNode(' · '));
+     const a=add(footer,'a',null,s.label||s.url);
+     a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';
+    });
+   }
+   contents.append(section);
+  });
+ }
+ let loaded=false,pending=false;
+ async function load(){
+  if(loaded||pending)return;
+  pending=true;jumps.replaceChildren();contents.replaceChildren();
+  const status=add(contents,'p','rrpl-loading','Cargando los listados…');
+  status.setAttribute('role','status');
+  try{
+   const r=await fetch('/assets/plantel-data.json',{cache:'no-store'});
+   if(!r.ok)throw new Error(String(r.status));
+   render(await r.json());loaded=true;
+  }catch{
+   contents.replaceChildren();
+   add(contents,'p','rrpl-loading','No se pudieron cargar los listados.');
+   const retry=add(contents,'button','rrpl-retry','Volver a intentar');retry.type='button';
+   retry.addEventListener('click',load);
+  }finally{pending=false}
+ }
+ function route(){
+  let hash=location.hash;
+  try{hash=decodeURIComponent(hash)}catch{}
+  const active=hash.toLowerCase()==='#independiente:plantel';
+  if(!active&&viewer.open)viewer.close();panel.hidden=!active;
+  document.body.classList.toggle('rr-plantel-open',active);
+  if(active)load();
+ }
+ addEventListener('hashchange',route);addEventListener('popstate',route);
+ addEventListener('pageshow',route);route();
+})();
