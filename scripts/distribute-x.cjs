@@ -162,14 +162,22 @@ function readNews(text) {
   }).sort((a, b) => a.date - b.date);
 }
 
-const ROJO_ROUTE_IDS = (() => {
-  try { return new Set(Object.keys(JSON.parse(fs.readFileSync('assets/home-rojo.json','utf8')).routes || {})); }
-  catch { return new Set(); }
+const ROJO_ROUTES = (() => {
+  try { return JSON.parse(fs.readFileSync('assets/home-rojo.json','utf8')).routes || {}; }
+  catch { return {}; }
 })();
-const F1_ROUTE_IDS = (() => {
-  try { return new Set(Object.keys(JSON.parse(fs.readFileSync('assets/home-f1.json','utf8')).routes || {})); }
-  catch { return new Set(); }
+const ROJO_ROUTE_IDS = new Set(Object.keys(ROJO_ROUTES));
+const F1_ROUTES = (() => {
+  try { return JSON.parse(fs.readFileSync('assets/home-f1.json','utf8')).routes || {}; }
+  catch { return {}; }
 })();
+const F1_ROUTE_IDS = new Set(Object.keys(F1_ROUTES));
+function portalArticleURL(item,account,url){
+ if(account==='sports')return url;
+ const slug=(account==='main'?ROJO_ROUTES:F1_ROUTES)[articleId(item)];
+ if(typeof slug!=='string'||!/^\/[a-z0-9-]+\/[a-z0-9-]+\/$/.test(slug))return '';
+ return (account==='main'?'https://rojo.ranasports.com.ar':'https://f1.ranasports.com.ar')+slug;
+}
 function accountFor(item) {
   const c = item.category, name=normalize(item.sport), headline=normalize(item.title);
   if (ROJO_ROUTE_IDS.has(articleId(item)) || c === 'independiente' || name === 'independiente') return 'main';
@@ -279,7 +287,8 @@ function postText(item, account, url) {
   const linkEmoji = linkEmojiFor(item, account);
   let title = item.title.trim();
   if (title.length > 190) title = title.slice(0, 187).trimEnd() + '…';
-  const link = account==='main' && ROJO_ROUTE_IDS.has(articleId(item)) ? url.replace(SITE_BASE,'https://rojo.ranasports.com.ar/') : account==='f1' && F1_ROUTE_IDS.has(articleId(item)) ? url.replace(SITE_BASE,'https://f1.ranasports.com.ar/') : url;
+  const link=portalArticleURL(item,account,url);
+  if(!link)throw Error('Falta URL pública del portal '+account+' para '+item.title);
   return `${linkEmoji} ${title}\n${account === 'main' ? '#Independiente' : account === 'f1' && hashtag !== '#F1' ? hashtag+' #F1' : hashtag}\n\n🔗 ${link}`;
 }
 
@@ -517,11 +526,12 @@ async function reformatQueuedPosts(apiKey,state,news,now) {
     .find(k=>state.processed[k]?.bufferPostId);
   if(!key)continue;
   const entry=state.processed[key];
-  if(entry.mode==='shareNow' || entry.formattedFor===url ||
+  const desiredLink=portalArticleURL(item,entry.account,url);
+  if(!desiredLink || entry.mode==='shareNow' || entry.formattedFor===desiredLink ||
       !Number.isFinite(Date.parse(entry.dueAt||'')) ||
       Date.parse(entry.dueAt)<=now+2*60000)continue;
   if(!['main','f1','sports'].includes(entry.account))continue;
-  pending.push({entry,url,title:item.title,desired:postText(item,entry.account,url)});
+  pending.push({entry,url:desiredLink,title:item.title,desired:postText(item,entry.account,url)});
  }
  let updated=0;
  for(const {entry,url,title,desired} of pending.slice(0,8)){
@@ -624,7 +634,7 @@ async function main() {
   const accountActivation=Date.parse(cfg.accounts[account]?.activationAt || cfg.activationAt);
   if(!Number.isFinite(accountActivation) || now < accountActivation || item.date < accountActivation)continue;
   const url=articleURL(item),legacy=legacyArticleURL(item),previous=previousArticleURL(item);
-   if (!url) { console.log('WAITING_PRETTY_ARTICLE_URL '+item.title); continue; }
+   if (!url || !portalArticleURL(item,account,url)) { console.log('WAITING_PRETTY_ARTICLE_URL '+account+' '+item.title); continue; }
    const keys=[url,legacy,previous,url.replace(SITE_BASE,account==='f1'?'https://f1.ranasports.com.ar/':'https://rojo.ranasports.com.ar/')];
    if(keys.some(k=>state.processed[k]?.account===account))continue;
    if(!full && keys.some(k=>state.processed[k]))continue;
@@ -662,7 +672,7 @@ async function main() {
   }
   try{
    const post=await createBufferPost(key,ids[account],postText(x.item,account,x.url),image,new Date(slot).toISOString(),sendNow);
-   state.processed[x.stateKey]={account,title:x.item.title,articleDate:new Date(x.item.date).toISOString(),dueAt:post.dueAt||new Date(slot).toISOString(),mode:sendNow?'shareNow':'customScheduled',bufferPostId:post.id,createdAt:new Date().toISOString()};
+   state.processed[x.stateKey]={account,formattedFor:portalArticleURL(x.item,account,x.url),title:x.item.title,articleDate:new Date(x.item.date).toISOString(),dueAt:post.dueAt||new Date(slot).toISOString(),mode:sendNow?'shareNow':'customScheduled',bufferPostId:post.id,createdAt:new Date().toISOString()};
    console.log((sendNow?'SHARE_NOW ':'QUEUED ')+account+' '+x.item.title);
    scheduled[account]++;writeState(state);
   }catch(err){ console.error('HALT '+account+' '+err.message);failed.add(account);state.lockedUntil[account]=new Date(now+(pol.backlogFrom && !/rate.?limit|429|quota|daily limit/i.test(err.message)?15*60000:12*3600000)).toISOString();writeState(state); }
