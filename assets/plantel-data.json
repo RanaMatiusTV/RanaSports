@@ -520,6 +520,22 @@
           "title": "Regresos de préstamos en evaluación (no integran aún la nómina)",
           "people": [
             {
+              "name": "Mateo Morro",
+              "role": "Arquero",
+              "status": "Regreso de préstamo informado · pendiente",
+              "note": "Se informó la repesca desde Deportivo Laferrere; falta confirmación oficial y definición de su lugar en Primera. Usó el dorsal 12 antes de la cesión; el de 2027 no está confirmado.",
+              "contract": "Primer contrato con Independiente hasta 31/12/2026, con opción de renovación por un año. Cesión a Laferrere sin opción de compra inicialmente hasta junio de 2027; extensión del vínculo y regreso anticipado pendientes de confirmación.",
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1704681202_morro-con-contrato",
+              "transfer": "negotiation",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/1._morro.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateomorro",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
               "name": "Diego Segovia",
               "status": "Situación por definir",
               "contract": "Cedido a Deportivo Maldonado; regreso previsto al cierre de 2026.",
@@ -784,6 +800,22 @@
         {
           "label": "Dorsal 39 de Martino (Clausura 2026, fecha 11)",
           "url": "https://www.tycsports.com/liga-profesional-de-futbol/argentina-torneo-clausura-2026-independiente-vs-instituto-fecha-11-id763686.html"
+        },
+        {
+          "label": "Mateo Morro · contrato profesional (oficial)",
+          "url": "https://clubaindependiente.com.ar/futbol/noticias/1704681202_morro-con-contrato"
+        },
+        {
+          "label": "Mateo Morro · ficha oficial y dorsal histórico",
+          "url": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateomorro"
+        },
+        {
+          "label": "Mateo Morro · repesca informada por RojoInfo7l (sin oficialización)",
+          "url": "https://www.sotwe.com/ROJOGOROLES"
+        },
+        {
+          "label": "Mateo Morro · préstamo a Laferrere",
+          "url": "https://www.soloascenso.com.ar/notas/deportivo-laferrere/un-arquero-se-convirtio-en-el-cuarto-refuerzo-de-laferrere/230473"
         }
       ],
       "legend": [
@@ -2205,15 +2237,16 @@
             {
               "name": "Mateo Morro",
               "role": "Arquero",
-              "status": "Préstamo a Laferrere informado",
-              "transfer": "outgoing",
+              "status": "Regreso de Laferrere informado · pendiente",
+              "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/1._morro.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateomorro",
               "photoCrop": [
                 50,
                 25,
                 50
-              ]
+              ],
+              "note": "Integró la Reserva en 2026. Se informó el regreso anticipado de su préstamo; aún no se oficializó la repesca ni su categoría para 2027."
             },
             {
               "name": "Thiago Nahuel",
