@@ -2329,6 +2329,8 @@ CHRONOLOGY_CHECK|EL FIXTURE COMPLETO DE INDEPENDIENTE PARA 2027: APERTURA, CLAUS
 
 2026-12-23 00:22 ART | Viral Boca: encuentro de Milei con Palermo
 EXPECTED_TITLE|EL ABRAZO DE MILEI A MARTÍN PALERMO Y LA CANCIÓN DE BOCA QUE SE VOLVIÓ VIRAL
-H6893|https://tn.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F1-14-9e2a6d2ad58c1797975917198-1797976525.jpg?auth=a9b5a3e539fbf61aca31ded90baf04f30ffae3c25c6036134ecf408a160093cd&width=1023
+H6893|https://ranasports.com.ar/assets/news-images/palermo-milei-20261222.png
 K6893|https://x.com/mdzol/status/2135502047189381342
 CHRONOLOGY_CHECK|EL ABRAZO DE MILEI A MARTÍN PALERMO Y LA CANCIÓN DE BOCA QUE SE VOLVIÓ VIRAL|22/12/2026|18:57
+
+2026-12-23 00:24 ART | Miniatura exacta del encuentro, aportada por el editor.
