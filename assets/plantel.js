@@ -41,6 +41,21 @@
  #rrPlantel .rrpl-sources{margin:0;padding:0 16px 14px;font-size:11px;color:var(--muted);line-height:1.5;overflow-wrap:anywhere}
  #rrPlantel .rrpl-sources a{color:var(--text);text-decoration:underline}
  #rrPlantel .rrpl-loading{padding:12px 15px;color:var(--muted);font-size:13px}
+
+ #rrPlantel .rrpl-legend{display:flex;flex-wrap:wrap;gap:5px 8px;margin:12px 0 0}
+ #rrPlantel .rrpl-legend-item{display:inline-flex;align-items:center;gap:6px;padding:5px 8px;font-size:11px;font-weight:700;line-height:1.35;border-radius:5px;text-wrap:wrap}
+ #rrPlantel .rrpl-legend-item[data-transfer="negotiation"]{color:#241a00;background:#f4c441}
+ #rrPlantel .rrpl-legend-item[data-transfer="incoming"]{color:#fff;background:#177b48}
+ #rrPlantel .rrpl-legend-item[data-transfer="outgoing"]{color:#fff;background:#b31336}
+ #rrPlantel .rrpl-person[data-transfer]{border-radius:6px;padding:8px 8px;margin:4px 0 0;border-left:4px solid}
+ #rrPlantel .rrpl-person[data-transfer="negotiation"]{border-left-color:#e5b626;background:rgba(234,179,8,.16)}
+ #rrPlantel .rrpl-person[data-transfer="incoming"]{border-left-color:#24ab62;background:rgba(34,163,94,.16)}
+ #rrPlantel .rrpl-person[data-transfer="outgoing"]{border-left-color:#d1324f;background:rgba(209,50,79,.15)}
+ #rrPlantel .rrpl-person[data-transfer="negotiation"] .rrpl-status{background:#f4c441;color:#241a00;border-color:#f4c441}
+ #rrPlantel .rrpl-person[data-transfer="incoming"] .rrpl-status{background:#177b48;color:#fff;border-color:#177b48}
+ #rrPlantel .rrpl-person[data-transfer="outgoing"] .rrpl-status{background:#b31336;color:#fff;border-color:#b31336}
+ #rrPlantel .rrpl-contract{display:block;font-size:11px;line-height:1.48;margin-top:5px;color:var(--text);overflow-wrap:anywhere}
+ #rrPlantel .rrpl-contract a{display:inline;color:var(--muted);font-size:10px;text-decoration:underline}
  @media(max-width:660px){#rrPlantel .rrpl-sections{grid-template-columns:minmax(0,1fr)}#rrPlantel .rrpl-intro{padding:14px 12px}#rrPlantel .rrpl-jump{grid-template-columns:repeat(2,minmax(0,1fr))}#rrPlantel .rrpl-group-head{padding:12px 14px}}
  `;
  document.head.append(style);
@@ -73,6 +88,10 @@
    heading.id=id;heading.tabIndex=-1;
    section.setAttribute('aria-labelledby',id);
    if(group.description)add(head,'p',null,group.description);
+   if(Array.isArray(group.legend)&&group.legend.length){
+    const legend=add(head,'div','rrpl-legend');legend.setAttribute('aria-label','Referencia de colores del mercado');
+    group.legend.forEach(item=>{if(!['negotiation','incoming','outgoing'].includes(item.type))return;const badge=add(legend,'span','rrpl-legend-item',item.label);badge.dataset.transfer=item.type;});
+   }
    const jump=add(jumps,'button',null,group.title||'Listado');
    jump.type='button';
    jump.addEventListener('click',()=>{section.scrollIntoView({block:'start',behavior:'smooth'});heading.focus({preventScroll:true})});
@@ -84,6 +103,7 @@
     const ul=add(box,'ul','rrpl-people');
     for(const person of sub.people||[]){
      const li=add(ul,'li','rrpl-person');
+     if(['negotiation','incoming','outgoing'].includes(person.transfer))li.dataset.transfer=person.transfer;
      if(person.number!==undefined&&person.number!==null&&person.number!==''){
       const number=add(li,'span','rrpl-number',person.number);
       number.setAttribute('aria-label','Dorsal '+person.number);
@@ -91,6 +111,11 @@
      const ident=add(li,'div','rrpl-ident');
      add(ident,'div','rrpl-name',person.name||'Pendiente de confirmación');
      if(person.role)add(ident,'span','rrpl-role',person.role);
+     if(person.contract){
+      const contract=add(ident,'span','rrpl-contract',person.contract);
+      const url=sourceURL(person.contractSource);
+      if(url){contract.append(document.createTextNode(' · '));const link=add(contract,'a',null,'Fuente');link.href=url;link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label','Fuente contractual de '+person.name);}
+     }
      if(person.status)add(ident,'span','rrpl-status',person.status);
      if(person.note)add(ident,'span','rrpl-note',person.note);
     }
