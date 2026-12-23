@@ -112,10 +112,10 @@ function isVisible(){let h='';try{h=decodeURIComponent(root.location.hash.slice(
 function render(){
  card.hidden=!isVisible();if(card.hidden)return;
  const now=Date.now(),{mode,item:m}=selectMatch(matches,official,now);
- const sig=JSON.stringify([mode,m,error,expanded,expansionSet,Math.floor(now/MIN)]);if(sig===lastRender)return;lastRender=sig;
+ const stale=mode==='live'&&m?.updatedAt&&now-m.updatedAt>3*MIN;const {updatedAt:_,...stable}=m||{};const sig=JSON.stringify([mode,stable,error,Boolean(stale)]);if(sig===lastRender)return;lastRender=sig;const oldScroll=card.querySelector('.rrm-events')?.scrollTop||0;
  if(lastMode!==mode){expanded=mode==='final';expansionSet=false;lastMode=mode;}
  const top=el('div','rrm-top'),status=el('strong','rrm-state',mode==='live'?'● EN VIVO':mode==='final'?'FINAL':'PRÓXIMO PARTIDO');status.classList.toggle('rrm-live',mode==='live');
- const date=el('span','rrm-date',m?(mode==='live'?(m.clock&&m.clock!=='F'?m.clock:m.detail||'En juego'):mode==='final'?'Terminado':(m.fallback?'Fecha base: ':'')+fmt(m.start,{weekday:'short',day:'numeric',month:'short'})+(m.timeValid?' · '+fmt(m.start,{hour:'2-digit',minute:'2-digit',hour12:false}):' · Hora a confirmar')):'A confirmar');
+ const date=el('span','rrm-date',m?(mode==='live'?(/HALFTIME/i.test(m.statusName)?'Entretiempo':m.clock&&m.clock!=='F'?m.clock:m.detail||'En juego'):mode==='final'?'Terminado':(m.fallback?'Fecha base: ':'')+fmt(m.start,{weekday:'short',day:'numeric',month:'short'})+(m.timeValid?' · '+fmt(m.start,{hour:'2-digit',minute:'2-digit',hour12:false}):' · Hora a confirmar')):'A confirmar');
  top.append(status,date);
  const outer=el('div','rrm-inner');outer.append(top);
  if(!m){outer.append(el('p','rrm-note','Todavía no hay un partido programado.'));outer.append(link('Ver fixture →','/seccion/fixture-2027/#independiente:partidos','rrm-link'));card.replaceChildren(outer);return;}
@@ -140,7 +140,7 @@ function render(){
  else bottom.append(el('small','rrm-last',mode==='live'?'Actualización automática mientras estás en la portada.':'Resumen visible durante 12 horas tras el final.'));
  bottom.append(link('Ver fixture →','/seccion/fixture-2027/#independiente:partidos','rrm-link'));outer.append(bottom);
  const credit=el('small','rrm-credit');credit.append('Datos: ',link(m.fallback?'Liga Profesional':'ESPN',m.fallback?OFFICIAL:SOURCE));outer.append(credit);
- card.replaceChildren(outer);
+ card.replaceChildren(outer);const list=card.querySelector('.rrm-events');if(list&&expanded&&oldScroll)list.scrollTop=oldScroll;
 }
 async function get(url){const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),8000);try{const r=await fetch(url,{signal:ctrl.signal,credentials:'omit',cache:'no-store'});if(!r.ok)throw Error('Fuente no disponible');return await r.json()}finally{clearTimeout(t)}}
 function argDay(now){return fmt(now,{year:'numeric',month:'2-digit',day:'2-digit'}).split('/').reverse().join('')}
