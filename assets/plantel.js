@@ -30,6 +30,15 @@
  #rrPlantel .rrpl-jump button:focus-visible,#rrPlantel .rrpl-retry:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}
  #rrPlantel .rrpl-jump button:hover{border-color:var(--red,#d50027)}
  #rrPlantel .rrpl-group{margin:0 0 14px;scroll-margin-top:110px}
+ #rrPlantel .rrpl-jump{display:block}
+ #rrPlantel .rrpl-discipline-select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:7px;background:var(--panel2);color:var(--text);font:700 13px/1.35 Arial,sans-serif;cursor:pointer}
+ #rrPlantel .rrpl-discipline-select:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}
+ #rrPlantel .rrpl-discipline-sections{grid-template-columns:minmax(0,1fr)}
+ #rrPlantel .rrpl-player-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ #rrPlantel .rrpl-player-part{min-width:0;border:1px solid var(--line);border-radius:7px;padding:10px}
+ #rrPlantel .rrpl-position-label{font-size:13px;font-weight:800;line-height:1.35;margin:0 0 9px}
+ #rrPlantel .rrpl-subsection .rrpl-sources{padding:8px 0 0}
+ @media(max-width:660px){#rrPlantel .rrpl-player-grid{grid-template-columns:minmax(0,1fr)}#rrPlantel .rrpl-jump{display:block!important}}
  #rrPlantel .rrpl-group-head{padding:14px 16px;border-top:3px solid var(--red,#d50027);border-bottom:1px solid var(--line)}
  #rrPlantel .rrpl-sections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px}
  #rrPlantel .rrpl-subsection{min-width:0;border:1px solid var(--line);border-radius:8px;padding:12px;background:var(--panel2)}
@@ -155,56 +164,85 @@
   }
   if(!total)add(holder,'p','rrpl-sub-note','Nómina del cuerpo técnico pendiente de confirmación.');
  }
+ function renderSources(box,sources){
+  const safe=(sources||[]).map(s=>({label:s.label,url:sourceURL(s.url)})).filter(s=>s.url);
+  const unique=[...new Map(safe.map(s=>[s.url,s])).values()];if(!unique.length)return;
+  const footer=add(box,'div','rrpl-sources','Fuentes: ');
+  unique.forEach((s,i)=>{if(i)footer.append(document.createTextNode(' · '));const a=add(footer,'a',null,s.label||s.url);a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';});
+ }
+ function categoryRank(s){
+  const c=(s.category||s.title||'').toLowerCase();
+  const branch=c.includes('femenin')?100:c.includes('senior')||c.includes('veterano')?200:c.includes('inclusivo')?300:c.includes('coordinación')?90:0;
+  let rank=50;
+  const wordRanks=[['primera',1],['liga metro',1],['superiores',1],['mayores',2],['reserva',2],['tercera',3],['cuarta',4],['quinta',5],['sexta',6],['séptima',7],['octava',8],['novena',9],['infantil',10]];
+  for(const [k,v] of wordRanks)if(c.includes(k)){rank=v;break;}
+  const edad=c.match(/sub[- ]?(\d+)/i);if(edad)rank=40-Number(edad[1]);
+  return branch+rank;
+ }
+ function displayGroups(data){
+  const principal=data.groups.find(g=>g.title==='Plantel de Primera'),teams=data.groups.find(g=>g.kind==='teams'),cd=data.groups.find(g=>g.title==='Comisión Directiva');
+  if(!teams||!Array.isArray(data.disciplineOrder))return data.groups;
+  const allSources=data.groups.flatMap(g=>g.title==='Comisión Directiva'?[]:g.sources||[]);
+  const sourcePattern={'Fútbol':/plantel oficial|rey|blázquez|mele|banegas|contrato|préstamo|de irastorza|martino|dt,|del cuerpo técnico|médico|reserva|juvenil|inferiores|cuarta|fútbol femenino|senior|fútbol inclusivo|leonel ríos|reglamento afa infantil|boca|clausura/i,'Futsal':/futsal|diego pela/i,'Básquet':/básquet|febamba/i,'Vóley':/vóley|fmv|metrovoley/i,'Handball':/handball/i,'Natación':/natación/i,'Waterpolo':/waterpolo/i,'Atletismo y running':/atletismo/i,'Ajedrez':/ajedrez/i,'Artes marciales y taekwondo':/karate|taekwondo/i,'Gimnasia artística':/gimnasia/i,'Levantamiento de pesas':/pesas/i,'Lucha olímpica':/lucha/i,'Tenis':/tenis|aat /i,'Tiro con arco':/tiro con arco|arquería|aata|ianseo/i,'Patín artístico':/patín/i,'eSports':/esports/i};
+  const disciplines=[...new Set([...data.disciplineOrder,...teams.sections.map(s=>s.discipline||'Otros deportes')])];
+  const out=[];
+  for(const name of disciplines){
+   const categories=teams.sections.filter(s=>(s.discipline||'Otros deportes')===name).slice().sort((a,b)=>categoryRank(a)-categoryRank(b)||String(a.category||a.title).localeCompare(String(b.category||b.title),'es'));
+   if(name==='Fútbol'&&principal)categories.unshift({title:'Primera masculina',category:'Masculino · Primera',subsections:principal.sections||[],staffRefs:principal.staffRefs||[],description:principal.description,legend:principal.legend||[],sources:principal.sources||[],count:(principal.sections||[]).slice(0,4).reduce((n,x)=>n+(x.people||[]).length,0),defaultOpen:true});
+   if(!categories.length)continue;
+   const pattern=sourcePattern[name],sources=pattern?allSources.filter(s=>pattern.test(s.label||'')):[];out.push({title:name,kind:'discipline',sections:categories,sources});
+  }
+  if(cd)out.push(cd);
+  return out;
+ }
  function render(data){
   if(!Array.isArray(data?.groups)||!data.groups.length)throw new Error('Listado inválido');
   description.textContent=data.intro||'';generalNote.hidden=!data.intro;
   update.textContent=data.updated?'Actualizado: '+data.updated:'';
   jumps.replaceChildren();contents.replaceChildren();
-  data.groups.forEach((group,index)=>{
+  const select=add(jumps,'select','rrpl-discipline-select');select.setAttribute('aria-label','Ir a un deporte o disciplina');const choose=add(select,'option',null,'Ir a un deporte o disciplina');choose.value='';
+  const groups=displayGroups(data);
+  groups.forEach((group,index)=>{
    const section=el('section','rrpl-group');
    const id='rrpl-grupo-'+index;
    const head=add(section,'div','rrpl-group-head');
    const heading=add(head,'h3',null,group.title||'Listado');
    heading.id=id;heading.tabIndex=-1;
    section.setAttribute('aria-labelledby',id);
-   const jump=add(jumps,'button',null,group.title||'Listado');
-   jump.type='button';
-   jump.addEventListener('click',()=>{section.scrollIntoView({block:'start',behavior:'smooth'});heading.focus({preventScroll:true})});
-   const list=add(section,'div','rrpl-sections');
+   const option=add(select,'option',null,group.title||'Listado');option.value=id;
+   const discipline=group.kind==='discipline';
+   const list=add(section,'div',discipline?'rrpl-sections rrpl-discipline-sections':'rrpl-sections');
    for(const sub of group.sections||[]){
-    const collapsible=group.kind==='teams'||group.title==='Deportistas por disciplina'||group.title==='Equipos por disciplina';
+    const collapsible=discipline||group.kind==='teams';
     const box=add(list,collapsible?'details':'section','rrpl-subsection');
-    if(sub.title){if(collapsible)add(box,'summary',null,sub.title+((sub.people||[]).length?' ('+sub.people.length+')':''));else add(box,'h4',null,sub.title);}
+    const count=sub.count??(sub.people||[]).length;
+    const title=sub.category||sub.title;
+    if(title){if(collapsible){add(box,'summary',null,title+(count?' ('+count+')':''));if(sub.defaultOpen)box.open=true;}else add(box,'h4',null,title);}
+    let populated=false;
+    function populate(){
+     if(populated)return;populated=true;
     if(collapsible){
-     add(box,'h4','rrpl-team-label','DEPORTISTAS');
-     if((sub.people||[]).length)renderPeople(box,sub.people);else add(box,'p','rrpl-empty-team','Nómina pendiente de confirmación.');
+     if(!sub.hidePlayers){
+      add(box,'h4','rrpl-team-label','DEPORTISTAS');
+      if(Array.isArray(sub.subsections)&&sub.subsections.length){
+       const playerGrid=add(box,'div','rrpl-player-grid');
+       for(const pos of sub.subsections){const part=add(playerGrid,'section','rrpl-player-part');add(part,'h5','rrpl-position-label',pos.title);renderPeople(part,pos.people);if(pos.description)add(part,'p','rrpl-sub-note',pos.description);}
+      }else if((sub.people||[]).length)renderPeople(box,sub.people);else add(box,'p','rrpl-empty-team','Nómina pendiente de confirmación.');
+     }
      renderStaff(box,sub.staffRefs,data);
     }else renderPeople(box,sub.people);
     if(sub.description)add(box,'p','rrpl-sub-note',sub.description);
-   }
-   if(Array.isArray(group.staffRefs)&&group.staffRefs.length){
-    const staffBox=add(list,'section','rrpl-subsection rrpl-main-staff');
-    renderStaff(staffBox,group.staffRefs,data);
-   }
-   if(group.description||(Array.isArray(group.legend)&&group.legend.length)){
-    const note=add(section,'div','rrpl-group-note');
-    if(group.description)add(note,'p',null,group.description);
-    if(Array.isArray(group.legend)&&group.legend.length){
-     const legend=add(note,'div','rrpl-legend');legend.setAttribute('aria-label','Referencia de colores del mercado');
-     group.legend.forEach(item=>{if(!['negotiation','incoming','outgoing'].includes(item.type))return;const badge=add(legend,'span','rrpl-legend-item',item.label);badge.dataset.transfer=item.type;});
+    if(Array.isArray(sub.legend)&&sub.legend.length){const legend=add(box,'div','rrpl-legend');legend.setAttribute('aria-label','Referencia de colores del mercado');sub.legend.forEach(item=>{if(!['negotiation','incoming','outgoing'].includes(item.type))return;const badge=add(legend,'span','rrpl-legend-item',item.label);badge.dataset.transfer=item.type;});}
+    if(sub.sources?.length)renderSources(box,sub.sources);
     }
+    if(collapsible){if(box.open)populate();else box.addEventListener('toggle',()=>{if(box.open)populate();});}
+    else populate();
    }
-   const sources=(group.sources||[]).map(s=>({label:s.label,url:sourceURL(s.url)})).filter(s=>s.url);
-   if(sources.length){
-    const footer=add(section,'div','rrpl-sources','Fuentes: ');
-    sources.forEach((s,i)=>{
-     if(i)footer.append(document.createTextNode(' · '));
-     const a=add(footer,'a',null,s.label||s.url);
-     a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';
-    });
-   }
+   if(group.description){const note=add(section,'div','rrpl-group-note');add(note,'p',null,group.description);}
+   renderSources(section,group.sources);
    contents.append(section);
   });
+  select.addEventListener('change',()=>{const h=document.getElementById(select.value);if(h){h.closest('.rrpl-group')?.scrollIntoView({block:'start',behavior:'smooth'});h.focus({preventScroll:true});}});
  }
  let loaded=false,pending=false;
  async function load(){

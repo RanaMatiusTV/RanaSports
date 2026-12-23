@@ -1,6 +1,6 @@
 {
   "updated": "23/12/2026",
-  "intro": "Plantel de Primera con situación contractual y mercado, cuerpos técnicos, otras disciplinas, autoridades y deportistas. Se distinguen nóminas confirmadas, registros de 2026 y pendientes para 2027. Los retratos enlazan a fuentes públicas; las iniciales indican que la foto individual no está disponible o verificada.",
+  "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes.",
   "groups": [
     {
       "title": "Plantel de Primera",
@@ -1172,6 +1172,11 @@
               "name": "Reserva femenina",
               "role": "Cuerpo técnico",
               "status": "Sin nómina pública actualizada"
+            },
+            {
+              "name": "Cintia Ayala",
+              "role": "Ayudante de campo Sub-12",
+              "status": "Registro 2026 · continuidad 2027 pendiente"
             }
           ]
         },
@@ -1423,6 +1428,10 @@
         {
           "label": "Nómina CT Futsal masculino 2026",
           "url": "https://clubaindependiente.com.ar/futbol/futsal/noticias/1770131215_se-renovaron-los-objetivos"
+        },
+        {
+          "label": "Sub-12 femenina, DT y ayudante",
+          "url": "https://www.infiernorojo.com/independiente/las-diablitas-fueron-subcampeonas-en-la-primera-edicion-del-torneo-sub-12-de-afa/"
         }
       ]
     },
@@ -2084,7 +2093,7 @@
       "sections": [
         {
           "title": "Fútbol masculino · Reserva",
-          "description": "Nómina que publica el sitio oficial del club (diciembre de 2026), con registros que podrían estar desactualizados. Se distinguen los pases y préstamos informados; no se presentó aún el plantel 2027.",
+          "description": "Nómina anual de jugadores que participaron en Reserva según el club (24/11/2026), contrastada con los 20 convocados para la semifinal ante Boca (03/12). Se indican promovidos, salidas y nombres aún no confirmados para 2027.",
           "people": [
             {
               "name": "Joaquín Blázquez",
@@ -2098,17 +2107,20 @@
               ]
             },
             {
-              "name": "Mateo Morro",
+              "name": "Juan Manuel Centurión",
               "role": "Arquero",
-              "status": "Préstamo a Laferrere informado",
-              "transfer": "outgoing",
-              "photo": "https://clubaindependiente.com.ar/cache/plantel/1._morro.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateomorro",
+              "status": "Convocado ante Boca (03/12)",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/12_centurion_juan.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
               "photoCrop": [
                 50,
                 25,
                 50
               ]
+            },
+            {
+              "name": "Santino Ciciliani",
+              "role": "Arquero"
             },
             {
               "name": "Lucas Ignacio Lavagnino",
@@ -2132,7 +2144,30 @@
                 47,
                 24,
                 30
+              ],
+              "status": "Convocado ante Boca (03/12)"
+            },
+            {
+              "name": "Mateo Morro",
+              "role": "Arquero",
+              "status": "Préstamo a Laferrere informado",
+              "transfer": "outgoing",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/1._morro.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateomorro",
+              "photoCrop": [
+                50,
+                25,
+                50
               ]
+            },
+            {
+              "name": "Thiago Nahuel",
+              "role": "Arquero",
+              "note": "Nombre y apellido corroborados en entrevista al arquero."
+            },
+            {
+              "name": "Lucas Tobías Alfonso",
+              "role": "Defensor"
             },
             {
               "name": "Juan Miguel Arrayago",
@@ -2143,7 +2178,8 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "status": "Participó en Reserva durante 2026 · promovido a Primera"
             },
             {
               "name": "Luciano Barros Ayala",
@@ -2167,11 +2203,8 @@
                 50,
                 25,
                 50
-              ]
-            },
-            {
-              "name": "Tiziano Gabriel Chamma",
-              "role": "Defensor"
+              ],
+              "status": "Convocado ante Boca (03/12)"
             },
             {
               "name": "Fernando Nicolás Closter",
@@ -2182,7 +2215,8 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "status": "Convocado ante Boca (03/12)"
             },
             {
               "name": "Jonathan De Irastorza",
@@ -2194,6 +2228,16 @@
                 25,
                 50
               ]
+            },
+            {
+              "name": "Maximiliano Ezequiel Duarte",
+              "role": "Defensor",
+              "status": "Convocado ante Boca (03/12)"
+            },
+            {
+              "name": "Tiago Franco",
+              "role": "Defensor",
+              "status": "Convocado ante Boca (03/12)"
             },
             {
               "name": "Nicolás Garrido Aparicio",
@@ -2212,7 +2256,12 @@
                 42,
                 25,
                 34
-              ]
+              ],
+              "status": "Convocado ante Boca (03/12)"
+            },
+            {
+              "name": "Francisco Martínez",
+              "role": "Defensor"
             },
             {
               "name": "Ramiro Martino",
@@ -2223,7 +2272,12 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "status": "Convocado ante Boca (03/12)"
+            },
+            {
+              "name": "Renzo Pereira",
+              "role": "Defensor"
             },
             {
               "name": "Joshua Guillermo Velardez",
@@ -2234,7 +2288,23 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "status": "Convocado ante Boca (03/12)"
+            },
+            {
+              "name": "Nicolás Wabeke",
+              "role": "Defensor",
+              "status": "Convocado ante Boca (03/12)"
+            },
+            {
+              "name": "Tiziano Gabriel Chamma",
+              "role": "Defensor",
+              "status": "Publicado en ficha del club · vigencia por confirmar"
+            },
+            {
+              "name": "Facundo Nair Paredes Rodríguez",
+              "role": "Defensor",
+              "status": "Convocado en Reserva ante Boca 01/10"
             },
             {
               "name": "Matheo Benítez Machuca",
@@ -2249,7 +2319,8 @@
             },
             {
               "name": "José Miguel Buralli Torales",
-              "role": "Mediocampista"
+              "role": "Mediocampista",
+              "status": "Convocado ante Boca (03/12)"
             },
             {
               "name": "Facundo Lionel Cruz",
@@ -2260,7 +2331,24 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "status": "Participó en Reserva durante 2026 · promovido a Primera"
+            },
+            {
+              "name": "Santino Cirocco",
+              "role": "Mediocampista",
+              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/09/santino-cirocco-contrato-696x464.jpeg",
+              "photoSource": "https://locoxelrojo.com/independiente/",
+              "photoCrop": [
+                76,
+                32,
+                23
+              ],
+              "status": "Convocado ante Boca (03/12)"
+            },
+            {
+              "name": "Germán Ignacio Díaz",
+              "role": "Mediocampista"
             },
             {
               "name": "Mirko Iván Díaz",
@@ -2277,10 +2365,26 @@
             },
             {
               "name": "Julián Folini Palacios",
+              "role": "Mediocampista",
+              "status": "Convocado ante Boca (03/12)"
+            },
+            {
+              "name": "Leonel Alejandro Galván",
+              "role": "Mediocampista",
+              "photo": "https://www.infiernorojo.com/independiente/wp-content/uploads/2025/08/Leonel-Galvan-dimensiones.png",
+              "photoSource": "https://www.infiernorojo.com/independiente/gambetas-y-diablitos-leonel-galvan-llego-como-volante-pero-se-transformo-en-un-delantero-todoterreno/"
+            },
+            {
+              "name": "Alejandro Garay",
               "role": "Mediocampista"
             },
             {
-              "name": "Thiago Mastrolorenzo",
+              "name": "Julián Islas",
+              "role": "Mediocampista",
+              "status": "Convocado ante Boca (03/12)"
+            },
+            {
+              "name": "Thiago Román Mastrolorenzo",
               "role": "Mediocampista",
               "photo": "https://clubaindependiente.com.ar/img/plantel/2023/__26_mastrolorenzo.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/reserva/plantel",
@@ -2288,7 +2392,8 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "status": "Convocado ante Boca (03/12)"
             },
             {
               "name": "Ayrton Joel Medina",
@@ -2310,11 +2415,17 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "status": "Participó en Reserva durante 2026 · promovido a Primera"
             },
             {
               "name": "Santiago Varela",
               "role": "Mediocampista"
+            },
+            {
+              "name": "Ariel Sebastián Zanabria",
+              "role": "Mediocampista",
+              "status": "Convocado ante Boca (03/12)"
             },
             {
               "name": "Thiago Alvez",
@@ -2336,27 +2447,22 @@
                 50,
                 23,
                 46
-              ]
-            },
-            {
-              "name": "Santino Cirocco",
-              "role": "Delantero",
-              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/09/santino-cirocco-contrato-696x464.jpeg",
-              "photoSource": "https://locoxelrojo.com/independiente/",
-              "photoCrop": [
-                76,
-                32,
-                23
-              ]
+              ],
+              "status": "Convocado ante Boca (03/12)"
             },
             {
               "name": "Mathias De Las Carreras",
               "role": "Delantero",
               "photo": "https://pbs.twimg.com/media/HHLguIMWQAAIHEA.jpg",
-              "photoSource": "https://x.com/Independiente/status/2049947866777485779"
+              "photoSource": "https://x.com/Independiente/status/2049947866777485779",
+              "status": "Convocado ante Boca (03/12)"
             },
             {
-              "name": "Diego Fleitas Vega",
+              "name": "Elías Ferreyra",
+              "role": "Delantero"
+            },
+            {
+              "name": "Diego Ezequiel Fleitas Vega",
               "role": "Delantero",
               "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/09/diego-fleitas-firma-independiente-696x464.jpg",
               "photoSource": "https://locoxelrojo.com/independiente/",
@@ -2364,13 +2470,12 @@
                 48,
                 36,
                 34
-              ]
+              ],
+              "status": "Convocado ante Boca (03/12)"
             },
             {
-              "name": "Leonel Alejandro Galván",
-              "role": "Delantero",
-              "photo": "https://www.infiernorojo.com/independiente/wp-content/uploads/2025/08/Leonel-Galvan-dimensiones.png",
-              "photoSource": "https://www.infiernorojo.com/independiente/gambetas-y-diablitos-leonel-galvan-llego-como-volante-pero-se-transformo-en-un-delantero-todoterreno/"
+              "name": "Jonathan Guerrero",
+              "role": "Delantero"
             },
             {
               "name": "Horacio Nahuel Junco",
@@ -2381,7 +2486,8 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "status": "Participó en Reserva durante 2026 · promovido a Primera"
             },
             {
               "name": "Josías Emanuel Palais",
@@ -2392,11 +2498,8 @@
                 50,
                 25,
                 50
-              ]
-            },
-            {
-              "name": "Luciano Gael Palo",
-              "role": "Delantero"
+              ],
+              "status": "Participó en Reserva durante 2026 · promovido a Primera"
             },
             {
               "name": "Felipe Tempone",
@@ -2407,7 +2510,8 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "status": "Participó en Reserva durante 2026 · promovido a Primera"
             },
             {
               "name": "Facundo Samuel Valdéz",
@@ -2431,7 +2535,13 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "status": "Convocado ante Boca (03/12)"
+            },
+            {
+              "name": "Luciano Gael Palo",
+              "role": "Delantero",
+              "status": "Publicado en ficha del club · vigencia por confirmar"
             }
           ],
           "staffRefs": [
@@ -2439,6 +2549,34 @@
               "group": "Cuerpo técnico",
               "section": "Reserva · nuevo cuerpo técnico 2027",
               "label": "Cuerpo técnico informado para 2027"
+            }
+          ],
+          "discipline": "Fútbol",
+          "category": "Masculino · Reserva",
+          "sources": [
+            {
+              "label": "Nómina anual oficial Reserva 2026",
+              "url": "https://clubaindependiente.com.ar/futbol/reserva/noticias/1795512339_campeon-de-la-tabla-anual"
+            },
+            {
+              "label": "Convocados ante Boca 03/12",
+              "url": "https://www.delacunaalinfierno.com.ar/2026/12/reserva-convocados-vs-boca.html"
+            },
+            {
+              "label": "Formación semifinal Reserva",
+              "url": "https://locoxelrojo.com/independiente/2026/12/03/la-reserva-de-independiente-quedo-eliminada-ante-boca/"
+            },
+            {
+              "label": "Planilla oficial de Boca, semifinal Reserva",
+              "url": "https://www.bocajuniors.com.ar/noticias/goleada-y-final-para-la-reserva"
+            },
+            {
+              "label": "Reserva vs Boca 1/10",
+              "url": "https://www.diarioxeneize.com/?p=115799"
+            },
+            {
+              "label": "Thiago Nahuel, entrevista",
+              "url": "https://radio3cadenapatagonia.com.ar/thiago-nahuel-el-arquero-surgido-en-jj-moreno-que-se-afianza-en-independiente/"
             }
           ]
         },
@@ -2532,7 +2670,9 @@
               "group": "Cuerpo técnico",
               "section": "Fútbol femenino · Primera"
             }
-          ]
+          ],
+          "discipline": "Fútbol",
+          "category": "Femenino · Primera"
         },
         {
           "title": "Fútbol Senior · +45",
@@ -2625,7 +2765,9 @@
                 "Oscar Olivera"
               ]
             }
-          ]
+          ],
+          "discipline": "Fútbol",
+          "category": "Senior · +45"
         },
         {
           "title": "Fútbol Senior · +35",
@@ -2764,7 +2906,9 @@
                 "Pendiente de confirmación"
               ]
             }
-          ]
+          ],
+          "discipline": "Fútbol",
+          "category": "Senior · +35"
         },
         {
           "title": "Futsal femenino · Primera",
@@ -2851,7 +2995,9 @@
               "group": "Cuerpo técnico",
               "section": "Futsal femenino · Primera"
             }
-          ]
+          ],
+          "discipline": "Futsal",
+          "category": "Femenino · Primera"
         },
         {
           "title": "Futsal masculino · Primera",
@@ -2940,7 +3086,9 @@
               "group": "Cuerpo técnico",
               "section": "Futsal masculino · Primera"
             }
-          ]
+          ],
+          "discipline": "Futsal",
+          "category": "Masculino · Primera"
         },
         {
           "title": "Básquet masculino · Liga Metro",
@@ -3027,7 +3175,9 @@
                 "Sol Miranda"
               ]
             }
-          ]
+          ],
+          "discipline": "Básquet",
+          "category": "Masculino · Liga Metro"
         },
         {
           "title": "Básquet masculino · Mayores",
@@ -3122,7 +3272,9 @@
                 "Martín Nunzio"
               ]
             }
-          ]
+          ],
+          "discipline": "Básquet",
+          "category": "Masculino · Mayores"
         },
         {
           "title": "Vóley femenino · Superiores",
@@ -3203,7 +3355,9 @@
                 "Alejo Nahuel Toretta": "Segundo asistente · planilla 13/11/26"
               }
             }
-          ]
+          ],
+          "discipline": "Vóley",
+          "category": "Femenino · Superiores"
         },
         {
           "title": "Vóley femenino · Superiores B",
@@ -3282,7 +3436,9 @@
                 "Jonathan Loyola": "Auxiliar · planilla 23/11/26"
               }
             }
-          ]
+          ],
+          "discipline": "Vóley",
+          "category": "Femenino · Superiores B"
         },
         {
           "title": "Waterpolo masculino · Liga de Honor",
@@ -3338,7 +3494,9 @@
                 "Gabriel Ramírez"
               ]
             }
-          ]
+          ],
+          "discipline": "Waterpolo",
+          "category": "Masculino · Liga de Honor"
         },
         {
           "title": "Natación paralímpica",
@@ -3360,7 +3518,9 @@
               "group": "Otros deportes",
               "section": "Natación paralímpica"
             }
-          ]
+          ],
+          "discipline": "Natación",
+          "category": "Paralímpica"
         },
         {
           "title": "Ajedrez",
@@ -3375,7 +3535,9 @@
               "group": "Otros deportes",
               "section": "Ajedrez"
             }
-          ]
+          ],
+          "discipline": "Ajedrez",
+          "category": "Mayores / categorías"
         },
         {
           "title": "Tiro con arco · participantes y medallistas",
@@ -3448,7 +3610,9 @@
               "group": "Otros deportes",
               "section": "Tiro con arco"
             }
-          ]
+          ],
+          "discipline": "Tiro con arco",
+          "category": "Participantes y medallistas"
         },
         {
           "title": "Tenis · Damas Libres Primera A",
@@ -3491,7 +3655,9 @@
               "group": "Otros deportes",
               "section": "Tenis"
             }
-          ]
+          ],
+          "discipline": "Tenis",
+          "category": "Damas Libres Primera A"
         },
         {
           "title": "Tenis · Caballeros +19 Primera A",
@@ -3534,7 +3700,9 @@
               "group": "Otros deportes",
               "section": "Tenis"
             }
-          ]
+          ],
+          "discipline": "Tenis",
+          "category": "Caballeros +19 Primera A"
         },
         {
           "title": "Tenis · Caballeros Libres Intermedia A",
@@ -3571,7 +3739,9 @@
               "group": "Otros deportes",
               "section": "Tenis"
             }
-          ]
+          ],
+          "discipline": "Tenis",
+          "category": "Caballeros Libres Intermedia A"
         },
         {
           "title": "Tenis · Caballeros +40 Segunda",
@@ -3620,7 +3790,9 @@
               "group": "Otros deportes",
               "section": "Tenis"
             }
-          ]
+          ],
+          "discipline": "Tenis",
+          "category": "Caballeros +40 Segunda"
         },
         {
           "title": "Tenis · Caballeros Libres Cuarta",
@@ -3674,7 +3846,9 @@
               "group": "Otros deportes",
               "section": "Tenis"
             }
-          ]
+          ],
+          "discipline": "Tenis",
+          "category": "Caballeros Libres Cuarta"
         },
         {
           "title": "Patín artístico · deportista vinculada al club",
@@ -3697,71 +3871,9 @@
               "group": "Otros deportes",
               "section": "Patín artístico"
             }
-          ]
-        },
-        {
-          "title": "Fútbol masculino · Inferiores AFA (Cuarta a Novena)",
-          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": [],
-          "staffRefs": [
-            {
-              "group": "Cuerpo técnico",
-              "section": "Coordinación de Inferiores",
-              "label": "Coordinación de Inferiores"
-            },
-            {
-              "group": "Cuerpo técnico",
-              "section": "Cuarta División",
-              "label": "Cuarta División"
-            },
-            {
-              "group": "Cuerpo técnico",
-              "section": "Quinta División",
-              "label": "Quinta División"
-            },
-            {
-              "group": "Cuerpo técnico",
-              "section": "Sexta División",
-              "label": "Sexta División"
-            },
-            {
-              "group": "Cuerpo técnico",
-              "section": "Séptima División",
-              "label": "Séptima División"
-            },
-            {
-              "group": "Cuerpo técnico",
-              "section": "Octava División",
-              "label": "Octava División"
-            },
-            {
-              "group": "Cuerpo técnico",
-              "section": "Novena División",
-              "label": "Novena División"
-            }
-          ]
-        },
-        {
-          "title": "Fútbol femenino · Juveniles",
-          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": [],
-          "staffRefs": [
-            {
-              "group": "Cuerpo técnico",
-              "section": "Fútbol femenino · juveniles y formativas"
-            }
-          ]
-        },
-        {
-          "title": "Futsal · Divisiones formativas",
-          "description": "No se encontró una nómina vigente y pública de 2026/2027 suficientemente identificada. Pendiente de actualización.",
-          "people": [],
-          "staffRefs": [
-            {
-              "group": "Cuerpo técnico",
-              "section": "Futsal · divisiones formativas"
-            }
-          ]
+          ],
+          "discipline": "Patín artístico",
+          "category": "Deportista vinculada al club"
         },
         {
           "title": "Básquet femenino",
@@ -3772,7 +3884,9 @@
               "group": "Otros deportes",
               "section": "Básquet femenino"
             }
-          ]
+          ],
+          "discipline": "Básquet",
+          "category": "Femenino"
         },
         {
           "title": "Handball femenino",
@@ -3781,7 +3895,18 @@
           "staffRefs": [
             {
               "group": "Otros deportes",
-              "section": "Handball femenino"
+              "section": "Handball femenino",
+              "names": [
+                "Pendiente de confirmación"
+              ]
+            }
+          ],
+          "discipline": "Handball",
+          "category": "Femenino · Mayores (3ª División)",
+          "sources": [
+            {
+              "label": "Fe.Me.Bal. Mayores 2026",
+              "url": "https://femebal.com/wp-content/uploads/2026/08/Fecha-2-Sabado-con-Arbitros.pdf#page=14"
             }
           ]
         },
@@ -3794,7 +3919,9 @@
               "group": "Otros deportes",
               "section": "Handball masculino"
             }
-          ]
+          ],
+          "discipline": "Handball",
+          "category": "Masculino"
         },
         {
           "title": "Natación convencional",
@@ -3805,7 +3932,9 @@
               "group": "Otros deportes",
               "section": "Natación"
             }
-          ]
+          ],
+          "discipline": "Natación",
+          "category": "Convencional"
         },
         {
           "title": "Atletismo y running",
@@ -3816,7 +3945,9 @@
               "group": "Otros deportes",
               "section": "Atletismo y running"
             }
-          ]
+          ],
+          "discipline": "Atletismo y running",
+          "category": "Mayores / categorías"
         },
         {
           "title": "Artes marciales y taekwondo",
@@ -3827,7 +3958,9 @@
               "group": "Otros deportes",
               "section": "Artes marciales y taekwondo"
             }
-          ]
+          ],
+          "discipline": "Artes marciales y taekwondo",
+          "category": "Mayores / categorías"
         },
         {
           "title": "Gimnasia artística",
@@ -3838,7 +3971,9 @@
               "group": "Otros deportes",
               "section": "Gimnasia artística"
             }
-          ]
+          ],
+          "discipline": "Gimnasia artística",
+          "category": "Mayores / categorías"
         },
         {
           "title": "Levantamiento de pesas",
@@ -3849,7 +3984,9 @@
               "group": "Otros deportes",
               "section": "Levantamiento de pesas"
             }
-          ]
+          ],
+          "discipline": "Levantamiento de pesas",
+          "category": "Mayores / categorías"
         },
         {
           "title": "Lucha olímpica",
@@ -3860,7 +3997,9 @@
               "group": "Otros deportes",
               "section": "Lucha olímpica"
             }
-          ]
+          ],
+          "discipline": "Lucha olímpica",
+          "category": "Mayores / categorías"
         },
         {
           "title": "eSports",
@@ -3871,7 +4010,9 @@
               "group": "Otros deportes",
               "section": "eSports"
             }
-          ]
+          ],
+          "discipline": "eSports",
+          "category": "Mayores / categorías"
         },
         {
           "title": "Fútbol infantil AFA y Baby Fútbol",
@@ -3882,7 +4023,9 @@
               "group": "Cuerpo técnico",
               "section": "Infantiles AFA y Baby Fútbol"
             }
-          ]
+          ],
+          "discipline": "Fútbol",
+          "category": "Infantil AFA y Baby Fútbol"
         },
         {
           "title": "Fútbol inclusivo y adaptado",
@@ -3893,16 +4036,1635 @@
               "group": "Cuerpo técnico",
               "section": "Fútbol inclusivo y adaptado"
             }
+          ],
+          "discipline": "Fútbol",
+          "category": "Inclusivo y adaptado"
+        },
+        {
+          "title": "Fútbol masculino · Cuarta División",
+          "discipline": "Fútbol",
+          "category": "Masculino · Cuarta División",
+          "description": "Nómina parcial de futbolistas identificados en las formaciones de noviembre y diciembre de 2026, y registros previos de septiembre. No es lista definitiva 2027.",
+          "people": [
+            {
+              "name": "Juan Manuel Centurión",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/12_centurion_juan.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Nicolás Wabeke"
+            },
+            {
+              "name": "Francisco Martínez"
+            },
+            {
+              "name": "Ezequiel Duarte"
+            },
+            {
+              "name": "Tobías Alfonso"
+            },
+            {
+              "name": "Agustín Espínola"
+            },
+            {
+              "name": "Thiago Álvez",
+              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/10/Thiago-Alvez-renovacion-contrato-2028-Independiente-696x463.jpg",
+              "photoSource": "https://locoxelrojo.com/independiente/",
+              "photoCrop": [
+                44,
+                34,
+                25
+              ]
+            },
+            {
+              "name": "Alejandro Garay"
+            },
+            {
+              "name": "Ignacio Díaz"
+            },
+            {
+              "name": "Bautista Lo Menzo",
+              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/12/bautista-lo-menzo-independiente-696x464.jpeg",
+              "photoSource": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-bautista-lo-menzo/",
+              "photoCrop": [
+                55,
+                25,
+                24
+              ]
+            },
+            {
+              "name": "Julián Folini"
+            },
+            {
+              "name": "Máximo Capo"
+            },
+            {
+              "name": "Sebastián Arloro"
+            },
+            {
+              "name": "Tiziano Méndez"
+            },
+            {
+              "name": "Santino Ciciliani",
+              "status": "Registro de septiembre de 2026"
+            },
+            {
+              "name": "Marco Casenave",
+              "status": "Registro de septiembre de 2026"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Cuarta División"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Formación de la categoría",
+              "url": "https://www.masrojo.com.ar/home/2026/09/27/inferiores-ante-central/"
+            },
+            {
+              "label": "Cierre de Juveniles (CAI)",
+              "url": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1797107164_cerraron-la-temporada"
+            },
+            {
+              "label": "Boca 05/12",
+              "url": "https://www.infiernorojo.com/independiente/en-una-jornada-pareja-los-chicos-cerraron-el-ano-con-boca/"
+            },
+            {
+              "label": "Aldosivi 28/11",
+              "url": "https://www.infiernorojo.com/independiente/previo-al-duelo-de-la-primera-las-inferiores-tuvieron-una-jornada-a-puro-gol-con-aldosivi/"
+            },
+            {
+              "label": "Riestra 14/11",
+              "url": "https://www.infiernorojo.com/independiente/jornada-casi-perfecta-para-las-inferiores-ante-deportivo-riestra/"
+            },
+            {
+              "label": "Atlético Rafaela 07/11",
+              "url": "https://www.infiernorojo.com/independiente/buen-sabado-para-las-inferiores-de-independiente-ante-atletico-rafaela/"
+            }
           ]
         },
         {
-          "title": "Futsal veteranos · Senior, Máster, Promáster y Leyendas",
-          "description": "No se encontró una nómina de deportistas vigente y pública suficientemente identificada. Pendiente de actualización.",
+          "title": "Fútbol masculino · Quinta División",
+          "discipline": "Fútbol",
+          "category": "Masculino · Quinta División",
+          "description": "Nómina parcial de futbolistas identificados en las formaciones de noviembre y diciembre de 2026, y registros previos de septiembre. No es lista definitiva 2027.",
+          "people": [
+            {
+              "name": "Mateo Lorenzo"
+            },
+            {
+              "name": "Juan Perea"
+            },
+            {
+              "name": "Facundo Paredes"
+            },
+            {
+              "name": "Renzo Pereira"
+            },
+            {
+              "name": "Santiago Varela"
+            },
+            {
+              "name": "Blas Pinari"
+            },
+            {
+              "name": "Jonathan Guerrero"
+            },
+            {
+              "name": "Renzo Saralegui"
+            },
+            {
+              "name": "Tomás Sturlese"
+            },
+            {
+              "name": "Rocco Carusso"
+            },
+            {
+              "name": "Diego Fleitas",
+              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/09/diego-fleitas-firma-independiente-696x464.jpg",
+              "photoSource": "https://locoxelrojo.com/independiente/",
+              "photoCrop": [
+                48,
+                36,
+                34
+              ]
+            },
+            {
+              "name": "Gustavo Canteros"
+            },
+            {
+              "name": "Nicolás Wabeke"
+            },
+            {
+              "name": "Leonel Rojas"
+            },
+            {
+              "name": "Jorge Cuenca"
+            },
+            {
+              "name": "Bautista Figueroa"
+            },
+            {
+              "name": "Santino Viollaz",
+              "status": "Registro de septiembre de 2026",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/17_viollaz_santino.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ]
+            },
+            {
+              "name": "Agustín González",
+              "status": "Registro de septiembre de 2026"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Quinta División"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Formación de la categoría",
+              "url": "https://www.masrojo.com.ar/home/2026/09/27/inferiores-ante-central/"
+            },
+            {
+              "label": "Cierre de Juveniles (CAI)",
+              "url": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1797107164_cerraron-la-temporada"
+            },
+            {
+              "label": "Boca 05/12",
+              "url": "https://www.infiernorojo.com/independiente/en-una-jornada-pareja-los-chicos-cerraron-el-ano-con-boca/"
+            },
+            {
+              "label": "Aldosivi 28/11",
+              "url": "https://www.infiernorojo.com/independiente/previo-al-duelo-de-la-primera-las-inferiores-tuvieron-una-jornada-a-puro-gol-con-aldosivi/"
+            },
+            {
+              "label": "Riestra 14/11",
+              "url": "https://www.infiernorojo.com/independiente/jornada-casi-perfecta-para-las-inferiores-ante-deportivo-riestra/"
+            },
+            {
+              "label": "Atlético Rafaela 07/11",
+              "url": "https://www.infiernorojo.com/independiente/buen-sabado-para-las-inferiores-de-independiente-ante-atletico-rafaela/"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol masculino · Sexta División",
+          "discipline": "Fútbol",
+          "category": "Masculino · Sexta División",
+          "description": "Nómina parcial de futbolistas identificados en las formaciones de los últimos cuatro partidos de noviembre y diciembre de 2026 (Boca, Aldosivi, Riestra y Atlético de Rafaela). No es una nómina definitiva 2027.",
+          "people": [
+            {
+              "name": "Elías Burgos"
+            },
+            {
+              "name": "Pablo Sebastián Darío"
+            },
+            {
+              "name": "Mateo Gallardo"
+            },
+            {
+              "name": "Tiziano Gabriel Chamma Hurtado"
+            },
+            {
+              "name": "Ariel Zanabria"
+            },
+            {
+              "name": "Giuliano Musacchio"
+            },
+            {
+              "name": "Santino Cirocco",
+              "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2026/09/santino-cirocco-contrato-696x464.jpeg",
+              "photoSource": "https://locoxelrojo.com/independiente/",
+              "photoCrop": [
+                76,
+                32,
+                23
+              ]
+            },
+            {
+              "name": "Julián Islas"
+            },
+            {
+              "name": "Lucas Los Santos"
+            },
+            {
+              "name": "Máximo Román"
+            },
+            {
+              "name": "Ramiro Vidal"
+            },
+            {
+              "name": "Tiziano Soplan"
+            },
+            {
+              "name": "Tiago Gómez Roldán"
+            },
+            {
+              "name": "Lionel Maura"
+            },
+            {
+              "name": "Luciano Palo"
+            },
+            {
+              "name": "Santiago Ferrero"
+            },
+            {
+              "name": "Mateo Fernández"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Sexta División"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Formación de la categoría",
+              "url": "https://www.infiernorojo.com/independiente/en-una-jornada-pareja-los-chicos-cerraron-el-ano-con-boca/"
+            },
+            {
+              "label": "Cierre de Juveniles (CAI)",
+              "url": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1797107164_cerraron-la-temporada"
+            },
+            {
+              "label": "Formaciones vs Aldosivi · noviembre",
+              "url": "https://www.infiernorojo.com/independiente/previo-al-duelo-de-la-primera-las-inferiores-tuvieron-una-jornada-a-puro-gol-con-aldosivi/"
+            },
+            {
+              "label": "Formaciones vs Riestra · noviembre",
+              "url": "https://www.infiernorojo.com/independiente/jornada-casi-perfecta-para-las-inferiores-ante-deportivo-riestra/"
+            },
+            {
+              "label": "Formaciones vs Atlético Rafaela · noviembre",
+              "url": "https://www.infiernorojo.com/independiente/buen-sabado-para-las-inferiores-de-independiente-ante-atletico-rafaela/"
+            },
+            {
+              "label": "AFA confirmación de nombres",
+              "url": "https://assets1.afa.com.ar/2026/BOLETINES/Boletin-6872-09.04.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol masculino · Séptima División",
+          "discipline": "Fútbol",
+          "category": "Masculino · Séptima División",
+          "description": "Nómina parcial de futbolistas identificados en las formaciones de los últimos cuatro partidos de noviembre y diciembre de 2026 (Boca, Aldosivi, Riestra y Atlético de Rafaela). No es una nómina definitiva 2027.",
+          "people": [
+            {
+              "name": "Santino Ciciliani",
+              "role": "Arquero"
+            },
+            {
+              "name": "Ignacio Gabriel Ríos Torres"
+            },
+            {
+              "name": "Alejo Santillán"
+            },
+            {
+              "name": "Juan Espósito",
+              "role": "Defensor"
+            },
+            {
+              "name": "Hugo Pavón"
+            },
+            {
+              "name": "Máximo Zandivares"
+            },
+            {
+              "name": "Lautaro Manteiga"
+            },
+            {
+              "name": "Ramiro Lococo"
+            },
+            {
+              "name": "Santiago Quiroga"
+            },
+            {
+              "name": "Thiago Verón"
+            },
+            {
+              "name": "Joaquín Menéndez"
+            },
+            {
+              "name": "Benjamín Ríos"
+            },
+            {
+              "name": "Alexander Gauna"
+            },
+            {
+              "name": "Bruno Suárez"
+            },
+            {
+              "name": "Lian Santa Cruz"
+            },
+            {
+              "name": "Tomás Rivero"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Séptima División"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Formación de la categoría",
+              "url": "https://www.infiernorojo.com/independiente/en-una-jornada-pareja-los-chicos-cerraron-el-ano-con-boca/"
+            },
+            {
+              "label": "Cierre de Juveniles (CAI)",
+              "url": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1797107164_cerraron-la-temporada"
+            },
+            {
+              "label": "Formaciones vs Aldosivi · noviembre",
+              "url": "https://www.infiernorojo.com/independiente/previo-al-duelo-de-la-primera-las-inferiores-tuvieron-una-jornada-a-puro-gol-con-aldosivi/"
+            },
+            {
+              "label": "Formaciones vs Riestra · noviembre",
+              "url": "https://www.infiernorojo.com/independiente/jornada-casi-perfecta-para-las-inferiores-ante-deportivo-riestra/"
+            },
+            {
+              "label": "Formaciones vs Atlético Rafaela · noviembre",
+              "url": "https://www.infiernorojo.com/independiente/buen-sabado-para-las-inferiores-de-independiente-ante-atletico-rafaela/"
+            },
+            {
+              "label": "AFA Selección Sub-16",
+              "url": "https://www.afa.com.ar/es/posts/la-seleccion-sub-16-realizo-un-microciclo-de-trabajo-de-cara-a-la-copa-uc"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol masculino · Octava División",
+          "discipline": "Fútbol",
+          "category": "Masculino · Octava División",
+          "description": "Nómina parcial de futbolistas identificados en las formaciones de los últimos cuatro partidos de noviembre y diciembre de 2026 (Boca, Aldosivi, Riestra y Atlético de Rafaela). No es una nómina definitiva 2027.",
+          "people": [
+            {
+              "name": "Joaquín Del Campo"
+            },
+            {
+              "name": "Renzo Gonella"
+            },
+            {
+              "name": "Thiago González"
+            },
+            {
+              "name": "Bautista Gregori"
+            },
+            {
+              "name": "Ramiro Gómez"
+            },
+            {
+              "name": "Bastian Vega"
+            },
+            {
+              "name": "Benjamín Sosa"
+            },
+            {
+              "name": "Matías Fragata"
+            },
+            {
+              "name": "Tiziano Tapia"
+            },
+            {
+              "name": "Stéfano Domínguez"
+            },
+            {
+              "name": "Santino Álvarez"
+            },
+            {
+              "name": "Bruno Juárez"
+            },
+            {
+              "name": "Bautista Pianetti"
+            },
+            {
+              "name": "Benjamín Arrayago"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Octava División"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Formación de la categoría",
+              "url": "https://www.infiernorojo.com/independiente/en-una-jornada-pareja-los-chicos-cerraron-el-ano-con-boca/"
+            },
+            {
+              "label": "Cierre de Juveniles (CAI)",
+              "url": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1797107164_cerraron-la-temporada"
+            },
+            {
+              "label": "Formaciones vs Aldosivi · noviembre",
+              "url": "https://www.infiernorojo.com/independiente/previo-al-duelo-de-la-primera-las-inferiores-tuvieron-una-jornada-a-puro-gol-con-aldosivi/"
+            },
+            {
+              "label": "Formaciones vs Riestra · noviembre",
+              "url": "https://www.infiernorojo.com/independiente/jornada-casi-perfecta-para-las-inferiores-ante-deportivo-riestra/"
+            },
+            {
+              "label": "Formaciones vs Atlético Rafaela · noviembre",
+              "url": "https://www.infiernorojo.com/independiente/buen-sabado-para-las-inferiores-de-independiente-ante-atletico-rafaela/"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol masculino · Novena División",
+          "discipline": "Fútbol",
+          "category": "Masculino · Novena División",
+          "description": "Nómina parcial de futbolistas identificados en las formaciones de los últimos cuatro partidos de noviembre y diciembre de 2026 (Boca, Aldosivi, Riestra y Atlético de Rafaela). No es una nómina definitiva 2027.",
+          "people": [
+            {
+              "name": "Ciro Tersteeg"
+            },
+            {
+              "name": "Bastian Matus"
+            },
+            {
+              "name": "Bastian Correa"
+            },
+            {
+              "name": "Joaquín Alarcón"
+            },
+            {
+              "name": "Fabrizio Jofre"
+            },
+            {
+              "name": "Ramiro Pillurissa"
+            },
+            {
+              "name": "Benjamín Gómez"
+            },
+            {
+              "name": "Tomás Cañada"
+            },
+            {
+              "name": "Giuliano Roldán"
+            },
+            {
+              "name": "Facundo De Lazzari"
+            },
+            {
+              "name": "Joaquín Luque"
+            },
+            {
+              "name": "Arón Ávalos"
+            },
+            {
+              "name": "Ian Amaya"
+            },
+            {
+              "name": "Byron Bled"
+            },
+            {
+              "name": "Gonzalo Cordero"
+            },
+            {
+              "name": "Gonzalo Altamirano"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Novena División"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Formación de la categoría",
+              "url": "https://www.infiernorojo.com/independiente/en-una-jornada-pareja-los-chicos-cerraron-el-ano-con-boca/"
+            },
+            {
+              "label": "Cierre de Juveniles (CAI)",
+              "url": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1797107164_cerraron-la-temporada"
+            },
+            {
+              "label": "Formaciones vs Aldosivi · noviembre",
+              "url": "https://www.infiernorojo.com/independiente/previo-al-duelo-de-la-primera-las-inferiores-tuvieron-una-jornada-a-puro-gol-con-aldosivi/"
+            },
+            {
+              "label": "Formaciones vs Riestra · noviembre",
+              "url": "https://www.infiernorojo.com/independiente/jornada-casi-perfecta-para-las-inferiores-ante-deportivo-riestra/"
+            },
+            {
+              "label": "Formaciones vs Atlético Rafaela · noviembre",
+              "url": "https://www.infiernorojo.com/independiente/buen-sabado-para-las-inferiores-de-independiente-ante-atletico-rafaela/"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol masculino · Coordinación de Inferiores",
+          "discipline": "Fútbol",
+          "category": "Juveniles · Coordinación general",
+          "description": "Cargos de coordinación para las divisiones juveniles.",
+          "people": [],
+          "hidePlayers": true,
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Coordinación de Inferiores"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol femenino · Sub-12",
+          "discipline": "Fútbol",
+          "category": "Femenino · Sub-12",
+          "description": "Jugadora identificada en el debut de la categoría 2026.",
+          "people": [
+            {
+              "name": "Priscila Llanos"
+            },
+            {
+              "name": "Renata Del Vecchio"
+            },
+            {
+              "name": "Esmeralda Blasco Mazan"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Fútbol femenino · juveniles y formativas",
+              "names": [
+                "Alexis Alvarado",
+                "Pablo Goglino",
+                "Cintia Ayala"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Registro 2026",
+              "url": "https://www.infiernorojo.com/independiente/debut-historico-para-las-diablitas-sub-12/"
+            },
+            {
+              "label": "Diablitas campeonas",
+              "url": "https://www.infiernorojo.com/independiente/diablitas-campeonas/"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol femenino · Sub-14",
+          "discipline": "Fútbol",
+          "category": "Femenino · Sub-14",
+          "description": "Jugadoras identificadas en registro de goles del torneo 2026.",
+          "people": [
+            {
+              "name": "Serena Benches Bernardo"
+            },
+            {
+              "name": "María Emilia Vallejo"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Fútbol femenino · juveniles y formativas",
+              "names": [
+                "Sub-14",
+                "Pablo Goglino"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Registro 2026",
+              "url": "https://sabadogol.com.ar/fecha.php?id=2300"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol femenino · Sub-16",
+          "discipline": "Fútbol",
+          "category": "Femenino · Sub-16",
+          "description": "Plantel sin nómina pública actualizada.",
           "people": [],
           "staffRefs": [
             {
               "group": "Cuerpo técnico",
+              "section": "Fútbol femenino · juveniles y formativas",
+              "names": [
+                "Sub-16",
+                "Pablo Goglino"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Registro 2026",
+              "url": "https://assets1.afa.com.ar/2026/BOLETINES/Boletin-Especial-6855----Reglamento-de-los-Campeonatos-Sub-19-Sub-16-y-Sub-17-de-Futbol-Femenino-2026-%281%29.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol femenino · Sub-19 / Reserva",
+          "discipline": "Fútbol",
+          "category": "Femenino · Sub-19 / Reserva",
+          "description": "Plantel sin nómina pública actualizada.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Fútbol femenino · juveniles y formativas",
+              "names": [
+                "Sub-19",
+                "Reserva femenina",
+                "Pablo Goglino"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Registro 2026",
+              "url": "https://assets1.afa.com.ar/2026/BOLETINES/Boletin-Especial-6855----Reglamento-de-los-Campeonatos-Sub-19-Sub-16-y-Sub-17-de-Futbol-Femenino-2026-%281%29.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Básquet masculino · Sub-21",
+          "discipline": "Básquet",
+          "category": "Masculino · Sub-21",
+          "description": "Plantel publicado en el registro federativo FeBAMBA, temporada 2026.",
+          "people": [
+            {
+              "name": "Juan Valentín Bueno",
+              "photo": "https://www.argentina.basketball/fotos/387471?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Matías Stachiotti",
+              "photo": "https://www.argentina.basketball/fotos/386283?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Miguelangel Eduardo Padilla Guedez"
+            },
+            {
+              "name": "Román Hernán Córdoba Sánchez"
+            },
+            {
+              "name": "Lucas Ariel Alonso"
+            },
+            {
+              "name": "Tobías Ezequiel Polo"
+            },
+            {
+              "name": "Luka Benicio Skliar",
+              "photo": "https://www.argentina.basketball/fotos/386282?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Santiago Juan Briola",
+              "photo": "https://www.argentina.basketball/fotos/71787?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Milo Slafer Spritz",
+              "photo": "https://www.argentina.basketball/fotos/387472?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Facundo Vera"
+            },
+            {
+              "name": "Agustín Mastrofilippo",
+              "photo": "https://www.argentina.basketball/fotos/39058?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/l2fW0WZaMQutMKm1s-nsqA==/tres-de-febrero-vs-independiente-avellaneda"
+            },
+            {
+              "name": "Pablo Martín Muños"
+            },
+            {
+              "name": "Julián Agustín Dittlof",
+              "photo": "https://www.argentina.basketball/fotos/387237?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/v2FwHla5qAG2rXazmlQa93XKfhPY-itlh4XFxrNOKyQHKVKbhAgndtAA%3D%3D/independiente-avellaneda-vs-midland"
+            },
+            {
+              "name": "Antonio Joaquín Irigoyen"
+            },
+            {
+              "name": "Emiliano Thiago Pollarolo"
+            },
+            {
+              "name": "Andrés Mansilla"
+            },
+            {
+              "name": "Lucas Nahuel Zampieri"
+            },
+            {
+              "name": "Eros Cristian Quimey Rodríguez Sosa"
+            },
+            {
+              "name": "Aldo Nair Franco Aguilera"
+            },
+            {
+              "name": "Fidel Salvador Cosentino"
+            },
+            {
+              "name": "Sebastián Agustín Funes",
+              "photo": "https://www.argentina.basketball/fotos/74025?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/v2FwHla5qAG2rXazmlQa93XKfhPY-itlh4XFxrNOKyQHKVKbhAgndtAA%3D%3D/independiente-avellaneda-vs-midland"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Básquet masculino · Primera y formativas",
+              "names": [
+                "Martín Nunzio"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "FeBAMBA Sub-21 · Plantel",
+              "url": "https://febambastats.com/equipo/95322/independiente"
+            }
+          ]
+        },
+        {
+          "title": "Básquet masculino · Sub-17",
+          "discipline": "Básquet",
+          "category": "Masculino · Sub-17",
+          "description": "Plantel publicado en el registro federativo FeBAMBA, temporada 2026.",
+          "people": [
+            {
+              "name": "Andrés Mansilla"
+            },
+            {
+              "name": "Eros Cristian Quimey Rodríguez Sosa"
+            },
+            {
+              "name": "Julián Agustín Dittlof",
+              "photo": "https://www.argentina.basketball/fotos/387237?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/v2FwHla5qAG2rXazmlQa93XKfhPY-itlh4XFxrNOKyQHKVKbhAgndtAA%3D%3D/independiente-avellaneda-vs-midland"
+            },
+            {
+              "name": "Sebastián Agustín Funes",
+              "photo": "https://www.argentina.basketball/fotos/74025?key=",
+              "photoSource": "https://www.argentina.basketball/liga-federal/partido/v2FwHla5qAG2rXazmlQa93XKfhPY-itlh4XFxrNOKyQHKVKbhAgndtAA%3D%3D/independiente-avellaneda-vs-midland"
+            },
+            {
+              "name": "Bautista Damian Fernandez Balea"
+            },
+            {
+              "name": "Gonzalo Martin Romera"
+            },
+            {
+              "name": "Jeremy Enrique Gago Zabala"
+            },
+            {
+              "name": "Aldo Nair Franco Aguilera"
+            },
+            {
+              "name": "Manuel Ignacio Perozzi"
+            },
+            {
+              "name": "Joaquin Gabriel Montero Pineda"
+            },
+            {
+              "name": "Lucas Caceres Amerio"
+            },
+            {
+              "name": "Bautista Emmanuel Gonzalez"
+            },
+            {
+              "name": "Joaquin Nahuel Rodriguez Robles"
+            },
+            {
+              "name": "Valentin Stefano Rossi"
+            },
+            {
+              "name": "Sion Israel Fernando Fleitas Duarte"
+            },
+            {
+              "name": "Joaquin Nehuen Rojas Szedule"
+            },
+            {
+              "name": "Maximo Ariel Castillo"
+            },
+            {
+              "name": "Joaquin Gonzalo Muiños"
+            },
+            {
+              "name": "Gabriel Alessandro Saturnino Martinez"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Básquet masculino · Primera y formativas",
+              "names": [
+                "Javier Pablo López"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "FeBAMBA Sub-17 · Plantel",
+              "url": "https://febambastats.com/equipo/95321/independiente"
+            }
+          ]
+        },
+        {
+          "title": "Básquet masculino · Sub-15",
+          "discipline": "Básquet",
+          "category": "Masculino · Sub-15",
+          "description": "Plantel publicado en el registro federativo FeBAMBA, temporada 2026.",
+          "people": [
+            {
+              "name": "Ezequiel Hernan Gonzalez Nebel"
+            },
+            {
+              "name": "Rodrigo Luciano Osaran"
+            },
+            {
+              "name": "Maximiliano Nicolas Lobo"
+            },
+            {
+              "name": "Joaquin Mirko Karpilovsky"
+            },
+            {
+              "name": "Santiago Molina Lafit"
+            },
+            {
+              "name": "Lautaro Catoraz"
+            },
+            {
+              "name": "Bautista Gonzalez Cuñarro"
+            },
+            {
+              "name": "Bautista Antonio Herrera Lopez"
+            },
+            {
+              "name": "Franco Sanchez Peduzzi"
+            },
+            {
+              "name": "Thiago Oscar Ruiz Charlin"
+            },
+            {
+              "name": "Federico Rocha Barrios"
+            },
+            {
+              "name": "Angel David Galleguillo"
+            },
+            {
+              "name": "Valentin Gael Flehr"
+            },
+            {
+              "name": "Juan Manuel Montalbano"
+            },
+            {
+              "name": "Martin Ignacio Gael Davalos"
+            },
+            {
+              "name": "Enzo Valentino Alcaraz Sanchez"
+            },
+            {
+              "name": "Felipe Agustin Muñoz"
+            },
+            {
+              "name": "Julian Mastrofilippo"
+            },
+            {
+              "name": "Santino Martinez"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Básquet masculino · Primera y formativas",
+              "names": [
+                "Javier Pablo López"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "FeBAMBA Sub-15 · Plantel",
+              "url": "https://febambastats.com/equipo/95320/independiente"
+            }
+          ]
+        },
+        {
+          "title": "Básquet masculino · Sub-13",
+          "discipline": "Básquet",
+          "category": "Masculino · Sub-13",
+          "description": "Plantel publicado en el registro federativo FeBAMBA, temporada 2026.",
+          "people": [
+            {
+              "name": "Bautista Antonio Herrera Lopez"
+            },
+            {
+              "name": "Ignacio Gutierrez Barbato"
+            },
+            {
+              "name": "Federico Rocha Barrios"
+            },
+            {
+              "name": "Julian Mastrofilippo"
+            },
+            {
+              "name": "Leon Argañaraz Arriola"
+            },
+            {
+              "name": "Luca Porta"
+            },
+            {
+              "name": "Martin Ignacio Gael Davalos"
+            },
+            {
+              "name": "Felipe Agustin Muñoz"
+            },
+            {
+              "name": "Santino Ficazzola Fazio"
+            },
+            {
+              "name": "Mateo Manetti"
+            },
+            {
+              "name": "Romeo Sist"
+            },
+            {
+              "name": "Benjamin Oscar Nunzio"
+            },
+            {
+              "name": "Tomas Benjamin Velazquez"
+            },
+            {
+              "name": "Lucas Nicolas Mora"
+            },
+            {
+              "name": "Mateo Berenstam"
+            },
+            {
+              "name": "Juan Cruz Gallardo Caceda"
+            },
+            {
+              "name": "Mathias Alejandro Moreno Monsalve"
+            },
+            {
+              "name": "Lionel Kevin Romero"
+            },
+            {
+              "name": "Federico Gontarewicz"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Básquet masculino · Primera y formativas",
+              "names": [
+                "Lautaro Eceolaza Devoto"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "FeBAMBA Sub-13 · Plantel",
+              "url": "https://febambastats.com/equipo/95319/independiente"
+            }
+          ]
+        },
+        {
+          "title": "Futsal femenino · Tercera",
+          "discipline": "Futsal",
+          "category": "Femenino · Tercera",
+          "description": "Deportistas identificadas en los registros de goles y partidos de septiembre y octubre de 2026; nómina parcial.",
+          "people": [
+            {
+              "name": "Bianca Monzón"
+            },
+            {
+              "name": "Melany Ruíz Durán"
+            },
+            {
+              "name": "Morena Pérez"
+            },
+            {
+              "name": "Valentina Guzmán"
+            },
+            {
+              "name": "Pamela Mondaca"
+            },
+            {
+              "name": "Julieta Díaz"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Futsal · divisiones formativas",
+              "names": [
+                "Femenino"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Registro de goles y resultados 2026 · 1",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-jornada-super/"
+            },
+            {
+              "label": "Registro de goles y resultados 2026 · 2",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-fecha-25/"
+            },
+            {
+              "label": "Registro de goles y resultados 2026 · 3",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-a-un-paso-del-titulo/"
+            },
+            {
+              "label": "Registro de goles y resultados 2026 · 4",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-recta-final/"
+            }
+          ]
+        },
+        {
+          "title": "Futsal femenino · Cuarta",
+          "discipline": "Futsal",
+          "category": "Femenino · Cuarta",
+          "description": "Deportistas identificadas en los registros de goles y partidos de septiembre y octubre de 2026; nómina parcial.",
+          "people": [
+            {
+              "name": "María García"
+            },
+            {
+              "name": "Solana Gauto"
+            },
+            {
+              "name": "Maricel Meza"
+            },
+            {
+              "name": "Martina Alvarado"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Futsal · divisiones formativas",
+              "names": [
+                "Femenino"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Registro de goles y resultados 2026 · 1",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-jornada-super/"
+            },
+            {
+              "label": "Registro de goles y resultados 2026 · 2",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-fecha-25/"
+            },
+            {
+              "label": "Registro de goles y resultados 2026 · 3",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-a-un-paso-del-titulo/"
+            },
+            {
+              "label": "Registro de goles y resultados 2026 · 4",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-recta-final/"
+            }
+          ]
+        },
+        {
+          "title": "Futsal femenino · Quinta",
+          "discipline": "Futsal",
+          "category": "Femenino · Quinta",
+          "description": "Deportistas identificadas en los registros de goles y partidos de septiembre y octubre de 2026; nómina parcial.",
+          "people": [
+            {
+              "name": "Antonia Ramón"
+            },
+            {
+              "name": "Iara Ceja"
+            },
+            {
+              "name": "Malena Cuesta"
+            },
+            {
+              "name": "Joaquina Alonso"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Futsal · divisiones formativas",
+              "names": [
+                "Femenino"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Registro de goles y resultados 2026 · 1",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-jornada-super/"
+            },
+            {
+              "label": "Registro de goles y resultados 2026 · 2",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-fecha-25/"
+            },
+            {
+              "label": "Registro de goles y resultados 2026 · 3",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-a-un-paso-del-titulo/"
+            },
+            {
+              "label": "Registro de goles y resultados 2026 · 4",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-recta-final/"
+            }
+          ]
+        },
+        {
+          "title": "Futsal femenino · Sexta",
+          "discipline": "Futsal",
+          "category": "Femenino · Sexta",
+          "description": "Deportistas identificadas en los registros de goles y partidos de septiembre y octubre de 2026; nómina parcial.",
+          "people": [
+            {
+              "name": "Priscila Llanos"
+            },
+            {
+              "name": "Renata Del Vecchio"
+            },
+            {
+              "name": "Delfina Mira"
+            },
+            {
+              "name": "Martina Verge"
+            },
+            {
+              "name": "Antonia Verge"
+            },
+            {
+              "name": "Natacha Cober"
+            },
+            {
+              "name": "Esmeralda Blasco"
+            },
+            {
+              "name": "Akemi Godoy"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Futsal · divisiones formativas",
+              "names": [
+                "Femenino"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Registro de goles y resultados 2026 · 1",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-jornada-super/"
+            },
+            {
+              "label": "Registro de goles y resultados 2026 · 2",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-fecha-25/"
+            },
+            {
+              "label": "Registro de goles y resultados 2026 · 3",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-a-un-paso-del-titulo/"
+            },
+            {
+              "label": "Registro de goles y resultados 2026 · 4",
+              "url": "https://diariolafutbolista.com/futsal-a-inferiores-recta-final/"
+            }
+          ]
+        },
+        {
+          "title": "Futsal masculino · Tercera",
+          "discipline": "Futsal",
+          "category": "Masculino · Tercera",
+          "description": "Categoría registrada en la competencia AFA 2026; nómina de deportistas pendiente de confirmación.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Futsal · divisiones formativas",
+              "names": [
+                "Masculino"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Formativas AFA",
+              "url": "https://parenlapelotafutsal.com.ar/primeraA/octava"
+            }
+          ]
+        },
+        {
+          "title": "Futsal masculino · Cuarta",
+          "discipline": "Futsal",
+          "category": "Masculino · Cuarta",
+          "description": "Categoría registrada en la competencia AFA 2026; nómina de deportistas pendiente de confirmación.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Futsal · divisiones formativas",
+              "names": [
+                "Masculino"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Formativas AFA",
+              "url": "https://parenlapelotafutsal.com.ar/primeraA/octava"
+            }
+          ]
+        },
+        {
+          "title": "Futsal masculino · Quinta",
+          "discipline": "Futsal",
+          "category": "Masculino · Quinta",
+          "description": "Categoría registrada en la competencia AFA 2026; nómina de deportistas pendiente de confirmación.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Futsal · divisiones formativas",
+              "names": [
+                "Masculino"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Formativas AFA",
+              "url": "https://parenlapelotafutsal.com.ar/primeraA/octava"
+            }
+          ]
+        },
+        {
+          "title": "Futsal masculino · Sexta",
+          "discipline": "Futsal",
+          "category": "Masculino · Sexta",
+          "description": "Categoría registrada en la competencia AFA 2026; nómina de deportistas pendiente de confirmación.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Futsal · divisiones formativas",
+              "names": [
+                "Masculino"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Formativas AFA",
+              "url": "https://parenlapelotafutsal.com.ar/primeraA/octava"
+            }
+          ]
+        },
+        {
+          "title": "Futsal masculino · Séptima",
+          "discipline": "Futsal",
+          "category": "Masculino · Séptima",
+          "description": "Categoría registrada en la competencia AFA 2026; nómina de deportistas pendiente de confirmación.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Futsal · divisiones formativas",
+              "names": [
+                "Masculino"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Formativas AFA",
+              "url": "https://parenlapelotafutsal.com.ar/primeraA/octava"
+            }
+          ]
+        },
+        {
+          "title": "Futsal masculino · Octava",
+          "discipline": "Futsal",
+          "category": "Masculino · Octava",
+          "description": "Categoría registrada en la competencia AFA 2026; nómina de deportistas pendiente de confirmación.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
+              "section": "Futsal · divisiones formativas",
+              "names": [
+                "Masculino"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Formativas AFA",
+              "url": "https://parenlapelotafutsal.com.ar/primeraA/octava"
+            }
+          ]
+        },
+        {
+          "title": "Futsal veteranos · Senior +28",
+          "discipline": "Futsal",
+          "category": "Veteranos · Senior +28",
+          "description": "Nómina publicada en agosto de 2026 del equipo campeón; registro de temporada.",
+          "people": [
+            {
+              "name": "Junior Narváez",
+              "role": "Capitán"
+            },
+            {
+              "name": "Martín Milton",
+              "role": "Subcapitán"
+            },
+            {
+              "name": "Nelson Ortiz"
+            },
+            {
+              "name": "Maximiliano Gómez"
+            },
+            {
+              "name": "Javier Verdes"
+            },
+            {
+              "name": "Federico Cordeiro"
+            },
+            {
+              "name": "Sebastián Arnese"
+            },
+            {
+              "name": "Damián Urrutia"
+            },
+            {
+              "name": "Emmanuel Nugnes"
+            },
+            {
+              "name": "Jonathan Fernández"
+            },
+            {
+              "name": "Leonel Leguizamón"
+            },
+            {
+              "name": "Emanuel Miranda"
+            },
+            {
+              "name": "Aníbal Ramírez"
+            },
+            {
+              "name": "Matías Rodríguez"
+            },
+            {
+              "name": "Lucas Cayián"
+            },
+            {
+              "name": "Enzo Martínez"
+            }
+          ],
+          "staffRefs": [
+            {
+              "group": "Cuerpo técnico",
               "section": "Futsal veteranos · Senior, Máster, Promáster y Leyendas"
+            }
+          ],
+          "sources": [
+            {
+              "label": "Veteranos CAI 2026",
+              "url": "https://www.clubaindependiente.com.ar/futbol/futsal/noticias/1786559264_campeon-de-la-liga-de-honor"
+            },
+            {
+              "label": "Registro del equipo campeón",
+              "url": "https://www.gyms1.com/AR/Avellaneda/740769312724121/CAI-Futsal-Promocionales-y-Veteranos"
+            }
+          ]
+        },
+        {
+          "title": "Futsal veteranos · Máster +36",
+          "discipline": "Futsal",
+          "category": "Veteranos · Máster +36",
+          "description": "Categoría oficial 2026, sin nómina individual confirmada.",
+          "people": [],
+          "staffRefs": [],
+          "sources": [
+            {
+              "label": "Veteranos CAI 2026",
+              "url": "https://www.clubaindependiente.com.ar/futbol/futsal/noticias/1786559264_campeon-de-la-liga-de-honor"
+            }
+          ]
+        },
+        {
+          "title": "Futsal veteranos · Promáster +43",
+          "discipline": "Futsal",
+          "category": "Veteranos · Promáster +43",
+          "description": "Categoría oficial 2026, sin nómina individual confirmada.",
+          "people": [],
+          "staffRefs": [],
+          "sources": [
+            {
+              "label": "Veteranos CAI 2026",
+              "url": "https://www.clubaindependiente.com.ar/futbol/futsal/noticias/1786559264_campeon-de-la-liga-de-honor"
+            }
+          ]
+        },
+        {
+          "title": "Futsal veteranos · Leyendas +48",
+          "discipline": "Futsal",
+          "category": "Veteranos · Leyendas +48",
+          "description": "Categoría oficial 2026, sin nómina individual confirmada.",
+          "people": [],
+          "staffRefs": [],
+          "sources": [
+            {
+              "label": "Veteranos CAI 2026",
+              "url": "https://www.clubaindependiente.com.ar/futbol/futsal/noticias/1786559264_campeon-de-la-liga-de-honor"
+            }
+          ]
+        },
+        {
+          "title": "Fútbol femenino · Sub-10",
+          "discipline": "Fútbol",
+          "category": "Femenino · Sub-10",
+          "description": "Deportista identificada en crónica de la categoría, septiembre de 2026; nómina parcial.",
+          "people": [
+            {
+              "name": "Martina Nicolini"
+            }
+          ],
+          "staffRefs": [],
+          "sources": [
+            {
+              "label": "Diablitas campeonas",
+              "url": "https://www.infiernorojo.com/independiente/diablitas-campeonas/"
+            }
+          ]
+        },
+        {
+          "title": "Handball femenino · Infantiles",
+          "discipline": "Handball",
+          "category": "Femenino · Infantiles (División C)",
+          "description": "Categoría identificada en fixture oficial Fe.Me.Bal. de 2026; nómina de deportistas pendiente.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Handball femenino",
+              "names": [
+                "Pendiente de confirmación"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Fixture oficial formativas 2026",
+              "url": "https://www.femebal.com/wp-content/uploads/2026/09/Fecha-6-Domingo-con-Arbitros.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "title": "Handball femenino · Menores",
+          "discipline": "Handball",
+          "category": "Femenino · Menores (División C)",
+          "description": "Categoría identificada en fixture oficial Fe.Me.Bal. de 2026; nómina de deportistas pendiente.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Handball femenino",
+              "names": [
+                "Pendiente de confirmación"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Fixture oficial formativas 2026",
+              "url": "https://www.femebal.com/wp-content/uploads/2026/09/Fecha-6-Domingo-con-Arbitros.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "title": "Handball femenino · Cadetes",
+          "discipline": "Handball",
+          "category": "Femenino · Cadetes (División C)",
+          "description": "Categoría identificada en fixture oficial Fe.Me.Bal. de 2026; nómina de deportistas pendiente.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Handball femenino",
+              "names": [
+                "Pendiente de confirmación"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Fixture oficial formativas 2026",
+              "url": "https://www.femebal.com/wp-content/uploads/2026/09/Fecha-6-Domingo-con-Arbitros.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "title": "Handball femenino · Juveniles",
+          "discipline": "Handball",
+          "category": "Femenino · Juveniles (División C)",
+          "description": "Categoría identificada en fixture oficial Fe.Me.Bal. de 2026; nómina de deportistas pendiente.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Handball femenino",
+              "names": [
+                "Pendiente de confirmación"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Fixture oficial formativas 2026",
+              "url": "https://www.femebal.com/wp-content/uploads/2026/09/Fecha-6-Domingo-con-Arbitros.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "title": "Handball femenino · Junior",
+          "discipline": "Handball",
+          "category": "Femenino · Junior (División C)",
+          "description": "Categoría identificada en fixture oficial Fe.Me.Bal. de 2026; nómina de deportistas pendiente.",
+          "people": [],
+          "staffRefs": [
+            {
+              "group": "Otros deportes",
+              "section": "Handball femenino",
+              "names": [
+                "Pendiente de confirmación"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "label": "Fixture oficial formativas 2026",
+              "url": "https://www.femebal.com/wp-content/uploads/2026/09/Fecha-6-Domingo-con-Arbitros.pdf#page=8"
             }
           ]
         }
@@ -4039,5 +5801,24 @@
       ],
       "kind": "teams"
     }
+  ],
+  "disciplineOrder": [
+    "Fútbol",
+    "Futsal",
+    "Básquet",
+    "Vóley",
+    "Handball",
+    "Natación",
+    "Waterpolo",
+    "Atletismo y running",
+    "Ajedrez",
+    "Artes marciales y taekwondo",
+    "Gimnasia artística",
+    "Levantamiento de pesas",
+    "Lucha olímpica",
+    "Tenis",
+    "Tiro con arco",
+    "Patín artístico",
+    "eSports"
   ]
 }
