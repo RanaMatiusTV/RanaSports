@@ -51,3 +51,18 @@ html[data-theme="light"] #rrMatchCard .rrm-state.rrm-live,html[data-theme="light
  #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-credit{grid-column:1;grid-row:3;margin:0}
  #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-link{font-size:11px}
 }
+
+/* Portada móvil: compacto en la previa; los estados en vivo y final conservan sus incidencias. */
+@media(max-width:699px){
+ #rrMatchCard{margin-bottom:9px}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)){padding:7px 11px 5px}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-scoreboard{margin:5px 0 2px;gap:5px}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-team{gap:3px}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-logo,#rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-no-logo{width:34px;height:34px}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-score{padding:5px 7px}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-competition{line-height:1.25}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) p.rrm-note{margin:3px 0;line-height:1.23}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-bottom{padding-top:4px;margin-top:4px;gap:6px}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-link{padding:4px 7px}
+ #rrMatchCard .rrm-inner:not(:has(.rrm-detail)) .rrm-credit{margin-top:2px;line-height:1.2}
+}
