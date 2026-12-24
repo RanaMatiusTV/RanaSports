@@ -19,7 +19,7 @@
       "activationAt": "2026-10-13T10:00:00.000Z",
       "publishImmediately": true,
       "backlogFrom": "2026-12-23T03:00:00.000Z",
-      "maxFutureQueued": 6
+      "maxFutureQueued": 9
     },
     "f1": {
       "label": "RanaF1: todas las noticias sin caducidad",
@@ -30,7 +30,7 @@
       "activationAt": "2026-10-12T20:52:00.000Z",
       "publishImmediately": true,
       "backlogFrom": "2026-12-23T03:00:00.000Z",
-      "maxFutureQueued": 6
+      "maxFutureQueued": 9
     },
     "sports": {
       "label": "Resto del deporte",
