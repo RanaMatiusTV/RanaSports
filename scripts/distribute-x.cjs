@@ -489,7 +489,7 @@ function targets(config,now) {
  const result={};
  for(const [account,policy] of Object.entries(config.accounts)){
   // RanaRojo/F1 can reserve the next 110 minutes when backlogged, while respecting hourly gaps and Buffer's free queue limit.
-  const horizon=now+(policy.backlogFrom ? 110 : 65)*60000;
+  const horizon=now+(policy.queueHorizonMinutes || (policy.backlogFrom ? 110 : 65))*60000;
   const existing=Object.values(config._state.processed||{})
     .filter(x=>x.account===account && x.bufferPostId && Number.isFinite(Date.parse(x.dueAt||'')))
     .map(x=>Date.parse(x.dueAt));
