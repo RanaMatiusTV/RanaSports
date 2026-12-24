@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:34:58.920Z",
+  "updated": "2026-12-24T00:42:02.591Z",
   "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes. En fútbol masculino, una ficha por futbolista de Primera o Reserva; los primeros contratos sin ascenso confirmado permanecen en su categoría. Los registros históricos de Primera se conservan al cambiar de categoría.",
   "groups": [
     {
@@ -166,7 +166,10 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/j-arrayago-3804171",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "status": "Selección Sub-20 · posible convocatoria al Sudamericano 2027",
+              "note": "Entrenó con la Selección Sub-20 en noviembre. Si integra la lista definitiva para el Sudamericano de Colombia (22/01–07/02), podría perderse las primeras tres fechas del torneo local. Convocatoria definitiva aún no confirmada.",
+              "statusSource": "https://x.com/sudanalytics_/status/2135749749483417714"
             },
             {
               "name": "Fernando Closter",
