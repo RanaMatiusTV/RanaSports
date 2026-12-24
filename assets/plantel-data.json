@@ -1022,11 +1022,11 @@
             {
               "name": "Matías Abaldo",
               "number": "19",
-              "status": "Salida a préstamo informada; pendiente",
-              "note": "Salida mencionada en el mercado; sin anuncio oficial.",
-              "contract": "Propio · 80% del pase; contrato informado hasta 31/12/2029. Salida a préstamo en evaluación, sin anuncio oficial.",
-              "contractSource": "https://www.elgrafico.com.ar/articulo/primera-division/104550/mercado-de-pases-verano-2027",
-              "transfer": "outgoing",
+              "status": "Negociación con Aris Salónica en pausa",
+              "note": "El 24/12 se informó que Abaldo pidió detener las conversaciones para evaluar las condiciones de la propuesta. No hay salida confirmada.",
+              "contract": "Propio · 80% del pase; contrato informado hasta 31/12/2029. Negociación de préstamo con Aris Salónica en pausa.",
+              "contractSource": "https://www.tycsports.com/independiente/matias-abaldo-independiente-grecia-mercado-de-pases--id776303.html",
+              "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/19_abaldo_matias.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
               "photoCrop": [
