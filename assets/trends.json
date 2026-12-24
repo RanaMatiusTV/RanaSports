@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-24T01:27:40.534Z",
+  "updatedAt": "2026-12-24T07:52:52.335Z",
   "trends": [
     {
-      "query": "76ers - rockets",
-      "startedAt": "2026-12-24T01:10:00.000Z",
+      "query": "clima santa rosa",
+      "startedAt": "2026-12-24T06:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "quini 6 de hoy",
-      "startedAt": "2026-12-24T01:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "brad pitt",
-      "startedAt": "2026-12-24T00:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "quiniela nocturna",
-      "startedAt": "2026-12-24T00:40:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "celtics - trail blazers",
-      "startedAt": "2026-12-24T00:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "heat - bulls",
-      "startedAt": "2026-12-24T00:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "hawks - pistons",
-      "startedAt": "2026-12-24T00:40:00.000Z",
+      "query": "clima santiago del estero",
+      "startedAt": "2026-12-24T04:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "quiniela mendoza",
-      "startedAt": "2026-12-24T00:40:00.000Z",
+      "query": "kings - mavericks",
+      "startedAt": "2026-12-24T04:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "russell hoult",
+      "startedAt": "2026-12-24T04:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "georgina melatini",
+      "startedAt": "2026-12-24T04:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "thanos",
+      "startedAt": "2026-12-24T03:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "quiniela",
-      "startedAt": "2026-12-24T00:30:00.000Z",
-      "volume": 5000
+      "query": "clippers - warriors",
+      "startedAt": "2026-12-24T03:00:00.000Z",
+      "volume": 1000
     },
     {
-      "query": "quinielas de hoy",
-      "startedAt": "2026-12-24T00:30:00.000Z",
+      "query": "lakers - nuggets",
+      "startedAt": "2026-12-24T02:30:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "leandro bolmaro",
+      "startedAt": "2026-12-24T02:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "suns - pacers",
+      "startedAt": "2026-12-24T02:20:00.000Z",
       "volume": 200
     }
   ]
