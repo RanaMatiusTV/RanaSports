@@ -642,16 +642,6 @@ async function main() {
   const stateKey=state.processed[url] && state.processed[url].account!==account ? keys[3] : url;
   candidates.push({item,url,stateKey,account,score:score(item)});
  }
- // Explicit, one-time editorial update requested for a substantial new development.
- const editorialUpdate={"url":"https://ranasports.com.ar/ajedrez/faustino-oro-tambien-recibira-el-olimpia-de-oro-tras-la-rectificacion-del-cpd/","id":"olimpia-20261223-investigacion","expiresAt":"2026-12-24T05:58:00.000Z","requires":"La controversia se agravó tras una reconstrucción periodística","headline":"POLÉMICA POR EL OLIMPIA DE ORO: SEGÚN UN INFORME, TORNEOS HABRÍA EXIGIDO PREMIAR A PAREDES","message":"♟️ POLÉMICA POR EL OLIMPIA DE ORO: según una investigación periodística, Torneos habría exigido premiar a Paredes. Faustino Oro también recibirá el galardón tras la rectificación del CPD.\n#Olimpia #Ajedrez\n\n🔗 https://ranasports.com.ar/ajedrez/faustino-oro-tambien-recibira-el-olimpia-de-oro-tras-la-rectificacion-del-cpd/"};
- if(now<Date.parse(editorialUpdate.expiresAt)){
-  const updateKey=editorialUpdate.url+'#'+editorialUpdate.id;
-  const original=state.processed[editorialUpdate.url];
-  const item=news.find(n=>articleURL(n)===editorialUpdate.url && n.summary.includes(editorialUpdate.requires));
-  if(item && original?.account==='sports' && original.externalLink && original.sentAt && !state.processed[updateKey]){
-   candidates.push({item:{...item,title:editorialUpdate.headline,featured:true},url:editorialUpdate.url,stateKey:updateKey,account:'sports',score:100,editorialMessage:editorialUpdate.message});
-  }
- }
  // A fresh high-impact event outranks old backlog, including in F1 and Independiente.
  const freshPriority=x=>now-x.item.date<=90*60000 && (x.item.featured||isBreakingNews(x.item)) ? 1 : 0;
  candidates.sort((a,b)=>a.account!=='sports' && b.account!=='sports' ? a.item.date-b.item.date : a.account!=='sports' ? -1 : b.account!=='sports' ? 1 : freshPriority(b)-freshPriority(a) || b.item.date-a.item.date || b.score-a.score);
@@ -682,7 +672,7 @@ async function main() {
    console.warn('LINK_PREVIEW_ONLY '+account+' '+x.item.title); image='';
   }
   try{
-   const post=await createBufferPost(key,ids[account],(x.editorialMessage || postText(x.item,account,x.url)),image,new Date(slot).toISOString(),sendNow);
+   const post=await createBufferPost(key,ids[account],postText(x.item,account,x.url),image,new Date(slot).toISOString(),sendNow);
    state.processed[x.stateKey]={account,formattedFor:portalArticleURL(x.item,account,x.url),title:x.item.title,articleDate:new Date(x.item.date).toISOString(),dueAt:post.dueAt||new Date(slot).toISOString(),mode:sendNow?'shareNow':'customScheduled',bufferPostId:post.id,createdAt:new Date().toISOString()};
    console.log((sendNow?'SHARE_NOW ':'QUEUED ')+account+' '+x.item.title);
    scheduled[account]++;writeState(state);
