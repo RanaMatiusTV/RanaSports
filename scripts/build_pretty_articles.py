@@ -251,6 +251,7 @@ def main():
             ("2026-12-24 12:03", "GUSTAVO ÁLVAREZ FIRMÓ Y FUE PRESENTADO COMO NUEVO DT DE INDEPENDIENTE"): "/futbol/la-presentacion-de-gustavo-alvarez-en-independiente-esta-prevista-para-las-11-30/",
             ("2026-12-24 09:52", "INDEPENDIENTE PAGÓ EL AGUINALDO A SUS EMPLEADOS"): "/futbol/independiente-habria-pagado-el-aguinaldo-a-sus-empleados/",
             ("2026-12-23 12:13", "INDEPENDIENTE ACORDÓ LA VENTA DE DIEGO TARZIA AL VITÓRIA"): "/futbol/principio-de-acuerdo-entre-independiente-y-vitoria-por-diego-tarzia/",
+            ("2026-12-24 18:48", "INDEPENDIENTE ACORDÓ LA VENTA DEL 50% DE DIEGO TARZIA AL VITÓRIA"): "/futbol/principio-de-acuerdo-entre-independiente-y-vitoria-por-diego-tarzia/",
             ("2026-12-19 22:05", "OTAMENDI NO SALUDÓ A TAPIA AL RECIBIR LA COPA"): "/trofeo-de-campeones/el-video-de-otamendi-y-tapia-en-la-premiacion-de-river-ante-belgrano/",
             ("2026-12-17 10:10", "MATÍAS ABALDO SE ACERCA AL ARIS SALÓNICA: QUÉ FALTA PARA SU SALIDA DE INDEPENDIENTE"): "/futbol/matias-abaldo-dejara-cb1168a4/",
             ("2026-12-17 16:27", "EDUARDO BERIZZO ACORDÓ SU LLEGADA A NEWELL’S Y FALTA EL ANUNCIO"): "/newell-s/eduardo-berizzo-quedo-como-af95637b/",
