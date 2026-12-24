@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:10:19.175Z",
+  "updated": "2026-12-24T00:07:24.037Z",
   "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes. En fútbol masculino, una ficha por futbolista de Primera o Reserva; los primeros contratos sin ascenso confirmado permanecen en su categoría. Los registros históricos de Primera se conservan al cambiar de categoría.",
   "groups": [
     {
@@ -358,7 +358,11 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/f-calderon-848060",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "transfer": "outgoing",
+              "status": "No sería tenido en cuenta · salida a definir",
+              "note": "El 23/12 a la noche se informó que fue notificado de que no formaría parte de los planes de 2027. No hay salida acordada ni anuncio oficial; se mantiene su vínculo actual.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492"
             },
             {
               "name": "Jonathan De Irastorza",
@@ -442,7 +446,11 @@
                 "assists": 1,
                 "source": "https://es.besoccer.com/jugador/j-fedorco-848225",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "transfer": "outgoing",
+              "status": "No sería tenido en cuenta · salida a definir",
+              "note": "El 23/12 a la noche se informó que fue notificado de que no formaría parte de los planes de 2027. No hay salida acordada ni anuncio oficial; se mantiene su vínculo actual.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492"
             },
             {
               "name": "Joshua Velardez",
@@ -562,8 +570,8 @@
             },
             {
               "name": "Iván Marcone",
-              "status": "Renovación pendiente",
-              "note": "Continuidad en evaluación; falta oficialización.",
+              "status": "Renovación encaminada · resta firma",
+              "note": "El 23/12 su entorno transmitió optimismo respecto de la renovación; aún sin anuncio oficial.",
               "number": "23",
               "contract": "Propio · vence 31/12/2026. Renovación hasta diciembre 2027 encaminada, sin firma oficial.",
               "contractSource": "https://www.tycsports.com/independiente/ivan-marcone-cerca-de-renovar-en-independiente-id775471.html",
@@ -589,7 +597,8 @@
                 "assists": 4,
                 "source": "https://www.tycsports.com/independiente/ivan-marcone-cerca-de-renovar-en-independiente-id775471.html",
                 "detailSource": "https://es.besoccer.com/jugador/i-marcone-71698"
-              }
+              },
+              "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492"
             },
             {
               "name": "Mateo Pérez Curci",
@@ -625,7 +634,7 @@
               "contract": "Propio · contrato hasta 31/12/2027. Regresó de Volos; se informó que el club busca venta o préstamo.",
               "contractSource": "https://www.delacunaalinfierno.com.ar/2024/03/renovacion-del-contrato-para-el-tata.html",
               "transfer": "outgoing",
-              "status": "Salida buscada según versiones; sin acuerdo",
+              "status": "No sería tenido en cuenta · salida a definir",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/32_martinez_david.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
               "photoCrop": [
@@ -647,7 +656,9 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/r-martinez-3256652",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "note": "El 23/12 a la noche se informó que fue notificado de que no formaría parte de los planes de 2027. No hay salida acordada ni anuncio oficial; se mantiene su vínculo actual.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492"
             },
             {
               "name": "Maximiliano Meza",
@@ -883,9 +894,10 @@
                 "source": "https://es.besoccer.com/jugador/l-avila-161131",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "status": "Continuidad informada por ahora (23/12); recuperación física y pretemporada en evaluación.",
+              "status": "Continuidad informada por ahora",
               "transfer": "negotiation",
-              "statusSource": "https://ranasports.com.ar/assets/img/chimy-reunion.webp"
+              "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492",
+              "note": "El 23/12 se informó que la reunión del 22/12 con su entorno fue positiva. Por ahora continúa; recuperación física en evaluación."
             },
             {
               "name": "Santiago Montiel",
@@ -1247,8 +1259,8 @@
             },
             {
               "name": "Diego Tarzia",
-              "status": "Acuerdo de venta informado · pendiente oficialización",
-              "note": "El 23/12 se informó un acuerdo por el 50% de la ficha a cambio de USD 1.650.000. Aún no hay comunicado oficial de los clubes.",
+              "status": "Acuerdo de venta informado · detalles finales en negociación",
+              "note": "El 23/12 se informó acuerdo por 50% del pase a USD 1.650.000. Esa noche se indicó que se negocian los detalles finales; falta oficialización.",
               "contract": "Cedido a Vitória; acuerdo informado de transferencia por el 50% del pase por USD 1.650.000. Pendiente formalización y confirmación del porcentaje total retenido por cada club.",
               "contractSource": "https://x.com/MuyCAI/status/2135755730825163139",
               "transfer": "outgoing",
@@ -1273,7 +1285,8 @@
                 "assists": 4,
                 "source": "https://www.besoccer.com/player/diego-tarzia-3257753",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492"
             },
             {
               "name": "Kevin López",
@@ -1482,6 +1495,43 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "statusSource": "https://ranasports.com.ar/assets/img/maestro-venta.webp"
+            }
+          ]
+        },
+        {
+          "title": "Futbolistas cedidos a otros clubes (no integran la nómina activa)",
+          "people": [
+            {
+              "name": "Ignacio Pussetto",
+              "role": "Delantero",
+              "status": "Cedido a Huracán · situación de pagos en evaluación",
+              "transfer": "negotiation",
+              "note": "El 23/12 se informó una charla con Luciano Nakis por dos cuotas atrasadas de la anterior dirigencia. Esperaría que sean regularizadas, sin intención informada de quedar libre. No es un regreso a la nómina activa.",
+              "contract": "Contrato registrado hasta diciembre de 2027; cedido a Huracán por 18 meses con cargo y opción de compra, según información publicada.",
+              "contractSource": "https://www.tycsports.com/independiente/pussetto-independiente-y-vuelve-a-huracan-id752305.html",
+              "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/1._pussetto.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ignaciopussetto",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ],
+              "bio": {
+                "birth": "1995-12-21",
+                "place": "Cañada Rosquín, Santa Fe",
+                "height": 1.8,
+                "source": "https://www.transfermarkt.com.ar/ignacio-pussetto/profil/spieler/283528"
+              },
+              "stats": {
+                "label": "Primera de Independiente · total oficial",
+                "played": 24,
+                "minutes": 1027,
+                "goals": 2,
+                "assists": null,
+                "source": "https://www.tycsports.com/independiente/pussetto-independiente-y-vuelve-a-huracan-id752305.html",
+                "note": "Totales publicados al salir a préstamo en 2026; asistencias no confirmadas."
+              }
             }
           ]
         }
@@ -9888,6 +9938,20 @@
         "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
       },
       "birth": "2006-06-09"
+    },
+    {
+      "name": "Ignacio Pussetto",
+      "aliases": [],
+      "stats": {
+        "label": "Primera de Independiente · total oficial",
+        "played": 24,
+        "minutes": 1027,
+        "goals": 2,
+        "assists": null,
+        "source": "https://www.tycsports.com/independiente/pussetto-independiente-y-vuelve-a-huracan-id752305.html",
+        "note": "Totales publicados al salir a préstamo en 2026; asistencias no confirmadas."
+      },
+      "birth": "1995-12-21"
     }
   ],
   "previousFootballCategoryRecords": [
