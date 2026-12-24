@@ -1,6 +1,86 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/el-video-de-colapinto-al-volante-de-un-tc-con-jazmin-oltra-como-copiloto/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/el-video-de-colapinto-al-volante-de-un-tc-con-jazmin-oltra-como-copiloto/",
+      "title": "EL VIDEO DE COLAPINTO AL VOLANTE DE UN TC CON JAZMÍN OLTRA COMO COPILOTO",
+      "articleDate": "2026-12-24T00:11:00.000Z",
+      "dueAt": "2026-12-24T01:03:30.330Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b2c6f62b187c1e57c8c8cd8",
+      "createdAt": "2026-12-24T01:03:31.446Z"
+    },
+    "https://ranasports.com.ar/futbol/gustavo-alvarez-seria-presentado-este-jueves-al-mediodia-en-el-bochini/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/gustavo-alvarez-seria-presentado-este-jueves-al-mediodia-en-el-bochini/",
+      "title": "GUSTAVO ÁLVAREZ SERÍA PRESENTADO ESTE JUEVES AL MEDIODÍA EN EL BOCHINI",
+      "articleDate": "2026-12-24T00:06:00.000Z",
+      "dueAt": "2026-12-24T02:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2c6f61fd474052d2936151",
+      "createdAt": "2026-12-24T01:03:29.379Z"
+    },
+    "https://ranasports.com.ar/futbol/el-chimy-avila-seguiria-en-independiente-tras-la-reunion-con-su-representante/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/el-chimy-avila-seguiria-en-independiente-tras-la-reunion-con-su-representante/",
+      "title": "EL CHIMY ÁVILA SEGUIRÍA EN INDEPENDIENTE TRAS LA REUNIÓN CON SU REPRESENTANTE",
+      "articleDate": "2026-12-24T00:06:00.000Z",
+      "dueAt": "2026-12-24T01:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2c6f60a67e7d5caa60a59c",
+      "createdAt": "2026-12-24T01:03:28.222Z"
+    },
+    "https://ranasports.com.ar/futbol/marcone-acepto-la-propuesta-para-seguir-en-independiente-y-resta-la-firma/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/marcone-acepto-la-propuesta-para-seguir-en-independiente-y-resta-la-firma/",
+      "title": "MARCONE ACEPTÓ LA PROPUESTA PARA SEGUIR EN INDEPENDIENTE Y RESTA LA FIRMA",
+      "articleDate": "2026-12-24T00:06:00.000Z",
+      "dueAt": "2026-12-24T01:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2c6f5f19ced2050a8262f2",
+      "createdAt": "2026-12-24T01:03:27.316Z"
+    },
+    "https://ranasports.com.ar/futbol/fedorco-calderon-y-el-tata-martinez-no-serian-tenidos-en-cuenta-en-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/fedorco-calderon-y-el-tata-martinez-no-serian-tenidos-en-cuenta-en-independiente/",
+      "title": "FEDORCO, CALDERÓN Y EL TATA MARTÍNEZ NO SERÍAN TENIDOS EN CUENTA EN INDEPENDIENTE",
+      "articleDate": "2026-12-23T23:31:00.000Z",
+      "dueAt": "2026-12-24T01:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2c6f5d2880381f1925ec24",
+      "createdAt": "2026-12-24T01:03:25.868Z"
+    },
+    "https://ranasports.com.ar/futbol/nakis-habria-hablado-con-pussetto-por-dos-cuotas-atrasadas/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/nakis-habria-hablado-con-pussetto-por-dos-cuotas-atrasadas/",
+      "title": "NAKIS HABRÍA HABLADO CON PUSSETTO POR DOS CUOTAS ATRASADAS",
+      "articleDate": "2026-12-23T23:31:00.000Z",
+      "dueAt": "2026-12-24T01:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2c6f5ca67e7d5caa60a591",
+      "createdAt": "2026-12-24T01:03:24.862Z"
+    },
+    "https://ranasports.com.ar/futbol/alexis-cuello-estaria-en-la-mira-de-independiente-para-reforzar-el-ataque/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/alexis-cuello-estaria-en-la-mira-de-independiente-para-reforzar-el-ataque/",
+      "title": "ALEXIS CUELLO ESTARÍA EN LA MIRA DE INDEPENDIENTE PARA REFORZAR EL ATAQUE",
+      "articleDate": "2026-12-23T23:12:00.000Z",
+      "dueAt": "2026-12-24T01:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2c6f5b19ced2050a8261c7",
+      "createdAt": "2026-12-24T01:03:23.842Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-buscaria-vender-a-ignacio-maestro-puch-en-este-mercado-de-pases/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-buscaria-vender-a-ignacio-maestro-puch-en-este-mercado-de-pases/",
+      "title": "INDEPENDIENTE BUSCARÍA VENDER A IGNACIO MAESTRO PUCH EN ESTE MERCADO DE PASES",
+      "articleDate": "2026-12-23T23:07:00.000Z",
+      "dueAt": "2026-12-24T01:03:20.466Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b2c6f58fd474052d29360e0",
+      "createdAt": "2026-12-24T01:03:22.594Z"
+    },
     "https://ranasports.com.ar/futbol/luciano-nakis-se-reunio-con-jorge-ferraresi-tras-asumir-en-independiente/": {
       "account": "main",
       "title": "LUCIANO NAKIS SE REUNIÓ CON JORGE FERRARESI TRAS ASUMIR EN INDEPENDIENTE",
@@ -9,7 +89,9 @@
       "mode": "customScheduled",
       "bufferPostId": "6b2c588a19ced2050a7b22ae",
       "createdAt": "2026-12-23T23:26:02.791Z",
-      "formattedFor": "https://rojo.ranasports.com.ar/futbol/luciano-nakis-se-reunio-con-jorge-ferraresi-tras-asumir-en-independiente/"
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/luciano-nakis-se-reunio-con-jorge-ferraresi-tras-asumir-en-independiente/",
+      "externalLink": "https://x.com/768913759301754880/status/2135895758041657668",
+      "sentAt": "2026-12-24T00:30:06.662Z"
     },
     "https://ranasports.com.ar/futbol/franco-paredes-volveria-a-independiente-tras-su-prestamo-en-argentinos-juniors/": {
       "account": "main",
@@ -19,7 +101,9 @@
       "mode": "customScheduled",
       "bufferPostId": "6b2c5889a67e7d5caa594966",
       "createdAt": "2026-12-23T23:26:01.612Z",
-      "formattedFor": "https://rojo.ranasports.com.ar/futbol/franco-paredes-volveria-a-independiente-tras-su-prestamo-en-argentinos-juniors/"
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/franco-paredes-volveria-a-independiente-tras-su-prestamo-en-argentinos-juniors/",
+      "externalLink": "https://x.com/768913759301754880/status/2135893224367472644",
+      "sentAt": "2026-12-24T00:20:02.610Z"
     },
     "https://ranasports.com.ar/f1/binotto-puso-el-foco-en-la-fiabilidad-de-audi-para-su-segundo-ano-en-formula-1/": {
       "account": "f1",
@@ -29,7 +113,9 @@
       "mode": "customScheduled",
       "bufferPostId": "6b2c58882880381f191eb150",
       "createdAt": "2026-12-23T23:26:00.937Z",
-      "formattedFor": "https://f1.ranasports.com.ar/f1/binotto-puso-el-foco-en-la-fiabilidad-de-audi-para-su-segundo-ano-en-formula-1/"
+      "formattedFor": "https://f1.ranasports.com.ar/f1/binotto-puso-el-foco-en-la-fiabilidad-de-audi-para-su-segundo-ano-en-formula-1/",
+      "externalLink": "https://x.com/2095690134515572737/status/2135885679192076300",
+      "sentAt": "2026-12-23T23:50:03.698Z"
     },
     "https://ranasports.com.ar/futbol/rodrigo-rey-se-despidio-de-independiente-gracias-por-estos-cuatro-anos-inolvidables/": {
       "account": "main",
@@ -39,7 +125,9 @@
       "mode": "customScheduled",
       "bufferPostId": "6b2c5887cf4001168b3e3743",
       "createdAt": "2026-12-23T23:25:59.891Z",
-      "formattedFor": "https://rojo.ranasports.com.ar/futbol/rodrigo-rey-se-despidio-de-independiente-gracias-por-estos-cuatro-anos-inolvidables/"
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/rodrigo-rey-se-despidio-de-independiente-gracias-por-estos-cuatro-anos-inolvidables/",
+      "externalLink": "https://x.com/768913759301754880/status/2135890728324608168",
+      "sentAt": "2026-12-24T00:10:07.463Z"
     },
     "https://ranasports.com.ar/futbol/independiente-no-les-haria-contrato-a-joshua-velardez-y-tiago-franco/": {
       "account": "main",
@@ -49,7 +137,9 @@
       "mode": "customScheduled",
       "bufferPostId": "6b2c58862880381f191eb12d",
       "createdAt": "2026-12-23T23:25:58.886Z",
-      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-no-les-haria-contrato-a-joshua-velardez-y-tiago-franco/"
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-no-les-haria-contrato-a-joshua-velardez-y-tiago-franco/",
+      "externalLink": "https://x.com/768913759301754880/status/2135888206302183796",
+      "sentAt": "2026-12-24T00:00:06.274Z"
     },
     "https://ranasports.com.ar/f1/colapinto-recibio-un-mate-de-stroll-y-sorprendio-a-antonelli-en-el-amigo-invisible-de-la-f1/": {
       "account": "f1",
@@ -59,7 +149,9 @@
       "mode": "customScheduled",
       "bufferPostId": "6b2c5885a67e7d5caa5948d8",
       "createdAt": "2026-12-23T23:25:57.908Z",
-      "formattedFor": "https://f1.ranasports.com.ar/f1/colapinto-recibio-un-mate-de-stroll-y-sorprendio-a-antonelli-en-el-amigo-invisible-de-la-f1/"
+      "formattedFor": "https://f1.ranasports.com.ar/f1/colapinto-recibio-un-mate-de-stroll-y-sorprendio-a-antonelli-en-el-amigo-invisible-de-la-f1/",
+      "externalLink": "https://x.com/2095690134515572737/status/2135883165390553383",
+      "sentAt": "2026-12-23T23:40:04.348Z"
     },
     "https://ranasports.com.ar/futbol/independiente-abrio-su-estadio-para-la-noche-roja-de-fin-de-ano/": {
       "account": "main",
@@ -69,7 +161,9 @@
       "mode": "customScheduled",
       "bufferPostId": "6b2c5884f4651c6202c0035e",
       "createdAt": "2026-12-23T23:25:56.872Z",
-      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-abrio-su-estadio-para-la-noche-roja-de-fin-de-ano/"
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-abrio-su-estadio-para-la-noche-roja-de-fin-de-ano/",
+      "externalLink": "https://x.com/768913759301754880/status/2135885680030917033",
+      "sentAt": "2026-12-23T23:50:03.955Z"
     },
     "https://ranasports.com.ar/futbol/arrayago-podria-perderse-las-primeras-tres-fechas-del-apertura-por-el-sudamericano-sub-20/": {
       "account": "main",
@@ -79,7 +173,9 @@
       "mode": "customScheduled",
       "bufferPostId": "6b2c5883f4651c6202c0035c",
       "createdAt": "2026-12-23T23:25:55.868Z",
-      "formattedFor": "https://rojo.ranasports.com.ar/futbol/arrayago-podria-perderse-las-primeras-tres-fechas-del-apertura-por-el-sudamericano-sub-20/"
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/arrayago-podria-perderse-las-primeras-tres-fechas-del-apertura-por-el-sudamericano-sub-20/",
+      "externalLink": "https://x.com/768913759301754880/status/2135883164824305771",
+      "sentAt": "2026-12-23T23:40:04.349Z"
     },
     "https://ranasports.com.ar/f1/colapinto-seguira-con-el-43-y-antonelli-no-usara-el-1-en-la-formula-1-de-2027/": {
       "account": "f1",
@@ -2124,6 +2220,36 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/el-video-del-gesto-de-tevez-para-que-palermo-volviera-a-gritar-un-gol-en-la-bombonera/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/el-video-del-gesto-de-tevez-para-que-palermo-volviera-a-gritar-un-gol-en-la-bombonera/",
+      "title": "EL VIDEO DEL GESTO DE TÉVEZ PARA QUE PALERMO VOLVIERA A GRITAR UN GOL EN LA BOMBONERA",
+      "articleDate": "2026-12-23T20:32:00.000Z",
+      "dueAt": "2026-12-24T02:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2c6f65cf4001168b455f4d",
+      "createdAt": "2026-12-24T01:03:33.981Z"
+    },
+    "https://ranasports.com.ar/ajedrez/faustino-oro-tambien-recibira-el-olimpia-de-oro-tras-la-rectificacion-del-cpd/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/ajedrez/faustino-oro-tambien-recibira-el-olimpia-de-oro-tras-la-rectificacion-del-cpd/",
+      "title": "FAUSTINO ORO TAMBIÉN RECIBIRÁ EL OLIMPIA DE ORO TRAS LA RECTIFICACIÓN DEL CPD",
+      "articleDate": "2026-12-23T20:40:00.000Z",
+      "dueAt": "2026-12-24T01:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2c6f6519ced2050a826336",
+      "createdAt": "2026-12-24T01:03:33.275Z"
+    },
+    "https://ranasports.com.ar/futbol/racing-confirmo-a-guillermo-barros-schelotto-como-dt-hasta-diciembre-de-2028/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/racing-confirmo-a-guillermo-barros-schelotto-como-dt-hasta-diciembre-de-2028/",
+      "title": "RACING CONFIRMÓ A GUILLERMO BARROS SCHELOTTO COMO DT HASTA DICIEMBRE DE 2028",
+      "articleDate": "2026-12-24T00:06:00.000Z",
+      "dueAt": "2026-12-24T01:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2c6f642880381f1925ec4d",
+      "createdAt": "2026-12-24T01:03:32.564Z"
+    },
     "https://ranasports.com.ar/newell-s-old-boys/newell-s-y-real-madrid-preparan-un-partido-de-leyendas-en-rosario/": {
       "account": "sports",
       "title": "NEWELL’S Y REAL MADRID PREPARAN UN PARTIDO DE LEYENDAS EN ROSARIO",
@@ -2131,7 +2257,9 @@
       "dueAt": "2026-12-24T00:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2c588bcf4001168b3e3766",
-      "createdAt": "2026-12-23T23:26:03.958Z"
+      "createdAt": "2026-12-23T23:26:03.958Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2135889464081698864",
+      "sentAt": "2026-12-24T00:05:06.000Z"
     },
     "https://ranasports.com.ar/futbol/mastantuono-habria-pedido-mas-minutos-en-fiorentina-y-su-continuidad-no-esta-definida/": {
       "account": "sports",
@@ -2141,7 +2269,9 @@
       "mode": "customScheduled",
       "bufferPostId": "6b2c5242f4651c6202bd97fd",
       "createdAt": "2026-12-23T22:59:14.507Z",
-      "formattedFor": "https://ranasports.com.ar/futbol/mastantuono-habria-pedido-mas-minutos-en-fiorentina-y-su-continuidad-no-esta-definida/"
+      "formattedFor": "https://ranasports.com.ar/futbol/mastantuono-habria-pedido-mas-minutos-en-fiorentina-y-su-continuidad-no-esta-definida/",
+      "externalLink": "https://x.com/2109735358208327680/status/2135881897381171607",
+      "sentAt": "2026-12-23T23:35:01.994Z"
     },
     "https://ranasports.com.ar/basquet/leandro-bolmaro-sufrio-una-conmocion-cerebral-en-la-euroliga/": {
       "account": "sports",
