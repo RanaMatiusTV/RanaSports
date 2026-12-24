@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-24T07:52:52.335Z",
+  "updatedAt": "2026-12-24T15:41:56.581Z",
   "trends": [
     {
-      "query": "clima santa rosa",
-      "startedAt": "2026-12-24T06:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "clima santiago del estero",
-      "startedAt": "2026-12-24T04:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "kings - mavericks",
-      "startedAt": "2026-12-24T04:10:00.000Z",
+      "query": "quiniela de mendoza",
+      "startedAt": "2026-12-24T15:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "russell hoult",
-      "startedAt": "2026-12-24T04:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "georgina melatini",
-      "startedAt": "2026-12-24T04:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "thanos",
-      "startedAt": "2026-12-24T03:40:00.000Z",
+      "query": "agua",
+      "startedAt": "2026-12-24T14:50:00.000Z",
       "volume": 100
     },
     {
-      "query": "clippers - warriors",
-      "startedAt": "2026-12-24T03:00:00.000Z",
+      "query": "josé luis rodríguez el puma",
+      "startedAt": "2026-12-24T14:40:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "vuelo",
+      "startedAt": "2026-12-24T14:30:00.000Z",
       "volume": 1000
     },
     {
-      "query": "lakers - nuggets",
-      "startedAt": "2026-12-24T02:30:00.000Z",
+      "query": "charlie sheen",
+      "startedAt": "2026-12-24T14:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "squishy",
+      "startedAt": "2026-12-24T14:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "superávit económico",
+      "startedAt": "2026-12-24T14:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "sam altman",
+      "startedAt": "2026-12-24T13:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "moneda",
+      "startedAt": "2026-12-24T13:40:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "bcra",
+      "startedAt": "2026-12-24T13:30:00.000Z",
       "volume": 1000
-    },
-    {
-      "query": "leandro bolmaro",
-      "startedAt": "2026-12-24T02:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "suns - pacers",
-      "startedAt": "2026-12-24T02:20:00.000Z",
-      "volume": 200
     }
   ]
 }
