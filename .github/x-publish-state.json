@@ -1,6 +1,36 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/se-freno-la-salida-de-matias-abaldo-al-aris-salonica/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/se-freno-la-salida-de-matias-abaldo-al-aris-salonica/",
+      "title": "SE FRENÓ LA SALIDA DE MATÍAS ABALDO AL ARIS SALÓNICA",
+      "articleDate": "2026-12-24T12:16:00.000Z",
+      "dueAt": "2026-12-24T14:09:24.795Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b2d2794f3f624c49fe72b8b",
+      "createdAt": "2026-12-24T14:09:25.892Z"
+    },
+    "https://ranasports.com.ar/f1/la-formula-1-inicio-su-parate-obligatorio-de-nueve-dias/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/la-formula-1-inicio-su-parate-obligatorio-de-nueve-dias/",
+      "title": "LA FÓRMULA 1 INICIÓ SU PARATE OBLIGATORIO DE NUEVE DÍAS",
+      "articleDate": "2026-12-24T08:39:00.000Z",
+      "dueAt": "2026-12-24T14:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d2794cf4001168b80b187",
+      "createdAt": "2026-12-24T14:09:24.269Z"
+    },
+    "https://ranasports.com.ar/f1/checo-perez-aseguro-que-es-mejor-piloto-en-cadillac-que-en-red-bull/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/checo-perez-aseguro-que-es-mejor-piloto-en-cadillac-que-en-red-bull/",
+      "title": "CHECO PÉREZ ASEGURÓ QUE ES MEJOR PILOTO EN CADILLAC QUE EN RED BULL",
+      "articleDate": "2026-12-23T11:00:00.000Z",
+      "dueAt": "2026-12-24T14:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d2793cf4001168b80b110",
+      "createdAt": "2026-12-24T14:09:23.622Z"
+    },
     "https://ranasports.com.ar/f1/liam-lawson-senalo-al-motor-red-bull-como-clave-para-el-progreso-de-racing-bulls/": {
       "account": "f1",
       "formattedFor": "https://f1.ranasports.com.ar/f1/liam-lawson-senalo-al-motor-red-bull-como-clave-para-el-progreso-de-racing-bulls/",
@@ -51,7 +81,9 @@
       "dueAt": "2026-12-24T14:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d2427610abbf9523ce601",
-      "createdAt": "2026-12-24T13:54:47.498Z"
+      "createdAt": "2026-12-24T13:54:47.498Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2136101727854113006",
+      "sentAt": "2026-12-24T14:08:33.663Z"
     },
     "https://ranasports.com.ar/f1/alonso-respaldo-a-honda-y-pidio-prudencia-sobre-aston-martin-para-2027/": {
       "account": "f1",
