@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/independiente-habria-pagado-el-aguinaldo-a-sus-empleados/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-habria-pagado-el-aguinaldo-a-sus-empleados/",
+      "title": "INDEPENDIENTE HABRÍA PAGADO EL AGUINALDO A SUS EMPLEADOS",
+      "articleDate": "2026-12-24T01:05:00.000Z",
+      "dueAt": "2026-12-24T03:15:12.446Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b2c8e4003970872cc988692",
+      "createdAt": "2026-12-24T03:15:14.640Z"
+    },
     "https://ranasports.com.ar/futbol/independiente-extendio-hasta-el-30-de-diciembre-la-renovacion-de-abonos-2027/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-extendio-hasta-el-30-de-diciembre-la-renovacion-de-abonos-2027/",
@@ -2341,7 +2351,9 @@
       "dueAt": "2026-12-24T03:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2c889ecf4001168b4d0cbd",
-      "createdAt": "2026-12-24T02:51:10.261Z"
+      "createdAt": "2026-12-24T02:51:10.261Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2135934771062579646",
+      "sentAt": "2026-12-24T03:05:08.056Z"
     },
     "https://ranasports.com.ar/ajedrez/faustino-oro-tambien-recibira-el-olimpia-de-oro-tras-la-rectificacion-del-cpd/#olimpia-20261223-investigacion": {
       "account": "sports",
