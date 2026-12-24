@@ -48,3 +48,4 @@ jobs:
       - name: Mark publication failure after saving state
         if: steps.publish.outcome == 'failure'
         run: exit 1
+# 2026-12-23 22:02 ART: reconcile verified X deliveries and current backlog.
