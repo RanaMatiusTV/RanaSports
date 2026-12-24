@@ -174,6 +174,9 @@
   const all=[['independiente','Todas las noticias'],['independiente:primera','Primera'],['independiente:mercado','Mercado de pases'],['independiente:inferiores','Inferiores'],['independiente:reserva','Reserva'],['independiente:copas','Copas'],['independiente:partidos','Partidos'],['independiente:plantel','Plantel'],['independiente:institucional','Institucional'],['independiente:socios','Socios e hinchas'],['independiente:historia','Historia'],['independiente:notas','Notas y entrevistas'],['independiente:femenino','Fútbol femenino'],['independiente:futsal','Futsal'],['independiente:senior','Senior'],['independiente:deportes','Deportes del club'],['universo','Volver a RanaSports']];
   nav.replaceChildren(...all.filter(([key])=>key!=='universo').map(([key,label])=>anchor(key,key==='independiente'?'Noticias':label,true)));nav.hidden=false;
   drawerNav.replaceChildren(...all.map(([key,label])=>anchor(key,label,true)));
+  const historyOR=document.createElement('a');historyOR.href='https://historia.orgullorojo.com/';historyOR.target='_blank';historyOR.rel='noopener noreferrer';historyOR.textContent='Historial OR ↗';historyOR.setAttribute('aria-label','Historial OR (Orgullo Rojo, sitio externo)');
+  const sponsors=document.createElement('a');sponsors.href='mailto:ranamatius@gmail.com?subject='+encodeURIComponent('Consulta por auspicios en RanaRojo');sponsors.textContent='Auspicios';
+  drawerNav.append(historyOR,sponsors);
   document.dispatchEvent(new Event('ranasports:navigation-ready'));
  }
  document.addEventListener('ranasports:categories',event=>{build(event.detail);try{localStorage.setItem('ranasports-nav-categories:'+base.pathname,JSON.stringify(event.detail));}catch{}});
