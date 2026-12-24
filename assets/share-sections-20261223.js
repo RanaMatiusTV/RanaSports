@@ -28,7 +28,10 @@ function addShare(parent,key,kind){if(!parent||!has(key))return;
  copy.addEventListener('click',async()=>{const url=wrap.dataset.url;try{await navigator.clipboard.writeText(url);copy.textContent='Enlace copiado';setTimeout(()=>{copy.textContent='Copiar enlace'},1500)}catch{prompt('Copiá el enlace:',url)}});
  }const url=location.origin+routes[key].path;wrap.dataset.url=url;const waUrl='https://wa.me/?text='+encodeURIComponent(url);if(wrap.querySelector('a').getAttribute('href')!==waUrl)wrap.querySelector('a').href=waUrl;
 }
-function currentShare(){if(!home())return;const key=routeKey();if(!has(key))return;
+function currentShare(){if(!home())return;const key=routeKey();
+ // La portada principal no necesita botones adicionales. Las secciones y notas conservan sus enlaces.
+ if(key===defaultKey){for(const wrap of document.querySelectorAll('.rana-section-share')){if(!wrap.closest('#rana-bottom-sheet'))wrap.remove();}return;}
+ if(!has(key))return;
  const top=key==='independiente:partidos'?document.querySelector('#rrFixture2027 .rrfx-top'):key==='independiente:plantel'?document.querySelector('#rrPlantel .rrpl-intro'):null;
  const parent=top||document.querySelector('.section-heading')||document.querySelector('#newsGrid')?.parentElement; if(parent)addShare(parent,key,'section');
 }
