@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/benitez-machuca-y-de-las-carreras-se-suman-a-la-pretemporada-de-primera-de-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/benitez-machuca-y-de-las-carreras-se-suman-a-la-pretemporada-de-primera-de-independiente/",
+      "title": "BENÍTEZ MACHUCA Y DE LAS CARRERAS SE SUMAN A LA PRETEMPORADA DE PRIMERA DE INDEPENDIENTE",
+      "articleDate": "2026-12-24T21:44:00.000Z",
+      "dueAt": "2026-12-24T21:56:36.540Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b2d9514a2e99338950d9ea2",
+      "createdAt": "2026-12-24T21:56:38.689Z"
+    },
     "manual:editorial-20261224-122229:aguinaldo": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-habria-pagado-el-aguinaldo-a-sus-empleados/",
@@ -2434,7 +2444,9 @@
       "dueAt": "2026-12-24T19:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d581217c09749fe0d24fd",
-      "createdAt": "2026-12-24T17:36:18.575Z"
+      "createdAt": "2026-12-24T17:36:18.575Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136181372427366603",
+      "sentAt": "2026-12-24T19:25:02.450Z"
     },
     "https://ranasports.com.ar/ferrocarril-midland/midland-anuncio-a-faustino-barreto-como-refuerzo/": {
       "account": "sports",
@@ -2444,7 +2456,9 @@
       "dueAt": "2026-12-24T19:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d581161e424a9f8a9ad63",
-      "createdAt": "2026-12-24T17:36:17.426Z"
+      "createdAt": "2026-12-24T17:36:17.426Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136177643502387547",
+      "sentAt": "2026-12-24T19:10:13.497Z"
     },
     "https://ranasports.com.ar/river/la-afa-suspendio-a-centurion-y-pereyra-por-los-incidentes-del-trofeo-de-campeones/": {
       "account": "sports",
@@ -2454,7 +2468,9 @@
       "dueAt": "2026-12-24T18:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d580d9b795f9a8db460bb",
-      "createdAt": "2026-12-24T17:36:13.663Z"
+      "createdAt": "2026-12-24T17:36:13.663Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136173819937136757",
+      "sentAt": "2026-12-24T18:55:01.786Z"
     },
     "https://ranasports.com.ar/futbol/san-lorenzo-sumo-una-cuarta-inhibicion-de-la-fifa/": {
       "account": "sports",
@@ -2464,7 +2480,9 @@
       "dueAt": "2026-12-24T18:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d580c799bc4be8f2ab384",
-      "createdAt": "2026-12-24T17:36:12.480Z"
+      "createdAt": "2026-12-24T17:36:12.480Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136170047441703030",
+      "sentAt": "2026-12-24T18:40:02.304Z"
     },
     "https://ranasports.com.ar/gimnasia-y-esgrima-la-plata/el-plantel-de-gimnasia-postergo-la-pretemporada-por-deudas-salariales/": {
       "account": "sports",
@@ -2474,7 +2492,9 @@
       "dueAt": "2026-12-24T18:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d580b780f48bf2a72f82c",
-      "createdAt": "2026-12-24T17:36:11.611Z"
+      "createdAt": "2026-12-24T17:36:11.611Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136166272257737026",
+      "sentAt": "2026-12-24T18:25:02.271Z"
     },
     "https://ranasports.com.ar/union-de-santa-fe/ignacio-malcorra-quedo-libre-tras-rescindir-su-contrato-con-union/": {
       "account": "sports",
@@ -2484,7 +2504,9 @@
       "dueAt": "2026-12-24T18:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d580a61e424a9f8a9a608",
-      "createdAt": "2026-12-24T17:36:10.568Z"
+      "createdAt": "2026-12-24T17:36:10.568Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136162528489074864",
+      "sentAt": "2026-12-24T18:10:09.675Z"
     },
     "https://ranasports.com.ar/atlanta/atlanta-renovo-a-martin-garcia-hasta-diciembre-de-2027/": {
       "account": "sports",
@@ -2494,7 +2516,9 @@
       "dueAt": "2026-12-24T17:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d5809799bc4be8f2ab2b3",
-      "createdAt": "2026-12-24T17:36:09.769Z"
+      "createdAt": "2026-12-24T17:36:09.769Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136158727069692406",
+      "sentAt": "2026-12-24T17:55:03.310Z"
     },
     "https://ranasports.com.ar/futbol/cuatro-argentinos-lideran-sus-categorias-en-el-informe-sub-20-del-cies/": {
       "account": "sports",
