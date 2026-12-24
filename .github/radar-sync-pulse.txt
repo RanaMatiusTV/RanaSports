@@ -1632,8 +1632,6 @@ H6752|https://upload.wikimedia.org/wikipedia/commons/f/f1/Tagliafico_with_Lyon_i
 
 # 2026-12-18 ART | Abonos 2027 de Independiente (18:05)
 EXPECTED_TITLE|INDEPENDIENTE: PRECIOS DE LOS ABONOS 2027 Y CÓMO RENOVAR HASTA EL 24 DE DICIEMBRE
-H6753|https://clubaindependiente.com.ar/img/noticias/2026/g/aboonos_2027_cai._we.jpg__1_.jpeg
-K6753|https://ranasports.com.ar/assets/graphics/independiente-abonos-2027-precios-renovacion.svg
 
 
 2026-12-19 14:05 ART | Radar 1 | 11 altas verificadas filas 6754–6764 | última noticia 19/12 10:00 ART
@@ -2837,3 +2835,14 @@ EXPECTED_TITLE|IVÁN MORALES NO SERÍA TENIDO EN CUENTA EN INDEPENDIENTE PARA 20
 H6951|https://clubaindependiente.com.ar/cache/plantel/morales-web.jpg.jpeg
 K6951|https://x.com/Mati_Martinez/status/2135895286144713098
 CHRONOLOGY_CHECK|IVÁN MORALES NO SERÍA TENIDO EN CUENTA EN INDEPENDIENTE PARA 2027|23/12/2026|21:28
+
+2026-12-23 | Abonos 2027 y Nicolás Tripichio
+EXPECTED_TITLE|INDEPENDIENTE EXTENDIÓ HASTA EL 30 DE DICIEMBRE LA RENOVACIÓN DE ABONOS 2027
+H6753|https://pbs.twimg.com/media/HaQudFHXUAAoUTY?format=jpg&name=large
+K6753|https://x.com/Independiente/status/2135883210231812567
+S6753|https://ranasports.com.ar/assets/graphics/independiente-abonos-2027-precios-renovacion.svg
+CHRONOLOGY_CHECK|INDEPENDIENTE EXTENDIÓ HASTA EL 30 DE DICIEMBRE LA RENOVACIÓN DE ABONOS 2027|23/12/2026|21:40
+EXPECTED_TITLE|NICOLÁS TRIPICHIO ESTARÍA EN LA MIRA DE INDEPENDIENTE POR PEDIDO DE GUSTAVO ÁLVAREZ
+H6952|https://pbs.twimg.com/media/HaQ4wuUW8AA_DZV?format=jpg&name=large
+K6952|https://x.com/Lucho_Picholis/status/2135894538325504224
+CHRONOLOGY_CHECK|NICOLÁS TRIPICHIO ESTARÍA EN LA MIRA DE INDEPENDIENTE POR PEDIDO DE GUSTAVO ÁLVAREZ|23/12/2026|21:25
