@@ -11,6 +11,11 @@ on:
   schedule:
     - cron: '*/15 * * * *'
   workflow_dispatch:
+  # Publication commits created by GITHUB_TOKEN do not trigger push workflows.
+  workflow_run:
+    workflows: ['Sync RanaSports news feed']
+    types: [completed]
+    branches: [main]
 permissions:
   contents: write
 concurrency:
@@ -18,6 +23,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   distribute:
+    # Run immediately after successful editorial pushes; the existing 15m cron drains backlog.
+    if: ${{ github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && (github.event.workflow_run.event == 'push' || github.event.workflow_run.event == 'workflow_dispatch')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
     env:
