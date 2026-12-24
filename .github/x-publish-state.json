@@ -1,6 +1,96 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/tripichio-esta-en-el-radar-de-independiente-y-san-lorenzo-niega-gestiones/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/tripichio-esta-en-el-radar-de-independiente-y-san-lorenzo-niega-gestiones/",
+      "title": "TRIPICHIO ESTÁ EN EL RADAR DE INDEPENDIENTE Y SAN LORENZO NIEGA GESTIONES",
+      "articleDate": "2026-12-24T22:05:00.000Z",
+      "dueAt": "2026-12-24T22:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d97c87d6a8c0c229994d0",
+      "createdAt": "2026-12-24T22:08:08.262Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-busca-rescindir-el-prestamo-de-ivan-morales/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-busca-rescindir-el-prestamo-de-ivan-morales/",
+      "title": "INDEPENDIENTE BUSCA RESCINDIR EL PRÉSTAMO DE IVÁN MORALES",
+      "articleDate": "2026-12-24T22:05:00.000Z",
+      "dueAt": "2026-12-24T22:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d97c7a2e99338950eb518",
+      "createdAt": "2026-12-24T22:08:07.849Z"
+    },
+    "https://ranasports.com.ar/futbol/informan-que-alvarez-no-cuenta-con-fedorco-calderon-y-el-tata-martinez/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/informan-que-alvarez-no-cuenta-con-fedorco-calderon-y-el-tata-martinez/",
+      "title": "INFORMAN QUE ÁLVAREZ NO CUENTA CON FEDORCO, CALDERÓN Y EL TATA MARTÍNEZ",
+      "articleDate": "2026-12-24T22:05:00.000Z",
+      "dueAt": "2026-12-24T22:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d97c7a2e99338950eb517",
+      "createdAt": "2026-12-24T22:08:07.194Z"
+    },
+    "https://ranasports.com.ar/futbol/culotta-menciono-a-independiente-y-racing-entre-los-interesados-en-alexis-cuello/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/culotta-menciono-a-independiente-y-racing-entre-los-interesados-en-alexis-cuello/",
+      "title": "CULOTTA MENCIONÓ A INDEPENDIENTE Y RACING ENTRE LOS INTERESADOS EN ALEXIS CUELLO",
+      "articleDate": "2026-12-24T22:05:00.000Z",
+      "dueAt": "2026-12-24T22:08:04.066Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b2d97c3a2e99338950eb505",
+      "createdAt": "2026-12-24T22:08:06.450Z"
+    },
+    "https://ranasports.com.ar/f1/colapinto-agradecio-el-apoyo-en-navidad-y-apunto-a-dar-otro-paso-con-alpine-en-2027/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/colapinto-agradecio-el-apoyo-en-navidad-y-apunto-a-dar-otro-paso-con-alpine-en-2027/",
+      "title": "COLAPINTO AGRADECIÓ EL APOYO EN NAVIDAD Y APUNTÓ A DAR OTRO PASO CON ALPINE EN 2027",
+      "articleDate": "2026-12-24T19:56:00.000Z",
+      "dueAt": "2026-12-24T22:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d97c2799bc4be8f41ba8d",
+      "createdAt": "2026-12-24T22:08:03.137Z"
+    },
+    "https://ranasports.com.ar/f1/verstappen-expreso-su-deseo-de-correr-las-24-horas-de-spa/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/verstappen-expreso-su-deseo-de-correr-las-24-horas-de-spa/",
+      "title": "VERSTAPPEN EXPRESÓ SU DESEO DE CORRER LAS 24 HORAS DE SPA",
+      "articleDate": "2026-12-24T19:00:00.000Z",
+      "dueAt": "2026-12-24T22:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d97c17d6a8c0c22998f7e",
+      "createdAt": "2026-12-24T22:08:01.282Z"
+    },
+    "https://ranasports.com.ar/f1/lawson-explico-como-enfrento-los-momentos-mas-dificiles-de-su-carrera-en-f1/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/lawson-explico-como-enfrento-los-momentos-mas-dificiles-de-su-carrera-en-f1/",
+      "title": "LAWSON EXPLICÓ CÓMO ENFRENTÓ LOS MOMENTOS MÁS DIFÍCILES DE SU CARRERA EN F1",
+      "articleDate": "2026-12-24T18:10:00.000Z",
+      "dueAt": "2026-12-24T22:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d97be17c09749fe238fb6",
+      "createdAt": "2026-12-24T22:07:59.033Z"
+    },
+    "https://ranasports.com.ar/f1/verstappen-y-hadjar-se-desafiaron-a-adivinar-los-mejores-momentos-de-red-bull-en-2026/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/verstappen-y-hadjar-se-desafiaron-a-adivinar-los-mejores-momentos-de-red-bull-en-2026/",
+      "title": "VERSTAPPEN Y HADJAR SE DESAFIARON A ADIVINAR LOS MEJORES MOMENTOS DE RED BULL EN 2026",
+      "articleDate": "2026-12-24T15:20:00.000Z",
+      "dueAt": "2026-12-24T22:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d97bd7d6a8c0c22998f09",
+      "createdAt": "2026-12-24T22:07:57.840Z"
+    },
+    "https://ranasports.com.ar/f1/bortoleto-fijo-el-podio-como-su-meta-en-formula-1/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/bortoleto-fijo-el-podio-como-su-meta-en-formula-1/",
+      "title": "BORTOLETO FIJÓ EL PODIO COMO SU META EN FÓRMULA 1",
+      "articleDate": "2026-12-24T13:45:00.000Z",
+      "dueAt": "2026-12-24T22:07:55.891Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b2d97bb9b795f9a8dcb7c15",
+      "createdAt": "2026-12-24T22:07:57.003Z"
+    },
     "https://ranasports.com.ar/futbol/benitez-machuca-y-de-las-carreras-se-suman-a-la-pretemporada-de-primera-de-independiente/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/benitez-machuca-y-de-las-carreras-se-suman-a-la-pretemporada-de-primera-de-independiente/",
@@ -9,7 +99,9 @@
       "dueAt": "2026-12-24T21:56:36.540Z",
       "mode": "shareNow",
       "bufferPostId": "6b2d9514a2e99338950d9ea2",
-      "createdAt": "2026-12-24T21:56:38.689Z"
+      "createdAt": "2026-12-24T21:56:38.689Z",
+      "externalLink": "https://x.com/768913759301754880/status/2136219520804991386",
+      "sentAt": "2026-12-24T21:56:37.747Z"
     },
     "manual:editorial-20261224-122229:aguinaldo": {
       "account": "main",
