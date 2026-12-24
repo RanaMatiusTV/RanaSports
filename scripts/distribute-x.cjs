@@ -487,8 +487,9 @@ function canShareNow(state, account, now, policy) {
 
 function targets(config,now) {
  const result={};
- const horizon=now+65*60000; // Reserve only the nearest safe slots; do not fill a multi-hour queue.
  for(const [account,policy] of Object.entries(config.accounts)){
+  // RanaRojo/F1 can reserve the next 110 minutes when backlogged, while respecting hourly gaps and Buffer's free queue limit.
+  const horizon=now+(policy.backlogFrom ? 110 : 65)*60000;
   const existing=Object.values(config._state.processed||{})
     .filter(x=>x.account===account && x.bufferPostId && Number.isFinite(Date.parse(x.dueAt||'')))
     .map(x=>Date.parse(x.dueAt));
