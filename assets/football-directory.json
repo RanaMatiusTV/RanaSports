@@ -31,6 +31,10 @@
       "Alvarado"
     ],
     [
+      "argentino-de-quilmes",
+      "Argentino de Quilmes"
+    ],
+    [
       "argentinos-juniors",
       "Argentinos Juniors"
     ],
@@ -570,9 +574,11 @@
   "footballCategories": [
     "acassuso",
     "afa",
+    "agropecuario",
     "all boys",
     "altos hornos zapla",
     "arbitraje",
+    "argentino de quilmes",
     "argentinos en el exterior",
     "argentinos en europa",
     "argentinos juniors",
@@ -717,6 +723,7 @@
     "primera b",
     "primera c",
     "primera nacional",
+    "quilmes",
     "racing",
     "racing club",
     "racing de olavarria",
