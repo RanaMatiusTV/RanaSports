@@ -316,6 +316,7 @@
   try{
    const u=new URL(url);
    if(u.hostname==='api.vodgc.net'&&/^\/player\/v2\/embed\//.test(u.pathname))return u.href;
+   if(u.protocol==='https:'&&u.hostname==='cdn.jwplayer.com'&&/^\/players\/[A-Za-z0-9]{8}-[A-Za-z0-9]{8}\.html$/.test(u.pathname))return u.href;
    if(/(^|\.)motorsport\.com$/.test(u.hostname)&&/^\/v\/\d+\/?$/.test(u.pathname))return u.href;
   }catch{}
   return '';
