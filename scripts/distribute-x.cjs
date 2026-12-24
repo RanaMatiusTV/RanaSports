@@ -576,6 +576,31 @@ async function promoteQueuedBreaking(apiKey,state,cfg,now){
   }catch(e){console.error('PRIORITY_MOVE_FAILED '+entry.title+' '+e.message);}
  }
 }
+// Close avoidable gaps in the existing Sports queue after an approved interval change.
+async function compactSportsQueue(apiKey,state,cfg,now,errors){
+ const policy=cfg.accounts.sports;
+ if(!policy.backlogFrom || policy.minGapMinutes!==15 || errors.has('sports') || Date.parse(state.lockedUntil?.sports||0)>now)return;
+ const pending=Object.entries(state.processed||{}).filter(([url,e])=>e.account==='sports' && e.mode==='customScheduled' && e.bufferPostId && !e.sentAt && Date.parse(e.dueAt||0)>now+5*60000).sort((a,b)=>Date.parse(a[1].dueAt)-Date.parse(b[1].dueAt));
+ for(const [url,entry] of pending.slice(0,9)){
+  const before=Date.parse(entry.dueAt);
+  const test={...state,processed:{...state.processed}};
+  delete test.processed[url];
+  const slot=targets({...cfg,_state:test},Date.now()+4*60000).sports?.[0];
+  if(!slot || slot>=before-5*60000)continue;
+  if(policy.dailyMax!=null && sameDayPublishedCount(test,'sports',localParts(slot).day)>=policy.dailyMax)continue;
+  try{
+   const post=await rescheduleBufferPost(apiKey,entry.bufferPostId,new Date(slot).toISOString());
+   entry.dueAt=post.dueAt||new Date(slot).toISOString();
+   writeState(state);
+   console.log('SPORTS_QUEUE_COMPACTED '+entry.title+' => '+entry.dueAt);
+  }catch(e){
+   console.error('HALT sports compact '+e.message);
+   errors.add('sports');
+   state.lockedUntil||={};state.lockedUntil.sports=new Date(Date.now()+12*3600000).toISOString();writeState(state);
+   break;
+  }
+ }
+}
 function sameDayPublishedCount(state,account,day) {
  return Object.values(state.processed||{}).filter(e=>e.account===account && localParts(Date.parse(e.dueAt||e.createdAt||0)).day===day && e.bufferPostId).length;
 }
@@ -647,6 +672,7 @@ async function main() {
  candidates.sort((a,b)=>a.account!=='sports' && b.account!=='sports' ? a.item.date-b.item.date : a.account!=='sports' ? -1 : b.account!=='sports' ? 1 : freshPriority(b)-freshPriority(a) || (cfg.accounts.sports.backlogFrom ? a.item.date-b.item.date : b.item.date-a.item.date) || b.score-a.score);
  const errors=await recentBufferErrors(key,state,activation);
  state.lockedUntil ||= {};
+ await compactSportsQueue(key,state,cfg,now,errors);
  const scheduled={main:0,f1:0,sports:0};
  const failed=new Set();
  for (const x of candidates) {
