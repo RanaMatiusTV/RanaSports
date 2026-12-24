@@ -638,13 +638,13 @@ async function main() {
    if (!url || !portalArticleURL(item,account,url)) { console.log('WAITING_PRETTY_ARTICLE_URL '+account+' '+item.title); continue; }
    const keys=[url,legacy,previous,url.replace(SITE_BASE,account==='f1'?'https://f1.ranasports.com.ar/':'https://rojo.ranasports.com.ar/')];
    if(keys.some(k=>state.processed[k]?.account===account))continue;
-   if(!full && keys.some(k=>state.processed[k]))continue;
+   if((account==='sports' || !full) && keys.some(k=>state.processed[k]))continue;
   const stateKey=state.processed[url] && state.processed[url].account!==account ? keys[3] : url;
   candidates.push({item,url,stateKey,account,score:score(item)});
  }
  // A fresh high-impact event outranks old backlog, including in F1 and Independiente.
  const freshPriority=x=>now-x.item.date<=90*60000 && (x.item.featured||isBreakingNews(x.item)) ? 1 : 0;
- candidates.sort((a,b)=>a.account!=='sports' && b.account!=='sports' ? a.item.date-b.item.date : a.account!=='sports' ? -1 : b.account!=='sports' ? 1 : freshPriority(b)-freshPriority(a) || b.item.date-a.item.date || b.score-a.score);
+ candidates.sort((a,b)=>a.account!=='sports' && b.account!=='sports' ? a.item.date-b.item.date : a.account!=='sports' ? -1 : b.account!=='sports' ? 1 : freshPriority(b)-freshPriority(a) || (cfg.accounts.sports.backlogFrom ? a.item.date-b.item.date : b.item.date-a.item.date) || b.score-a.score);
  const errors=await recentBufferErrors(key,state,activation);
  state.lockedUntil ||= {};
  const scheduled={main:0,f1:0,sports:0};
@@ -678,7 +678,7 @@ async function main() {
    scheduled[account]++;writeState(state);
   }catch(err){ console.error('HALT '+account+' '+err.message);failed.add(account);state.lockedUntil[account]=new Date(now+(pol.backlogFrom && !/rate.?limit|429|quota|daily limit/i.test(err.message)?15*60000:12*3600000)).toISOString();writeState(state); }
  }
- const fullPending=candidates.filter(x=>x.account!=='sports' && !state.processed[x.stateKey]?.bufferPostId);
+ const fullPending=candidates.filter(x=>cfg.accounts[x.account]?.backlogFrom && !state.processed[x.stateKey]?.bufferPostId);
  console.log(JSON.stringify({scheduled,failed:[...failed],previousBufferErrors:[...errors],candidates:candidates.length,fullPending:fullPending.map(x=>({account:x.account,title:x.item.title,ageHours:+((now-x.item.date)/3600000).toFixed(2)})),channels:ids}));
  if(failed.size)process.exitCode=1;
 }
