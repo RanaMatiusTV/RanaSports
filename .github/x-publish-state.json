@@ -9,7 +9,9 @@
       "dueAt": "2026-12-24T14:09:24.795Z",
       "mode": "shareNow",
       "bufferPostId": "6b2d2794f3f624c49fe72b8b",
-      "createdAt": "2026-12-24T14:09:25.892Z"
+      "createdAt": "2026-12-24T14:09:25.892Z",
+      "externalLink": "https://x.com/768913759301754880/status/2136101946259898875",
+      "sentAt": "2026-12-24T14:09:25.742Z"
     },
     "https://ranasports.com.ar/f1/la-formula-1-inicio-su-parate-obligatorio-de-nueve-dias/": {
       "account": "f1",
@@ -29,7 +31,9 @@
       "dueAt": "2026-12-24T14:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d2793cf4001168b80b110",
-      "createdAt": "2026-12-24T14:09:23.622Z"
+      "createdAt": "2026-12-24T14:09:23.622Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2136110919734202798",
+      "sentAt": "2026-12-24T14:45:05.161Z"
     },
     "https://ranasports.com.ar/f1/liam-lawson-senalo-al-motor-red-bull-como-clave-para-el-progreso-de-racing-bulls/": {
       "account": "f1",
@@ -39,7 +43,9 @@
       "dueAt": "2026-12-24T14:35:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d2607cf4001168b7ff8a4",
-      "createdAt": "2026-12-24T14:02:47.936Z"
+      "createdAt": "2026-12-24T14:02:47.936Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2136108389092508114",
+      "sentAt": "2026-12-24T14:35:01.817Z"
     },
     "https://ranasports.com.ar/futbol/la-presentacion-de-gustavo-alvarez-en-independiente-esta-prevista-para-las-11-30/": {
       "account": "main",
@@ -61,7 +67,9 @@
       "dueAt": "2026-12-24T14:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d2428cf4001168b7f306e",
-      "createdAt": "2026-12-24T13:54:48.786Z"
+      "createdAt": "2026-12-24T13:54:48.786Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2136105872845619607",
+      "sentAt": "2026-12-24T14:25:01.951Z"
     },
     "https://ranasports.com.ar/f1/de-zordo-explico-como-haas-recupero-rendimiento-tras-el-tropiezo-de-canada/": {
       "account": "f1",
@@ -71,7 +79,9 @@
       "dueAt": "2026-12-24T14:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d242819ced2050abb6935",
-      "createdAt": "2026-12-24T13:54:48.276Z"
+      "createdAt": "2026-12-24T13:54:48.276Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2136103389347914017",
+      "sentAt": "2026-12-24T14:15:09.845Z"
     },
     "https://ranasports.com.ar/f1/verstappen-eligio-su-primer-titulo-como-su-mejor-recuerdo-con-lambiase/": {
       "account": "f1",
@@ -2380,6 +2390,86 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/racing-avanza-en-las-negociaciones-por-enzo-diaz/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/racing-avanza-en-las-negociaciones-por-enzo-diaz/",
+      "title": "RACING AVANZA EN LAS NEGOCIACIONES POR ENZO DÍAZ",
+      "articleDate": "2026-12-23T22:44:00.000Z",
+      "dueAt": "2026-12-24T16:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d309d9b795f9a8da5c5dd",
+      "createdAt": "2026-12-24T14:47:57.274Z"
+    },
+    "https://ranasports.com.ar/tenis/neuquen-prepara-una-cancha-de-polvo-de-ladrillo-para-la-copa-davis/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/tenis/neuquen-prepara-una-cancha-de-polvo-de-ladrillo-para-la-copa-davis/",
+      "title": "NEUQUÉN PREPARA UNA CANCHA DE POLVO DE LADRILLO PARA LA COPA DAVIS",
+      "articleDate": "2026-12-23T22:39:00.000Z",
+      "dueAt": "2026-12-24T16:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d309c67f0b7807897ede8",
+      "createdAt": "2026-12-24T14:47:56.179Z"
+    },
+    "https://ranasports.com.ar/agropecuario/agropecuario-sumo-al-arquero-uruguayo-santiago-silva/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/agropecuario/agropecuario-sumo-al-arquero-uruguayo-santiago-silva/",
+      "title": "AGROPECUARIO SUMÓ AL ARQUERO URUGUAYO SANTIAGO SILVA",
+      "articleDate": "2026-12-23T22:39:00.000Z",
+      "dueAt": "2026-12-24T16:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d309b67f0b7807897ebec",
+      "createdAt": "2026-12-24T14:47:55.429Z"
+    },
+    "https://ranasports.com.ar/quilmes/quilmes-confirmo-la-incorporacion-de-nicolas-del-priore/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/quilmes/quilmes-confirmo-la-incorporacion-de-nicolas-del-priore/",
+      "title": "QUILMES CONFIRMÓ LA INCORPORACIÓN DE NICOLÁS DEL PRIORE",
+      "articleDate": "2026-12-23T22:18:00.000Z",
+      "dueAt": "2026-12-24T16:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d3097780f48bf2a63d54b",
+      "createdAt": "2026-12-24T14:47:51.772Z"
+    },
+    "https://ranasports.com.ar/lanus/marcelino-moreno-acordo-su-continuidad-en-lanus-por-tres-anos-mas/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/lanus/marcelino-moreno-acordo-su-continuidad-en-lanus-por-tres-anos-mas/",
+      "title": "MARCELINO MORENO ACORDÓ SU CONTINUIDAD EN LANÚS POR TRES AÑOS MÁS",
+      "articleDate": "2026-12-23T21:50:00.000Z",
+      "dueAt": "2026-12-24T15:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d30929b795f9a8da5c251",
+      "createdAt": "2026-12-24T14:47:46.406Z"
+    },
+    "https://ranasports.com.ar/futbol/28-500-hinchas-del-union-berlin-colmaron-el-estadio-para-celebrar-la-navidad/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/28-500-hinchas-del-union-berlin-colmaron-el-estadio-para-celebrar-la-navidad/",
+      "title": "28.500 HINCHAS DEL UNIÓN BERLÍN COLMARON EL ESTADIO PARA CELEBRAR LA NAVIDAD",
+      "articleDate": "2026-12-23T20:16:00.000Z",
+      "dueAt": "2026-12-24T15:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d30919b795f9a8da5c24f",
+      "createdAt": "2026-12-24T14:47:45.306Z"
+    },
+    "https://ranasports.com.ar/liga-portugal/gianluca-prestianni-renovo-con-benfica-hasta-2031/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/liga-portugal/gianluca-prestianni-renovo-con-benfica-hasta-2031/",
+      "title": "GIANLUCA PRESTIANNI RENOVÓ CON BENFICA HASTA 2031",
+      "articleDate": "2026-12-23T19:04:00.000Z",
+      "dueAt": "2026-12-24T15:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d3090bc1a406ff0a2ec95",
+      "createdAt": "2026-12-24T14:47:44.117Z"
+    },
+    "https://ranasports.com.ar/surf/murio-georgina-melatini-doble-medallista-mundial-del-surf-adaptado/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/surf/murio-georgina-melatini-doble-medallista-mundial-del-surf-adaptado/",
+      "title": "MURIÓ GEORGINA MELATINI, DOBLE MEDALLISTA MUNDIAL DEL SURF ADAPTADO",
+      "articleDate": "2026-12-23T16:05:00.000Z",
+      "dueAt": "2026-12-24T15:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d308e780f48bf2a63d539",
+      "createdAt": "2026-12-24T14:47:42.562Z"
+    },
     "https://ranasports.com.ar/futbol/culotta-descarto-renunciar-y-dijo-que-san-lorenzo-tiene-tres-inhibiciones/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/culotta-descarto-renunciar-y-dijo-que-san-lorenzo-tiene-tres-inhibiciones/",
@@ -2388,7 +2478,9 @@
       "dueAt": "2026-12-24T14:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d2432610abbf9523ce7ec",
-      "createdAt": "2026-12-24T13:54:58.236Z"
+      "createdAt": "2026-12-24T13:54:58.236Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136110920094900409",
+      "sentAt": "2026-12-24T14:45:05.295Z"
     },
     "https://ranasports.com.ar/estrella-del-sur/estrella-del-sur-perdio-a-su-capitan-lucas-chiapparo-y-al-delantero-lautaro-torres/": {
       "account": "sports",
@@ -2398,7 +2490,9 @@
       "dueAt": "2026-12-24T14:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d2431cf4001168b7f3472",
-      "createdAt": "2026-12-24T13:54:57.609Z"
+      "createdAt": "2026-12-24T13:54:57.609Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136107149465903106",
+      "sentAt": "2026-12-24T14:30:06.293Z"
     },
     "https://ranasports.com.ar/futbol/mercado-de-boca-trascendio-una-propuesta-de-mexico-por-williams-alarcon/": {
       "account": "sports",
@@ -2408,7 +2502,9 @@
       "dueAt": "2026-12-24T14:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d242c2880381f195e43af",
-      "createdAt": "2026-12-24T13:54:52.706Z"
+      "createdAt": "2026-12-24T13:54:52.706Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136103390195130645",
+      "sentAt": "2026-12-24T14:15:10.016Z"
     },
     "https://ranasports.com.ar/tenis/argentina-ya-tiene-horarios-para-enfrentar-a-belgica-y-espana-en-la-united-cup/": {
       "account": "sports",
