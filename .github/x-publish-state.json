@@ -2307,10 +2307,11 @@
       "formattedFor": "https://ranasports.com.ar/automovilismo/murio-a-los-27-anos-ricardo-degoumois-ex-piloto-de-tc-pista/",
       "title": "MURIÓ A LOS 27 AÑOS RICARDO DEGOUMOIS, EX PILOTO DE TC PISTA",
       "articleDate": "2026-12-23T11:06:00.000Z",
-      "dueAt": "2026-12-24T04:35:00.000Z",
+      "dueAt": "2026-12-24T03:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2c88e8f4651c6202cdd8aa",
-      "createdAt": "2026-12-24T02:52:24.158Z"
+      "createdAt": "2026-12-24T02:52:24.158Z",
+      "priorityRescheduledAt": "2026-12-24T02:55:03.281Z"
     },
     "https://ranasports.com.ar/ferro-carril-oeste/el-nuremberg-confirmo-la-compra-de-felipe-obradovich-a-ferro-por-un-millon-de-dolares/": {
       "account": "sports",
