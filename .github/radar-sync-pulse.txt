@@ -1631,7 +1631,6 @@ EXPECTED_TITLE|TAGLIAFICO: RIVER AVANZÓ Y EL REGRESO A INDEPENDIENTE SIGUE SIN 
 H6752|https://upload.wikimedia.org/wikipedia/commons/f/f1/Tagliafico_with_Lyon_in_2022.png?download=1
 
 # 2026-12-18 ART | Abonos 2027 de Independiente (18:05)
-EXPECTED_TITLE|INDEPENDIENTE: PRECIOS DE LOS ABONOS 2027 Y CÓMO RENOVAR HASTA EL 24 DE DICIEMBRE
 
 
 2026-12-19 14:05 ART | Radar 1 | 11 altas verificadas filas 6754–6764 | última noticia 19/12 10:00 ART
