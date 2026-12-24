@@ -2282,7 +2282,9 @@
       "dueAt": "2026-12-24T01:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2c6f642880381f1925ec4d",
-      "createdAt": "2026-12-24T01:03:32.564Z"
+      "createdAt": "2026-12-24T01:03:32.564Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2135904566293975533",
+      "sentAt": "2026-12-24T01:05:06.712Z"
     },
     "https://ranasports.com.ar/newell-s-old-boys/newell-s-y-real-madrid-preparan-un-partido-de-leyendas-en-rosario/": {
       "account": "sports",
