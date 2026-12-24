@@ -3142,3 +3142,5 @@ CHRONOLOGY_CHECK|GUSTAVO ÁLVAREZ FIRMÓ Y FUE PRESENTADO COMO NUEVO DT DE INDEP
 2026-12-24 12:05 ART | Reintento: CSV público de Google confirmado con versión 12:03 y nueve declaraciones completas.
 EXPECTED_TITLE|GUSTAVO ÁLVAREZ FIRMÓ Y FUE PRESENTADO COMO NUEVO DT DE INDEPENDIENTE
 CHRONOLOGY_CHECK|GUSTAVO ÁLVAREZ FIRMÓ Y FUE PRESENTADO COMO NUEVO DT DE INDEPENDIENTE|24/12/2026|12:03
+
+2026-12-24 | RanaRojo: regeneración de enlaces legibles completos, sin límite de 41 caracteres; preservar enlaces históricos y metadatos.
