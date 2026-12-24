@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-23T20:55:30.177Z",
+  "updatedAt": "2026-12-24T01:27:40.534Z",
   "trends": [
     {
-      "query": "tondela - sport lisboa e benfica \"b\"",
-      "startedAt": "2026-12-23T20:40:00.000Z",
+      "query": "76ers - rockets",
+      "startedAt": "2026-12-24T01:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "quini 6 de hoy",
+      "startedAt": "2026-12-24T01:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "caja de retiros, jubilaciones y pensiones de las policías de la provincia de buenos aires",
-      "startedAt": "2026-12-23T20:40:00.000Z",
+      "query": "brad pitt",
+      "startedAt": "2026-12-24T00:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "la noche de los shopping",
-      "startedAt": "2026-12-23T20:40:00.000Z",
+      "query": "quiniela nocturna",
+      "startedAt": "2026-12-24T00:40:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "celtics - trail blazers",
+      "startedAt": "2026-12-24T00:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "heat - bulls",
+      "startedAt": "2026-12-24T00:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "hawks - pistons",
+      "startedAt": "2026-12-24T00:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "faustino oro",
-      "startedAt": "2026-12-23T20:30:00.000Z",
+      "query": "quiniela mendoza",
+      "startedAt": "2026-12-24T00:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "basura",
-      "startedAt": "2026-12-23T20:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "jakob von plessen",
-      "startedAt": "2026-12-23T20:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "clima catamarca",
-      "startedAt": "2026-12-23T20:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "clima puerto madryn",
-      "startedAt": "2026-12-23T20:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "nochebuena",
-      "startedAt": "2026-12-23T19:50:00.000Z",
+      "query": "quiniela",
+      "startedAt": "2026-12-24T00:30:00.000Z",
       "volume": 5000
     },
     {
-      "query": "mala fama",
-      "startedAt": "2026-12-23T19:50:00.000Z",
-      "volume": 100
+      "query": "quinielas de hoy",
+      "startedAt": "2026-12-24T00:30:00.000Z",
+      "volume": 200
     }
   ]
 }
