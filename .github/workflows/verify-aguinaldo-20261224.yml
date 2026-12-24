@@ -1,0 +1,27 @@
+name: Verificar publicación del aguinaldo 24 diciembre
+on:
+  push:
+    paths:
+      - '.github/workflows/verify-aguinaldo-20261224.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    env:
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+    steps:
+      - name: Read only the requested scheduled post
+        run: |
+          node <<'JS'
+          (async()=>{
+            const query='query VerifyAguinaldo {post(input:{id:"6b2d3991bc1a406ff0a696c5"}){id status dueAt sentAt externalLink}}';
+            const r=await fetch('https://api.buffer.com',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+process.env.BUFFER_API_KEY},body:JSON.stringify({query})});
+            const j=await r.json();
+            if(!r.ok||j.errors?.length)throw Error(j.errors?.[0]?.message||'Buffer HTTP '+r.status);
+            if(j.data?.post?.id!=='6b2d3991bc1a406ff0a696c5')throw Error('Post not returned');
+            console.log('VERIFIED_AGUINALDO '+JSON.stringify(j.data.post));
+          })().catch(e=>{console.error(e.message);process.exitCode=1});
+          JS
