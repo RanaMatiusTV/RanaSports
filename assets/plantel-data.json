@@ -1086,12 +1086,15 @@
               "photoSource": "https://x.com/Independiente/status/2049947866777485779",
               "status": "Convocado a la pretemporada de Primera",
               "bio": {
-                "birth": "2007-03-08",
                 "height": null,
-                "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
+                "source": "https://clubaindependiente.com.ar/futbol/noticias/1797525852_de-las-carreras-es-charrua",
+                "place": "Argentina",
+                "birthYear": 2007
               },
-              "note": "Desde el 26/12/2026 se entrena con Primera por decisión de Gustavo Álvarez; procede de Reserva, categoría definitiva pendiente.",
-              "statusSource": "https://www.youtube.com/watch?v=vksmUBwKTDY"
+              "note": "Citado a la pretemporada del plantel profesional por Gustavo Álvarez; procede de Reserva, categoría definitiva pendiente. Convocado a la Sub 20 de Uruguay desde el 17/12; resta coordinar su disponibilidad.",
+              "statusSource": "https://www.youtube.com/watch?v=vksmUBwKTDY",
+              "contract": "Propio · primer contrato hasta 31/12/2028.",
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1797525852_de-las-carreras-es-charrua"
             }
           ]
         },
