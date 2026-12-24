@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:04:22.201Z",
+  "updated": "2026-12-24",
   "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes. En fútbol masculino, una ficha por futbolista de Primera o Reserva; los primeros contratos sin ascenso confirmado permanecen en su categoría. Los registros históricos de Primera se conservan al cambiar de categoría.",
   "groups": [
     {
@@ -569,7 +569,10 @@
                 "note": "Sin debut oficial registrado en las planillas consultadas.",
                 "source": "https://es.besoccer.com/jugador/matheo-machuca-3801032",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "status": "Convocado a la pretemporada de Primera",
+              "note": "Gustavo Álvarez confirmó su participación en los trabajos del plantel profesional desde el 26/12/2026.",
+              "statusSource": "https://www.youtube.com/watch?v=vksmUBwKTDY"
             },
             {
               "name": "Iván Marcone",
@@ -1075,6 +1078,20 @@
                 "source": "https://es.besoccer.com/jugador/s-viollaz-3667841",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               }
+            },
+            {
+              "name": "Mathias De Las Carreras",
+              "role": "Extremo",
+              "photo": "https://pbs.twimg.com/media/HHLguIMWQAAIHEA.jpg",
+              "photoSource": "https://x.com/Independiente/status/2049947866777485779",
+              "status": "Convocado a la pretemporada de Primera",
+              "bio": {
+                "birth": "2007-03-08",
+                "height": null,
+                "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
+              },
+              "note": "Desde el 26/12/2026 se entrena con Primera por decisión de Gustavo Álvarez; procede de Reserva, categoría definitiva pendiente.",
+              "statusSource": "https://www.youtube.com/watch?v=vksmUBwKTDY"
             }
           ]
         },
@@ -1266,10 +1283,10 @@
             },
             {
               "name": "Diego Tarzia",
-              "status": "Acuerdo de venta informado · detalles finales en negociación",
-              "note": "El 23/12 se informó acuerdo por 50% del pase a USD 1.650.000. Esa noche se indicó que se negocian los detalles finales; falta oficialización.",
-              "contract": "Cedido a Vitória; acuerdo informado de transferencia por el 50% del pase por USD 1.650.000. Pendiente formalización y confirmación del porcentaje total retenido por cada club.",
-              "contractSource": "https://x.com/MuyCAI/status/2135755730825163139",
+              "status": "Venta acordada informada · Vitória",
+              "note": "El 24/12 se informó el cierre por el 50% de los derechos económicos a USD 1.600.000. La cifra corrige el monto de USD 1.650.000 mencionado el 23/12. Pendiente comunicación oficial y precisión del porcentaje total retenido.",
+              "contract": "Transferencia a Vitória informada por el 50% del pase · USD 1.600.000. Pendiente anuncio formal y condiciones del contrato.",
+              "contractSource": "https://x.com/FacuFazio91",
               "transfer": "outgoing",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/27._tarzia.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -1293,7 +1310,7 @@
                 "source": "https://www.besoccer.com/player/diego-tarzia-3257753",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492"
+              "statusSource": "https://www.infiernorojo.com/independiente/se-encamina-la-venta-de-tarzia-al-vitoria-de-brasil/"
             },
             {
               "name": "Kevin López",
@@ -3232,18 +3249,6 @@
               "bio": {
                 "birth": "2007-08-22",
                 "height": 1.85,
-                "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
-              }
-            },
-            {
-              "name": "Mathias De Las Carreras",
-              "role": "Delantero",
-              "photo": "https://pbs.twimg.com/media/HHLguIMWQAAIHEA.jpg",
-              "photoSource": "https://x.com/Independiente/status/2049947866777485779",
-              "status": "Convocado ante Boca (03/12)",
-              "bio": {
-                "birth": "2007-03-08",
-                "height": null,
                 "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
               }
             },
@@ -10372,6 +10377,22 @@
           25,
           50
         ]
+      }
+    },
+    {
+      "name": "Mathias De Las Carreras",
+      "section": "Fútbol masculino · Reserva",
+      "record": {
+        "name": "Mathias De Las Carreras",
+        "role": "Delantero",
+        "photo": "https://pbs.twimg.com/media/HHLguIMWQAAIHEA.jpg",
+        "photoSource": "https://x.com/Independiente/status/2049947866777485779",
+        "status": "Convocado ante Boca (03/12)",
+        "bio": {
+          "birth": "2007-03-08",
+          "height": null,
+          "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
+        }
       }
     }
   ]
