@@ -1,6 +1,56 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/la-presentacion-de-gustavo-alvarez-en-independiente-esta-prevista-para-las-11-30/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/la-presentacion-de-gustavo-alvarez-en-independiente-esta-prevista-para-las-11-30/",
+      "title": "LA PRESENTACIÓN DE GUSTAVO ÁLVAREZ EN INDEPENDIENTE ESTÁ PREVISTA PARA LAS 11:30",
+      "articleDate": "2026-12-24T13:46:00.000Z",
+      "dueAt": "2026-12-24T13:54:49.168Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b2d242919ced2050abb6b35",
+      "createdAt": "2026-12-24T13:54:51.257Z"
+    },
+    "https://ranasports.com.ar/f1/versiones-contradictorias-sobre-posibles-contactos-entre-ferrari-y-christian-horner/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/versiones-contradictorias-sobre-posibles-contactos-entre-ferrari-y-christian-horner/",
+      "title": "VERSIONES CONTRADICTORIAS SOBRE POSIBLES CONTACTOS ENTRE FERRARI Y CHRISTIAN HORNER",
+      "articleDate": "2026-12-24T13:46:00.000Z",
+      "dueAt": "2026-12-24T14:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d2428cf4001168b7f306e",
+      "createdAt": "2026-12-24T13:54:48.786Z"
+    },
+    "https://ranasports.com.ar/f1/de-zordo-explico-como-haas-recupero-rendimiento-tras-el-tropiezo-de-canada/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/de-zordo-explico-como-haas-recupero-rendimiento-tras-el-tropiezo-de-canada/",
+      "title": "DE ZORDO EXPLICÓ CÓMO HAAS RECUPERÓ RENDIMIENTO TRAS EL TROPIEZO DE CANADÁ",
+      "articleDate": "2026-12-24T13:00:00.000Z",
+      "dueAt": "2026-12-24T14:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d242819ced2050abb6935",
+      "createdAt": "2026-12-24T13:54:48.276Z"
+    },
+    "https://ranasports.com.ar/f1/verstappen-eligio-su-primer-titulo-como-su-mejor-recuerdo-con-lambiase/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/verstappen-eligio-su-primer-titulo-como-su-mejor-recuerdo-con-lambiase/",
+      "title": "VERSTAPPEN ELIGIÓ SU PRIMER TÍTULO COMO SU MEJOR RECUERDO CON LAMBIASE",
+      "articleDate": "2026-12-24T11:10:00.000Z",
+      "dueAt": "2026-12-24T14:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d2427610abbf9523ce601",
+      "createdAt": "2026-12-24T13:54:47.498Z"
+    },
+    "https://ranasports.com.ar/f1/alonso-respaldo-a-honda-y-pidio-prudencia-sobre-aston-martin-para-2027/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/alonso-respaldo-a-honda-y-pidio-prudencia-sobre-aston-martin-para-2027/",
+      "title": "ALONSO RESPALDÓ A HONDA Y PIDIÓ PRUDENCIA SOBRE ASTON MARTIN PARA 2027",
+      "articleDate": "2026-12-23T14:40:00.000Z",
+      "dueAt": "2026-12-24T13:54:45.811Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b2d24253c91e9ee39a84cd3",
+      "createdAt": "2026-12-24T13:54:46.989Z"
+    },
     "https://ranasports.com.ar/futbol/independiente-habria-pagado-el-aguinaldo-a-sus-empleados/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-habria-pagado-el-aguinaldo-a-sus-empleados/",
@@ -2283,6 +2333,46 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
+    },
+    "https://ranasports.com.ar/futbol/culotta-descarto-renunciar-y-dijo-que-san-lorenzo-tiene-tres-inhibiciones/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/culotta-descarto-renunciar-y-dijo-que-san-lorenzo-tiene-tres-inhibiciones/",
+      "title": "CULOTTA DESCARTÓ RENUNCIAR Y DIJO QUE SAN LORENZO TIENE TRES INHIBICIONES",
+      "articleDate": "2026-12-23T17:51:00.000Z",
+      "dueAt": "2026-12-24T14:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d2432610abbf9523ce7ec",
+      "createdAt": "2026-12-24T13:54:58.236Z"
+    },
+    "https://ranasports.com.ar/estrella-del-sur/estrella-del-sur-perdio-a-su-capitan-lucas-chiapparo-y-al-delantero-lautaro-torres/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/estrella-del-sur/estrella-del-sur-perdio-a-su-capitan-lucas-chiapparo-y-al-delantero-lautaro-torres/",
+      "title": "ESTRELLA DEL SUR PERDIÓ A SU CAPITÁN LUCAS CHIAPPARO Y AL DELANTERO LAUTARO TORRES",
+      "articleDate": "2026-12-23T15:16:00.000Z",
+      "dueAt": "2026-12-24T14:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d2431cf4001168b7f3472",
+      "createdAt": "2026-12-24T13:54:57.609Z"
+    },
+    "https://ranasports.com.ar/futbol/mercado-de-boca-trascendio-una-propuesta-de-mexico-por-williams-alarcon/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/mercado-de-boca-trascendio-una-propuesta-de-mexico-por-williams-alarcon/",
+      "title": "MERCADO DE BOCA: TRASCENDIÓ UNA PROPUESTA DE MÉXICO POR WILLIAMS ALARCÓN",
+      "articleDate": "2026-12-23T14:52:00.000Z",
+      "dueAt": "2026-12-24T14:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d242c2880381f195e43af",
+      "createdAt": "2026-12-24T13:54:52.706Z"
+    },
+    "https://ranasports.com.ar/tenis/argentina-ya-tiene-horarios-para-enfrentar-a-belgica-y-espana-en-la-united-cup/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/tenis/argentina-ya-tiene-horarios-para-enfrentar-a-belgica-y-espana-en-la-united-cup/",
+      "title": "ARGENTINA YA TIENE HORARIOS PARA ENFRENTAR A BÉLGICA Y ESPAÑA EN LA UNITED CUP",
+      "articleDate": "2026-12-23T13:45:00.000Z",
+      "dueAt": "2026-12-24T14:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d242bcf4001168b7f3365",
+      "createdAt": "2026-12-24T13:54:51.887Z"
     },
     "https://ranasports.com.ar/supercopa-de-arabia-saudita/cristiano-ronaldo-marco-y-al-nassr-gano-la-supercopa-saudi/": {
       "account": "sports",
@@ -5864,5 +5954,7 @@
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b"
   },
-  "lockedUntil": {}
+  "lockedUntil": {
+    "sports": "2026-12-24T14:09:41.079Z"
+  }
 }
