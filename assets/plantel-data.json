@@ -363,9 +363,9 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "transfer": "outgoing",
-              "status": "No sería tenido en cuenta · salida a definir",
-              "note": "El 23/12 a la noche se informó que fue notificado de que no formaría parte de los planes de 2027. No hay salida acordada ni anuncio oficial; se mantiene su vínculo actual.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492"
+              "status": "Fuera de los planes según información difundida · salida por definir",
+              "note": "Se informó que el defensor fue notificado de que no integra los planes para 2027. Su préstamo sigue vigente; no se anunció su interrupción.",
+              "statusSource": "https://www.infiernorojo.com/independiente/los-defensores-que-no-seran-tenidos-en-cuenta-por-alvarez-para-el-2027/"
             },
             {
               "name": "Jonathan De Irastorza",
@@ -451,9 +451,9 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "transfer": "outgoing",
-              "status": "No sería tenido en cuenta · salida a definir",
-              "note": "El 23/12 a la noche se informó que fue notificado de que no formaría parte de los planes de 2027. No hay salida acordada ni anuncio oficial; se mantiene su vínculo actual.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492"
+              "status": "Fuera de los planes según información difundida · salida por definir",
+              "note": "Se informó que el defensor fue notificado de que no integra los planes para 2027. Su vínculo sigue vigente y no tiene salida oficial.",
+              "statusSource": "https://www.infiernorojo.com/independiente/los-defensores-que-no-seran-tenidos-en-cuenta-por-alvarez-para-el-2027/"
             },
             {
               "name": "Joshua Velardez",
@@ -640,7 +640,7 @@
               "contract": "Propio · contrato hasta 31/12/2027. Regresó de Volos; se informó que el club busca venta o préstamo.",
               "contractSource": "https://www.delacunaalinfierno.com.ar/2024/03/renovacion-del-contrato-para-el-tata.html",
               "transfer": "outgoing",
-              "status": "No sería tenido en cuenta · salida a definir",
+              "status": "Salida en estudio según información difundida",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/32_martinez_david.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
               "photoCrop": [
@@ -663,8 +663,8 @@
                 "source": "https://es.besoccer.com/jugador/r-martinez-3256652",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "note": "El 23/12 a la noche se informó que fue notificado de que no formaría parte de los planes de 2027. No hay salida acordada ni anuncio oficial; se mantiene su vínculo actual.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492"
+              "note": "Regresó de Volos y se informó que el club le busca destino. No hay venta, cesión ni rescisión anunciada.",
+              "statusSource": "https://www.infiernorojo.com/independiente/los-defensores-que-no-seran-tenidos-en-cuenta-por-alvarez-para-el-2027/"
             },
             {
               "name": "Maximiliano Meza",
@@ -873,9 +873,9 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "transfer": "outgoing",
-              "status": "No sería tenido en cuenta · rescisión pendiente",
-              "note": "El 23/12 se informó que Independiente buscaría interrumpir el préstamo con Argentinos Juniors y que la rescisión quedaría pendiente de un acuerdo por la deuda con el futbolista. Todavía no hay anuncio oficial de desvinculación.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2135895286144713098"
+              "status": "Salida informada · rescisión pendiente",
+              "note": "El club busca interrumpir el préstamo de Argentinos Juniors. La rescisión sigue pendiente de un acuerdo por la deuda; no hay firma ni desvinculación oficial.",
+              "statusSource": "https://www.infiernorojo.com/independiente/fin-de-un-ciclo-fugaz-morales-no-seguira-en-independiente/"
             },
             {
               "name": "Ezequiel Ávila",
