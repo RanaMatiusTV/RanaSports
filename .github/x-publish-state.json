@@ -1,6 +1,28 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "manual:editorial-20261224-122229:aguinaldo": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-habria-pagado-el-aguinaldo-a-sus-empleados/",
+      "title": "INDEPENDIENTE PAGÓ EL AGUINALDO A SUS EMPLEADOS",
+      "articleDate": "2026-12-24T12:52:00.000Z",
+      "dueAt": "2026-12-24T15:36:05.963Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d3991bc1a406ff0a696c5",
+      "createdAt": "2026-12-24T15:26:09.311Z"
+    },
+    "manual:editorial-20261224-122229:alvarez": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/la-presentacion-de-gustavo-alvarez-en-independiente-esta-prevista-para-las-11-30/",
+      "title": "GUSTAVO ÁLVAREZ FIRMÓ Y FUE PRESENTADO COMO NUEVO DT DE INDEPENDIENTE",
+      "articleDate": "2026-12-24T15:03:00.000Z",
+      "dueAt": "2026-12-24T15:26:04.649Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b2d398ca2e9933895ed0c8d",
+      "createdAt": "2026-12-24T15:26:06.752Z",
+      "sentAt": "2026-12-24T15:26:05.963Z",
+      "externalLink": "https://twitter.com/RanaMatiusTV/status/2136121240813195429"
+    },
     "https://ranasports.com.ar/futbol/se-freno-la-salida-de-matias-abaldo-al-aris-salonica/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/se-freno-la-salida-de-matias-abaldo-al-aris-salonica/",
