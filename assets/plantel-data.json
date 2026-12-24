@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:07:24.037Z",
+  "updated": "2026-12-24T00:34:58.920Z",
   "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes. En fútbol masculino, una ficha por futbolista de Primera o Reserva; los primeros contratos sin ascenso confirmado permanecen en su categoría. Los registros históricos de Primera se conservan al cambiar de categoría.",
   "groups": [
     {
@@ -865,7 +865,11 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/j-jorge-336608",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "transfer": "outgoing",
+              "status": "No sería tenido en cuenta · rescisión pendiente",
+              "note": "El 23/12 se informó que Independiente buscaría interrumpir el préstamo con Argentinos Juniors y que la rescisión quedaría pendiente de un acuerdo por la deuda con el futbolista. Todavía no hay anuncio oficial de desvinculación.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2135895286144713098"
             },
             {
               "name": "Ezequiel Ávila",
