@@ -21,7 +21,9 @@
       "dueAt": "2026-12-24T14:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d2794cf4001168b80b187",
-      "createdAt": "2026-12-24T14:09:24.269Z"
+      "createdAt": "2026-12-24T14:09:24.269Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2136113428712329455",
+      "sentAt": "2026-12-24T14:55:03.368Z"
     },
     "https://ranasports.com.ar/f1/checo-perez-aseguro-que-es-mejor-piloto-en-cadillac-que-en-red-bull/": {
       "account": "f1",
@@ -2390,6 +2392,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/boca-rechazo-una-oferta-de-tigres-de-mexico-por-miguel-merentiel/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/boca-rechazo-una-oferta-de-tigres-de-mexico-por-miguel-merentiel/",
+      "title": "BOCA RECHAZÓ UNA OFERTA DE TIGRES DE MÉXICO POR MIGUEL MERENTIEL",
+      "articleDate": "2026-12-23T22:45:00.000Z",
+      "dueAt": "2026-12-24T17:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d340b9b795f9a8da75a56",
+      "createdAt": "2026-12-24T15:02:35.962Z"
+    },
     "https://ranasports.com.ar/futbol/racing-avanza-en-las-negociaciones-por-enzo-diaz/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/racing-avanza-en-las-negociaciones-por-enzo-diaz/",
@@ -2468,7 +2480,9 @@
       "dueAt": "2026-12-24T15:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d308e780f48bf2a63d539",
-      "createdAt": "2026-12-24T14:47:42.562Z"
+      "createdAt": "2026-12-24T14:47:42.562Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136114776644198904",
+      "sentAt": "2026-12-24T15:00:24.824Z"
     },
     "https://ranasports.com.ar/futbol/culotta-descarto-renunciar-y-dijo-que-san-lorenzo-tiene-tres-inhibiciones/": {
       "account": "sports",
