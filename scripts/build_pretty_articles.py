@@ -248,7 +248,7 @@ def main():
                 used.add(mapping[token])
         # Editorial updates retain their original public URLs.
         editorial_paths = {
-            ("2026-12-24 11:59", "GUSTAVO ÁLVAREZ FIRMÓ Y FUE PRESENTADO COMO NUEVO DT DE INDEPENDIENTE"): "/futbol/la-presentacion-de-gustavo-alvarez-en-independiente-esta-prevista-para-las-11-30/",
+            ("2026-12-24 12:03", "GUSTAVO ÁLVAREZ FIRMÓ Y FUE PRESENTADO COMO NUEVO DT DE INDEPENDIENTE"): "/futbol/la-presentacion-de-gustavo-alvarez-en-independiente-esta-prevista-para-las-11-30/",
             ("2026-12-24 09:52", "INDEPENDIENTE PAGÓ EL AGUINALDO A SUS EMPLEADOS"): "/futbol/independiente-habria-pagado-el-aguinaldo-a-sus-empleados/",
             ("2026-12-23 12:13", "INDEPENDIENTE ACORDÓ LA VENTA DE DIEGO TARZIA AL VITÓRIA"): "/futbol/principio-de-acuerdo-entre-independiente-y-vitoria-por-diego-tarzia/",
             ("2026-12-19 22:05", "OTAMENDI NO SALUDÓ A TAPIA AL RECIBIR LA COPA"): "/trofeo-de-campeones/el-video-de-otamendi-y-tapia-en-la-premiacion-de-river-ante-belgrano/",
