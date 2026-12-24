@@ -306,7 +306,7 @@ jobs:
             fi
             # Static sport/title pages and URL map are best-effort: never block the feed.
             if python3 scripts/build_pretty_articles.py; then
-              git add -- assets/article-routes.js
+              git add -- assets/article-routes.js assets/article-route-aliases.json
               if [ -f /tmp/ranasports-pretty-pages.txt ]; then
                 while IFS= read -r page; do
                   [ -z "$page" ] || git add -- "$page"

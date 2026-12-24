@@ -16,6 +16,7 @@ BASE = "https://ranasports.com.ar"
 ARGENTINA_TZ = dt.timezone(dt.timedelta(hours=-3))
 CUTOFF = dt.datetime.now(ARGENTINA_TZ).date() - dt.timedelta(days=2)
 MAP = Path("assets/article-routes.js")
+ALIASES = Path("assets/article-route-aliases.json")
 OUTPUT = Path("/tmp/ranasports-pretty-pages.txt")
 FOLDERS = {"independiente": "futbol", "seleccion": "futbol",
            "otros": "mas-deportes", "juegos suramericanos": "juegos-suramericanos"}
@@ -167,12 +168,60 @@ def page_markup(template, token, row, when, path):
                               safe_schema + '</script>\n</head>', 1)
     return content.encode("utf-8")
 
+def decode_identity(token):
+    try:
+        c, stamp, title = json.loads(base64.urlsafe_b64decode(token + "=" * (-len(token) % 4)))
+        return c, int(stamp), title
+    except (ValueError, TypeError, UnicodeDecodeError):
+        return None
+
+def editorial_route_reuse(records, mapping, aliases):
+    """Reuse the original URL when an editorial row changes timestamp.
+    Exact duplicate titles that still coexist in the Sheet remain separate."""
+    live = {token for _, token, _, _ in records}
+    current = {}
+    former = {}
+    for when, token, row, category in records:
+        current.setdefault((category, row["titulo"]), []).append(token)
+    for token, path in mapping.items():
+        k = decode_identity(token)
+        if k and token not in live:
+            former.setdefault((k[0], k[2]), []).append((k[1], path))
+    live_paths = {mapping[t] for t in live if t in mapping}
+    for when, token, row, category in records:
+        key = (category, row["titulo"])
+        if when.date() < CUTOFF or len(current[key]) != 1:
+            continue
+        stamp = int(when.timestamp() * 1000)
+        choices = sorted((ms, path) for ms, path in former.get(key, [])
+                         if abs(ms-stamp) <= 7*86400000 and
+                         (path not in live_paths or mapping.get(token) == path))
+        if not choices:
+            continue
+        old = mapping.get(token)
+        canonical = choices[0][1]
+        paths = {p for _, p in choices}
+        if old:
+            paths.add(old)
+        paths.update(aliases.get(canonical, []))
+        for p in list(paths):
+            paths.update(aliases.get(p, []))
+        aliases[canonical] = sorted(p for p in paths if p != canonical and p not in live_paths-{old})
+        for p in paths-{canonical}:
+            aliases.pop(p, None)
+        mapping[token] = canonical
+    return aliases
+
 def main():
     template = Path("noticia.html").read_text(encoding="utf-8")
     mapping = load_map()
+    records = list(articles())
+    try: aliases = json.loads(ALIASES.read_text(encoding="utf-8"))
+    except (OSError, ValueError): aliases = {}
+    aliases = editorial_route_reuse(records, mapping, aliases)
     used = set(mapping.values())
     touched = []
-    for when, token, row, category in sorted(articles(), key=lambda item: (item[0], item[1])):
+    for when, token, row, category in sorted(records, key=lambda item: (item[0], item[1])):
         sport = folder_for(category)
         # Preserve the shared URL after correcting this published F1 headline.
         if (sport == "f1" and when.strftime("%Y-%m-%d %H:%M") == "2026-12-16 18:36"
@@ -217,11 +266,20 @@ def main():
         path = mapping[token]
         dest = Path(path.lstrip("/")) / "index.html"
         dest.parent.mkdir(parents=True, exist_ok=True)
-        if write_if_different(dest, page_markup(template, token, row, when, path)):
+        payload = page_markup(template, token, row, when, path)
+        if write_if_different(dest, payload):
             touched.append(str(dest))
+        for alias in aliases.get(path, []):
+            if not re.fullmatch(r"/[a-z0-9-]+/[a-z0-9-]+/", alias):
+                continue
+            alias_dest = Path(alias.lstrip("/")) / "index.html"
+            alias_dest.parent.mkdir(parents=True, exist_ok=True)
+            if write_if_different(alias_dest, payload):
+                touched.append(str(alias_dest))
     payload = ("window.RS_ARTICLE_ROUTES=" + json.dumps(mapping, ensure_ascii=False,
                sort_keys=True, separators=(",", ":")) + ";\n").encode("utf-8")
     write_if_different(MAP, payload)
+    write_if_different(ALIASES, (json.dumps(aliases, ensure_ascii=False, sort_keys=True, indent=2)+"\n").encode("utf-8"))
     OUTPUT.write_text("\n".join(touched) + ("\n" if touched else ""), encoding="utf-8")
     print(f"Short URLs ready: {len(mapping)}, pages written: {len(touched)}")
 

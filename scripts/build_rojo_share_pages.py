@@ -19,6 +19,8 @@ def fnv(t):
 def main():
     source,archive,dest=map(Path,sys.argv[1:4])
     routes=read_map(source);old_path=dest/'assets/rojo-routes.js'
+    try: aliases=json.loads(source.with_name('article-route-aliases.json').read_text(encoding='utf-8'))
+    except (OSError,ValueError): aliases={}
     if old_path.exists():routes={**read_map(old_path),**routes}
     e=lambda x:html.escape(str(x),quote=True)
     count=0;existing=0;seen=set();articles=0
@@ -38,7 +40,7 @@ def main():
             actual_route=route if valid_route and re.fullmatch(r'/futbol/[a-z0-9-]{1,41}/',route) else alias
             canonical='https://ranasports.com.ar'+route if re.fullmatch(r'/[a-z0-9-]+/[a-z0-9-]+/',route) else BASE+actual_route
             articles+=1
-            for p in dict.fromkeys([actual_route,alias,actual_route.replace('/futbol/','/nota/',1)]+([route] if valid_route else [])):
+            for p in dict.fromkeys([actual_route,alias,actual_route.replace('/futbol/','/nota/',1)]+([route] if valid_route else [])+[p for p in aliases.get(route,[]) if re.fullmatch(r'/futbol/[a-z0-9-]+/',p)]):
                 if p in seen:continue
                 seen.add(p);path=dest/p.strip('/')/'index.html'
                 if path.exists() and MARKER not in path.read_text(encoding='utf-8'):

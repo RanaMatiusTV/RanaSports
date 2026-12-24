@@ -28,6 +28,8 @@ def main():
     source,archive,dest=map(Path,sys.argv[1:4])
     payload=source.read_text(encoding='utf-8').strip()
     routes=json.loads(payload[payload.index('{'):payload.rindex('}')+1])
+    try: aliases=json.loads(source.with_name('article-route-aliases.json').read_text(encoding='utf-8'))
+    except (OSError,ValueError): aliases={}
     e=lambda x:html.escape(str(x),quote=True)
     count=0;existing=0;seen=set()
     with archive.open(encoding='utf-8-sig',newline='') as f:
@@ -55,7 +57,11 @@ def main():
             target='/?nota='+quote(route,safe='')
             paragraphs=''.join('<p>'+e(p)+'</p>' for p in re.split(r'\r?\n\s*\r?\n',summary) if p.strip())
             content=f'''<!doctype html>{MARKER}<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title_full)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(canonical)}"><meta property="og:type" content="article"><meta property="og:site_name" content="RanaF1"><meta property="og:locale" content="es_AR"><meta property="og:title" content="{e(title_full)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(url)}"><meta property="og:image" content="{e(image)}"><meta property="og:image:alt" content="{e(title)}"><meta property="article:published_time" content="{when.isoformat()}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title_full)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{e(image)}"><link rel="icon" href="/assets/icon-192.png"><style>body{{background:#171717;color:#eee;font:16px/1.6 Arial,sans-serif;margin:0}}main{{max-width:800px;margin:auto;padding:24px}}img{{width:100%;height:auto}}a{{color:#e4bd66}}</style></head><body><main><a href="/">RanaF1</a><article><h1>{e(title)}</h1><time datetime="{when.isoformat()}">{when.strftime('%d/%m/%Y %H:%M')} (ARG)</time><img src="{e(image)}" alt="{e(title)}">{paragraphs}<p><a href="{e(target)}">Abrir noticia completa en RanaF1</a></p></article></main><script>location.replace({json.dumps(target)});</script></body></html>'''
-            if not path.exists() or path.read_text(encoding='utf-8')!=content:
-                path.parent.mkdir(parents=True,exist_ok=True);path.write_text(content,encoding='utf-8');count+=1
+            for out in [route]+aliases.get(route,[]):
+                if not re.fullmatch(r'/f1/[a-z0-9-]+/',out):continue
+                output=dest/out.strip('/')/'index.html'
+                if output.exists() and MARKER not in output.read_text(encoding='utf-8'):continue
+                if not output.exists() or output.read_text(encoding='utf-8')!=content:
+                    output.parent.mkdir(parents=True,exist_ok=True);output.write_text(content,encoding='utf-8');count+=1
     print(f'RanaF1: {len(seen)} URLs, {count} actualizadas, {existing} páginas históricas conservadas.')
 if __name__=='__main__':main()
