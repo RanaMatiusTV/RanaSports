@@ -9,7 +9,9 @@
       "dueAt": "2026-12-24T15:36:05.963Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d3991bc1a406ff0a696c5",
-      "createdAt": "2026-12-24T15:26:09.311Z"
+      "createdAt": "2026-12-24T15:26:09.311Z",
+      "externalLink": "https://x.com/768913759301754880/status/2136123799972024691",
+      "sentAt": "2026-12-24T15:36:16.159Z"
     },
     "manual:editorial-20261224-122229:alvarez": {
       "account": "main",
@@ -21,7 +23,7 @@
       "bufferPostId": "6b2d398ca2e9933895ed0c8d",
       "createdAt": "2026-12-24T15:26:06.752Z",
       "sentAt": "2026-12-24T15:26:05.963Z",
-      "externalLink": "https://twitter.com/RanaMatiusTV/status/2136121240813195429"
+      "externalLink": "https://x.com/768913759301754880/status/2136121240813195429"
     },
     "https://ranasports.com.ar/futbol/se-freno-la-salida-de-matias-abaldo-al-aris-salonica/": {
       "account": "main",
@@ -2414,6 +2416,96 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/tenis/el-abierto-de-australia-2027-tiene-21-argentinos-inscriptos/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/tenis/el-abierto-de-australia-2027-tiene-21-argentinos-inscriptos/",
+      "title": "EL ABIERTO DE AUSTRALIA 2027 TIENE 21 ARGENTINOS INSCRIPTOS",
+      "articleDate": "2026-12-24T03:00:00.000Z",
+      "dueAt": "2026-12-24T19:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d58137d6a8c0c2282a769",
+      "createdAt": "2026-12-24T17:36:19.532Z"
+    },
+    "https://ranasports.com.ar/basquet/la-nba-prepara-cinco-partidos-para-la-jornada-de-navidad/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/basquet/la-nba-prepara-cinco-partidos-para-la-jornada-de-navidad/",
+      "title": "LA NBA PREPARA CINCO PARTIDOS PARA LA JORNADA DE NAVIDAD",
+      "articleDate": "2026-12-24T03:00:00.000Z",
+      "dueAt": "2026-12-24T19:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d581217c09749fe0d24fd",
+      "createdAt": "2026-12-24T17:36:18.575Z"
+    },
+    "https://ranasports.com.ar/ferrocarril-midland/midland-anuncio-a-faustino-barreto-como-refuerzo/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/ferrocarril-midland/midland-anuncio-a-faustino-barreto-como-refuerzo/",
+      "title": "MIDLAND ANUNCIÓ A FAUSTINO BARRETO COMO REFUERZO",
+      "articleDate": "2026-12-24T01:52:00.000Z",
+      "dueAt": "2026-12-24T19:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d581161e424a9f8a9ad63",
+      "createdAt": "2026-12-24T17:36:17.426Z"
+    },
+    "https://ranasports.com.ar/river/la-afa-suspendio-a-centurion-y-pereyra-por-los-incidentes-del-trofeo-de-campeones/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/river/la-afa-suspendio-a-centurion-y-pereyra-por-los-incidentes-del-trofeo-de-campeones/",
+      "title": "LA AFA SUSPENDIÓ A CENTURIÓN Y PEREYRA POR LOS INCIDENTES DEL TROFEO DE CAMPEONES",
+      "articleDate": "2026-12-24T01:13:00.000Z",
+      "dueAt": "2026-12-24T18:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d580d9b795f9a8db460bb",
+      "createdAt": "2026-12-24T17:36:13.663Z"
+    },
+    "https://ranasports.com.ar/futbol/san-lorenzo-sumo-una-cuarta-inhibicion-de-la-fifa/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/san-lorenzo-sumo-una-cuarta-inhibicion-de-la-fifa/",
+      "title": "SAN LORENZO SUMÓ UNA CUARTA INHIBICIÓN DE LA FIFA",
+      "articleDate": "2026-12-24T00:31:00.000Z",
+      "dueAt": "2026-12-24T18:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d580c799bc4be8f2ab384",
+      "createdAt": "2026-12-24T17:36:12.480Z"
+    },
+    "https://ranasports.com.ar/gimnasia-y-esgrima-la-plata/el-plantel-de-gimnasia-postergo-la-pretemporada-por-deudas-salariales/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/gimnasia-y-esgrima-la-plata/el-plantel-de-gimnasia-postergo-la-pretemporada-por-deudas-salariales/",
+      "title": "EL PLANTEL DE GIMNASIA POSTERGÓ LA PRETEMPORADA POR DEUDAS SALARIALES",
+      "articleDate": "2026-12-24T00:16:00.000Z",
+      "dueAt": "2026-12-24T18:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d580b780f48bf2a72f82c",
+      "createdAt": "2026-12-24T17:36:11.611Z"
+    },
+    "https://ranasports.com.ar/union-de-santa-fe/ignacio-malcorra-quedo-libre-tras-rescindir-su-contrato-con-union/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/union-de-santa-fe/ignacio-malcorra-quedo-libre-tras-rescindir-su-contrato-con-union/",
+      "title": "IGNACIO MALCORRA QUEDÓ LIBRE TRAS RESCINDIR SU CONTRATO CON UNIÓN",
+      "articleDate": "2026-12-23T23:48:00.000Z",
+      "dueAt": "2026-12-24T18:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d580a61e424a9f8a9a608",
+      "createdAt": "2026-12-24T17:36:10.568Z"
+    },
+    "https://ranasports.com.ar/atlanta/atlanta-renovo-a-martin-garcia-hasta-diciembre-de-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/atlanta/atlanta-renovo-a-martin-garcia-hasta-diciembre-de-2027/",
+      "title": "ATLANTA RENOVÓ A MARTÍN GARCÍA HASTA DICIEMBRE DE 2027",
+      "articleDate": "2026-12-23T23:47:00.000Z",
+      "dueAt": "2026-12-24T17:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d5809799bc4be8f2ab2b3",
+      "createdAt": "2026-12-24T17:36:09.769Z"
+    },
+    "https://ranasports.com.ar/futbol/cuatro-argentinos-lideran-sus-categorias-en-el-informe-sub-20-del-cies/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/cuatro-argentinos-lideran-sus-categorias-en-el-informe-sub-20-del-cies/",
+      "title": "CUATRO ARGENTINOS LIDERAN SUS CATEGORÍAS EN EL INFORME SUB-20 DEL CIES",
+      "articleDate": "2026-12-23T23:35:00.000Z",
+      "dueAt": "2026-12-24T17:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2d5804bc1a406ff0b217fe",
+      "createdAt": "2026-12-24T17:36:05.096Z"
+    },
     "https://ranasports.com.ar/defensores-de-belgrano/defensores-de-belgrano-incorporo-a-elias-contreras/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/defensores-de-belgrano/defensores-de-belgrano-incorporo-a-elias-contreras/",
@@ -2422,7 +2514,9 @@
       "dueAt": "2026-12-24T17:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d3828bc1a406ff0a61017",
-      "createdAt": "2026-12-24T15:20:08.743Z"
+      "createdAt": "2026-12-24T15:20:08.743Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136148751064428661",
+      "sentAt": "2026-12-24T17:15:24.964Z"
     },
     "https://ranasports.com.ar/futbol/boca-rechazo-una-oferta-de-tigres-de-mexico-por-miguel-merentiel/": {
       "account": "sports",
@@ -2432,7 +2526,9 @@
       "dueAt": "2026-12-24T17:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d340b9b795f9a8da75a56",
-      "createdAt": "2026-12-24T15:02:35.962Z"
+      "createdAt": "2026-12-24T15:02:35.962Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136145041420615781",
+      "sentAt": "2026-12-24T17:00:40.496Z"
     },
     "https://ranasports.com.ar/futbol/racing-avanza-en-las-negociaciones-por-enzo-diaz/": {
       "account": "sports",
@@ -2442,7 +2538,9 @@
       "dueAt": "2026-12-24T16:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d309d9b795f9a8da5c5dd",
-      "createdAt": "2026-12-24T14:47:57.274Z"
+      "createdAt": "2026-12-24T14:47:57.274Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136141136804634997",
+      "sentAt": "2026-12-24T16:45:09.551Z"
     },
     "https://ranasports.com.ar/tenis/neuquen-prepara-una-cancha-de-polvo-de-ladrillo-para-la-copa-davis/": {
       "account": "sports",
@@ -2452,7 +2550,9 @@
       "dueAt": "2026-12-24T16:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d309c67f0b7807897ede8",
-      "createdAt": "2026-12-24T14:47:56.179Z"
+      "createdAt": "2026-12-24T14:47:56.179Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136137420764565984",
+      "sentAt": "2026-12-24T16:30:23.544Z"
     },
     "https://ranasports.com.ar/agropecuario/agropecuario-sumo-al-arquero-uruguayo-santiago-silva/": {
       "account": "sports",
@@ -2462,7 +2562,9 @@
       "dueAt": "2026-12-24T16:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d309b67f0b7807897ebec",
-      "createdAt": "2026-12-24T14:47:55.429Z"
+      "createdAt": "2026-12-24T14:47:55.429Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136133574382256174",
+      "sentAt": "2026-12-24T16:15:06.450Z"
     },
     "https://ranasports.com.ar/quilmes/quilmes-confirmo-la-incorporacion-de-nicolas-del-priore/": {
       "account": "sports",
@@ -2472,7 +2574,9 @@
       "dueAt": "2026-12-24T16:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d3097780f48bf2a63d54b",
-      "createdAt": "2026-12-24T14:47:51.772Z"
+      "createdAt": "2026-12-24T14:47:51.772Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136129818273972671",
+      "sentAt": "2026-12-24T16:00:10.905Z"
     },
     "https://ranasports.com.ar/lanus/marcelino-moreno-acordo-su-continuidad-en-lanus-por-tres-anos-mas/": {
       "account": "sports",
@@ -2482,7 +2586,9 @@
       "dueAt": "2026-12-24T15:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d30929b795f9a8da5c251",
-      "createdAt": "2026-12-24T14:47:46.406Z"
+      "createdAt": "2026-12-24T14:47:46.406Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136126031715025322",
+      "sentAt": "2026-12-24T15:45:08.195Z"
     },
     "https://ranasports.com.ar/futbol/28-500-hinchas-del-union-berlin-colmaron-el-estadio-para-celebrar-la-navidad/": {
       "account": "sports",
@@ -2492,7 +2598,9 @@
       "dueAt": "2026-12-24T15:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2d30919b795f9a8da5c24f",
-      "createdAt": "2026-12-24T14:47:45.306Z"
+      "createdAt": "2026-12-24T14:47:45.306Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136122324625604890",
+      "sentAt": "2026-12-24T15:30:24.380Z"
     },
     "https://ranasports.com.ar/liga-portugal/gianluca-prestianni-renovo-con-benfica-hasta-2031/": {
       "account": "sports",
