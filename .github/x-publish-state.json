@@ -2536,6 +2536,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/guillermo-barros-schelotto-recupera-a-valentin-carboni-y-leandro-cordoba-para-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/guillermo-barros-schelotto-recupera-a-valentin-carboni-y-leandro-cordoba-para-2027/",
+      "title": "GUILLERMO BARROS SCHELOTTO RECUPERA A VALENTÍN CARBONI Y LEANDRO CÓRDOBA PARA 2027",
+      "articleDate": "2026-12-24T13:16:00.000Z",
+      "dueAt": "2026-12-25T05:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2de64b20526577bb2fcc7a",
+      "createdAt": "2026-12-25T03:43:07.210Z"
+    },
     "https://ranasports.com.ar/boxeo/jake-paul-regresa-al-ring-frente-a-cedric-doumbe-en-nochebuena/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/boxeo/jake-paul-regresa-al-ring-frente-a-cedric-doumbe-en-nochebuena/",
@@ -2624,7 +2634,9 @@
       "dueAt": "2026-12-25T03:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2de2f71444d0e1aa223d66",
-      "createdAt": "2026-12-25T03:28:55.876Z"
+      "createdAt": "2026-12-25T03:28:55.876Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136303457925574869",
+      "sentAt": "2026-12-25T03:30:09.887Z"
     },
     "https://ranasports.com.ar/tenis/el-abierto-de-australia-2027-tiene-21-argentinos-inscriptos/": {
       "account": "sports",
