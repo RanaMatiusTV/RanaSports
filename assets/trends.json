@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-25T01:18:32.849Z",
+  "updatedAt": "2026-12-25T08:06:27.596Z",
   "trends": [
     {
-      "query": "luna llena",
-      "startedAt": "2026-12-25T00:50:00.000Z",
-      "volume": 500
+      "query": "a",
+      "startedAt": "2026-12-25T05:50:00.000Z",
+      "volume": 100
     },
     {
-      "query": "sensación térmica",
-      "startedAt": "2026-12-25T00:30:00.000Z",
+      "query": "peliculas",
+      "startedAt": "2026-12-25T04:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "roblox",
+      "startedAt": "2026-12-25T04:30:00.000Z",
       "volume": 2000
     },
     {
-      "query": "el tiempo en san miguel de tucumán",
-      "startedAt": "2026-12-25T00:20:00.000Z",
+      "query": "mala fama",
+      "startedAt": "2026-12-25T04:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "abeto.app",
+      "startedAt": "2026-12-25T03:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "clima para amanhã",
-      "startedAt": "2026-12-25T00:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "reino unido",
-      "startedAt": "2026-12-25T00:10:00.000Z",
+      "query": "rodrigo",
+      "startedAt": "2026-12-25T03:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "clima salta",
-      "startedAt": "2026-12-24T23:50:00.000Z",
-      "volume": 500
+      "query": "play 5",
+      "startedAt": "2026-12-25T03:40:00.000Z",
+      "volume": 200
     },
     {
-      "query": "dalma maradona",
-      "startedAt": "2026-12-24T23:50:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "cohetes",
-      "startedAt": "2026-12-24T23:50:00.000Z",
+      "query": "pronostico santa fe",
+      "startedAt": "2026-12-25T03:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "hantavirus",
-      "startedAt": "2026-12-24T23:50:00.000Z",
-      "volume": 100
+      "query": "árbol",
+      "startedAt": "2026-12-25T03:30:00.000Z",
+      "volume": 500
     },
     {
-      "query": "tiempo de mañana",
-      "startedAt": "2026-12-24T23:40:00.000Z",
-      "volume": 200000
+      "query": "el",
+      "startedAt": "2026-12-25T03:20:00.000Z",
+      "volume": 2000
     }
   ]
 }
