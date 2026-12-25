@@ -2536,6 +2536,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/tenso-cruce-entre-culotta-y-senosiain-por-los-sueldos-de-los-empleados-de-san-lorenzo/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/tenso-cruce-entre-culotta-y-senosiain-por-los-sueldos-de-los-empleados-de-san-lorenzo/",
+      "title": "TENSO CRUCE ENTRE CULOTTA Y SENOSIAIN POR LOS SUELDOS DE LOS EMPLEADOS DE SAN LORENZO",
+      "articleDate": "2026-12-24T16:58:00.000Z",
+      "dueAt": "2026-12-25T08:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e19953b7750b7ea747714",
+      "createdAt": "2026-12-25T07:21:57.627Z"
+    },
     "https://ranasports.com.ar/boca/leandro-paredes-limito-los-comentarios-de-su-publicacion-por-el-olimpia-de-oro/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/boca/leandro-paredes-limito-los-comentarios-de-su-publicacion-por-el-olimpia-de-oro/",
@@ -2584,7 +2594,9 @@
       "dueAt": "2026-12-25T07:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2e0efb2b0a871074b45eed",
-      "createdAt": "2026-12-25T06:36:43.320Z"
+      "createdAt": "2026-12-25T06:36:43.320Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136358790714847300",
+      "sentAt": "2026-12-25T07:10:02.291Z"
     },
     "https://ranasports.com.ar/river/mercado-de-river-trascendio-un-sondeo-por-alex-arce/": {
       "account": "sports",
@@ -2594,7 +2606,9 @@
       "dueAt": "2026-12-25T06:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2e0efab153ef714d0d6b85",
-      "createdAt": "2026-12-25T06:36:42.803Z"
+      "createdAt": "2026-12-25T06:36:42.803Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136355014528401596",
+      "sentAt": "2026-12-25T06:55:01.912Z"
     },
     "https://ranasports.com.ar/futbol/velez-confirmo-el-regreso-de-gustavo-quinteros-como-tecnico-hasta-2028/": {
       "account": "sports",
