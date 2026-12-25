@@ -255,9 +255,21 @@ def main():
             ("2026-12-19 22:05", "OTAMENDI NO SALUDÓ A TAPIA AL RECIBIR LA COPA"): "/trofeo-de-campeones/el-video-de-otamendi-y-tapia-en-la-premiacion-de-river-ante-belgrano/",
             ("2026-12-17 10:10", "MATÍAS ABALDO SE ACERCA AL ARIS SALÓNICA: QUÉ FALTA PARA SU SALIDA DE INDEPENDIENTE"): "/futbol/matias-abaldo-dejara-cb1168a4/",
             ("2026-12-17 16:27", "EDUARDO BERIZZO ACORDÓ SU LLEGADA A NEWELL’S Y FALTA EL ANUNCIO"): "/newell-s/eduardo-berizzo-quedo-como-af95637b/",
+            ("2026-12-25 11:06", "LEANDRO BOLMARO RECIBIÓ EL ALTA TRAS SUFRIR UNA CONMOCIÓN CEREBRAL EN LA EUROLIGA"): "/basquet/leandro-bolmaro-sufrio-una-conmocion-cerebral-en-la-euroliga/",
+            ("2026-12-25 11:06", "CÉDRIC DOUMBÉ NOQUEÓ A JAKE PAUL EN EL SEXTO ASALTO EN DUBÁI"): "/boxeo/jake-paul-regresa-al-ring-frente-a-cedric-doumbe-en-nochebuena/",
+            ("2026-12-25 11:06", "INFORMAN UN ACUERDO DE PALABRA ENTRE RACING Y ENZO DÍAZ"): "/futbol/racing-avanza-en-las-negociaciones-por-enzo-diaz/",
         }
         editorial_path = editorial_paths.get((when.strftime("%Y-%m-%d %H:%M"), row["titulo"]))
         if editorial_path:
+            prior_path = mapping.get(token)
+            if prior_path and prior_path != editorial_path:
+                # The corrected headline may already have been shared under its new slug.
+                # Keep both URLs serving the current article, with the original canonical.
+                alternatives = set(aliases.get(editorial_path, []))
+                alternatives.add(prior_path)
+                alternatives.update(aliases.pop(prior_path, []))
+                alternatives.discard(editorial_path)
+                aliases[editorial_path] = sorted(alternatives)
             mapping[token] = editorial_path
             used.add(editorial_path)
         old_path = mapping.get(token)
