@@ -3225,3 +3225,9 @@ EXPECTED_TITLE|MERCADO DE RIVER: TRASCENDIÓ UN SONDEO POR ÁLEX ARCE
 K7002|https://api.vodgc.net/player/v2/embed/playerId/HKA9Y71614802794/contentId/1904279
 EXPECTED_TITLE|LUKA ROMERO VISITÓ A QUILMES Y JUGÓ UN PICADO EN EL CENTENARIO
 K7003|https://x.com/qacoficial/status/2136073972756185522
+
+2026-12-25 00:45 ART | Reparación de dos primeros embeds incompatibles en RanaF1 (Colapinto y Lawson).
+EXPECTED_TITLE|COLAPINTO AGRADECIÓ EL APOYO EN NAVIDAD Y APUNTÓ A DAR OTRO PASO CON ALPINE EN 2027
+K6994|https://www.youtube.com/watch?v=70nuaPUyMh0
+EXPECTED_TITLE|LAWSON EXPLICÓ CÓMO ENFRENTÓ LOS MOMENTOS MÁS DIFÍCILES DE SU CARRERA EN F1
+K6996|https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Spain/2295036581.webp
