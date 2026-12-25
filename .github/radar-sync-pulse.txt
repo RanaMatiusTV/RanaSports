@@ -3390,3 +3390,10 @@ S6971|https://x.com/EsTendenciaEnX/status/2136280130024870092
 2026-12-25 | Sustitución de reproductor NFL no disponible por previa gráfica oficial Rams.
 EXPECTED_TITLE|LOS RAMS SE JUEGAN EN SEATTLE SU ÚLTIMA OPCIÓN DE ALCANZAR A LOS SEAHAWKS EN LA CARRERA A PLAYOFFS
 K7028|https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/rams/bzcvp3o4b0kwxce4tfc7.jpg
+
+2026-12-25 18:34 ART | Alta manual Rodrigo Rey: consultas de Belgrano y DIM, oferta difundida por José David el 24/12 a las 13:55 ART. Fuentes originales al pie, sin acuerdo oficial.
+EXPECTED_TITLE|RODRIGO REY, EN LA MIRA DE INDEPENDIENTE MEDELLÍN Y BELGRANO
+H7030|https://locoxelrojo.com/independiente/wp-content/uploads/2026/08/rey-independiente-velez-clausura-2026.jpeg
+K7030|https://x.com/Jose_Davidbr/status/2136143756222955697
+S7030|https://x.com/Alanponceeee/status/2135539401597813102
+CHRONOLOGY_CHECK|RODRIGO REY, EN LA MIRA DE INDEPENDIENTE MEDELLÍN Y BELGRANO|24/12/2026|13:55
