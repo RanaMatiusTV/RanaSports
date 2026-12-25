@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-24T20:52:21.951Z",
+  "updatedAt": "2026-12-25T01:18:32.849Z",
   "trends": [
     {
-      "query": "fabricio bustos",
-      "startedAt": "2026-12-24T20:20:00.000Z",
-      "volume": 100
+      "query": "luna llena",
+      "startedAt": "2026-12-25T00:50:00.000Z",
+      "volume": 500
     },
     {
-      "query": "premios olimpia",
-      "startedAt": "2026-12-24T20:10:00.000Z",
-      "volume": 100
+      "query": "sensación térmica",
+      "startedAt": "2026-12-25T00:30:00.000Z",
+      "volume": 2000
     },
     {
-      "query": "quiniela matutina",
-      "startedAt": "2026-12-24T19:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "vehículo",
-      "startedAt": "2026-12-24T19:20:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "franco colapinto",
-      "startedAt": "2026-12-24T19:20:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "copa de turquía",
-      "startedAt": "2026-12-24T19:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "escuela",
-      "startedAt": "2026-12-24T19:00:00.000Z",
+      "query": "el tiempo en san miguel de tucumán",
+      "startedAt": "2026-12-25T00:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "muerte",
-      "startedAt": "2026-12-24T18:20:00.000Z",
+      "query": "clima para amanhã",
+      "startedAt": "2026-12-25T00:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "reino unido",
+      "startedAt": "2026-12-25T00:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "clima salta",
+      "startedAt": "2026-12-24T23:50:00.000Z",
       "volume": 500
     },
     {
-      "query": "juan román riquelme",
-      "startedAt": "2026-12-24T18:10:00.000Z",
+      "query": "dalma maradona",
+      "startedAt": "2026-12-24T23:50:00.000Z",
       "volume": 500
     },
     {
-      "query": "vendedor ambulante",
-      "startedAt": "2026-12-24T18:00:00.000Z",
-      "volume": 500
+      "query": "cohetes",
+      "startedAt": "2026-12-24T23:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "hantavirus",
+      "startedAt": "2026-12-24T23:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "tiempo de mañana",
+      "startedAt": "2026-12-24T23:40:00.000Z",
+      "volume": 200000
     }
   ]
 }
