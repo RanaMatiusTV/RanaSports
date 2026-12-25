@@ -31,6 +31,10 @@
       "Alvarado"
     ],
     [
+      "argentino-de-merlo",
+      "Argentino de Merlo"
+    ],
+    [
       "argentino-de-quilmes",
       "Argentino de Quilmes"
     ],
@@ -147,6 +151,10 @@
       "Deportivo Riestra"
     ],
     [
+      "dock-sud",
+      "Dock Sud"
+    ],
+    [
       "estudiantes-de-caseros",
       "Estudiantes de Caseros"
     ],
@@ -245,6 +253,10 @@
     [
       "midland",
       "Midland"
+    ],
+    [
+      "mitre-sde",
+      "Mitre (SdE)"
     ],
     [
       "municipal-de-san-francisco-de-laishi",
@@ -576,8 +588,10 @@
     "afa",
     "agropecuario",
     "all boys",
+    "almagro",
     "altos hornos zapla",
     "arbitraje",
+    "argentino de merlo",
     "argentino de quilmes",
     "argentinos en el exterior",
     "argentinos en europa",
@@ -602,6 +616,7 @@
     "boca / superclasico",
     "boca juniors",
     "brasileirao",
+    "brown de adrogue",
     "bundesliga",
     "camioneros",
     "central argentino de la banda",
@@ -632,10 +647,12 @@
     "copa sudamericana",
     "copas internacionales",
     "defensores de belgrano",
+    "deportivo laferrere",
     "deportivo madryn",
     "deportivo maipu",
     "deportivo moron",
     "deportivo riestra",
+    "dock sud",
     "ecuador",
     "eliminatorias sudamericanas",
     "estrella del sur",
@@ -708,6 +725,7 @@
     "messi",
     "messi / inter miami",
     "messi y argentinos",
+    "mitre de santiago del estero",
     "mls",
     "mundial de clubes",
     "mundial sub 17",
@@ -715,6 +733,7 @@
     "municipal de san francisco de laishi",
     "newell's",
     "newell's old boys",
+    "nueva chicago",
     "olimpo",
     "paris saint-germain",
     "perlita",
@@ -726,6 +745,7 @@
     "quilmes",
     "racing",
     "racing club",
+    "racing de cordoba",
     "racing de olavarria",
     "recopa de campeones",
     "recopa sudamericana",
@@ -737,6 +757,7 @@
     "san jorge de tucuman",
     "san lorenzo",
     "san miguel",
+    "san telmo",
     "santa fe 2026",
     "sarmiento",
     "seleccion",
