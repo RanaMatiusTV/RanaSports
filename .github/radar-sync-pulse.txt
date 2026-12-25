@@ -3386,3 +3386,7 @@ EXPECTED_TITLE|STEINER RESPALDÓ LA NUEVA CONDUCCIÓN DE RED BULL Y APOSTÓ POR 
 K7029|https://f1headline.com/wp-content/uploads/2026/10/Laurent-Mekies-Red-Bull-Racing-3-scaled-e1792587759644.jpg
 EXPECTED_TITLE|CÉDRIC DOUMBÉ NOQUEÓ A JAKE PAUL EN EL SEXTO ASALTO EN DUBÁI
 S6971|https://x.com/EsTendenciaEnX/status/2136280130024870092
+
+2026-12-25 | Sustitución de reproductor NFL no disponible por previa gráfica oficial Rams.
+EXPECTED_TITLE|LOS RAMS SE JUEGAN EN SEATTLE SU ÚLTIMA OPCIÓN DE ALCANZAR A LOS SEAHAWKS EN LA CARRERA A PLAYOFFS
+K7028|https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/rams/bzcvp3o4b0kwxce4tfc7.jpg
