@@ -72,6 +72,9 @@ function sportsHighlightScore(card,now=Date.now()){
  const title=(card.querySelector('h3')?.textContent||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  const age=(now-publishedAt(card))/3600000;
  if(!Number.isFinite(age)||age<0||age>24)return -Infinity;
+ // Prioridad editorial puntual: la noticia de la donación del Olimpia de Oro.
+ // Caduca con la ventana normal de 24 horas; no cambia horarios ni otros portales.
+ if(title==='faustino oro anuncio que donara su olimpia de oro a torre blanca tras el escandalo' && publishedAt(card)===Date.parse('2026-12-24T18:13:00-03:00'))return 1000000;
  let score=Math.max(0,48-2*age)+(card.dataset.featured==='1'?140:0);
  const majorAward=/\bolimpia de oro\b|\bbalon de oro\b|\bthe best\b|\bmedalla de oro\b/.test(title);
  if(majorAward)score+=1000;
