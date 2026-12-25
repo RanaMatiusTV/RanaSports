@@ -65,6 +65,14 @@ function buildLatestColumns(latestCards){
  columns.forEach((column,i)=>arrangeChildren(column,latestCards.filter((_,j)=>j%3===i)));
  return wrapper;
 }
+// Promociones editoriales temporales de altas atrasadas. La fecha de la nota no cambia.
+const temporaryRojoFeatures=[
+ {title:'RODRIGO REY, EN LA MIRA DE INDEPENDIENTE MEDELLÍN Y BELGRANO',published:Date.parse('2026-12-24T13:55:00-03:00'),until:Date.parse('2026-12-25T22:37:00-03:00')}
+];
+function selectRojoHeroSide(latest,now=Date.now()){
+ const promoted=latest.filter(card=>temporaryRojoFeatures.some(pin=>now<pin.until&&publishedAt(card)===pin.published&&(card.querySelector('h3')?.textContent||'').trim()===pin.title));
+ return [...promoted,...latest.filter(card=>!promoted.includes(card))].slice(0,2);
+}
 function layoutNews() {
  if(!newsGrid)return;
  const liveOnly=location.hash==='#en-vivo';
@@ -94,7 +102,10 @@ function layoutNews() {
  const selected=new Set(featured);const latest=visible.filter(card=>!selected.has(card));
  const desktop=matchMedia('(min-width:1050px)').matches;
  const hidden=cards.filter(card=>card.hidden);
- const layoutKey=[active,desktop,featured[0]||null,...latest,null,...hidden];
+ const heroSide=featured.length===1?selectRojoHeroSide(latest):[];
+ const sideSet=new Set(heroSide);
+ const feedLatest=latest.filter(card=>!sideSet.has(card));
+ const layoutKey=[active,desktop,featured[0]||null,...heroSide,null,...feedLatest,null,...hidden];
  if(lastLayout&&lastLayout.length===layoutKey.length&&layoutKey.every((v,i)=>v===lastLayout[i]))return;
  lastLayout=layoutKey;
  cards.forEach(card=>{card.classList.remove('lead-story','secondary-story','more-story','hero-side-first','hero-side-second');card.dataset.section=selected.has(card)?'featured':'latest';});
@@ -103,9 +114,7 @@ function layoutNews() {
  const notice=document.querySelector('#featuredNotice');if(notice)notice.hidden=featured.length>0||active!=='todas'||Boolean(search?.value.trim());
  moreTitle.hidden=featured.length===0;moreTitle.textContent='ÚLTIMAS NOTICIAS';
  const modules=isRR()?[]:[standingsModule].filter(Boolean);
- const heroSide=featured.length===1?latest.slice(0,2):[];
  heroSide.forEach((card,index)=>{card.classList.add(index===0?'hero-side-first':'hero-side-second');card.dataset.section='featured'});
- const feedLatest=featured.length===1?latest.slice(2):latest;
  const latestColumns=desktop?buildLatestColumns(feedLatest):null;
  if(latestColumns)arrangeChildren(newsGrid,[...featured,...heroSide,moreTitle,latestColumns,...modules,...hidden]);
  else {arrangeChildren(newsGrid,[...featured,...heroSide,moreTitle,...feedLatest,...modules,...hidden]);newsGrid.querySelector('.latest-columns')?.remove();}
@@ -281,6 +290,11 @@ document.addEventListener('ranasports:news-updated', () => {
  });
 });
 setInterval(refreshMomentTags,60000);
+// Si una portada queda abierta, devolver la nota al orden cronológico al caducar.
+for(const pin of temporaryRojoFeatures){
+ const remaining=pin.until-Date.now();
+ if(remaining>0&&remaining<2147483647)setTimeout(()=>apply(),remaining+100);
+}
 // RanaRojo installation is handled exclusively by install-banner.js.
 if ('serviceWorker' in navigator) {
  const script=document.querySelector('script[src$="assets/app.js"]');
