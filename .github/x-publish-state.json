@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/rodrigo-rey-en-la-mira-de-independiente-medellin-y-belgrano/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/rodrigo-rey-en-la-mira-de-independiente-medellin-y-belgrano/",
+      "title": "RODRIGO REY, EN LA MIRA DE INDEPENDIENTE MEDELLÍN Y BELGRANO",
+      "articleDate": "2026-12-24T16:55:00.000Z",
+      "dueAt": "2026-12-25T21:36:50.896Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b2ee1f29150bd720a69769f",
+      "createdAt": "2026-12-25T21:36:53.036Z"
+    },
     "https://ranasports.com.ar/f1/steiner-respaldo-la-nueva-conduccion-de-red-bull-y-aposto-por-verstappen-para-2027/": {
       "account": "f1",
       "formattedFor": "https://f1.ranasports.com.ar/f1/steiner-respaldo-la-nueva-conduccion-de-red-bull-y-aposto-por-verstappen-para-2027/",
@@ -2604,7 +2614,9 @@
       "dueAt": "2026-12-25T17:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2e84f21190b2fe84a032b9",
-      "createdAt": "2026-12-25T15:00:02.517Z"
+      "createdAt": "2026-12-25T15:00:02.517Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136507426501177420",
+      "sentAt": "2026-12-25T17:00:39.758Z"
     },
     "https://ranasports.com.ar/dock-sud/dock-sud-presento-sus-primeros-cuatro-refuerzos-para-la-primera-b/": {
       "account": "sports",
