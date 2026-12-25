@@ -19,7 +19,9 @@
       "dueAt": "2026-12-25T14:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2e79e32b0a871074d689fc",
-      "createdAt": "2026-12-25T14:12:51.720Z"
+      "createdAt": "2026-12-25T14:12:51.720Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2136473347525312943",
+      "sentAt": "2026-12-25T14:45:14.707Z"
     },
     "https://ranasports.com.ar/f1/hadjar-destaco-lo-que-aprendio-de-verstappen-en-su-primer-ano-juntos-en-red-bull/": {
       "account": "f1",
@@ -29,7 +31,9 @@
       "dueAt": "2026-12-25T14:35:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2e79e33b7750b7ea935e81",
-      "createdAt": "2026-12-25T14:12:51.167Z"
+      "createdAt": "2026-12-25T14:12:51.167Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2136470777801171095",
+      "sentAt": "2026-12-25T14:35:02.013Z"
     },
     "https://ranasports.com.ar/f1/la-fia-busca-simplificar-la-gestion-de-energia-de-los-autos-de-formula-1/": {
       "account": "f1",
@@ -39,7 +43,9 @@
       "dueAt": "2026-12-25T14:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2e79e1b153ef714d3073b3",
-      "createdAt": "2026-12-25T14:12:49.979Z"
+      "createdAt": "2026-12-25T14:12:49.979Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2136468270559469876",
+      "sentAt": "2026-12-25T14:25:04.266Z"
     },
     "https://ranasports.com.ar/f1/verstappen-dijo-que-perdio-libertad-para-moverse-por-el-paddock-de-la-formula-1/": {
       "account": "f1",
@@ -2588,6 +2594,26 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/dock-sud/dock-sud-presento-sus-primeros-cuatro-refuerzos-para-la-primera-b/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/dock-sud/dock-sud-presento-sus-primeros-cuatro-refuerzos-para-la-primera-b/",
+      "title": "DOCK SUD PRESENTÓ SUS PRIMEROS CUATRO REFUERZOS PARA LA PRIMERA B",
+      "articleDate": "2026-12-24T20:35:00.000Z",
+      "dueAt": "2026-12-25T16:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e839bb153ef714d3360be",
+      "createdAt": "2026-12-25T14:54:19.722Z"
+    },
+    "https://ranasports.com.ar/deportivo-laferrere/fernando-ortiz-renovo-con-deportivo-laferrere-por-una-temporada/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/deportivo-laferrere/fernando-ortiz-renovo-con-deportivo-laferrere-por-una-temporada/",
+      "title": "FERNANDO ORTIZ RENOVÓ CON DEPORTIVO LAFERRERE POR UNA TEMPORADA",
+      "articleDate": "2026-12-24T20:04:00.000Z",
+      "dueAt": "2026-12-25T16:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e83982b0a871074d95f90",
+      "createdAt": "2026-12-25T14:54:16.337Z"
+    },
     "https://ranasports.com.ar/mitre-de-santiago-del-estero/enzo-avaro-no-continuara-en-mitre-de-santiago-del-estero/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/mitre-de-santiago-del-estero/enzo-avaro-no-continuara-en-mitre-de-santiago-del-estero/",
@@ -2656,7 +2682,9 @@
       "dueAt": "2026-12-25T14:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2e79e63b7750b7ea935eef",
-      "createdAt": "2026-12-25T14:12:54.653Z"
+      "createdAt": "2026-12-25T14:12:54.653Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136473347667984665",
+      "sentAt": "2026-12-25T14:45:14.767Z"
     },
     "https://ranasports.com.ar/basquet/leandro-bolmaro-recibio-el-alta-tras-sufrir-una-conmocion-cerebral-en-la-euroliga/": {
       "account": "sports",
@@ -2666,7 +2694,9 @@
       "dueAt": "2026-12-25T14:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b2e79e51190b2fe849cbb48",
-      "createdAt": "2026-12-25T14:12:53.967Z"
+      "createdAt": "2026-12-25T14:12:53.967Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2136469530939375759",
+      "sentAt": "2026-12-25T14:30:04.853Z"
     },
     "https://ranasports.com.ar/futbol/talleres-oficializo-el-regreso-de-frank-dario-kudelka-como-entrenador/": {
       "account": "sports",
