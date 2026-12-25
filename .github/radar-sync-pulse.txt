@@ -3231,3 +3231,10 @@ EXPECTED_TITLE|COLAPINTO AGRADECIÓ EL APOYO EN NAVIDAD Y APUNTÓ A DAR OTRO PAS
 K6994|https://www.youtube.com/watch?v=70nuaPUyMh0
 EXPECTED_TITLE|LAWSON EXPLICÓ CÓMO ENFRENTÓ LOS MOMENTOS MÁS DIFÍCILES DE SU CARRERA EN F1
 K6996|https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/trackside-images/2026/F1_Grand_Prix_of_Spain/2295036581.webp
+
+2026-12-25 03:34 ART | Repercusión de los Olimpia en Instagram de Paredes, con entrevista a Petrucci, fila 7005
+EXPECTED_TITLE|LEANDRO PAREDES LIMITÓ LOS COMENTARIOS DE SU PUBLICACIÓN POR EL OLIMPIA DE ORO
+H7005|https://media.ambito.com/p/1fbd6b598a77490ddb6b915a249e4904/adjuntos/239/imagenes/043/847/0043847963/1200x675/smart/paredes-olimpia-d-eoro.webp
+K7005|https://x.com/RealTimeRating/status/2136243621691027641
+S7005|https://api.vodgc.net/player/v2/embed/playerId/HKA9Y71614802794/contentId/1937304
+CHRONOLOGY_CHECK|LEANDRO PAREDES LIMITÓ LOS COMENTARIOS DE SU PUBLICACIÓN POR EL OLIMPIA DE ORO|24/12/2026|20:32
