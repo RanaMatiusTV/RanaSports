@@ -3238,3 +3238,10 @@ H7005|https://media.ambito.com/p/1fbd6b598a77490ddb6b915a249e4904/adjuntos/239/i
 K7005|https://x.com/RealTimeRating/status/2136243621691027641
 S7005|https://api.vodgc.net/player/v2/embed/playerId/HKA9Y71614802794/contentId/1937304
 CHRONOLOGY_CHECK|LEANDRO PAREDES LIMITÓ LOS COMENTARIOS DE SU PUBLICACIÓN POR EL OLIMPIA DE ORO|24/12/2026|20:32
+
+2026-12-25 03:38 ART | Audio de Gerbasi en nota destacada, y prioridad al reproductor verificado en nota Paredes.
+EXPECTED_TITLE|FAUSTINO ORO ANUNCIÓ QUE DONARÁ SU OLIMPIA DE ORO A TORRE BLANCA TRAS EL ESCÁNDALO
+S7004|https://x.com/radiolared/status/2136100170744139790
+EXPECTED_TITLE|LEANDRO PAREDES LIMITÓ LOS COMENTARIOS DE SU PUBLICACIÓN POR EL OLIMPIA DE ORO
+K7005|https://api.vodgc.net/player/v2/embed/playerId/HKA9Y71614802794/contentId/1937304
+S7005|https://x.com/RealTimeRating/status/2136243621691027641
