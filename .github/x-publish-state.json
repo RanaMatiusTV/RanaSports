@@ -1,6 +1,56 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/steiner-respaldo-la-nueva-conduccion-de-red-bull-y-aposto-por-verstappen-para-2027/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/steiner-respaldo-la-nueva-conduccion-de-red-bull-y-aposto-por-verstappen-para-2027/",
+      "title": "STEINER RESPALDÓ LA NUEVA CONDUCCIÓN DE RED BULL Y APOSTÓ POR VERSTAPPEN PARA 2027",
+      "articleDate": "2026-12-25T12:00:00.000Z",
+      "dueAt": "2026-12-25T14:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e79e46a8dfd2bf7cca6d5",
+      "createdAt": "2026-12-25T14:12:52.238Z"
+    },
+    "https://ranasports.com.ar/f1/steiner-explico-por-que-la-rivalidad-con-leclerc-favorecio-a-hamilton-en-ferrari/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/steiner-explico-por-que-la-rivalidad-con-leclerc-favorecio-a-hamilton-en-ferrari/",
+      "title": "STEINER EXPLICÓ POR QUÉ LA RIVALIDAD CON LECLERC FAVORECIÓ A HAMILTON EN FERRARI",
+      "articleDate": "2026-12-25T11:00:00.000Z",
+      "dueAt": "2026-12-25T14:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e79e32b0a871074d689fc",
+      "createdAt": "2026-12-25T14:12:51.720Z"
+    },
+    "https://ranasports.com.ar/f1/hadjar-destaco-lo-que-aprendio-de-verstappen-en-su-primer-ano-juntos-en-red-bull/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/hadjar-destaco-lo-que-aprendio-de-verstappen-en-su-primer-ano-juntos-en-red-bull/",
+      "title": "HADJAR DESTACÓ LO QUE APRENDIÓ DE VERSTAPPEN EN SU PRIMER AÑO JUNTOS EN RED BULL",
+      "articleDate": "2026-12-25T10:00:00.000Z",
+      "dueAt": "2026-12-25T14:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e79e33b7750b7ea935e81",
+      "createdAt": "2026-12-25T14:12:51.167Z"
+    },
+    "https://ranasports.com.ar/f1/la-fia-busca-simplificar-la-gestion-de-energia-de-los-autos-de-formula-1/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/la-fia-busca-simplificar-la-gestion-de-energia-de-los-autos-de-formula-1/",
+      "title": "LA FIA BUSCA SIMPLIFICAR LA GESTIÓN DE ENERGÍA DE LOS AUTOS DE FÓRMULA 1",
+      "articleDate": "2026-12-25T09:00:00.000Z",
+      "dueAt": "2026-12-25T14:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e79e1b153ef714d3073b3",
+      "createdAt": "2026-12-25T14:12:49.979Z"
+    },
+    "https://ranasports.com.ar/f1/verstappen-dijo-que-perdio-libertad-para-moverse-por-el-paddock-de-la-formula-1/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/verstappen-dijo-que-perdio-libertad-para-moverse-por-el-paddock-de-la-formula-1/",
+      "title": "VERSTAPPEN DIJO QUE PERDIÓ LIBERTAD PARA MOVERSE POR EL PADDOCK DE LA FÓRMULA 1",
+      "articleDate": "2026-12-25T08:00:00.000Z",
+      "dueAt": "2026-12-25T14:12:47.138Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b2e79df20526577bb5e629a",
+      "createdAt": "2026-12-25T14:12:49.260Z"
+    },
     "https://ranasports.com.ar/futbol/tripichio-esta-en-el-radar-de-independiente-y-san-lorenzo-niega-gestiones/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/tripichio-esta-en-el-radar-de-independiente-y-san-lorenzo-niega-gestiones/",
@@ -2535,6 +2585,96 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
+    },
+    "https://ranasports.com.ar/mitre-de-santiago-del-estero/enzo-avaro-no-continuara-en-mitre-de-santiago-del-estero/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/mitre-de-santiago-del-estero/enzo-avaro-no-continuara-en-mitre-de-santiago-del-estero/",
+      "title": "ENZO AVARO NO CONTINUARÁ EN MITRE DE SANTIAGO DEL ESTERO",
+      "articleDate": "2026-12-24T19:54:00.000Z",
+      "dueAt": "2026-12-25T16:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e79fc9150bd720a44b2f8",
+      "createdAt": "2026-12-25T14:13:16.123Z"
+    },
+    "https://ranasports.com.ar/afa/la-afa-fijo-en-60-000-pesos-la-entrada-popular-de-primera-para-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/afa/la-afa-fijo-en-60-000-pesos-la-entrada-popular-de-primera-para-2027/",
+      "title": "LA AFA FIJÓ EN 60.000 PESOS LA ENTRADA POPULAR DE PRIMERA PARA 2027",
+      "articleDate": "2026-12-24T19:54:00.000Z",
+      "dueAt": "2026-12-25T16:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e79f820526577bb5e6ae1",
+      "createdAt": "2026-12-25T14:13:12.544Z"
+    },
+    "https://ranasports.com.ar/argentino-de-merlo/luciano-romero-dejo-argentino-de-merlo-y-regresa-a-real-potosi/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/argentino-de-merlo/luciano-romero-dejo-argentino-de-merlo-y-regresa-a-real-potosi/",
+      "title": "LUCIANO ROMERO DEJÓ ARGENTINO DE MERLO Y REGRESA A REAL POTOSÍ",
+      "articleDate": "2026-12-24T19:53:00.000Z",
+      "dueAt": "2026-12-25T15:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e79f76a8dfd2bf7cca82a",
+      "createdAt": "2026-12-25T14:13:11.664Z"
+    },
+    "https://ranasports.com.ar/brown-de-adrogue/brown-de-adrogue-acordo-las-llegadas-de-emanuel-ibanez-y-lautaro-mena/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/brown-de-adrogue/brown-de-adrogue-acordo-las-llegadas-de-emanuel-ibanez-y-lautaro-mena/",
+      "title": "BROWN DE ADROGUÉ ACORDÓ LAS LLEGADAS DE EMANUEL IBÁÑEZ Y LAUTARO MENA",
+      "articleDate": "2026-12-24T19:52:00.000Z",
+      "dueAt": "2026-12-25T15:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e79f32b0a871074d68d0f",
+      "createdAt": "2026-12-25T14:13:07.150Z"
+    },
+    "https://ranasports.com.ar/olimpo/juan-pablo-lungarzo-anuncio-su-salida-de-olimpo/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/olimpo/juan-pablo-lungarzo-anuncio-su-salida-de-olimpo/",
+      "title": "JUAN PABLO LUNGARZO ANUNCIÓ SU SALIDA DE OLIMPO",
+      "articleDate": "2026-12-24T19:47:00.000Z",
+      "dueAt": "2026-12-25T15:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e79ef9150bd720a44b141",
+      "createdAt": "2026-12-25T14:13:03.812Z"
+    },
+    "https://ranasports.com.ar/san-telmo/ivo-molinari-y-facundo-baez-rescindieron-sus-contratos-con-san-telmo/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/san-telmo/ivo-molinari-y-facundo-baez-rescindieron-sus-contratos-con-san-telmo/",
+      "title": "IVO MOLINARI Y FACUNDO BÁEZ RESCINDIERON SUS CONTRATOS CON SAN TELMO",
+      "articleDate": "2026-12-24T19:23:00.000Z",
+      "dueAt": "2026-12-25T15:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e79eb3b7750b7ea93601c",
+      "createdAt": "2026-12-25T14:12:59.388Z"
+    },
+    "https://ranasports.com.ar/boca/mercado-de-boca-trascendieron-charlas-por-mateo-del-blanco/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/boca/mercado-de-boca-trascendieron-charlas-por-mateo-del-blanco/",
+      "title": "MERCADO DE BOCA: TRASCENDIERON CHARLAS POR MATEO DEL BLANCO",
+      "articleDate": "2026-12-24T17:21:00.000Z",
+      "dueAt": "2026-12-25T14:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e79e63b7750b7ea935eef",
+      "createdAt": "2026-12-25T14:12:54.653Z"
+    },
+    "https://ranasports.com.ar/basquet/leandro-bolmaro-recibio-el-alta-tras-sufrir-una-conmocion-cerebral-en-la-euroliga/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/basquet/leandro-bolmaro-recibio-el-alta-tras-sufrir-una-conmocion-cerebral-en-la-euroliga/",
+      "title": "LEANDRO BOLMARO RECIBIÓ EL ALTA TRAS SUFRIR UNA CONMOCIÓN CEREBRAL EN LA EUROLIGA",
+      "articleDate": "2026-12-25T14:06:00.000Z",
+      "dueAt": "2026-12-25T14:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e79e51190b2fe849cbb48",
+      "createdAt": "2026-12-25T14:12:53.967Z"
+    },
+    "https://ranasports.com.ar/futbol/talleres-oficializo-el-regreso-de-frank-dario-kudelka-como-entrenador/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/talleres-oficializo-el-regreso-de-frank-dario-kudelka-como-entrenador/",
+      "title": "TALLERES OFICIALIZÓ EL REGRESO DE FRANK DARÍO KUDELKA COMO ENTRENADOR",
+      "articleDate": "2026-12-25T14:06:00.000Z",
+      "dueAt": "2026-12-25T14:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b2e79e4b153ef714d3073ba",
+      "createdAt": "2026-12-25T14:12:53.050Z"
     },
     "https://ranasports.com.ar/futbol/tenso-cruce-entre-culotta-y-senosiain-por-los-sueldos-de-los-empleados-de-san-lorenzo/": {
       "account": "sports",
