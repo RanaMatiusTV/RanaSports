@@ -1,6 +1,156 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/informan-que-alianza-lima-negocia-por-fedorco-y-que-independiente-sondeo-a-cantero/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/informan-que-alianza-lima-negocia-por-fedorco-y-que-independiente-sondeo-a-cantero/",
+      "title": "INFORMAN QUE ALIANZA LIMA NEGOCIA POR FEDORCO Y QUE INDEPENDIENTE SONDEÓ A CANTERO",
+      "articleDate": "2026-12-26T17:19:00.000Z",
+      "dueAt": "2026-12-26T19:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003c53b7750b7ea19e5f4",
+      "createdAt": "2026-12-26T18:13:25.915Z"
+    },
+    "https://ranasports.com.ar/f1/lawson-explico-como-racing-bulls-consiguio-su-mejor-resultado-en-constructores/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/lawson-explico-como-racing-bulls-consiguio-su-mejor-resultado-en-constructores/",
+      "title": "LAWSON EXPLICÓ CÓMO RACING BULLS CONSIGUIÓ SU MEJOR RESULTADO EN CONSTRUCTORES",
+      "articleDate": "2026-12-26T17:00:00.000Z",
+      "dueAt": "2026-12-26T19:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003c02b0a871074604b0c",
+      "createdAt": "2026-12-26T18:13:21.015Z"
+    },
+    "https://ranasports.com.ar/futbol/informan-que-leandro-arvily-se-suma-como-ayudante-de-gustavo-alvarez-en-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/informan-que-leandro-arvily-se-suma-como-ayudante-de-gustavo-alvarez-en-independiente/",
+      "title": "INFORMAN QUE LEANDRO ARVILY SE SUMA COMO AYUDANTE DE GUSTAVO ÁLVAREZ EN INDEPENDIENTE",
+      "articleDate": "2026-12-26T16:33:00.000Z",
+      "dueAt": "2026-12-26T19:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003bfeecc05c0d39c8a82",
+      "createdAt": "2026-12-26T18:13:19.806Z"
+    },
+    "https://ranasports.com.ar/futbol/informan-que-simon-bodnar-fue-citado-al-segundo-turno-de-la-pretemporada-de-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/informan-que-simon-bodnar-fue-citado-al-segundo-turno-de-la-pretemporada-de-independiente/",
+      "title": "INFORMAN QUE SIMÓN BODNAR FUE CITADO AL SEGUNDO TURNO DE LA PRETEMPORADA DE INDEPENDIENTE",
+      "articleDate": "2026-12-26T16:33:00.000Z",
+      "dueAt": "2026-12-26T19:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003bf9150bd720acc599f",
+      "createdAt": "2026-12-26T18:13:19.184Z"
+    },
+    "https://ranasports.com.ar/futbol/trascendio-que-nahuel-banegas-rechazo-una-oferta-de-rusia-para-seguir-en-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/trascendio-que-nahuel-banegas-rechazo-una-oferta-de-rusia-para-seguir-en-independiente/",
+      "title": "TRASCENDIÓ QUE NAHUEL BANEGAS RECHAZÓ UNA OFERTA DE RUSIA PARA SEGUIR EN INDEPENDIENTE",
+      "articleDate": "2026-12-26T15:11:00.000Z",
+      "dueAt": "2026-12-26T18:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003bbb240e18b870dfba4",
+      "createdAt": "2026-12-26T18:13:15.507Z"
+    },
+    "https://ranasports.com.ar/f1/checo-perez-explico-por-que-cadillac-tardo-en-corregir-el-problema-de-los-frenos/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/checo-perez-explico-por-que-cadillac-tardo-en-corregir-el-problema-de-los-frenos/",
+      "title": "CHECO PÉREZ EXPLICÓ POR QUÉ CADILLAC TARDÓ EN CORREGIR EL PROBLEMA DE LOS FRENOS",
+      "articleDate": "2026-12-26T15:00:00.000Z",
+      "dueAt": "2026-12-26T19:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003b69150bd720acc5828",
+      "createdAt": "2026-12-26T18:13:10.891Z"
+    },
+    "https://ranasports.com.ar/futbol/gustavo-alvarez-puso-en-marcha-la-pretemporada-de-independiente-en-villa-dominico/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/gustavo-alvarez-puso-en-marcha-la-pretemporada-de-independiente-en-villa-dominico/",
+      "title": "GUSTAVO ÁLVAREZ PUSO EN MARCHA LA PRETEMPORADA DE INDEPENDIENTE EN VILLA DOMÍNICO",
+      "articleDate": "2026-12-26T14:59:00.000Z",
+      "dueAt": "2026-12-26T18:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003b69150bd720acc5826",
+      "createdAt": "2026-12-26T18:13:10.302Z"
+    },
+    "https://ranasports.com.ar/f1/colapinto-fijo-su-objetivo-en-alpine-ser-mas-regular-cuando-el-auto-no-se-adapta-a-su-manejo/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/colapinto-fijo-su-objetivo-en-alpine-ser-mas-regular-cuando-el-auto-no-se-adapta-a-su-manejo/",
+      "title": "COLAPINTO FIJÓ SU OBJETIVO EN ALPINE: SER MÁS REGULAR CUANDO EL AUTO NO SE ADAPTA A SU MANEJO",
+      "articleDate": "2026-12-26T13:45:00.000Z",
+      "dueAt": "2026-12-26T18:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003b52b0a8710746045ca",
+      "createdAt": "2026-12-26T18:13:09.119Z"
+    },
+    "https://ranasports.com.ar/f1/ricciardo-conto-que-aprendio-de-vettel-en-el-dificil-2014-de-red-bull/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/ricciardo-conto-que-aprendio-de-vettel-en-el-dificil-2014-de-red-bull/",
+      "title": "RICCIARDO CONTÓ QUÉ APRENDIÓ DE VETTEL EN EL DIFÍCIL 2014 DE RED BULL",
+      "articleDate": "2026-12-26T13:00:00.000Z",
+      "dueAt": "2026-12-26T18:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003b3b240e18b870dfa25",
+      "createdAt": "2026-12-26T18:13:07.995Z"
+    },
+    "https://ranasports.com.ar/f1/antonelli-dijo-que-apunta-a-defender-el-titulo-de-formula-1-en-2027/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/antonelli-dijo-que-apunta-a-defender-el-titulo-de-formula-1-en-2027/",
+      "title": "ANTONELLI DIJO QUE APUNTA A DEFENDER EL TÍTULO DE FÓRMULA 1 EN 2027",
+      "articleDate": "2026-12-26T12:30:00.000Z",
+      "dueAt": "2026-12-26T18:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003b3b240e18b870dfa20",
+      "createdAt": "2026-12-26T18:13:07.308Z"
+    },
+    "https://ranasports.com.ar/f1/wolff-expreso-su-preocupacion-por-los-altibajos-de-mercedes-en-el-cierre-de-2026/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/wolff-expreso-su-preocupacion-por-los-altibajos-de-mercedes-en-el-cierre-de-2026/",
+      "title": "WOLFF EXPRESÓ SU PREOCUPACIÓN POR LOS ALTIBAJOS DE MERCEDES EN EL CIERRE DE 2026",
+      "articleDate": "2026-12-26T12:00:00.000Z",
+      "dueAt": "2026-12-26T18:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003b2eecc05c0d39c8636",
+      "createdAt": "2026-12-26T18:13:06.226Z"
+    },
+    "https://ranasports.com.ar/f1/honda-explico-por-que-perdio-una-ventaja-de-su-motor-con-el-reglamento-de-2026/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/honda-explico-por-que-perdio-una-ventaja-de-su-motor-con-el-reglamento-de-2026/",
+      "title": "HONDA EXPLICÓ POR QUÉ PERDIÓ UNA VENTAJA DE SU MOTOR CON EL REGLAMENTO DE 2026",
+      "articleDate": "2026-12-26T09:35:00.000Z",
+      "dueAt": "2026-12-26T18:13:03.377Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3003af2b0a871074604317",
+      "createdAt": "2026-12-26T18:13:04.489Z"
+    },
+    "https://ranasports.com.ar/futbol/informan-un-sondeo-de-deportivo-cali-por-jhonny-quinonez/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/informan-un-sondeo-de-deportivo-cali-por-jhonny-quinonez/",
+      "title": "INFORMAN UN SONDEO DE DEPORTIVO CALI POR JHONNY QUIÑÓNEZ",
+      "articleDate": "2026-12-26T04:28:00.000Z",
+      "dueAt": "2026-12-26T18:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003aeeecc05c0d39c84d2",
+      "createdAt": "2026-12-26T18:13:02.676Z"
+    },
+    "https://ranasports.com.ar/futbol/informan-un-primer-contacto-de-independiente-con-bragantino-por-la-deuda-de-lomonaco/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/informan-un-primer-contacto-de-independiente-con-bragantino-por-la-deuda-de-lomonaco/",
+      "title": "INFORMAN UN PRIMER CONTACTO DE INDEPENDIENTE CON BRAGANTINO POR LA DEUDA DE LOMÓNACO",
+      "articleDate": "2026-12-25T23:25:00.000Z",
+      "dueAt": "2026-12-26T18:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003aaeecc05c0d39c8146",
+      "createdAt": "2026-12-26T18:12:58.984Z"
+    },
+    "https://ranasports.com.ar/futbol/detuvieron-al-jefe-de-la-barra-de-independiente-en-una-causa-por-robo-y-privacion-de-la-libertad/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/detuvieron-al-jefe-de-la-barra-de-independiente-en-una-causa-por-robo-y-privacion-de-la-libertad/",
+      "title": "DETUVIERON AL JEFE DE LA BARRA DE INDEPENDIENTE EN UNA CAUSA POR ROBO Y PRIVACIÓN DE LA LIBERTAD",
+      "articleDate": "2026-12-25T12:07:00.000Z",
+      "dueAt": "2026-12-26T18:12:47.141Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b30039f3b7750b7ea19dd90",
+      "createdAt": "2026-12-26T18:12:48.238Z"
+    },
     "https://ranasports.com.ar/futbol/rodrigo-rey-en-la-mira-de-independiente-medellin-y-belgrano/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/rodrigo-rey-en-la-mira-de-independiente-medellin-y-belgrano/",
@@ -2607,6 +2757,96 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
+    },
+    "https://ranasports.com.ar/basquet/wembanyama-marco-41-puntos-y-batio-un-record-de-navidad-en-la-nba/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/basquet/wembanyama-marco-41-puntos-y-batio-un-record-de-navidad-en-la-nba/",
+      "title": "WEMBANYAMA MARCÓ 41 PUNTOS Y BATIÓ UN RÉCORD DE NAVIDAD EN LA NBA",
+      "articleDate": "2026-12-25T23:15:00.000Z",
+      "dueAt": "2026-12-26T20:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003e3eecc05c0d39c9401",
+      "createdAt": "2026-12-26T18:13:55.186Z"
+    },
+    "https://ranasports.com.ar/agropecuario/informan-que-agropecuario-avanzo-por-el-prestamo-de-federico-tevez/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/agropecuario/informan-que-agropecuario-avanzo-por-el-prestamo-de-federico-tevez/",
+      "title": "INFORMAN QUE AGROPECUARIO AVANZÓ POR EL PRÉSTAMO DE FEDERICO TÉVEZ",
+      "articleDate": "2026-12-25T22:50:00.000Z",
+      "dueAt": "2026-12-26T20:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003d6eecc05c0d39c9038",
+      "createdAt": "2026-12-26T18:13:42.906Z"
+    },
+    "https://ranasports.com.ar/nfl/chicago-clasifico-a-los-playoffs-tras-ganarle-a-green-bay-en-navidad/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/nfl/chicago-clasifico-a-los-playoffs-tras-ganarle-a-green-bay-en-navidad/",
+      "title": "CHICAGO CLASIFICÓ A LOS PLAYOFFS TRAS GANARLE A GREEN BAY EN NAVIDAD",
+      "articleDate": "2026-12-25T21:23:00.000Z",
+      "dueAt": "2026-12-26T19:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003d2b240e18b870e0705",
+      "createdAt": "2026-12-26T18:13:38.497Z"
+    },
+    "https://ranasports.com.ar/newell-s/trascendieron-gestiones-de-newell-s-por-gonzalo-rios-y-walter-mazzantti/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/newell-s/trascendieron-gestiones-de-newell-s-por-gonzalo-rios-y-walter-mazzantti/",
+      "title": "TRASCENDIERON GESTIONES DE NEWELL’S POR GONZALO RÍOS Y WALTER MAZZANTTI",
+      "articleDate": "2026-12-25T21:13:00.000Z",
+      "dueAt": "2026-12-26T19:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003d1b240e18b870e0704",
+      "createdAt": "2026-12-26T18:13:37.306Z"
+    },
+    "https://ranasports.com.ar/central-cordoba-de-rosario/central-cordoba-de-rosario-incorporo-a-david-escalante-y-carlos-raga/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/central-cordoba-de-rosario/central-cordoba-de-rosario-incorporo-a-david-escalante-y-carlos-raga/",
+      "title": "CENTRAL CÓRDOBA DE ROSARIO INCORPORÓ A DAVID ESCALANTE Y CARLOS RAGA",
+      "articleDate": "2026-12-25T17:56:00.000Z",
+      "dueAt": "2026-12-26T19:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003cde8f6f9c9e767d499",
+      "createdAt": "2026-12-26T18:13:34.009Z"
+    },
+    "https://ranasports.com.ar/halterofilia/detuvieron-en-cordoba-al-exolimpico-argentino-carlos-espeleta-en-una-causa-por-narcotrafico/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/halterofilia/detuvieron-en-cordoba-al-exolimpico-argentino-carlos-espeleta-en-una-causa-por-narcotrafico/",
+      "title": "DETUVIERON EN CÓRDOBA AL EXOLÍMPICO ARGENTINO CARLOS ESPELETA EN UNA CAUSA POR NARCOTRÁFICO",
+      "articleDate": "2026-12-25T14:54:00.000Z",
+      "dueAt": "2026-12-26T19:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003cc9150bd720acc6029",
+      "createdAt": "2026-12-26T18:13:32.856Z"
+    },
+    "https://ranasports.com.ar/atletismo/murio-a-los-28-anos-clarence-munyai-plusmarquista-sudafricano-de-200-metros/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/atletismo/murio-a-los-28-anos-clarence-munyai-plusmarquista-sudafricano-de-200-metros/",
+      "title": "MURIÓ A LOS 28 AÑOS CLARENCE MUNYAI, PLUSMARQUISTA SUDAFRICANO DE 200 METROS",
+      "articleDate": "2026-12-25T11:00:00.000Z",
+      "dueAt": "2026-12-26T18:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003cbe8f6f9c9e767d494",
+      "createdAt": "2026-12-26T18:13:31.132Z"
+    },
+    "https://ranasports.com.ar/futbol/brighton-goleo-4-0-a-fulham-y-quedo-segundo-en-la-premier-league/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/brighton-goleo-4-0-a-fulham-y-quedo-segundo-en-la-premier-league/",
+      "title": "BRIGHTON GOLEÓ 4-0 A FULHAM Y QUEDÓ SEGUNDO EN LA PREMIER LEAGUE",
+      "articleDate": "2026-12-26T17:32:00.000Z",
+      "dueAt": "2026-12-26T18:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3003c9e8f6f9c9e767d405",
+      "createdAt": "2026-12-26T18:13:29.465Z"
+    },
+    "https://ranasports.com.ar/futbol/sunderland-gano-en-everton-y-se-acerco-a-un-punto-de-su-rival-en-la-pelea-por-la-permanencia/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/sunderland-gano-en-everton-y-se-acerco-a-un-punto-de-su-rival-en-la-pelea-por-la-permanencia/",
+      "title": "SUNDERLAND GANÓ EN EVERTON Y SE ACERCÓ A UN PUNTO DE SU RIVAL EN LA PELEA POR LA PERMANENCIA",
+      "articleDate": "2026-12-26T16:56:00.000Z",
+      "dueAt": "2026-12-26T18:13:26.988Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3003c6b240e18b870dfcad",
+      "createdAt": "2026-12-26T18:13:28.116Z"
     },
     "https://ranasports.com.ar/automovilismo/las-ventas-de-entradas-para-las-24-horas-de-daytona-subieron-un-74-tras-el-anuncio-de-verstappen/": {
       "account": "sports",
