@@ -3666,3 +3666,8 @@ EXPECTED_TITLE|RIVER Y FLAMENGO ACORDARON EXTENDER EL PRÉSTAMO DE JUAN SAYAGO
 K7081|https://media.tycsports.com/files/2026/04/07/938533/juan-sayago_862x485.webp
 EXPECTED_TITLE|TOBÍAS RAMÍREZ BORRÓ UN POLÉMICO POSTEO CONTRA BOCA EN NOCHEBUENA
 K7082|https://media.tycsports.com/files/2026/12/25/1013379/el-picante-posteo-de-tobias-ramirez_416x234.webp?v=2
+
+2026-12-26 15:55 ART | Videos enviados por el editor para la nota de pretemporada: primero cuenta oficial y segundo Picholis.
+EXPECTED_TITLE|GUSTAVO ÁLVAREZ PUSO EN MARCHA LA PRETEMPORADA DE INDEPENDIENTE EN VILLA DOMÍNICO
+K7031|https://x.com/Independiente/status/2136888172487594417
+S7031|https://x.com/Lucho_Picholis/status/2136889144077078535
