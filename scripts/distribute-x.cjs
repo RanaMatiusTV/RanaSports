@@ -689,11 +689,24 @@ async function main() {
   const day=localParts(slot).day;
   if(pol.dailyMax!=null && sameDayPublishedCount(state,account,day)>=pol.dailyMax)continue;
   if(!sendNow && futureCount(state,account,now)>=(pol.maxFutureQueued || (account==='sports' ? 3 : MAX_FUTURE_PER_CHANNEL)))continue;
-  let image=await validateImage(x.item.image);
+  // Third-party images can pass GitHub's GET and still fail when Buffer fetches
+  // them later from another origin. Attach only stable first-party static assets;
+  // for external photos retain the verified article URL and its own OG preview.
+  const firstPartyAsset = value => {
+   try {
+    const u=new URL(value);
+    return u.protocol==='https:' &&
+      ['ranasports.com.ar','rojo.ranasports.com.ar','f1.ranasports.com.ar'].includes(u.hostname) &&
+      u.pathname.startsWith('/assets/') && /\.(jpe?g|png|webp|gif)$/i.test(u.pathname);
+   } catch { return false; }
+  };
+  const externalImage=Boolean(x.item.image)&&!firstPartyAsset(x.item.image);
+  let image=externalImage?'':await validateImage(x.item.image);
+  if(image&&!firstPartyAsset(image))image=''; // Redirects may leave the stable host.
   const imgPath = (()=>{try{return decodeURIComponent(new URL(image).pathname).toLowerCase()}catch{return ''}})();
   const genericImage = /(?:^|[\/_.-])(logo|avatar|placeholder|default|icono|favicon|escudo)(?:[\/_.-]|$)/i.test(imgPath);
   if (!image || genericImage) {
-   if(!pol.backlogFrom){console.log('SKIP_NO_VALID_ARTICLE_PHOTO '+account+' '+x.item.title);continue;}
+   if(!pol.backlogFrom && !externalImage){console.log('SKIP_NO_VALID_ARTICLE_PHOTO '+account+' '+x.item.title);continue;}
    // A verified article link can generate its own preview; don't drop a news post for absent media.
    console.warn('LINK_PREVIEW_ONLY '+account+' '+x.item.title); image='';
   }
