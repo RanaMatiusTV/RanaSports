@@ -3221,10 +3221,12 @@
       "formattedFor": "https://ranasports.com.ar/boca/leandro-paredes-limito-los-comentarios-de-su-publicacion-por-el-olimpia-de-oro/",
       "title": "LEANDRO PAREDES LIMITÓ LOS COMENTARIOS DE SU PUBLICACIÓN POR EL OLIMPIA DE ORO",
       "articleDate": "2026-12-24T23:32:00.000Z",
-      "dueAt": "2026-12-25T08:10:00.000Z",
+      "dueAt": "2026-12-26T21:30:00.000Z",
       "mode": "customScheduled",
-      "bufferPostId": "6b2e0efd6a8dfd2bf7a8f61b",
-      "createdAt": "2026-12-25T06:36:46.118Z"
+      "bufferPostId": "6b301355eecc05c0d3a30374",
+      "createdAt": "2026-12-26T19:19:49.306Z",
+      "recoveredFromPostId": "6b2e0efd6a8dfd2bf7a8f61b",
+      "recoveryDate": "2026-12-26"
     },
     "https://ranasports.com.ar/ajedrez/faustino-oro-anuncio-que-donara-su-olimpia-de-oro-a-torre-blanca-tras-el-escandalo/": {
       "account": "sports",
@@ -3423,10 +3425,12 @@
       "formattedFor": "https://ranasports.com.ar/tenis/el-abierto-de-australia-2027-tiene-21-argentinos-inscriptos/",
       "title": "EL ABIERTO DE AUSTRALIA 2027 TIENE 21 ARGENTINOS INSCRIPTOS",
       "articleDate": "2026-12-24T03:00:00.000Z",
-      "dueAt": "2026-12-24T19:40:00.000Z",
+      "dueAt": "2026-12-26T21:15:00.000Z",
       "mode": "customScheduled",
-      "bufferPostId": "6b2d58137d6a8c0c2282a769",
-      "createdAt": "2026-12-24T17:36:19.532Z"
+      "bufferPostId": "6b301354eecc05c0d3a30372",
+      "createdAt": "2026-12-26T19:19:48.922Z",
+      "recoveredFromPostId": "6b2d58137d6a8c0c2282a769",
+      "recoveryDate": "2026-12-26"
     },
     "https://ranasports.com.ar/basquet/la-nba-prepara-cinco-partidos-para-la-jornada-de-navidad/": {
       "account": "sports",
