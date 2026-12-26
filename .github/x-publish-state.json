@@ -79,7 +79,9 @@
       "dueAt": "2026-12-26T18:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3003bbb240e18b870dfba4",
-      "createdAt": "2026-12-26T18:13:15.507Z"
+      "createdAt": "2026-12-26T18:13:15.507Z",
+      "externalLink": "https://x.com/768913759301754880/status/2136898597656338517",
+      "sentAt": "2026-12-26T18:55:02.239Z"
     },
     "https://ranasports.com.ar/f1/checo-perez-explico-por-que-cadillac-tardo-en-corregir-el-problema-de-los-frenos/": {
       "account": "f1",
@@ -111,7 +113,9 @@
       "dueAt": "2026-12-26T18:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3003b52b0a8710746045ca",
-      "createdAt": "2026-12-26T18:13:09.119Z"
+      "createdAt": "2026-12-26T18:13:09.119Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2136898595789930579",
+      "sentAt": "2026-12-26T18:55:01.775Z"
     },
     "https://ranasports.com.ar/f1/ricciardo-conto-que-aprendio-de-vettel-en-el-dificil-2014-de-red-bull/": {
       "account": "f1",
@@ -2803,6 +2807,16 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
+    },
+    "https://ranasports.com.ar/futbol/osasuna-avanza-por-mauro-arambarri-y-river-evalua-su-salida/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/osasuna-avanza-por-mauro-arambarri-y-river-evalua-su-salida/",
+      "title": "RIVER Y OSASUNA ALCANZARON UN PRINCIPIO DE ACUERDO POR MAURO ARAMBARRI",
+      "articleDate": "2026-12-25T23:47:00.000Z",
+      "dueAt": "2026-12-26T21:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b300dac08ffecf39e9669e0",
+      "createdAt": "2026-12-26T18:55:40.400Z"
     },
     "https://ranasports.com.ar/futbol/river-y-flamengo-acordaron-extender-el-prestamo-de-juan-sayago/": {
       "account": "sports",
