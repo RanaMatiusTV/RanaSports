@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-26T18:51:32.331Z",
+  "updatedAt": "2026-12-26T22:46:48.439Z",
   "trends": [
     {
-      "query": "maximiliano zalazar",
-      "startedAt": "2026-12-26T18:30:00.000Z",
+      "query": "buque de guerra",
+      "startedAt": "2026-12-26T22:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "alberdi",
-      "startedAt": "2026-12-26T18:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "wizards - trail blazers",
-      "startedAt": "2026-12-26T18:10:00.000Z",
+      "query": "río paraguay",
+      "startedAt": "2026-12-26T22:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "fernando iglesias",
-      "startedAt": "2026-12-26T18:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "hija de gualberto ibarreto",
-      "startedAt": "2026-12-26T18:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "estadio alberto j. armando \"la bombonera\"",
-      "startedAt": "2026-12-26T18:00:00.000Z",
+      "query": "jazz - pacers",
+      "startedAt": "2026-12-26T22:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "ministro de economía",
-      "startedAt": "2026-12-26T18:00:00.000Z",
+      "query": "macaulay culkin",
+      "startedAt": "2026-12-26T22:10:00.000Z",
       "volume": 100
     },
     {
-      "query": "club de gimnasia y esgrima la plata",
-      "startedAt": "2026-12-26T18:00:00.000Z",
+      "query": "erling haaland",
+      "startedAt": "2026-12-26T22:00:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "dólar hoy",
+      "startedAt": "2026-12-26T22:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "entre ríos",
-      "startedAt": "2026-12-26T17:30:00.000Z",
-      "volume": 500
+      "query": "goleador",
+      "startedAt": "2026-12-26T21:40:00.000Z",
+      "volume": 1000
     },
     {
-      "query": "camión",
-      "startedAt": "2026-12-26T17:30:00.000Z",
+      "query": "ruta nacional 34",
+      "startedAt": "2026-12-26T21:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "city",
+      "startedAt": "2026-12-26T21:20:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "scott eastwood",
+      "startedAt": "2026-12-26T21:10:00.000Z",
       "volume": 200
     }
   ]
