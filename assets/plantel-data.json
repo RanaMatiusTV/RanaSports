@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes. En fútbol masculino, una ficha por futbolista de Primera o Reserva; los primeros contratos sin ascenso confirmado permanecen en su categoría. Los registros históricos de Primera se conservan al cambiar de categoría.",
   "groups": [
     {
@@ -451,9 +451,9 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "transfer": "outgoing",
-              "status": "Fuera de los planes según información difundida · salida por definir",
-              "note": "Se informó que el defensor fue notificado de que no integra los planes para 2027. Su vínculo sigue vigente y no tiene salida oficial.",
-              "statusSource": "https://www.infiernorojo.com/independiente/los-defensores-que-no-seran-tenidos-en-cuenta-por-alvarez-para-el-2027/"
+              "status": "Fuera de los planes según información difundida · negociación de préstamo informada, sin acuerdo",
+              "note": "Trascendieron gestiones de Alianza Lima por su préstamo. También se mencionó un posible vínculo con el sondeo por Alan Cantero; el club no confirmó un intercambio ni una salida.",
+              "statusSource": "https://www.orgullorojo.com/nota-importa-un-peru-243767"
             },
             {
               "name": "Joshua Velardez",
@@ -485,8 +485,8 @@
             {
               "name": "Nahuel Banegas",
               "number": "5",
-              "status": "A préstamo",
-              "note": "Cedido por Tigre hasta junio de 2027.",
+              "status": "A préstamo · continuidad por definir",
+              "note": "Se informó que rechazó una propuesta desde Rusia. Su continuidad sigue sujeta a la cláusula de repesca de Tigre. No hay una salida acordada.",
               "contract": "Préstamo de Tigre hasta 30/06/2027. Extensión automática a diciembre 2027 y cláusula de repesca en enero, según lo informado.",
               "contractSource": "https://www.infiernorojo.com/independiente/firma-y-presentacion-oficial-para-nahuel-banegas/",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/banegas-web.jpg.jpeg",
@@ -510,7 +510,8 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/n-banegas-822609",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "statusSource": "https://www.orgullorojo.com/nota-conociendo-rusia-243764"
             }
           ]
         },
@@ -1377,7 +1378,7 @@
             },
             {
               "name": "Jhonny Quiñónez",
-              "status": "Situación por definir",
+              "status": "Sondeo de Deportivo Cali informado · sin oferta ni acuerdo",
               "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
@@ -1402,7 +1403,8 @@
                 "assists": 0,
                 "source": "https://www.besoccer.com/player/r-quinonez-ruiz-j-376837",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "statusSource": "https://www.orgullorojo.com/nota-por-el-pancho-y-la-cocucha-243762"
             },
             {
               "name": "Alan Laprida",
@@ -1688,6 +1690,13 @@
               "name": "Marcelo Figueroa",
               "role": "Preparador físico",
               "status": "Informado; pendiente de confirmación oficial"
+            },
+            {
+              "name": "Leandro Arvily",
+              "role": "Ayudante de campo",
+              "status": "Incorporación al cuerpo técnico informada el 26/12; sin comunicado específico del club",
+              "statusSource": "https://www.orgullorojo.com/nota-simon-suma-243766",
+              "bio": "Experiencia previa como colaborador técnico en Emelec y Aucas, y en las divisiones juveniles de Racing y San Lorenzo."
             }
           ]
         },
@@ -3248,12 +3257,13 @@
                 23,
                 46
               ],
-              "status": "Convocado ante Boca (03/12)",
+              "status": "Citado a la pretemporada de Primera el 26/12, según información difundida · mantiene ficha de Reserva",
               "bio": {
                 "birth": "2007-08-22",
                 "height": 1.85,
                 "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
-              }
+              },
+              "statusSource": "https://www.orgullorojo.com/nota-simon-suma-243766"
             },
             {
               "name": "Elías Ferreyra",
