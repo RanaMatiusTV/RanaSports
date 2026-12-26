@@ -848,7 +848,11 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/i-machuca-857295",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "transfer": "negotiation",
+              "status": "Continuidad en evaluación · posible salida",
+              "note": "Cumplió la sanción de FIFA y debutó el 02/11/2026 ante Defensa y Justicia. Se informó que no es una de las principales alternativas de Gustavo Álvarez y el club evaluaría buscarle otro destino. No hay desvinculación ni transferencia confirmadas; tiene contrato hasta 31/12/2029.",
+              "statusSource": "https://santafedeportivo.com.ar/2026/12/25/imanol-machuca-pierde-terreno-en-independiente-y-su-salida-toma-fuerza/"
             },
             {
               "name": "Iván Morales",
