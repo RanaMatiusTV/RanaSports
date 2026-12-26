@@ -223,7 +223,11 @@
                 "assists": 2,
                 "source": "https://es.besoccer.com/jugador/s-arias-64748",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "transfer": "negotiation",
+              "status": "Posible salida · negociación pendiente",
+              "note": "Ausencia autorizada en el inicio de la pretemporada el 26/12; tiene permiso para sumarse el lunes 28/12. Se informó una deuda salarial y que se evalúa buscarle otro destino, con interés de clubes colombianos. Tiene un año más de contrato; no hay salida ni acuerdo confirmados.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2136881548842664030"
             },
             {
               "name": "Leonardo Godoy",
@@ -362,7 +366,7 @@
                 "source": "https://es.besoccer.com/jugador/f-calderon-848060",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "transfer": "outgoing",
+              "transfer": "negotiation",
               "status": "Fuera de los planes según información difundida · salida por definir",
               "note": "Se informó que el defensor fue notificado de que no integra los planes para 2027. Su préstamo sigue vigente; no se anunció su interrupción.",
               "statusSource": "https://www.infiernorojo.com/independiente/los-defensores-que-no-seran-tenidos-en-cuenta-por-alvarez-para-el-2027/"
@@ -450,10 +454,10 @@
                 "source": "https://es.besoccer.com/jugador/j-fedorco-848225",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "transfer": "outgoing",
-              "status": "Fuera de los planes según información difundida · negociación de préstamo informada, sin acuerdo",
-              "note": "Trascendieron gestiones de Alianza Lima por su préstamo. También se mencionó un posible vínculo con el sondeo por Alan Cantero; el club no confirmó un intercambio ni una salida.",
-              "statusSource": "https://www.orgullorojo.com/nota-importa-un-peru-243767"
+              "transfer": "negotiation",
+              "status": "Negociación por un préstamo · sin acuerdo",
+              "note": "Alianza Lima negocia incorporarlo a préstamo, pedido por Pablo Guede, quien lo dirigió en Puebla. Se informó que no es prioridad para Álvarez y que se le buscaría destino. No se confirmó salida ni intercambio por Alan Cantero.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2136865414248292612"
             },
             {
               "name": "Joshua Velardez",
@@ -485,8 +489,8 @@
             {
               "name": "Nahuel Banegas",
               "number": "5",
-              "status": "A préstamo · continuidad por definir",
-              "note": "Se informó que rechazó una propuesta desde Rusia. Su continuidad sigue sujeta a la cláusula de repesca de Tigre. No hay una salida acordada.",
+              "status": "A préstamo · continuidad en evaluación",
+              "note": "Se informó que rechazó una oferta desde Rusia y quiere seguir en Independiente. Tigre puede ejercer la repesca hasta el 10/01/2027, y el cargo para su continuidad sería de USD 50.000. No hay repesca ni salida confirmadas.",
               "contract": "Préstamo de Tigre hasta 30/06/2027. Extensión automática a diciembre 2027 y cláusula de repesca en enero, según lo informado.",
               "contractSource": "https://www.infiernorojo.com/independiente/firma-y-presentacion-oficial-para-nahuel-banegas/",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/banegas-web.jpg.jpeg",
@@ -511,7 +515,8 @@
                 "source": "https://es.besoccer.com/jugador/n-banegas-822609",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "statusSource": "https://www.orgullorojo.com/nota-conociendo-rusia-243764"
+              "statusSource": "https://x.com/JuanchiEgido/status/2136821724024848534",
+              "transfer": "negotiation"
             }
           ]
         },
@@ -571,9 +576,9 @@
                 "source": "https://es.besoccer.com/jugador/matheo-machuca-3801032",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "status": "Convocado a la pretemporada de Primera",
-              "note": "Gustavo Álvarez confirmó su participación en los trabajos del plantel profesional desde el 26/12/2026.",
-              "statusSource": "https://www.youtube.com/watch?v=vksmUBwKTDY"
+              "status": "Participó de la primera práctica de pretemporada",
+              "note": "Estuvo presente en el primer entrenamiento del plantel profesional el 26/12/2026. La convocatoria del juvenil no supone promoción definitiva a Primera.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2136880574820462813"
             },
             {
               "name": "Iván Marcone",
@@ -640,7 +645,7 @@
               "number": "32",
               "contract": "Propio · contrato hasta 31/12/2027. Regresó de Volos; se informó que el club busca venta o préstamo.",
               "contractSource": "https://www.delacunaalinfierno.com.ar/2024/03/renovacion-del-contrato-para-el-tata.html",
-              "transfer": "outgoing",
+              "transfer": "negotiation",
               "status": "Salida en estudio según información difundida",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/32_martinez_david.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -873,7 +878,7 @@
                 "source": "https://es.besoccer.com/jugador/j-jorge-336608",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "transfer": "outgoing",
+              "transfer": "negotiation",
               "status": "Salida informada · rescisión pendiente",
               "note": "El club busca interrumpir el préstamo de Argentinos Juniors. La rescisión sigue pendiente de un acuerdo por la deuda; no hay firma ni desvinculación oficial.",
               "statusSource": "https://www.infiernorojo.com/independiente/fin-de-un-ciclo-fugaz-morales-no-seguira-en-independiente/"
@@ -1021,13 +1026,16 @@
                 "source": "https://es.besoccer.com/jugador/josias-palais-3544299",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
                 "note": "Asistencias según planillas ESPN (otro proveedor registra dos)."
-              }
+              },
+              "status": "Ausencia con aviso · motivo personal",
+              "note": "No estuvo en la primera práctica de pretemporada el 26/12/2026 por motivos personales, con aviso al club. Sin implicancias contractuales informadas.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2136846982606172669"
             },
             {
               "name": "Matías Abaldo",
               "number": "19",
               "status": "Negociación con Aris Salónica en pausa",
-              "note": "El 24/12 se informó que Abaldo pidió detener las conversaciones para evaluar las condiciones de la propuesta. No hay salida confirmada.",
+              "note": "Pidió frenar las conversaciones el 24/12 para evaluar las condiciones. Ausente con aviso en el inicio de pretemporada del 26/12 por documentación. No hay salida confirmada.",
               "contract": "Propio · 80% del pase; contrato informado hasta 31/12/2029. Negociación de préstamo con Aris Salónica en pausa.",
               "contractSource": "https://www.tycsports.com/independiente/matias-abaldo-independiente-grecia-mercado-de-pases--id776303.html",
               "transfer": "negotiation",
@@ -1052,7 +1060,8 @@
                 "assists": 4,
                 "source": "https://es.besoccer.com/jugador/m-abaldo-3182723",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "statusSource": "https://x.com/Mati_Martinez/status/2136846982606172669"
             },
             {
               "name": "Santino Viollaz",
@@ -1085,15 +1094,15 @@
               "role": "Extremo",
               "photo": "https://pbs.twimg.com/media/HHLguIMWQAAIHEA.jpg",
               "photoSource": "https://x.com/Independiente/status/2049947866777485779",
-              "status": "Convocado a la pretemporada de Primera",
+              "status": "Convocado a la pretemporada · con la Sub-20 de Uruguay",
               "bio": {
                 "height": null,
                 "source": "https://clubaindependiente.com.ar/futbol/noticias/1797525852_de-las-carreras-es-charrua",
                 "place": "Argentina",
                 "birthYear": 2007
               },
-              "note": "Citado a la pretemporada del plantel profesional por Gustavo Álvarez; procede de Reserva, categoría definitiva pendiente. Convocado a la Sub 20 de Uruguay desde el 17/12; resta coordinar su disponibilidad.",
-              "statusSource": "https://www.youtube.com/watch?v=vksmUBwKTDY",
+              "note": "Citado a los trabajos del plantel profesional por Gustavo Álvarez. El 26/12 no participó porque está con la Selección Sub-20 de Uruguay; su disponibilidad y categoría definitiva siguen pendientes de confirmación.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2136880574820462813",
               "contract": "Propio · primer contrato hasta 31/12/2028.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1797525852_de-las-carreras-es-charrua"
             }
@@ -1229,7 +1238,7 @@
             },
             {
               "name": "Franco Paredes",
-              "status": "Situación por definir",
+              "status": "Regresó a los entrenamientos · continuidad en evaluación",
               "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
@@ -1254,11 +1263,13 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/f-paredes-869928",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "note": "Estuvo presente en la primera práctica del 26/12. Su regreso al trabajo en Villa Domínico no significa que quede en la nómina definitiva de 2027.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2136875270833369505"
             },
             {
               "name": "Federico Vera",
-              "status": "Situación por definir",
+              "status": "Regresó a los entrenamientos · continuidad en evaluación",
               "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
@@ -1283,7 +1294,9 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/f-vera-857297",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "note": "Se sumó al plantel de Gustavo Álvarez el 26/12 tras su cesión a Huracán. Su inclusión definitiva para la temporada 2027 sigue en evaluación.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2136889561007460378"
             },
             {
               "name": "Diego Tarzia",
@@ -1378,7 +1391,7 @@
             },
             {
               "name": "Jhonny Quiñónez",
-              "status": "Sondeo de Deportivo Cali informado · sin oferta ni acuerdo",
+              "status": "Deportivo Cali pidió condiciones · salida en evaluación",
               "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
@@ -1404,7 +1417,8 @@
                 "source": "https://www.besoccer.com/player/r-quinonez-ruiz-j-376837",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "statusSource": "https://www.orgullorojo.com/nota-por-el-pancho-y-la-cocucha-243762"
+              "statusSource": "https://x.com/Lucho_Picholis/status/2136641241869631773",
+              "note": "Se informó que no se presentaría al inicio de la pretemporada y que se le buscará otra alternativa. Deportivo Cali es una opción; no hay oferta firme ni acuerdo de transferencia."
             },
             {
               "name": "Alan Laprida",
@@ -1439,7 +1453,7 @@
             },
             {
               "name": "Walter Mazzantti",
-              "status": "Situación por definir",
+              "status": "Regresó a los entrenamientos · continuidad en evaluación",
               "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "transfer": "negotiation",
@@ -1464,7 +1478,9 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/w-mazzantti-352328",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
-              }
+              },
+              "note": "Se sumó al plantel de Gustavo Álvarez el 26/12 después de jugar a préstamo en Newell’s. Su inclusión definitiva para 2027 sigue en evaluación.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2136889561007460378"
             },
             {
               "name": "Braian Martínez",
@@ -1497,7 +1513,7 @@
             },
             {
               "name": "Ignacio Maestro Puch",
-              "status": "Regreso de préstamo; la CD buscaría venderlo. Interés de México y del interior argentino, sin oferta formal.",
+              "status": "Regreso previsto el 02/01 · interés desde México",
               "contract": "Cedido por Independiente hasta 31/12/2026; Puebla no ejercerá opción. Posible venta informada, sin acuerdo.",
               "contractSource": "https://www.infiernorojo.com/independiente/el-primero-que-pega-la-vuelta-2/",
               "transfer": "negotiation",
@@ -1523,7 +1539,95 @@
                 "source": "https://es.besoccer.com/jugador/m-puch-i-1023216",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "statusSource": "https://ranasports.com.ar/assets/img/maestro-venta.webp"
+              "statusSource": "https://x.com/Lucho_Picholis/status/2136893373092933900",
+              "note": "Se informó que se incorporará a la pretemporada el 2 de enero, una vez terminada la cesión en Puebla. Hay clubes interesados en México; el Rojo evaluaría una venta. No se anunció acuerdo ni salida definitiva."
+            },
+            {
+              "name": "Enzo Taborda",
+              "role": "Delantero · extremo",
+              "status": "Regreso previsto el 02/01 · interés de Barracas Central",
+              "note": "Barracas Central está interesado en conservarlo, como mínimo, durante otro semestre. Se incorporaría a la pretemporada el 2 de enero. Sin acuerdo informado.",
+              "contract": "Propio · contrato hasta diciembre de 2027; fue prestado a Barracas Central por un año. Continuidad por definir.",
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1715026274_enzo-taborda-2027",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/1._taborda.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/enzotaborda",
+              "bio": {
+                "birth": "2005-05-20",
+                "place": "Tres de Febrero, Buenos Aires",
+                "height": 1.67,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/enzotaborda"
+              },
+              "statusSource": "https://x.com/Lucho_Picholis/status/2136893373092933900",
+              "transfer": "negotiation"
+            },
+            {
+              "name": "Sergio Ortiz",
+              "role": "Mediocampista",
+              "status": "Vencimiento de cesión · situación en evaluación",
+              "note": "Incluido en el listado de retornos de fin de año desde Los Andes. Su anterior renovación fue hasta diciembre de 2026; hay información posterior contradictoria sobre el vencimiento, aún no conciliada. No se anunció continuidad.",
+              "contract": "Préstamo a Los Andes hasta diciembre de 2026, sin cargo ni opción.",
+              "contractSource": "https://locoxelrojo.com/independiente/2026/02/12/ortiz-presentado-en-los-andes/",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/42-ortiz.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/sergioortiz",
+              "bio": {
+                "birth": "2001-02-23",
+                "place": "Florencio Varela, Buenos Aires",
+                "height": 1.73,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/sergioortiz"
+              },
+              "statusSource": "https://www.paredonrojo.com/nota/con-sed-de-revancha",
+              "transfer": "negotiation"
+            },
+            {
+              "name": "Rodrigo Márquez",
+              "role": "Delantero · extremo",
+              "status": "Regreso de préstamo previsto · situación en evaluación",
+              "note": "Incluido en el listado de jugadores que deben definir su situación al terminar la cesión en Aldosivi. Sin confirmación de continuidad en el plantel de 2027.",
+              "contract": "Cedido a Aldosivi hasta diciembre de 2026, según registro público.",
+              "contractSource": "https://www.transfermarkt.com.ar/rodrigo-marquez/profil/spieler/909735",
+              "photo": "https://clubaindependiente.com.ar/cache/plantel/20_rodrigo_m%C3%A1rquez.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/rodrigomarquez",
+              "bio": {
+                "birth": "2002-02-15",
+                "height": 1.77,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/rodrigomarquez"
+              },
+              "statusSource": "https://www.paredonrojo.com/nota/con-sed-de-revancha",
+              "transfer": "negotiation"
+            },
+            {
+              "name": "Tomás Rambert",
+              "role": "Delantero",
+              "status": "Vencimiento de préstamo · situación en evaluación",
+              "note": "Incluido en el listado de retornos de fin de temporada tras la cesión a Ciudad de Bolívar. No se confirmó que integre el plantel definitivo.",
+              "contract": "Propio · contrato informado hasta diciembre de 2027. Cesión a Ciudad de Bolívar hasta diciembre de 2026, sin cargo ni opción.",
+              "contractSource": "https://locoxelrojo.com/independiente/2026/01/05/rambert-sale-a-prestamo-y-fue-presentado-en-ciudad-de-bolivar/",
+              "photo": "https://clubaindependiente.com.ar/img/plantel/2023/18_tomas_rambert.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasrambert",
+              "bio": {
+                "birth": "2004-01-03",
+                "height": 1.81,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasrambert"
+              },
+              "statusSource": "https://www.paredonrojo.com/nota/con-sed-de-revancha",
+              "transfer": "negotiation"
+            },
+            {
+              "name": "Joel González",
+              "role": "Delantero · extremo",
+              "status": "Retorno informado · vínculo y continuidad por confirmar",
+              "note": "Incluido en el listado de futbolistas que volverían de préstamos. Su último club fue San Telmo; el vínculo contractual actual con el Rojo está pendiente de verificación. No se confirmó incorporación.",
+              "contract": "Último vínculo con San Telmo hasta diciembre de 2026; situación contractual con Independiente pendiente de corroboración.",
+              "contractSource": "https://www.soloascenso.com.ar/notas/san-telmo/un-atacante-se-suma-al-conjunto-de-la-isla-maciel/223665",
+              "photo": "https://www.soloascenso.com.ar/Noticias/njoelgonzalez.jpg",
+              "photoSource": "https://www.soloascenso.com.ar/notas/san-telmo/un-atacante-se-suma-al-conjunto-de-la-isla-maciel/223665",
+              "bio": {
+                "birth": "2002-08-13",
+                "height": 1.83,
+                "source": "https://www.transfermarkt.es/joel-gonzalez/profil/spieler/1141729"
+              },
+              "statusSource": "https://www.paredonrojo.com/nota/con-sed-de-revancha",
+              "transfer": "negotiation"
             }
           ]
         },
@@ -1694,9 +1798,11 @@
             {
               "name": "Leandro Arvily",
               "role": "Ayudante de campo",
-              "status": "Incorporación al cuerpo técnico informada el 26/12; sin comunicado específico del club",
-              "statusSource": "https://www.orgullorojo.com/nota-simon-suma-243766",
-              "bio": "Experiencia previa como colaborador técnico en Emelec y Aucas, y en las divisiones juveniles de Racing y San Lorenzo."
+              "status": "Incorporación informada el 26/12 · pendiente de comunicado específico del club",
+              "statusSource": "https://x.com/Mati_Martinez/status/2136833299251339534",
+              "bio": "Experiencia previa como colaborador técnico en Emelec y Aucas, y en las divisiones juveniles de Racing y San Lorenzo.",
+              "photo": "https://sanlorenzo.com.ar/img/plantel/amateur/2026/g/05-05_1778000367.jpg",
+              "photoSource": "https://sanlorenzo.com.ar/futbol-amateur/quinta/plantel/perfil/leandro-arvily"
             }
           ]
         },
@@ -3257,13 +3363,14 @@
                 23,
                 46
               ],
-              "status": "Citado a la pretemporada de Primera el 26/12, según información difundida · mantiene ficha de Reserva",
+              "status": "Citado al segundo turno del 26/12 · mantiene ficha de Reserva",
               "bio": {
                 "birth": "2007-08-22",
                 "height": 1.85,
                 "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
               },
-              "statusSource": "https://www.orgullorojo.com/nota-simon-suma-243766"
+              "statusSource": "https://x.com/Mati_Martinez/status/2136860085808665083",
+              "note": "Fue convocado al segundo entrenamiento de pretemporada de Primera del sábado 26/12. No se confirmó promoción definitiva."
             },
             {
               "name": "Elías Ferreyra",
