@@ -47,8 +47,9 @@
                 "amount": 750000,
                 "currency": "EUR",
                 "date": "2026-12-14",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "source": "https://www.transfermarkt.com.ar/rodrigo-rey/profil/spieler/166591",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 166591
               }
             },
             {
@@ -85,8 +86,9 @@
                 "amount": 2000000,
                 "currency": "EUR",
                 "date": "2026-12-14",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "source": "https://www.transfermarkt.com.ar/santiago-mele/profil/spieler/320739",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 320739
               }
             },
             {
@@ -157,8 +159,9 @@
                 "amount": 125000,
                 "currency": "EUR",
                 "date": "2026-12-14",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "source": "https://www.transfermarkt.com.ar/joaquin-blazquez/profil/spieler/668996",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 668996
               }
             }
           ]
@@ -200,8 +203,9 @@
                 "amount": 8000000,
                 "currency": "EUR",
                 "date": "2026-12-14",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "source": "https://www.transfermarkt.com.ar/juan-arrayago/profil/spieler/1533085",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1533085
               }
             },
             {
@@ -270,8 +274,9 @@
                 "amount": 1000000,
                 "currency": "EUR",
                 "date": "2026-12-14",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "source": "https://www.transfermarkt.com.ar/santiago-arias/profil/spieler/120443",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 120443
               }
             },
             {
@@ -305,8 +310,9 @@
                 "amount": 900000,
                 "currency": "EUR",
                 "date": "2026-12-14",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "source": "https://www.transfermarkt.com.ar/leonardo-godoy/profil/spieler/369556",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 369556
               }
             },
             {
@@ -340,8 +346,9 @@
                 "amount": 1600000,
                 "currency": "EUR",
                 "date": "2026-12-14",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "source": "https://www.transfermarkt.com.ar/facundo-zabala/profil/spieler/660140",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 660140
               }
             },
             {
@@ -406,8 +413,9 @@
                 "amount": 1500000,
                 "currency": "EUR",
                 "date": "2026-12-14",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "source": "https://www.transfermarkt.com.ar/sebastian-valdez/profil/spieler/538374",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 538374
               }
             },
             {
@@ -445,8 +453,9 @@
                 "amount": 900000,
                 "currency": "EUR",
                 "date": "2026-12-14",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "source": "https://www.transfermarkt.com.ar/franco-calderon/profil/spieler/667616",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 667616
               }
             },
             {
@@ -480,8 +489,9 @@
                 "amount": 100000,
                 "currency": "EUR",
                 "date": "2026-12-14",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "source": "https://www.transfermarkt.com.ar/jonathan-de-irastorza/profil/spieler/1240380",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1240380
               }
             },
             {
@@ -514,9 +524,8 @@
               "marketValue": {
                 "amount": 75000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ramiro-martino/profil/spieler/1298528",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1298528
               }
@@ -556,8 +565,9 @@
                 "amount": 700000,
                 "currency": "EUR",
                 "date": "2026-12-14",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "source": "https://www.transfermarkt.com.ar/juan-fedorco/profil/spieler/997070",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 997070
               }
             },
             {
@@ -627,8 +637,9 @@
                 "amount": 1200000,
                 "currency": "EUR",
                 "date": "2026-12-14",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "source": "https://www.transfermarkt.com.ar/nahuel-banegas/profil/spieler/697041",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 697041
               },
               "contractExtraSource": "https://x.com/JuanchiEgido/status/2136821724024848534"
             }
@@ -667,9 +678,8 @@
               "marketValue": {
                 "amount": 75000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/facundo-cruz/profil/spieler/1267027",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1267027
               }
@@ -742,10 +752,10 @@
               "marketValue": {
                 "amount": 350000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ivan-marcone/profil/spieler/90451",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 90451
               }
             },
             {
@@ -778,10 +788,10 @@
               "marketValue": {
                 "amount": 4000000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/mateo-perez-curci/profil/spieler/1298516",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1298516
               }
             },
             {
@@ -819,8 +829,9 @@
                 "amount": 1000000,
                 "currency": "EUR",
                 "date": "2026-12-14",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "source": "https://www.transfermarkt.com.ar/david-martinez/profil/spieler/1123368",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1123368
               }
             },
             {
@@ -854,10 +865,10 @@
               "marketValue": {
                 "amount": 650000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/maximiliano-meza/profil/spieler/282476",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 282476
               }
             },
             {
@@ -890,10 +901,10 @@
               "marketValue": {
                 "amount": 1500000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/tomas-parmo/profil/spieler/1225756",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1225756
               }
             },
             {
@@ -928,10 +939,10 @@
               "marketValue": {
                 "amount": 2300000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/lautaro-millan/profil/spieler/1240381",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1240381
               }
             },
             {
@@ -964,9 +975,8 @@
               "marketValue": {
                 "amount": 50000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/joel-medina/profil/spieler/1298534",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1298534
               }
@@ -1003,10 +1013,10 @@
               "marketValue": {
                 "amount": 500000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/luciano-cabral/profil/spieler/322610",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 322610
               }
             }
           ]
@@ -1048,10 +1058,10 @@
               "marketValue": {
                 "amount": 800000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/imanol-machuca/profil/spieler/829968",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 829968
               }
             },
             {
@@ -1089,10 +1099,10 @@
               "marketValue": {
                 "amount": 1200000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ivan-morales/profil/spieler/461608",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 461608
               }
             },
             {
@@ -1129,10 +1139,10 @@
               "marketValue": {
                 "amount": 1000000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/chimy-avila/profil/spieler/167721",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 167721
               }
             },
             {
@@ -1165,10 +1175,10 @@
               "marketValue": {
                 "amount": 5000000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/santiago-montiel/profil/spieler/974336",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 974336
               }
             },
             {
@@ -1201,10 +1211,10 @@
               "marketValue": {
                 "amount": 800000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/felipe-tempone/profil/spieler/1377262",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1377262
               }
             },
             {
@@ -1237,10 +1247,10 @@
               "marketValue": {
                 "amount": 100000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/nahuel-junco/profil/spieler/1322832",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1322832
               }
             },
             {
@@ -1277,10 +1287,10 @@
               "marketValue": {
                 "amount": 1500000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/josias-palais/profil/spieler/1298503",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1298503
               }
             },
             {
@@ -1317,10 +1327,10 @@
               "marketValue": {
                 "amount": 4000000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/matias-abaldo/profil/spieler/928647",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 928647
               }
             },
             {
@@ -1453,9 +1463,8 @@
               "marketValue": {
                 "amount": 400000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-12-18",
+                "source": "https://www.transfermarkt.com.ar/diego-segovia/profil/spieler/876456",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 876456
               }
@@ -1492,9 +1501,8 @@
               "marketValue": {
                 "amount": 250000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/agustin-quiroga/profil/spieler/1126191",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1126191
               }
@@ -1531,9 +1539,8 @@
               "marketValue": {
                 "amount": 175000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-12-22",
+                "source": "https://www.transfermarkt.com.ar/patricio-ostachuk/profil/spieler/842911",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 842911
               }
@@ -1572,9 +1579,8 @@
               "marketValue": {
                 "amount": 350000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/franco-paredes/profil/spieler/749016",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 749016
               }
@@ -1613,9 +1619,8 @@
               "marketValue": {
                 "amount": 500000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/federico-vera/profil/spieler/829967",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 829967
               }
@@ -1691,9 +1696,8 @@
               "marketValue": {
                 "amount": 250000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-12-22",
+                "source": "https://www.transfermarkt.com.ar/kevin-lopez/profil/spieler/931942",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 931942
               }
@@ -1730,9 +1734,8 @@
               "marketValue": {
                 "amount": 1300000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/santiago-salle/profil/spieler/1108153",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1108153
               }
@@ -1771,9 +1774,8 @@
               "marketValue": {
                 "amount": 800000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-12-23",
+                "source": "https://www.transfermarkt.com.ar/jhonny-quinonez/profil/spieler/437842",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 437842
               }
@@ -1850,9 +1852,8 @@
               "marketValue": {
                 "amount": 2200000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/walter-mazzantti/profil/spieler/477458",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 477458
               }
@@ -1888,9 +1889,8 @@
               "marketValue": {
                 "amount": 450000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-12-17",
+                "source": "https://www.transfermarkt.com.ar/braian-martinez/profil/spieler/739995",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 739995
               }
@@ -1929,9 +1929,8 @@
               "marketValue": {
                 "amount": 600000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-05-20",
+                "source": "https://www.transfermarkt.com.ar/ignacio-maestro-puch/profil/spieler/853278",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 853278
               }
@@ -1956,9 +1955,8 @@
               "marketValue": {
                 "amount": 500000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/enzo-taborda/profil/spieler/1298505",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1298505
               }
@@ -1984,9 +1982,8 @@
               "marketValue": {
                 "amount": 125000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-12-22",
+                "source": "https://www.transfermarkt.com.ar/sergio-ortiz/profil/spieler/1034081",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1034081
               }
@@ -2010,10 +2007,10 @@
               "marketValue": {
                 "amount": 75000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
-                "sourceLabel": "Transfermarkt"
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/rodrigo-marquez/profil/spieler/909735",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 909735
               }
             },
             {
@@ -2035,9 +2032,8 @@
               "marketValue": {
                 "amount": 25000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-12-22",
+                "source": "https://www.transfermarkt.com.ar/tomas-rambert/profil/spieler/1120276",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1120276
               }
@@ -2105,9 +2101,8 @@
               "marketValue": {
                 "amount": 1000000,
                 "currency": "EUR",
-                "date": "2026-12-26",
-                "dateKind": "consulta",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ignacio-pussetto/profil/spieler/283528",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 283528
               }
@@ -3580,7 +3575,14 @@
                 50
               ],
               "contract": "Sin vínculo vigente con CAI: el préstamo se interrumpió anticipadamente en 2026. Real Valladolid anunció su llegada desde River y contrato hasta 2028.",
-              "contractSource": "https://www.realvalladolid.es/noticias/lucas-lavagnino-nuevo-portero-del-real-valladolid"
+              "contractSource": "https://www.realvalladolid.es/noticias/lucas-lavagnino-nuevo-portero-del-real-valladolid",
+              "marketValue": {
+                "amount": 50000,
+                "currency": "EUR",
+                "date": "2026-12-22",
+                "source": "https://www.transfermarkt.com.ar/lucas-lavagnino/profil/spieler/1131420",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Matías Gabriel Molina",
@@ -3689,7 +3691,14 @@
               "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2025/12/nicolas-garrido-firma-independiente-696x391.jpeg",
               "photoSource": "https://locoxelrojo.com/independiente/",
               "contract": "Propio · primer contrato hasta 31/12/2028 confirmado por CAI; salida a Central Córdoba informada, condiciones no confirmadas.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1765396438_tres-mas-con-primer-contrato"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1765396438_tres-mas-con-primer-contrato",
+              "marketValue": {
+                "amount": 50000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com/nicolas-garrido/profil/spieler/1402284",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Bautista Ezequiel González",
