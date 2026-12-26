@@ -248,6 +248,9 @@ def main():
                 used.add(mapping[token])
         # Editorial updates retain their original public URLs.
         editorial_paths = {
+            ("2026-12-25 20:47", "RIVER Y OSASUNA ALCANZARON UN PRINCIPIO DE ACUERDO POR MAURO ARAMBARRI"): "/futbol/osasuna-avanza-por-mauro-arambarri-y-river-evalua-su-salida/",
+            ("2026-12-26 12:58", "AGUSTÍN MARCHESÍN TIENE ACORDADA SU LLEGADA A ESTUDIANTES POR DOS AÑOS"): "/estudiantes-de-la-plata/trascendio-un-acuerdo-de-palabra-entre-estudiantes-y-agustin-marchesin/",
+            ("2026-12-25 15:18", "JAKE PAUL ANUNCIÓ QUE VOLVERÁ AL RING TRAS CAER POR NOCAUT ANTE DOUMBÉ"): "/boxeo/jake-paul-regresa-al-ring-frente-a-cedric-doumbe-en-nochebuena/",
             ("2026-12-26 14:19", "ALIANZA LIMA NEGOCIA POR FEDORCO E INDEPENDIENTE SONDEA A CANTERO"): "/futbol/informan-que-alianza-lima-negocia-por-fedorco-y-que-independiente-sondeo-a-cantero/",
             ("2026-12-26 12:11", "NAHUEL BANEGAS QUIERE SEGUIR EN INDEPENDIENTE PESE A UNA OFERTA DE RUSIA"): "/futbol/trascendio-que-nahuel-banegas-rechazo-una-oferta-de-rusia-para-seguir-en-independiente/",
             ("2026-12-26 01:28", "JHONNY QUIÑÓNEZ ESTÁ EN LA MIRA DE DEPORTIVO CALI"): "/futbol/informan-un-sondeo-de-deportivo-cali-por-jhonny-quinonez/",
