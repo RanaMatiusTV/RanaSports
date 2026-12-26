@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-26T14:13:19.940Z",
+  "updatedAt": "2026-12-26T18:51:32.331Z",
   "trends": [
     {
-      "query": "anses",
-      "startedAt": "2026-12-26T13:40:00.000Z",
-      "volume": 5000
-    },
-    {
-      "query": "quiniela de hoy",
-      "startedAt": "2026-12-26T13:30:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "aston villa contra leeds",
-      "startedAt": "2026-12-26T13:20:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "que pasa salta",
-      "startedAt": "2026-12-26T13:20:00.000Z",
+      "query": "maximiliano zalazar",
+      "startedAt": "2026-12-26T18:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "j. k. rowling",
-      "startedAt": "2026-12-26T13:20:00.000Z",
-      "volume": 500
+      "query": "alberdi",
+      "startedAt": "2026-12-26T18:20:00.000Z",
+      "volume": 100
     },
     {
-      "query": "seguro",
-      "startedAt": "2026-12-26T13:10:00.000Z",
+      "query": "wizards - trail blazers",
+      "startedAt": "2026-12-26T18:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "paso de la patria",
-      "startedAt": "2026-12-26T13:10:00.000Z",
+      "query": "fernando iglesias",
+      "startedAt": "2026-12-26T18:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "hija de gualberto ibarreto",
+      "startedAt": "2026-12-26T18:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "estadio alberto j. armando \"la bombonera\"",
+      "startedAt": "2026-12-26T18:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "championship",
-      "startedAt": "2026-12-26T13:10:00.000Z",
+      "query": "ministro de economía",
+      "startedAt": "2026-12-26T18:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "clima corrientes",
-      "startedAt": "2026-12-26T13:00:00.000Z",
+      "query": "club de gimnasia y esgrima la plata",
+      "startedAt": "2026-12-26T18:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "jimena baron",
-      "startedAt": "2026-12-26T12:50:00.000Z",
+      "query": "entre ríos",
+      "startedAt": "2026-12-26T17:30:00.000Z",
       "volume": 500
+    },
+    {
+      "query": "camión",
+      "startedAt": "2026-12-26T17:30:00.000Z",
+      "volume": 200
     }
   ]
 }
