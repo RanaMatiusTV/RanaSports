@@ -42,7 +42,14 @@
                 "detailSource": "https://es.besoccer.com/jugador/r-rey-111561",
                 "note": "14.850 minutos en 165 planillas disponibles; el total publicado es de 166 partidos, queda uno por conciliar."
               },
-              "statusSource": "https://ranasports.com.ar/assets/img/rey-despedida-carta.webp"
+              "statusSource": "https://ranasports.com.ar/assets/img/rey-despedida-carta.webp",
+              "marketValue": {
+                "amount": 750000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Santiago Mele",
@@ -73,6 +80,13 @@
                 "cleanSheets": 0,
                 "source": "https://es.besoccer.com/jugador/s-mele-314836",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 2000000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -100,6 +114,11 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juancenturion",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
                 "goalkeeper": true
+              },
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -133,6 +152,13 @@
                 "source": "https://www.copaargentina.org/es/pwa/match/3674_Independiente-vs-Atenas-de-Rio-Cuarto.html",
                 "detailSource": "https://es.besoccer.com/jugador/j-blazquez-638631",
                 "note": "Debut oficial por Copa Argentina ante Atenas de Río Cuarto."
+              },
+              "marketValue": {
+                "amount": 125000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
               }
             }
           ]
@@ -169,7 +195,14 @@
               },
               "status": "Selección Sub-20 · posible convocatoria al Sudamericano 2027",
               "note": "Entrenó con la Selección Sub-20 en noviembre. Si integra la lista definitiva para el Sudamericano de Colombia (22/01–07/02), podría perderse las primeras tres fechas del torneo local. Convocatoria definitiva aún no confirmada.",
-              "statusSource": "https://x.com/sudanalytics_/status/2135749749483417714"
+              "statusSource": "https://x.com/sudanalytics_/status/2135749749483417714",
+              "marketValue": {
+                "amount": 8000000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Fernando Closter",
@@ -195,6 +228,11 @@
                 "note": "Sin debut oficial registrado en las planillas consultadas.",
                 "source": "https://es.besoccer.com/jugador/f-closter-3597437",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -227,7 +265,14 @@
               "transfer": "negotiation",
               "status": "Posible salida · negociación pendiente",
               "note": "Ausencia autorizada en el inicio de la pretemporada el 26/12; tiene permiso para sumarse el lunes 28/12. Se informó una deuda salarial y que se evalúa buscarle otro destino, con interés de clubes colombianos. Tiene un año más de contrato; no hay salida ni acuerdo confirmados.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2136881548842664030"
+              "statusSource": "https://x.com/Mati_Martinez/status/2136881548842664030",
+              "marketValue": {
+                "amount": 1000000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Leonardo Godoy",
@@ -255,6 +300,13 @@
                 "assists": 2,
                 "source": "https://es.besoccer.com/jugador/leonardo-godoy",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 900000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -283,6 +335,13 @@
                 "assists": 2,
                 "source": "https://es.besoccer.com/jugador/f-zabala-867214",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 1600000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -309,6 +368,11 @@
                 "note": "Sin debut oficial registrado en las planillas consultadas.",
                 "source": "https://es.besoccer.com/jugador/gonzalo-bordon-3478398",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -337,6 +401,13 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/s-valdez-328933",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 1500000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -369,7 +440,14 @@
               "transfer": "negotiation",
               "status": "Fuera de los planes según información difundida · salida por definir",
               "note": "Se informó que el defensor fue notificado de que no integra los planes para 2027. Su préstamo sigue vigente; no se anunció su interrupción.",
-              "statusSource": "https://www.infiernorojo.com/independiente/los-defensores-que-no-seran-tenidos-en-cuenta-por-alvarez-para-el-2027/"
+              "statusSource": "https://www.infiernorojo.com/independiente/los-defensores-que-no-seran-tenidos-en-cuenta-por-alvarez-para-el-2027/",
+              "marketValue": {
+                "amount": 900000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Jonathan De Irastorza",
@@ -397,6 +475,13 @@
                 "assists": 2,
                 "source": "https://es.besoccer.com/jugador/jonathan-de-irastorza-3285838",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 100000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -425,6 +510,15 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/ramiro-martino-3486250",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 75000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1298528
               }
             },
             {
@@ -457,7 +551,14 @@
               "transfer": "negotiation",
               "status": "Negociación por un préstamo · sin acuerdo",
               "note": "Alianza Lima negocia incorporarlo a préstamo, pedido por Pablo Guede, quien lo dirigió en Puebla. Se informó que no es prioridad para Álvarez y que se le buscaría destino. No se confirmó salida ni intercambio por Alan Cantero.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2136865414248292612"
+              "statusSource": "https://x.com/Mati_Martinez/status/2136865414248292612",
+              "marketValue": {
+                "amount": 700000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Joshua Velardez",
@@ -484,14 +585,19 @@
                 "source": "https://es.besoccer.com/jugador/joshua-velardez-3686943",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "transfer": "outgoing"
+              "transfer": "outgoing",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Nahuel Banegas",
               "number": "5",
               "status": "A préstamo · continuidad en evaluación",
               "note": "Se informó que rechazó una oferta desde Rusia y quiere seguir en Independiente. Tigre puede ejercer la repesca hasta el 10/01/2027, y el cargo para su continuidad sería de USD 50.000. No hay repesca ni salida confirmadas.",
-              "contract": "Préstamo de Tigre hasta 30/06/2027. Extensión automática a diciembre 2027 y cláusula de repesca en enero, según lo informado.",
+              "contract": "Préstamo de Tigre hasta 30/06/2027. Extensión automática a diciembre de 2027 y cláusula de repesca hasta 10/01/2027; se informó cargo de continuidad de US$ 50.000. Sin salida acordada.",
               "contractSource": "https://www.infiernorojo.com/independiente/firma-y-presentacion-oficial-para-nahuel-banegas/",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/banegas-web.jpg.jpeg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -516,7 +622,15 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "statusSource": "https://x.com/JuanchiEgido/status/2136821724024848534",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "marketValue": {
+                "amount": 1200000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
+              },
+              "contractExtraSource": "https://x.com/JuanchiEgido/status/2136821724024848534"
             }
           ]
         },
@@ -549,6 +663,15 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/f-cruz-3387333",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 75000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1267027
               }
             },
             {
@@ -578,7 +701,12 @@
               },
               "status": "Participó de la primera práctica de pretemporada",
               "note": "Estuvo presente en el primer entrenamiento del plantel profesional el 26/12/2026. La convocatoria del juvenil no supone promoción definitiva a Primera.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2136880574820462813"
+              "statusSource": "https://x.com/Mati_Martinez/status/2136880574820462813",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Iván Marcone",
@@ -610,7 +738,15 @@
                 "source": "https://www.tycsports.com/independiente/ivan-marcone-cerca-de-renovar-en-independiente-id775471.html",
                 "detailSource": "https://es.besoccer.com/jugador/i-marcone-71698"
               },
-              "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492"
+              "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492",
+              "marketValue": {
+                "amount": 350000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Mateo Pérez Curci",
@@ -638,6 +774,14 @@
                 "assists": 2,
                 "source": "https://es.besoccer.com/jugador/m-perez-3591315",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 4000000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -670,7 +814,14 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "note": "Regresó de Volos y se informó que el club le busca destino. No hay venta, cesión ni rescisión anunciada.",
-              "statusSource": "https://www.infiernorojo.com/independiente/los-defensores-que-no-seran-tenidos-en-cuenta-por-alvarez-para-el-2027/"
+              "statusSource": "https://www.infiernorojo.com/independiente/los-defensores-que-no-seran-tenidos-en-cuenta-por-alvarez-para-el-2027/",
+              "marketValue": {
+                "amount": 1000000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Maximiliano Meza",
@@ -699,6 +850,14 @@
                 "source": "https://www.infiernorojo.com/independiente/meza-y-un-centenar-de-partidos-con-independiente/amp/",
                 "detailSource": "https://es.besoccer.com/jugador/m-meza-159463",
                 "note": "Total histórico de la ficha individual; asistencias contrastadas con el registro de sus primeros 100 partidos."
+              },
+              "marketValue": {
+                "amount": 650000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -727,6 +886,14 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/t-parmo-3420243",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 1500000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -757,6 +924,14 @@
                 "assists": 2,
                 "source": "https://es.besoccer.com/jugador/l-millan-3378832",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 2300000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -785,6 +960,15 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/joel-medina-3541770",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 50000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1298534
               }
             },
             {
@@ -815,6 +999,14 @@
                 "assists": 5,
                 "source": "https://es.besoccer.com/jugador/l-cabral-166324",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 500000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
               }
             }
           ]
@@ -852,7 +1044,15 @@
               "transfer": "negotiation",
               "status": "Continuidad en evaluación · posible salida",
               "note": "Cumplió la sanción de FIFA y debutó el 02/11/2026 ante Defensa y Justicia. Se informó que no es una de las principales alternativas de Gustavo Álvarez y el club evaluaría buscarle otro destino. No hay desvinculación ni transferencia confirmadas; tiene contrato hasta 31/12/2029.",
-              "statusSource": "https://santafedeportivo.com.ar/2026/12/25/imanol-machuca-pierde-terreno-en-independiente-y-su-salida-toma-fuerza/"
+              "statusSource": "https://santafedeportivo.com.ar/2026/12/25/imanol-machuca-pierde-terreno-en-independiente-y-su-salida-toma-fuerza/",
+              "marketValue": {
+                "amount": 800000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Iván Morales",
@@ -885,7 +1085,15 @@
               "transfer": "negotiation",
               "status": "Salida informada · rescisión pendiente",
               "note": "El club busca interrumpir el préstamo de Argentinos Juniors. La rescisión sigue pendiente de un acuerdo por la deuda; no hay firma ni desvinculación oficial.",
-              "statusSource": "https://www.infiernorojo.com/independiente/fin-de-un-ciclo-fugaz-morales-no-seguira-en-independiente/"
+              "statusSource": "https://www.infiernorojo.com/independiente/fin-de-un-ciclo-fugaz-morales-no-seguira-en-independiente/",
+              "marketValue": {
+                "amount": 1200000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Ezequiel Ávila",
@@ -917,7 +1125,15 @@
               "status": "Continuidad informada por ahora",
               "transfer": "negotiation",
               "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492",
-              "note": "El 23/12 se informó que la reunión del 22/12 con su entorno fue positiva. Por ahora continúa; recuperación física en evaluación."
+              "note": "El 23/12 se informó que la reunión del 22/12 con su entorno fue positiva. Por ahora continúa; recuperación física en evaluación.",
+              "marketValue": {
+                "amount": 1000000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Santiago Montiel",
@@ -945,6 +1161,14 @@
                 "assists": 13,
                 "source": "https://es.besoccer.com/jugador/santiago-montiel-922606",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 5000000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -973,6 +1197,14 @@
                 "assists": 1,
                 "source": "https://es.besoccer.com/jugador/f-tempone-3667844",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 800000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -1001,6 +1233,14 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/nahuel-junco-3505972",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 100000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -1033,7 +1273,15 @@
               },
               "status": "Ausencia con aviso · motivo personal",
               "note": "No estuvo en la primera práctica de pretemporada el 26/12/2026 por motivos personales, con aviso al club. Sin implicancias contractuales informadas.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2136846982606172669"
+              "statusSource": "https://x.com/Mati_Martinez/status/2136846982606172669",
+              "marketValue": {
+                "amount": 1500000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Matías Abaldo",
@@ -1065,7 +1313,15 @@
                 "source": "https://es.besoccer.com/jugador/m-abaldo-3182723",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "statusSource": "https://x.com/Mati_Martinez/status/2136846982606172669"
+              "statusSource": "https://x.com/Mati_Martinez/status/2136846982606172669",
+              "marketValue": {
+                "amount": 4000000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Santino Viollaz",
@@ -1091,6 +1347,11 @@
                 "note": "Sin debut oficial registrado en las planillas consultadas.",
                 "source": "https://es.besoccer.com/jugador/s-viollaz-3667841",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -1108,7 +1369,12 @@
               "note": "Citado a los trabajos del plantel profesional por Gustavo Álvarez. El 26/12 no participó porque está con la Selección Sub-20 de Uruguay; su disponibilidad y categoría definitiva siguen pendientes de confirmación.",
               "statusSource": "https://x.com/Mati_Martinez/status/2136880574820462813",
               "contract": "Propio · primer contrato hasta 31/12/2028.",
-              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1797525852_de-las-carreras-es-charrua"
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1797525852_de-las-carreras-es-charrua",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              }
             }
           ]
         },
@@ -1146,13 +1412,18 @@
                 "source": "https://www.soloascenso.com.ar/notas/deportivo-laferrere/un-arquero-se-convirtio-en-el-cuarto-refuerzo-de-laferrere/230473",
                 "detailSource": "https://es.besoccer.com/jugador/mateo-morro-3413705",
                 "note": "Sin debut oficial de Primera en Independiente."
+              },
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com/mateo-morro/profil/spieler/1227840",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
               "name": "Diego Segovia",
               "status": "Situación por definir",
-              "contract": "Cedido a Deportivo Maldonado; regreso previsto al cierre de 2026.",
-              "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
+              "contract": "Propio · contrato con CAI hasta 31/12/2026, según registro público. Cesión a Deportivo Maldonado hasta 31/12/2026; continuidad no informada.",
+              "contractSource": "https://www.transfermarkt.com.ar/diego-segovia/profil/spieler/876456",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/segovia.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -1178,13 +1449,22 @@
                 "source": "https://www.tycsports.com/independiente/el-arquero-de-independiente-que-hizo-historia-en-uruguay-y-suena-con-volver-id731471.html",
                 "detailSource": "https://es.besoccer.com/jugador/d-segovia-906971",
                 "note": "Sin debut oficial de Primera en Independiente."
+              },
+              "marketValue": {
+                "amount": 400000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 876456
               }
             },
             {
               "name": "Agustín Quiroga",
               "status": "Situación por definir",
-              "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
-              "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
+              "contract": "Propio · último contrato oficial hasta 31/12/2026. Regreso de préstamo previsto a fin de año; continuidad por definir.",
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1704681479_quiroga-renovo-hasta-el-2026",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/img/plantel/2023/38_agustin_quiroga.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -1208,13 +1488,22 @@
                 "assists": 0,
                 "source": "https://es.besoccer.com/jugador/a-quiroga-927706",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 250000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1126191
               }
             },
             {
               "name": "Patricio Ostachuk",
               "status": "Situación por definir",
-              "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
-              "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
+              "contract": "Propio · contrato hasta diciembre de 2027, según lo informado. Cesión a Atlanta por 2026 sin cargo ni opción; continuidad por definir.",
+              "contractSource": "https://www.infiernorojo.com/independiente/ostachuk-tiene-nuevo-club/",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/img/plantel/2023/04_patricio_ostachuk.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -1238,13 +1527,22 @@
                 "source": "https://es.besoccer.com/jugador/trayectoria/p-ostachuk-928255",
                 "detailSource": "https://es.besoccer.com/jugador/p-ostachuk-928255",
                 "note": "Total histórico publicado por la ficha individual."
+              },
+              "marketValue": {
+                "amount": 175000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 842911
               }
             },
             {
               "name": "Franco Paredes",
               "status": "Regresó a los entrenamientos · continuidad en evaluación",
-              "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
-              "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
+              "contract": "Propio · 50% del pase; contrato hasta diciembre de 2027. Cesión a Argentinos Juniors hasta 31/12/2026; regresó a entrenar.",
+              "contractSource": "https://www.infiernorojo.com/independiente/independiente-presento-a-paredes/",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/1._paredes.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -1269,13 +1567,23 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "note": "Estuvo presente en la primera práctica del 26/12. Su regreso al trabajo en Villa Domínico no significa que quede en la nómina definitiva de 2027.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2136875270833369505"
+              "statusSource": "https://x.com/Mati_Martinez/status/2136875270833369505",
+              "contractExtraSource": "https://www.transfermarkt.com.ar/franco-paredes/profil/spieler/749016",
+              "marketValue": {
+                "amount": 350000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 749016
+              }
             },
             {
               "name": "Federico Vera",
               "status": "Regresó a los entrenamientos · continuidad en evaluación",
-              "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
-              "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
+              "contract": "Propio · 100% del pase; contrato hasta diciembre de 2027, según registro público y presentación periodística. Cesión a Huracán hasta 31/12/2026; regresó a entrenar.",
+              "contractSource": "https://www.tycsports.com/independiente/federico-vera-explico-por-que-arreglo-con-independiente-y-no-con-boca-id601972.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/1._vera.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -1300,7 +1608,17 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "note": "Se sumó al plantel de Gustavo Álvarez el 26/12 tras su cesión a Huracán. Su inclusión definitiva para la temporada 2027 sigue en evaluación.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2136889561007460378"
+              "statusSource": "https://x.com/Mati_Martinez/status/2136889561007460378",
+              "contractExtraSource": "https://www.transfermarkt.com.ar/federico-vera/profil/spieler/829967",
+              "marketValue": {
+                "amount": 500000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 829967
+              }
             },
             {
               "name": "Diego Tarzia",
@@ -1331,13 +1649,20 @@
                 "source": "https://www.besoccer.com/player/diego-tarzia-3257753",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "statusSource": "https://www.infiernorojo.com/independiente/se-encamina-la-venta-de-tarzia-al-vitoria-de-brasil/"
+              "statusSource": "https://www.infiernorojo.com/independiente/se-encamina-la-venta-de-tarzia-al-vitoria-de-brasil/",
+              "marketValue": {
+                "amount": 2500000,
+                "currency": "EUR",
+                "date": "2026-12-09",
+                "source": "https://www.transfermarkt.com.ar/diego-tarzia/profil/spieler/1225755",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Kevin López",
               "status": "Situación por definir",
-              "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
-              "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
+              "contract": "Propio · contrato CAI hasta 31/12/2027 según registro público. Cesión a San Martín (Tucumán) hasta 31/12/2026; posible extensión sin confirmar.",
+              "contractSource": "https://www.transfermarkt.co/kevin-lopez/profil/spieler/931942",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/img/plantel/2023/08_kevin_lopez.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -1361,13 +1686,23 @@
                 "source": "https://es.besoccer.com/jugador/k-lopez-3232414",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
                 "note": "25 partidos registrados en las planillas y ficha individual; otra publicación informó 26."
+              },
+              "contractExtraSource": "https://www.lagaceta.com.ar/nota/1167834/deportes/cuenta-regresiva-san-martin-apuntaria-ex-delantero-santo-define-lo-kevin-lopez.html",
+              "marketValue": {
+                "amount": 250000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 931942
               }
             },
             {
               "name": "Santiago Salle",
               "status": "Situación por definir",
-              "contract": "Último préstamo en Sarmiento de Junín; retorno previsto al cierre de 2026.",
-              "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
+              "contract": "Propio · contrato hasta diciembre de 2027. Último préstamo en Sarmiento, regreso previsto al cierre de 2026.",
+              "contractSource": "https://www.infoeme.com/nota/2024-7-16-19-51-0-santiago-salle-en-el-rojo-por-varios-anos-mas",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/salle.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -1391,13 +1726,22 @@
                 "assists": 1,
                 "source": "https://es.besoccer.com/jugador/s-salle-3308738",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
+              },
+              "marketValue": {
+                "amount": 1300000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1108153
               }
             },
             {
               "name": "Jhonny Quiñónez",
               "status": "Deportivo Cali pidió condiciones · salida en evaluación",
-              "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
-              "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
+              "contract": "Propio · 50% del pase. Contrato hasta diciembre de 2027, según información publicada. Cesión a Barcelona SC hasta 31/12/2026; futuro pendiente.",
+              "contractSource": "https://www.tycsports.com/independiente/independiente-presento-a-su-nuevo-refuerzo-con-una-cargada-para-racing-id557331.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/quinonez.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -1422,13 +1766,23 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "statusSource": "https://x.com/Lucho_Picholis/status/2136641241869631773",
-              "note": "Se informó que no se presentaría al inicio de la pretemporada y que se le buscará otra alternativa. Deportivo Cali es una opción; no hay oferta firme ni acuerdo de transferencia."
+              "note": "Se informó que no se presentaría al inicio de la pretemporada y que se le buscará otra alternativa. Deportivo Cali es una opción; no hay oferta firme ni acuerdo de transferencia.",
+              "contractExtraSource": "https://api.ecuagol.com/public/index.php/noticias/ligapro/barcelona-sc-no-compraria-el-pase-de-jhonny-quinonez/227908/",
+              "marketValue": {
+                "amount": 800000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 437842
+              }
             },
             {
               "name": "Alan Laprida",
               "status": "Situación por definir",
-              "contract": "Cedido a Central Córdoba; regreso previsto al cierre de 2026.",
-              "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
+              "contract": "Propio · primer contrato hasta diciembre de 2027. Cesión a Central Córdoba hasta 31/12/2026.",
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1731166448_laprida-con-contrato",
               "transfer": "negotiation",
               "photo": "https://www.cacentralcordoba.com/wp-content/uploads/2026/01/Alan-Laprida.jpg",
               "photoSource": "https://www.cacentralcordoba.com/alan-laprida-se-sumo-a-central-cordoba/",
@@ -1453,13 +1807,21 @@
                 "source": "https://locoxelrojo.com/independiente/2026/01/26/laprida-a-un-paso-de-central-cordoba/",
                 "detailSource": "https://es.besoccer.com/jugador/alan-laprida-3413704",
                 "note": "Sin debut oficial de Primera en Independiente."
+              },
+              "contractExtraSource": "https://www.elgrafico.com.ar/articulo/primera-division/96005/cerro-el-mercado-de-pases-todas-las-altas-y-bajas",
+              "marketValue": {
+                "amount": 50000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com/alan-daian-laprida/profil/spieler/1322290",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
               "name": "Walter Mazzantti",
               "status": "Regresó a los entrenamientos · continuidad en evaluación",
-              "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
-              "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
+              "contract": "Propio · contrato hasta 31/12/2028 confirmado por el club. Regresó del préstamo de 2026; en evaluación.",
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1750292439_hola-walter",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/1._mazzantti.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -1484,13 +1846,22 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "note": "Se sumó al plantel de Gustavo Álvarez el 26/12 después de jugar a préstamo en Newell’s. Su inclusión definitiva para 2027 sigue en evaluación.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2136889561007460378"
+              "statusSource": "https://x.com/Mati_Martinez/status/2136889561007460378",
+              "marketValue": {
+                "amount": 2200000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 477458
+              }
             },
             {
               "name": "Braian Martínez",
               "status": "Situación por definir",
-              "contract": "Cedido por Independiente; regreso de préstamo previsto al cierre de 2026, continuidad por definir.",
-              "contractSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
+              "contract": "Propio · último contrato oficial hasta 31/12/2026. Regreso de cesión a fin de año; continuidad por definir.",
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1736688754_chaco-un-ano-mas",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/martinez-b.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -1513,13 +1884,22 @@
                 "assists": 3,
                 "source": "https://www.tycsports.com/independiente/chaco-martinez-independiente-cedido-tigre-id670008.html",
                 "detailSource": "https://es.besoccer.com/jugador/b-martinez-917260"
+              },
+              "marketValue": {
+                "amount": 450000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 739995
               }
             },
             {
               "name": "Ignacio Maestro Puch",
               "status": "Regreso previsto el 02/01 · interés desde México",
-              "contract": "Cedido por Independiente hasta 31/12/2026; Puebla no ejercerá opción. Posible venta informada, sin acuerdo.",
-              "contractSource": "https://www.infiernorojo.com/independiente/el-primero-que-pega-la-vuelta-2/",
+              "contract": "Propio · vencimiento del contrato CAI pendiente de corroboración: se informó diciembre de 2028 y también 31/12/2027. Cesión a Puebla hasta 31/12/2026; opción no ejecutada. Sin venta acordada.",
+              "contractSource": "https://www.tycsports.com/independiente/independiente-maestro-puch-prestamo-san-martin-san-juan-id672825.html",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/maestro-puch.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -1544,7 +1924,17 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "statusSource": "https://x.com/Lucho_Picholis/status/2136893373092933900",
-              "note": "Se informó que se incorporará a la pretemporada el 2 de enero, una vez terminada la cesión en Puebla. Hay clubes interesados en México; el Rojo evaluaría una venta. No se anunció acuerdo ni salida definitiva."
+              "note": "Se informó que se incorporará a la pretemporada el 2 de enero, una vez terminada la cesión en Puebla. Hay clubes interesados en México; el Rojo evaluaría una venta. No se anunció acuerdo ni salida definitiva.",
+              "contractExtraSource": "https://www.locoxelrojo.com/independiente/2025/12/24/maestro-puch-se-va-al-puebla/",
+              "marketValue": {
+                "amount": 600000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 853278
+              }
             },
             {
               "name": "Enzo Taborda",
@@ -1562,15 +1952,24 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/enzotaborda"
               },
               "statusSource": "https://x.com/Lucho_Picholis/status/2136893373092933900",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "marketValue": {
+                "amount": 500000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1298505
+              }
             },
             {
               "name": "Sergio Ortiz",
               "role": "Mediocampista",
               "status": "Vencimiento de cesión · situación en evaluación",
               "note": "Incluido en el listado de retornos de fin de año desde Los Andes. Su anterior renovación fue hasta diciembre de 2026; hay información posterior contradictoria sobre el vencimiento, aún no conciliada. No se anunció continuidad.",
-              "contract": "Préstamo a Los Andes hasta diciembre de 2026, sin cargo ni opción.",
-              "contractSource": "https://locoxelrojo.com/independiente/2026/02/12/ortiz-presentado-en-los-andes/",
+              "contract": "Propio · contrato oficial previo hasta 31/12/2026; se informó extensión hasta diciembre de 2027, pendiente corroborar. Cesión a Los Andes hasta diciembre 2026, sin cargo ni opción.",
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1688096522_renovo-el-melli-ortiz",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/42-ortiz.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/sergioortiz",
               "bio": {
@@ -1580,14 +1979,24 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/sergioortiz"
               },
               "statusSource": "https://www.paredonrojo.com/nota/con-sed-de-revancha",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "contractExtraSource": "https://launion.com.ar/deportes/se-destacaron-los-andes-y-ahora-estan-la-mira-dos-grandes-de-la-primera-nacional-n5448501",
+              "marketValue": {
+                "amount": 125000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1034081
+              }
             },
             {
               "name": "Rodrigo Márquez",
               "role": "Delantero · extremo",
               "status": "Regreso de préstamo previsto · situación en evaluación",
               "note": "Incluido en el listado de jugadores que deben definir su situación al terminar la cesión en Aldosivi. Sin confirmación de continuidad en el plantel de 2027.",
-              "contract": "Cedido a Aldosivi hasta diciembre de 2026, según registro público.",
+              "contract": "Propio · contrato CAI hasta 31/12/2027, según registros públicos. Última cesión a Aldosivi registrada en 2026; regreso reportado.",
               "contractSource": "https://www.transfermarkt.com.ar/rodrigo-marquez/profil/spieler/909735",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/20_rodrigo_m%C3%A1rquez.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/rodrigomarquez",
@@ -1597,7 +2006,15 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/rodrigomarquez"
               },
               "statusSource": "https://www.paredonrojo.com/nota/con-sed-de-revancha",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "marketValue": {
+                "amount": 75000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kader/verein/1234",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Tomás Rambert",
@@ -1614,7 +2031,16 @@
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasrambert"
               },
               "statusSource": "https://www.paredonrojo.com/nota/con-sed-de-revancha",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "marketValue": {
+                "amount": 25000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 1120276
+              }
             },
             {
               "name": "Joel González",
@@ -1631,7 +2057,14 @@
                 "source": "https://www.transfermarkt.es/joel-gonzalez/profil/spieler/1141729"
               },
               "statusSource": "https://www.paredonrojo.com/nota/con-sed-de-revancha",
-              "transfer": "negotiation"
+              "transfer": "negotiation",
+              "marketValue": {
+                "amount": 25000,
+                "currency": "EUR",
+                "date": "2026-12-22",
+                "source": "https://www.transfermarkt.com.ar/joel-gonzalez/profil/spieler/1141729",
+                "sourceLabel": "Transfermarkt"
+              }
             }
           ]
         },
@@ -1668,6 +2101,15 @@
                 "assists": null,
                 "source": "https://www.tycsports.com/independiente/pussetto-independiente-y-vuelve-a-huracan-id752305.html",
                 "note": "Totales publicados al salir a préstamo en 2026; asistencias no confirmadas."
+              },
+              "marketValue": {
+                "amount": 1000000,
+                "currency": "EUR",
+                "date": "2026-12-26",
+                "dateKind": "consulta",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente/kadernaechstesaison/verein/1234/saison_id/2026",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 283528
               }
             }
           ]
@@ -3136,7 +3578,9 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "contract": "Sin vínculo vigente con CAI: el préstamo se interrumpió anticipadamente en 2026. Real Valladolid anunció su llegada desde River y contrato hasta 2028.",
+              "contractSource": "https://www.realvalladolid.es/noticias/lucas-lavagnino-nuevo-portero-del-real-valladolid"
             },
             {
               "name": "Matías Gabriel Molina",
@@ -3176,7 +3620,12 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
                 "goalkeeper": true
               },
-              "note": "Primer contrato profesional; continúa identificado en Reserva, sin promoción oficial a Primera."
+              "note": "Primer contrato profesional; continúa identificado en Reserva, sin promoción oficial a Primera.",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Thiago Nahuel",
@@ -3185,7 +3634,12 @@
             },
             {
               "name": "Lucas Tobías Alfonso",
-              "role": "Defensor"
+              "role": "Defensor",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Luciano Barros Ayala",
@@ -3198,7 +3652,9 @@
                 50,
                 29,
                 28
-              ]
+              ],
+              "contract": "Propio · primer contrato hasta 31/12/2028 confirmado por CAI; salida a Plaza Colonia informada, condiciones no confirmadas.",
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1765396438_tres-mas-con-primer-contrato"
             },
             {
               "name": "Maximiliano Ezequiel Duarte",
@@ -3208,7 +3664,9 @@
                 "birth": "2006-09-02",
                 "height": 1.75,
                 "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
-              }
+              },
+              "contract": "Propio · primer contrato informado hasta diciembre de 2028; cláusula de rescisión €20 millones según información publicada.",
+              "contractSource": "https://www.diabolicos.ar/2025/09/otro-que-cruza-la-cordillera.html"
             },
             {
               "name": "Tiago Franco",
@@ -3216,7 +3674,12 @@
               "status": "Salida informada (23/12/2026): no se le ofrecerá primer contrato profesional.",
               "contract": "Sin primer contrato profesional según información periodística del 23/12/2026.",
               "contractSource": "https://x.com/Mati_Martinez/status/2135783805088608673",
-              "transfer": "outgoing"
+              "transfer": "outgoing",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Nicolás Garrido Aparicio",
@@ -3224,7 +3687,9 @@
               "status": "Salida a Central Córdoba informada",
               "transfer": "outgoing",
               "photo": "https://locoxelrojo.com/independiente/wp-content/uploads/2025/12/nicolas-garrido-firma-independiente-696x391.jpeg",
-              "photoSource": "https://locoxelrojo.com/independiente/"
+              "photoSource": "https://locoxelrojo.com/independiente/",
+              "contract": "Propio · primer contrato hasta 31/12/2028 confirmado por CAI; salida a Central Córdoba informada, condiciones no confirmadas.",
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1765396438_tres-mas-con-primer-contrato"
             },
             {
               "name": "Bautista Ezequiel González",
@@ -3241,6 +3706,13 @@
                 "birth": "2008-06-19",
                 "height": 1.83,
                 "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
+              },
+              "contract": "Propio · renovación hasta diciembre de 2028 confirmada por CAI.",
+              "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1793645033_firmas-y-renovaciones",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -3254,7 +3726,9 @@
             {
               "name": "Nicolás Wabeke",
               "role": "Defensor",
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "contract": "Vínculo profesional informado hasta 31/12/2026; continuidad pendiente.",
+              "contractSource": "https://buscador.ole.com.ar/futbol-primera/independiente-reconstruccion-river-dirigencia-elecciones_0_oKRkUDkcXy.html"
             },
             {
               "name": "Tiziano Gabriel Chamma",
@@ -3269,7 +3743,14 @@
             {
               "name": "José Miguel Buralli Torales",
               "role": "Mediocampista",
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "contract": "Vínculo profesional informado hasta 31/12/2026; continuidad pendiente.",
+              "contractSource": "https://buscador.ole.com.ar/futbol-primera/independiente-reconstruccion-river-dirigencia-elecciones_0_oKRkUDkcXy.html",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Santino Cirocco",
@@ -3281,7 +3762,12 @@
                 32,
                 23
               ],
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Germán Ignacio Díaz",
@@ -3298,12 +3784,20 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "contract": "Propio · renovación informada hasta 2029. Cesión a Juventud Las Piedras por un año, sin cargo ni opción de compra, con repesca en diciembre de 2026.",
+              "contractSource": "https://www.tycsports.com/independiente/independiente-anuncio-otra-salida-mirko-diaz-jugara-a-prestamo-en-juventud-las-piedras-id758540.html",
+              "contractExtraSource": "https://clubaindependiente.com.ar/futbol/noticias/1755267577_mirko-diaz-2028"
             },
             {
               "name": "Julián Folini Palacios",
               "role": "Mediocampista",
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Leonel Alejandro Galván",
@@ -3318,7 +3812,12 @@
             {
               "name": "Julián Islas",
               "role": "Mediocampista",
-              "status": "Convocado ante Boca (03/12)"
+              "status": "Convocado ante Boca (03/12)",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Thiago Román Mastrolorenzo",
@@ -3335,6 +3834,13 @@
                 "birth": "2005-01-27",
                 "height": 1.72,
                 "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
+              },
+              "contract": "Vínculo profesional informado hasta 31/12/2026; continuidad pendiente.",
+              "contractSource": "https://buscador.ole.com.ar/futbol-primera/independiente-reconstruccion-river-dirigencia-elecciones_0_oKRkUDkcXy.html",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
               }
             },
             {
@@ -3355,7 +3861,14 @@
                 44,
                 34,
                 25
-              ]
+              ],
+              "contract": "Propio · renovación hasta diciembre de 2028 confirmada por CAI.",
+              "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1793645033_firmas-y-renovaciones",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Simón Bodnar",
@@ -3374,7 +3887,14 @@
                 "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
               },
               "statusSource": "https://x.com/Mati_Martinez/status/2136860085808665083",
-              "note": "Fue convocado al segundo entrenamiento de pretemporada de Primera del sábado 26/12. No se confirmó promoción definitiva."
+              "note": "Fue convocado al segundo entrenamiento de pretemporada de Primera del sábado 26/12. No se confirmó promoción definitiva.",
+              "contract": "Propio · renovación hasta diciembre de 2028 confirmada por CAI.",
+              "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1793645033_firmas-y-renovaciones",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Elías Ferreyra",
@@ -3394,7 +3914,9 @@
             },
             {
               "name": "Jonathan Guerrero",
-              "role": "Delantero"
+              "role": "Delantero",
+              "contract": "Propio · primer contrato profesional hasta 31/12/2028, confirmado por CAI.",
+              "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1793645033_firmas-y-renovaciones"
             },
             {
               "name": "Facundo Samuel Valdéz",
@@ -3407,7 +3929,17 @@
                 50,
                 25,
                 50
-              ]
+              ],
+              "contract": "Propio · renovación hasta diciembre de 2028 anunciada por CAI. Préstamo a Boston River por un año, sin cargo ni opción; repesca diciembre de 2026.",
+              "contractSource": "https://www.clarin.com/deportes/gabriel-avalos-va-independiente-vuelve-olimpia-acuerdo-permite-rojo-ahorrar-950-mil-dolares_0_bZA6gSoBQW.html",
+              "contractExtraSource": "https://clubaindependiente.com.ar/futbol/noticias/1778766090_el-tucu-ya-tiene-contrato",
+              "marketValue": {
+                "amount": 200000,
+                "currency": "EUR",
+                "date": "2026-12-18",
+                "source": "https://www.transfermarkt.com.ar/facundo-valdez/profil/spieler/1298533",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Luciano Gael Palo",
@@ -4754,7 +5286,9 @@
           "description": "Nómina parcial de futbolistas identificados en las formaciones de noviembre y diciembre de 2026, y registros previos de septiembre. No es lista definitiva 2027.",
           "people": [
             {
-              "name": "Nicolás Wabeke"
+              "name": "Nicolás Wabeke",
+              "contract": "Vínculo profesional informado hasta 31/12/2026; continuidad pendiente.",
+              "contractSource": "https://buscador.ole.com.ar/futbol-primera/independiente-reconstruccion-river-dirigencia-elecciones_0_oKRkUDkcXy.html"
             },
             {
               "name": "Francisco Martínez"
@@ -4795,7 +5329,7 @@
               ],
               "role": "Volante ofensivo",
               "status": "Primer contrato confirmado",
-              "contract": "Primer contrato profesional confirmado hasta 31/12/2028.",
+              "contract": "Propio · primer contrato profesional hasta diciembre de 2028 confirmado por el club.",
               "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1797526360_dos-con-primeros-contratos",
               "transfer": "incoming",
               "bio": {
@@ -4811,7 +5345,8 @@
                 "source": "https://www.besoccer.com/player/bautista-lo-menzo-3667972",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "note": "Primer contrato profesional; su categoría registrada es Cuarta, sin promoción oficial a Primera."
+              "note": "Primer contrato profesional; su categoría registrada es Cuarta, sin promoción oficial a Primera.",
+              "contractExtraSource": "https://locoxelrojo.com/independiente/2026/12/15/primer-contrato-profesional-para-bautista-lo-menzo/"
             },
             {
               "name": "Julián Folini"
@@ -4892,7 +5427,9 @@
               "name": "Blas Pinari"
             },
             {
-              "name": "Jonathan Guerrero"
+              "name": "Jonathan Guerrero",
+              "contract": "Propio · primer contrato profesional hasta 31/12/2028, confirmado por CAI.",
+              "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1793645033_firmas-y-renovaciones"
             },
             {
               "name": "Renzo Saralegui"
@@ -4917,7 +5454,9 @@
               "name": "Gustavo Canteros"
             },
             {
-              "name": "Nicolás Wabeke"
+              "name": "Nicolás Wabeke",
+              "contract": "Vínculo profesional informado hasta 31/12/2026; continuidad pendiente.",
+              "contractSource": "https://buscador.ole.com.ar/futbol-primera/independiente-reconstruccion-river-dirigencia-elecciones_0_oKRkUDkcXy.html"
             },
             {
               "name": "Leonel Rojas"
@@ -4998,10 +5537,20 @@
                 76,
                 32,
                 23
-              ]
+              ],
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
-              "name": "Julián Islas"
+              "name": "Julián Islas",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              }
             },
             {
               "name": "Lucas Los Santos"
@@ -10519,5 +11068,10 @@
         }
       }
     }
-  ]
+  ],
+  "marketExchange": {
+    "eurToUsd": 1.0695,
+    "date": "2026-12-24",
+    "source": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  }
 }
