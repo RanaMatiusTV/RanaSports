@@ -239,6 +239,11 @@
  #rrPlantel .rrpl-stat-pending{font-size:11px;color:var(--muted);line-height:1.3;margin-top:3px}
  #rrPlantel .rrpl-contract{display:block;font-size:11px;line-height:1.48;margin-top:5px;color:var(--text);overflow-wrap:anywhere}
  #rrPlantel .rrpl-contract a{display:inline;color:var(--muted);font-size:10px;text-decoration:underline}
+ #rrPlantel .rrpl-market{margin:5px 0 0;font-size:11px;line-height:1.45;overflow-wrap:anywhere;color:var(--text)}
+ #rrPlantel .rrpl-market strong{font-variant-numeric:tabular-nums;color:var(--text);font-size:13px}
+ #rrPlantel .rrpl-market small{display:block;font-size:10px;color:var(--muted)}
+ #rrPlantel .rrpl-market a,#rrPlantel .rrpl-exchange-note a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+ #rrPlantel .rrpl-exchange-note{font-size:11px;line-height:1.5;color:var(--muted);overflow-wrap:anywhere}
  @media(max-width:660px){#rrPlantel .rrpl-sections{grid-template-columns:minmax(0,1fr)}#rrPlantel .rrpl-intro{padding:14px 12px}#rrPlantel .rrpl-jump{grid-template-columns:repeat(2,minmax(0,1fr))}#rrPlantel .rrpl-group-head{padding:12px 14px}}
  `;
  style.textContent+=`
@@ -272,6 +277,8 @@
  const contents=add(panel,'div','rrpl-search-browse');
  const generalNote=add(panel,'div','rrpl-general-note');generalNote.hidden=true;
  const description=add(generalNote,'p');
+ const exchangeNote=add(generalNote,'p','rrpl-exchange-note');
+ let marketExchange=null;
  const viewer=add(panel,'dialog','rrpl-photo-viewer');viewer.setAttribute('aria-labelledby','rrpl-photo-title');
  const vHead=add(viewer,'div','rrpl-photo-head');
  const vTitle=add(vHead,'h3');vTitle.id='rrpl-photo-title';
@@ -324,6 +331,21 @@
   const urls=[['Ficha',bio?.source],['Dato adicional',bio?.extraSource],...allStats.flatMap((st,i)=>[[i?'Estadísticas de Primera':'Estadísticas',st.source],[i?'Detalle de Primera':'Detalle',st.detailSource]])].map(([label,url])=>[label,sourceURL(url)]).filter(([,url])=>url);
   if(urls.length){const p=add(ident,'div','rrpl-stat-source','Fuentes: ');const seen=new Set();for(const [label,url] of urls){if(seen.has(url))continue;if(seen.size)p.append(document.createTextNode(' · '));seen.add(url);const a=add(p,'a',null,label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';}}
  }
+ function formatMoney(n){return n.toLocaleString('es-AR',{maximumFractionDigits:0});}
+ function formatMarketDate(value){return /^\d{4}-\d{2}-\d{2}$/.test(value||'')?value.split('-').reverse().join('/'):value||'no informada';}
+ function renderMarket(ident,person){
+  const m=person.marketValue;
+  const market=add(ident,'div','rrpl-market');
+  if(m&&Number.isFinite(m.amount)&&m.amount>0&&m.currency==='EUR'){
+   const rate=marketExchange?.eurToUsd;
+   if(Number.isFinite(rate)&&rate>0){
+    const usd=m.amount*rate;const step=usd>=1000000?10000:1000;
+    market.append(document.createTextNode('Valor de mercado: '));add(market,'strong',null,'US$ '+formatMoney(Math.round(usd/step)*step)+' aprox.');
+   }else{market.append(document.createTextNode('Valor de mercado: '));add(market,'strong',null,'€ '+formatMoney(m.amount));}
+   const detail=add(market,'small',null,'€ '+formatMoney(m.amount)+(m.dateKind==='consulta'?' · Consultado ':' · Revisión ')+formatMarketDate(m.date)+' · ');
+   const src=sourceURL(m.source);if(src){const a=add(detail,'a',null,m.sourceLabel||'Fuente');a.href=src;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','Fuente del valor de '+person.name);}else detail.append(document.createTextNode(m.sourceLabel||'Fuente no informada'));
+  }else{const detail=add(market,'small',null,'Valor de mercado: sin estimación pública');const checked=person.marketValueChecked,src=sourceURL(checked?.source);if(src){detail.append(document.createTextNode(' · Consultado '+formatMarketDate(checked.date)+' · '));const a=add(detail,'a',null,checked.sourceLabel||'Fuente');a.href=src;a.target='_blank';a.rel='noopener noreferrer';}}
+ }
  function renderPeople(box,people){
     const ul=add(box,'ul','rrpl-people');
     for(const person of people||[]){
@@ -346,10 +368,12 @@
      add(ident,'div','rrpl-name',person.name||'Pendiente de confirmación');
      if(person.role)add(ident,'span','rrpl-role',person.role);
      renderBioStats(ident,person);
-     if(person.contract){
-      const contract=add(ident,'span','rrpl-contract',person.contract);
-      const url=sourceURL(person.contractSource);
-      if(url){contract.append(document.createTextNode(' · '));const link=add(contract,'a',null,'Fuente');link.href=url;link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label','Fuente contractual de '+person.name);}
+     if(person.playerInfo||person.marketValue)renderMarket(ident,person);
+     if(person.contract||person.playerInfo){
+      const contract=add(ident,'span','rrpl-contract');
+      const label=add(contract,'strong',null,'Vínculo: ');
+      contract.append(document.createTextNode(person.contract||(person.youthInfo?'Categoría juvenil · vínculo profesional/vencimiento no informado.':'Vínculo/vencimiento no informado.')));
+      for(const [i,raw] of [person.contractSource,person.contractExtraSource].entries()){const url=sourceURL(raw);if(url){contract.append(document.createTextNode(' · '));const link=add(contract,'a',null,i?'Otra fuente':'Fuente');link.href=url;link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label',(i?'Fuente contractual adicional de ':'Fuente contractual de ')+person.name);}}
      }
      if(person.status)add(ident,'span','rrpl-status',person.status);
      if(person.note)add(ident,'span','rrpl-note',person.note);
@@ -477,6 +501,15 @@
 
  function render(data){
   if(!Array.isArray(data?.groups)||!data.groups.length)throw new Error('Listado inválido');
+  marketExchange=data.marketExchange||null;
+  exchangeNote.replaceChildren();
+  if(Number.isFinite(marketExchange?.eurToUsd)&&marketExchange.eurToUsd>0){
+   exchangeNote.append(document.createTextNode('Los valores de mercado son estimaciones del jugador completo, no salarios, cláusulas ni precios efectivos de transferencia. Conversión referencial a dólares, redondeada, con 1 EUR = '+marketExchange.eurToUsd.toLocaleString('es-AR',{maximumFractionDigits:4})+' USD al '+formatMarketDate(marketExchange.date)+' ('));
+   const src=sourceURL(marketExchange.source);if(src){const a=add(exchangeNote,'a',null,'BCE');a.href=src;a.target='_blank';a.rel='noopener noreferrer';}else exchangeNote.append(document.createTextNode('fuente no informada'));exchangeNote.append(document.createTextNode('). La ficha distingue fecha de revisión y fecha de consulta del registro; los valores pueden haber cambiado.'));
+  }
+  for(const group of data.groups.filter(g=>['Plantel de Primera','Equipos por disciplina'].includes(g.title))){
+   for(const sub of group.sections||[]){for(const p of sub.people||[]){p.playerInfo=true;p.youthInfo=/fútbol masculino · (reserva|cuarta|quinta|sexta|séptima|octava|novena)/i.test(sub.title||'');}}
+  }
   data=reconcileFootballLists(data);
   description.textContent=data.intro||'';generalNote.hidden=!data.intro;
   update.textContent=data.updated?'Actualizado: '+data.updated:'';
@@ -551,7 +584,7 @@
   const status=add(contents,'p','rrpl-loading','Cargando los listados…');
   status.setAttribute('role','status');
   try{
-   const r=await fetch('/assets/plantel-data.json?v=20261223-category',{cache:'no-store'});
+   const r=await fetch('/assets/plantel-data.json?v=20261226-market',{cache:'no-store'});
    if(!r.ok)throw new Error(String(r.status));
    render(await r.json());loaded=true;
   }catch{
