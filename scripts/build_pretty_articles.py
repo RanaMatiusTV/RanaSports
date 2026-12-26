@@ -248,6 +248,18 @@ def main():
                 used.add(mapping[token])
         # Editorial updates retain their original public URLs.
         editorial_paths = {
+            ("2026-12-26 14:19", "ALIANZA LIMA NEGOCIA POR FEDORCO E INDEPENDIENTE SONDEA A CANTERO"): "/futbol/informan-que-alianza-lima-negocia-por-fedorco-y-que-independiente-sondeo-a-cantero/",
+            ("2026-12-26 12:11", "NAHUEL BANEGAS QUIERE SEGUIR EN INDEPENDIENTE PESE A UNA OFERTA DE RUSIA"): "/futbol/trascendio-que-nahuel-banegas-rechazo-una-oferta-de-rusia-para-seguir-en-independiente/",
+            ("2026-12-26 01:28", "JHONNY QUIÑÓNEZ ESTÁ EN LA MIRA DE DEPORTIVO CALI"): "/futbol/informan-un-sondeo-de-deportivo-cali-por-jhonny-quinonez/",
+            ("2026-12-25 20:25", "INDEPENDIENTE ABRIÓ CONTACTOS CON BRAGANTINO POR LA DEUDA DE LOMÓNACO"): "/futbol/informan-un-primer-contacto-de-independiente-con-bragantino-por-la-deuda-de-lomonaco/",
+            ("2026-12-26 13:33", "SIMÓN BODNAR FUE CITADO AL SEGUNDO TURNO DE LA PRETEMPORADA DE INDEPENDIENTE"): "/futbol/informan-que-simon-bodnar-fue-citado-al-segundo-turno-de-la-pretemporada-de-independiente/",
+            ("2026-12-26 13:33", "LEANDRO ARVILY SE SUMA AL CUERPO TÉCNICO DE GUSTAVO ÁLVAREZ EN INDEPENDIENTE"): "/futbol/informan-que-leandro-arvily-se-suma-como-ayudante-de-gustavo-alvarez-en-independiente/",
+            ("2026-12-25 23:25", "GODOY CRUZ Y ELDENSE ALCANZARON UN ACUERDO DE PALABRA POR MARTÍN PINO"): "/godoy-cruz/informan-un-acuerdo-de-palabra-entre-godoy-cruz-y-eldense-por-martin-pino/",
+            ("2026-12-26 11:42", "FERRO ACORDÓ LA LLEGADA DE MATÍAS ESQUIVEL DESDE EL FÚTBOL EUROPEO"): "/ferro/informan-que-ferro-acordo-la-llegada-de-matias-esquivel-desde-el-futbol-europeo/",
+            ("2026-12-26 13:55", "ATLÉTICO TUCUMÁN ACORDÓ DE PALABRA EL PRÉSTAMO DE MAXIMILIANO ZALAZAR"): "/atletico-tucuman/informan-que-atletico-tucuman-acordo-con-boca-el-prestamo-de-maximiliano-zalazar/",
+            ("2026-12-25 19:50", "AGROPECUARIO AVANZÓ POR EL PRÉSTAMO DE FEDERICO TÉVEZ"): "/agropecuario/informan-que-agropecuario-avanzo-por-el-prestamo-de-federico-tevez/",
+            ("2026-12-26 10:21", "RACING AVISÓ A ATLÉTICO TUCUMÁN QUE BUSCA REPESCAR A IGNACIO GALVÁN"): "/racing/informan-que-racing-aviso-a-atletico-tucuman-que-repescara-a-ignacio-galvan/",
+            ("2026-12-25 18:13", "NEWELL’S AVANZA POR GONZALO RÍOS Y WALTER MAZZANTTI"): "/newell-s/trascendieron-gestiones-de-newell-s-por-gonzalo-rios-y-walter-mazzantti/",
             ("2026-12-24 12:03", "GUSTAVO ÁLVAREZ FIRMÓ Y FUE PRESENTADO COMO NUEVO DT DE INDEPENDIENTE"): "/futbol/la-presentacion-de-gustavo-alvarez-en-independiente-esta-prevista-para-las-11-30/",
             ("2026-12-24 09:52", "INDEPENDIENTE PAGÓ EL AGUINALDO A SUS EMPLEADOS"): "/futbol/independiente-habria-pagado-el-aguinaldo-a-sus-empleados/",
             ("2026-12-23 12:13", "INDEPENDIENTE ACORDÓ LA VENTA DE DIEGO TARZIA AL VITÓRIA"): "/futbol/principio-de-acuerdo-entre-independiente-y-vitoria-por-diego-tarzia/",
