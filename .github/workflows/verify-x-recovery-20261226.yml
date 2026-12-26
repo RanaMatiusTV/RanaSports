@@ -1,0 +1,39 @@
+name: Verify two Dec 26 Buffer replacements (read only)
+on:
+  push:
+    paths: ['.github/workflows/verify-x-recovery-20261226.yml']
+permissions:
+  contents: read
+concurrency:
+  group: ranasports-distribute-x
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Look up exact replacements, without creating or changing posts
+        run: |
+          node <<'NODE'
+          const targets = [
+            {id:'6b301354eecc05c0d3a30372',url:'https://ranasports.com.ar/tenis/el-abierto-de-australia-2027-tiene-21-argentinos-inscriptos/'},
+            {id:'6b301355eecc05c0d3a30374',url:'https://ranasports.com.ar/boca/leandro-paredes-limito-los-comentarios-de-su-publicacion-por-el-olimpia-de-oro/'}
+          ];
+          (async()=>{
+            if(!process.env.BUFFER_API_KEY)throw Error('Buffer credential unavailable');
+            for(const target of targets) {
+              const query='query VerifyReplacement { post(input:{id:'+JSON.stringify(target.id)+'}){id text status dueAt sentAt externalLink} }';
+              const response=await fetch('https://api.buffer.com',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+process.env.BUFFER_API_KEY},body:JSON.stringify({query})});
+              const data=await response.json();
+              if(!response.ok||data.errors?.length)throw Error('Buffer query failed: '+response.status+' '+JSON.stringify(data.errors?.map(e=>e.message)||[]));
+              const p=data.data?.post;
+              if(!p||p.id!==target.id||!p.text?.includes(target.url))throw Error('Replacement identity could not be confirmed: '+target.id);
+              console.log('VERIFIED_REPLACEMENT '+JSON.stringify({id:p.id,url:target.url,status:p.status,dueAt:p.dueAt,sentAt:p.sentAt,externalLink:p.externalLink}));
+            }
+          })().catch(e=>{console.error(e.message);process.exitCode=1});
+          NODE
