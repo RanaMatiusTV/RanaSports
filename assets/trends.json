@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-25T20:52:50.012Z",
+  "updatedAt": "2026-12-26T01:09:26.343Z",
   "trends": [
     {
-      "query": "soledad aquino",
-      "startedAt": "2026-12-25T20:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "agustín ruberto",
-      "startedAt": "2026-12-25T20:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "netflix",
-      "startedAt": "2026-12-25T19:50:00.000Z",
+      "query": "rodrigo de paul",
+      "startedAt": "2026-12-26T00:50:00.000Z",
       "volume": 500
     },
     {
-      "query": "airbnb",
-      "startedAt": "2026-12-25T19:50:00.000Z",
+      "query": "timberwolves - thunder",
+      "startedAt": "2026-12-26T00:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "x men",
-      "startedAt": "2026-12-25T19:40:00.000Z",
+      "query": "las nuevas desventuras de cliff booth",
+      "startedAt": "2026-12-26T00:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "miguel angel robles actor venezolano",
-      "startedAt": "2026-12-25T19:30:00.000Z",
-      "volume": 200
+      "query": "alerta meteorológica",
+      "startedAt": "2026-12-26T00:00:00.000Z",
+      "volume": 50000
     },
     {
-      "query": "hbomax",
-      "startedAt": "2026-12-25T19:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "barra de independiente",
-      "startedAt": "2026-12-25T19:20:00.000Z",
+      "query": "lautaro di lollo",
+      "startedAt": "2026-12-25T23:50:00.000Z",
       "volume": 100
     },
     {
-      "query": "celtics - heat",
-      "startedAt": "2026-12-25T19:10:00.000Z",
+      "query": "tasa",
+      "startedAt": "2026-12-25T23:30:00.000Z",
       "volume": 1000
     },
     {
-      "query": "jumanji",
-      "startedAt": "2026-12-25T19:00:00.000Z",
-      "volume": 100
+      "query": "fórmula 1",
+      "startedAt": "2026-12-25T23:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "finlandia",
+      "startedAt": "2026-12-25T23:00:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "quentin grimes",
+      "startedAt": "2026-12-25T23:00:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "clima mendoza",
+      "startedAt": "2026-12-25T22:30:00.000Z",
+      "volume": 200
     }
   ]
 }
