@@ -248,6 +248,8 @@ def main():
                 used.add(mapping[token])
         # Editorial updates retain their original public URLs.
         editorial_paths = {
+            ("2026-12-23 15:00", "FRANCO PAREDES VOLVIÓ A ENTRENARSE CON INDEPENDIENTE"): "/futbol/franco-paredes-volveria-a-independiente-tras-su-prestamo-en-argentinos-juniors/",
+            ("2026-12-24 19:05", "ÁLVAREZ NO CUENTA CON FEDORCO, CALDERÓN Y EL TATA MARTÍNEZ"): "/futbol/informan-que-alvarez-no-cuenta-con-fedorco-calderon-y-el-tata-martinez/",
             ("2026-12-25 20:47", "RIVER Y OSASUNA ALCANZARON UN PRINCIPIO DE ACUERDO POR MAURO ARAMBARRI"): "/futbol/osasuna-avanza-por-mauro-arambarri-y-river-evalua-su-salida/",
             ("2026-12-26 12:58", "AGUSTÍN MARCHESÍN TIENE ACORDADA SU LLEGADA A ESTUDIANTES POR DOS AÑOS"): "/estudiantes-de-la-plata/trascendio-un-acuerdo-de-palabra-entre-estudiantes-y-agustin-marchesin/",
             ("2026-12-25 15:18", "JAKE PAUL ANUNCIÓ QUE VOLVERÁ AL RING TRAS CAER POR NOCAUT ANTE DOUMBÉ"): "/boxeo/jake-paul-regresa-al-ring-frente-a-cedric-doumbe-en-nochebuena/",
