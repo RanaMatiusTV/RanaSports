@@ -237,7 +237,10 @@
                 "date": "2026-12-26",
                 "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
                 "sourceLabel": "Transfermarkt"
-              }
+              },
+              "status": "Convocado a la pretemporada de Primera · sin debut profesional",
+              "note": "Integra el grupo de cuatro juveniles citados por Álvarez; no implica promoción definitiva ni consta que haya entrenado en el primer turno.",
+              "statusSource": "https://www.infiernorojo.com/independiente/los-cuatro-juveniles-elegidos-por-alvarez-para-iniciar-la-pretemporada-con-primera/"
             },
             {
               "name": "Santiago Arias",
@@ -710,7 +713,7 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "status": "Participó de la primera práctica de pretemporada",
-              "note": "Estuvo presente en el primer entrenamiento del plantel profesional el 26/12/2026. La convocatoria del juvenil no supone promoción definitiva a Primera.",
+              "note": "Estuvo presente en el primer entrenamiento del plantel profesional el 26/12/2026. La convocatoria del juvenil no supone promoción definitiva a Primera. Integra el grupo de cuatro juveniles convocados.",
               "statusSource": "https://x.com/Mati_Martinez/status/2136880574820462813",
               "marketValueChecked": {
                 "date": "2026-12-26",
@@ -1372,11 +1375,12 @@
               "status": "Convocado a la pretemporada · con la Sub-20 de Uruguay",
               "bio": {
                 "height": null,
-                "source": "https://clubaindependiente.com.ar/futbol/noticias/1797525852_de-las-carreras-es-charrua",
+                "source": "https://www.clubaindependiente.com.ar/futbol/reserva/plantel",
                 "place": "Argentina",
-                "birthYear": 2007
+                "birthYear": 2007,
+                "birth": "2007-08-03"
               },
-              "note": "Citado a los trabajos del plantel profesional por Gustavo Álvarez. El 26/12 no participó porque está con la Selección Sub-20 de Uruguay; su disponibilidad y categoría definitiva siguen pendientes de confirmación.",
+              "note": "Citado a los trabajos del plantel profesional por Gustavo Álvarez. El 26/12 no participó porque está con la Selección Sub-20 de Uruguay; su disponibilidad y categoría definitiva siguen pendientes de confirmación. Integra el grupo de cuatro juveniles convocados.",
               "statusSource": "https://x.com/Mati_Martinez/status/2136880574820462813",
               "contract": "Propio · primer contrato hasta 31/12/2028.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1797525852_de-las-carreras-es-charrua",
@@ -2252,7 +2256,15 @@
               "name": "Leandro Clocchiatti",
               "role": "Preparador físico",
               "status": "Oficial · confirmado por el club el 26/12/2026",
-              "statusSource": "https://x.com/Independiente/status/2136957823129166161"
+              "statusSource": "https://x.com/Independiente/status/2136957823129166161",
+              "photo": "https://congreso.directortecnico.com/_next/image?q=75&url=%2Fspeaker-posters%2Fclocchiatti.jpg&w=3840",
+              "photoSource": "https://congreso.directortecnico.com/",
+              "photoCrop": [
+                36,
+                22,
+                27
+              ],
+              "bio": "Profesor de Educación Física; trayectoria en Vélez, Melgar, San Lorenzo y Toluca."
             },
             {
               "name": "Daniel Acuña",
@@ -3913,7 +3925,7 @@
                 "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
               },
               "statusSource": "https://x.com/Mati_Martinez/status/2136860085808665083",
-              "note": "Fue convocado al segundo entrenamiento de pretemporada de Primera del sábado 26/12. No se confirmó promoción definitiva.",
+              "note": "Fue convocado al segundo entrenamiento de pretemporada de Primera del sábado 26/12. No se confirmó promoción definitiva. Integra el grupo de cuatro juveniles convocados.",
               "contract": "Propio · renovación hasta diciembre de 2028 confirmada por CAI.",
               "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1793645033_firmas-y-renovaciones",
               "marketValueChecked": {
