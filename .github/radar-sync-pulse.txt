@@ -3860,3 +3860,5 @@ CHRONOLOGY_CHECK|EL PERSONAL DE SEGURIDAD RETIRÓ A YAN DIOMANDÉ DE UN CONCIERT
 EXPECTED_TITLE|LA FEDERACIÓN DE NIGERIA CONFIRMÓ LA MUERTE DEL FUTBOLISTA GODFREY BITOK STEPHEN
 H7106|https://tn.com.ar/resizer/v2/el-futbolista-sufrio-un-colapso-durante-un-entrenamiento-en-su-ciudad-natal-foto-godfreystephen22instagram-KLDIMSHGAFAIVPX4ARNROYNH4M.jpg?auth=b243599bbbdd6e5a992fc06a9fb5020a271f84ef7bec5f9d13e3966f665d84dc&width=1023
 CHRONOLOGY_CHECK|LA FEDERACIÓN DE NIGERIA CONFIRMÓ LA MUERTE DEL FUTBOLISTA GODFREY BITOK STEPHEN|27/12/2026|09:35
+
+27/12/2026 | Verificación posdespliegue: corregir únicamente las rutas canónicas de las actualizaciones de Cuello y Valenzuela, conservar también los nuevos enlaces ya públicos; sin altas ni cambios de fecha.

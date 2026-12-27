@@ -248,6 +248,8 @@ def main():
                 used.add(mapping[token])
         # Editorial updates retain their original public URLs.
         editorial_paths = {
+            ("2026-12-27 13:19", "RACING SE REUNIÓ CON SAN LORENZO PARA NEGOCIAR POR ALEXIS CUELLO"): "/racing/racing-prepara-una-segunda-oferta-por-alexis-cuello/",
+            ("2026-12-27 13:20", "DEPORTIVO MADRYN OFICIALIZÓ LA INCORPORACIÓN DE FERNANDO VALENZUELA"): "/deportivo-madryn/carlos-valenzuela-se-acerca-a-deportivo-madryn-tras-un-ano-sin-club/",
             ("2026-12-23 15:00", "FRANCO PAREDES VOLVIÓ A ENTRENARSE CON INDEPENDIENTE"): "/futbol/franco-paredes-volveria-a-independiente-tras-su-prestamo-en-argentinos-juniors/",
             ("2026-12-24 19:05", "ÁLVAREZ NO CUENTA CON FEDORCO, CALDERÓN Y EL TATA MARTÍNEZ"): "/futbol/informan-que-alvarez-no-cuenta-con-fedorco-calderon-y-el-tata-martinez/",
             ("2026-12-25 20:47", "RIVER Y OSASUNA ALCANZARON UN PRINCIPIO DE ACUERDO POR MAURO ARAMBARRI"): "/futbol/osasuna-avanza-por-mauro-arambarri-y-river-evalua-su-salida/",
