@@ -2227,23 +2227,38 @@
             {
               "name": "Óscar Alejandro Limia",
               "role": "Ayudante de campo",
-              "status": "Informado; pendiente de confirmación oficial",
+              "status": "Oficial · confirmado por el club el 26/12/2026",
               "photo": "https://media.unosantafe.com.ar/p/432a20f8b20220ba5791ffffb763091c/adjuntos/204/imagenes/030/551/0030551876/642x0/smart/alejandro-limia-1jpg.jpg",
-              "photoSource": "https://www.unosantafe.com.ar/union/limia-esta-santa-fe-escuchar-la-propuesta-union-n2685651.html"
+              "photoSource": "https://www.unosantafe.com.ar/union/limia-esta-santa-fe-escuchar-la-propuesta-union-n2685651.html",
+              "statusSource": "https://x.com/Independiente/status/2136957823129166161"
             },
             {
               "name": "Marcelo Figueroa",
               "role": "Preparador físico",
-              "status": "Informado; pendiente de confirmación oficial"
+              "status": "Oficial · confirmado por el club el 26/12/2026",
+              "statusSource": "https://x.com/Independiente/status/2136957823129166161"
             },
             {
-              "name": "Leandro Arvily",
+              "name": "Leandro Arvilly",
               "role": "Ayudante de campo",
-              "status": "Incorporación informada el 26/12 · pendiente de comunicado específico del club",
-              "statusSource": "https://x.com/Mati_Martinez/status/2136833299251339534",
+              "status": "Oficial · confirmado por el club el 26/12/2026",
+              "statusSource": "https://x.com/Independiente/status/2136957823129166161",
               "bio": "Experiencia previa como colaborador técnico en Emelec y Aucas, y en las divisiones juveniles de Racing y San Lorenzo.",
               "photo": "https://sanlorenzo.com.ar/img/plantel/amateur/2026/g/05-05_1778000367.jpg",
-              "photoSource": "https://sanlorenzo.com.ar/futbol-amateur/quinta/plantel/perfil/leandro-arvily"
+              "photoSource": "https://sanlorenzo.com.ar/futbol-amateur/quinta/plantel/perfil/leandro-arvily",
+              "note": "También registrado como Arvily en su etapa en San Lorenzo; Arvilly es la grafía del anuncio de Independiente."
+            },
+            {
+              "name": "Leandro Clocchiatti",
+              "role": "Preparador físico",
+              "status": "Oficial · confirmado por el club el 26/12/2026",
+              "statusSource": "https://x.com/Independiente/status/2136957823129166161"
+            },
+            {
+              "name": "Daniel Acuña",
+              "role": "Entrenador de arqueros",
+              "status": "Oficial · confirmado por el club el 26/12/2026",
+              "statusSource": "https://x.com/Independiente/status/2136957823129166161"
             }
           ]
         },
@@ -2252,8 +2267,8 @@
           "people": [
             {
               "name": "Pendiente de confirmación",
-              "role": "Entrenador de arqueros, otros asistentes y analistas",
-              "status": "En conformación"
+              "role": "Otros asistentes y analistas (si corresponde)",
+              "status": "No anunciados oficialmente"
             },
             {
               "name": "José Artese",
@@ -2278,7 +2293,9 @@
               "role": "Director técnico",
               "status": "Anunciado por la prensa",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/1._mancuello.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/federicomancuello"
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/federicomancuello",
+              "note": "Inicio de pretemporada previsto tentativamente para el lunes 4/1/2027; pendiente anuncio oficial.",
+              "statusSource": "https://x.com/Lucho_Picholis/status/2136923840894685547"
             },
             {
               "name": "Iván Esrequis",
