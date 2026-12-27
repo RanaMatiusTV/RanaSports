@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes. En fútbol masculino, una ficha por futbolista de Primera o Reserva; los primeros contratos sin ascenso confirmado permanecen en su categoría. Los registros históricos de Primera se conservan al cambiar de categoría.",
   "groups": [
     {
@@ -1631,11 +1631,11 @@
             },
             {
               "name": "Diego Tarzia",
-              "status": "Venta acordada informada · Vitória",
-              "note": "El 24/12 se informó el cierre por el 50% de los derechos económicos a USD 1.600.000. La cifra corrige el monto de USD 1.650.000 mencionado el 23/12. Pendiente comunicación oficial y precisión del porcentaje total retenido.",
+              "status": "Acuerdo entre clubes informado · pendiente formalización",
+              "note": "El 24/12 se informó el cierre por el 50% de los derechos económicos a USD 1.600.000. La cifra corrige el monto de USD 1.650.000 mencionado el 23/12. Pendiente comunicación oficial y precisión del porcentaje total retenido. No consta firma definitiva ni presentación oficial al 27/12.",
               "contract": "Transferencia a Vitória informada por el 50% del pase · USD 1.600.000. Pendiente anuncio formal y condiciones del contrato.",
               "contractSource": "https://x.com/FacuFazio91",
-              "transfer": "outgoing",
+              "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/27._tarzia.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
               "photoCrop": [
@@ -2270,7 +2270,9 @@
               "name": "Daniel Acuña",
               "role": "Entrenador de arqueros",
               "status": "Oficial · confirmado por el club el 26/12/2026",
-              "statusSource": "https://x.com/Independiente/status/2136957823129166161"
+              "statusSource": "https://x.com/Independiente/status/2136957823129166161",
+              "bio": "Se desempeñó en la Reserva de Independiente y pasó al cuerpo técnico del plantel profesional en agosto de 2026, con Jadson Viera.",
+              "bioSource": "https://clubaindependiente.com.ar/futbol/noticias/1787311367_vamos-a-ser-un-equipo-que-propone"
             }
           ]
         },
@@ -3417,7 +3419,14 @@
             },
             {
               "name": "Federico Aldo Di Pace",
-              "role": "Vicepresidente 1°"
+              "role": "Vicepresidente 1°",
+              "photo": "https://images-tools.cadena3.com/tools/r/0b0ca559-4f19-452a-8d8a-26fd32f43b87.jpg?height=799&width=1200",
+              "photoSource": "https://www.cadena3.com/noticia/futbol/independiente-tiene-nuevo-presidente-asumio-luciano-nakis_622828",
+              "photoCrop": [
+                28,
+                28,
+                20
+              ]
             },
             {
               "name": "Ricardo Daniel Bertoni",
