@@ -1,6 +1,36 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/max-verstappen-conto-que-le-hablo-a-su-familia-de-dejar-la-formula-1/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/max-verstappen-conto-que-le-hablo-a-su-familia-de-dejar-la-formula-1/",
+      "title": "MAX VERSTAPPEN CONTÓ QUE LE HABLÓ A SU FAMILIA DE DEJAR LA FÓRMULA 1",
+      "articleDate": "2026-12-27T11:30:00.000Z",
+      "dueAt": "2026-12-27T16:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b313b8f4276e63d63990404",
+      "createdAt": "2026-12-27T16:23:43.345Z"
+    },
+    "https://ranasports.com.ar/f1/san-andres-de-giles-inauguro-un-mural-en-homenaje-a-franco-colapinto/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/san-andres-de-giles-inauguro-un-mural-en-homenaje-a-franco-colapinto/",
+      "title": "SAN ANDRÉS DE GILES INAUGURÓ UN MURAL EN HOMENAJE A FRANCO COLAPINTO",
+      "articleDate": "2026-12-26T23:58:00.000Z",
+      "dueAt": "2026-12-27T16:23:41.896Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b313b8d3e18cd5004c218d5",
+      "createdAt": "2026-12-27T16:23:43.082Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-delinea-cuatro-puestos-para-reforzar-el-plantel-de-gustavo-alvarez/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-delinea-cuatro-puestos-para-reforzar-el-plantel-de-gustavo-alvarez/",
+      "title": "INDEPENDIENTE DELINEA CUATRO PUESTOS PARA REFORZAR EL PLANTEL DE GUSTAVO ÁLVAREZ",
+      "articleDate": "2026-12-26T19:20:00.000Z",
+      "dueAt": "2026-12-27T16:23:40.626Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b313b8cbecfa9820187442f",
+      "createdAt": "2026-12-27T16:23:41.746Z"
+    },
     "https://ranasports.com.ar/f1/franco-colapinto-se-entreno-en-bicicleta-por-tigre-durante-el-receso/": {
       "account": "f1",
       "formattedFor": "https://f1.ranasports.com.ar/f1/franco-colapinto-se-entreno-en-bicicleta-por-tigre-durante-el-receso/",
@@ -2920,6 +2950,36 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/unai-emery-dijo-que-alejandro-garnacho-quiere-salir-de-aston-villa/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/unai-emery-dijo-que-alejandro-garnacho-quiere-salir-de-aston-villa/",
+      "title": "UNAI EMERY DIJO QUE ALEJANDRO GARNACHO QUIERE SALIR DE ASTON VILLA",
+      "articleDate": "2026-12-26T19:54:00.000Z",
+      "dueAt": "2026-12-27T16:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b313b907b4f623d928111f9",
+      "createdAt": "2026-12-27T16:23:44.302Z"
+    },
+    "https://ranasports.com.ar/futbol/mac-allister-marco-de-cabeza-en-el-empate-de-liverpool-ante-hull-city/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/mac-allister-marco-de-cabeza-en-el-empate-de-liverpool-ante-hull-city/",
+      "title": "MAC ALLISTER MARCÓ DE CABEZA EN EL EMPATE DE LIVERPOOL ANTE HULL CITY",
+      "articleDate": "2026-12-26T19:36:00.000Z",
+      "dueAt": "2026-12-27T16:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b313b8fcd21efd262a2451b",
+      "createdAt": "2026-12-27T16:23:44.007Z"
+    },
+    "https://ranasports.com.ar/real-madrid/el-personal-de-seguridad-retiro-a-yan-diomande-de-un-concierto-en-abiyan/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/real-madrid/el-personal-de-seguridad-retiro-a-yan-diomande-de-un-concierto-en-abiyan/",
+      "title": "EL PERSONAL DE SEGURIDAD RETIRÓ A YAN DIOMANDÉ DE UN CONCIERTO EN ABIYÁN",
+      "articleDate": "2026-12-27T16:04:00.000Z",
+      "dueAt": "2026-12-27T16:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b313b8f4276e63d63990406",
+      "createdAt": "2026-12-27T16:23:43.693Z"
+    },
     "https://ranasports.com.ar/efl-championship/taty-castellanos-marco-de-cabeza-en-el-empate-de-west-ham-ante-norwich/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/efl-championship/taty-castellanos-marco-de-cabeza-en-el-empate-de-west-ham-ante-norwich/",
@@ -2928,7 +2988,9 @@
       "dueAt": "2026-12-27T11:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30da1e099bea9d03f1a6e8",
-      "createdAt": "2026-12-27T09:27:58.488Z"
+      "createdAt": "2026-12-27T09:27:58.488Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137149011714793772",
+      "sentAt": "2026-12-27T11:30:05.523Z"
     },
     "https://ranasports.com.ar/ajedrez/faustino-oro-no-disputa-el-mundial-de-estambul-y-va-por-los-2600-puntos-de-elo/": {
       "account": "sports",
@@ -2938,7 +3000,9 @@
       "dueAt": "2026-12-27T11:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30da1ecd21efd2627c7609",
-      "createdAt": "2026-12-27T09:27:58.291Z"
+      "createdAt": "2026-12-27T09:27:58.291Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137145285293768907",
+      "sentAt": "2026-12-27T11:15:17.126Z"
     },
     "https://ranasports.com.ar/rugby/bristol-vencio-a-newcastle-y-trepo-a-la-punta-con-presencia-argentina/": {
       "account": "sports",
@@ -2948,7 +3012,9 @@
       "dueAt": "2026-12-27T11:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30da1e7ef1858d8505f837",
-      "createdAt": "2026-12-27T09:27:58.092Z"
+      "createdAt": "2026-12-27T09:27:58.092Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137141480883990538",
+      "sentAt": "2026-12-27T11:00:10.031Z"
     },
     "https://ranasports.com.ar/rugby/juan-cruz-mallia-vuelve-como-titular-en-toulouse-para-el-cruce-con-toulon/": {
       "account": "sports",
@@ -2958,7 +3024,9 @@
       "dueAt": "2026-12-27T10:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30da1d7ef1858d8505f824",
-      "createdAt": "2026-12-27T09:27:57.875Z"
+      "createdAt": "2026-12-27T09:27:57.875Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137137711194513552",
+      "sentAt": "2026-12-27T10:45:11.283Z"
     },
     "https://ranasports.com.ar/estudiantes-de-la-plata/operaron-a-tomas-palacios-por-una-lesion-meniscal/": {
       "account": "sports",
@@ -2968,7 +3036,9 @@
       "dueAt": "2026-12-27T10:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30da1d3e18cd50049b6064",
-      "createdAt": "2026-12-27T09:27:57.604Z"
+      "createdAt": "2026-12-27T09:27:57.604Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137133920260907455",
+      "sentAt": "2026-12-27T10:30:07.419Z"
     },
     "https://ranasports.com.ar/efl-league-one/un-saque-que-reboto-en-un-rival-desencadeno-el-insolito-autogol-del-cambridge/": {
       "account": "sports",
@@ -2978,7 +3048,9 @@
       "dueAt": "2026-12-27T10:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30da1de1a66c0620aee76f",
-      "createdAt": "2026-12-27T09:27:57.397Z"
+      "createdAt": "2026-12-27T09:27:57.397Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137130128790442310",
+      "sentAt": "2026-12-27T10:15:03.499Z"
     },
     "https://ranasports.com.ar/futbol/maddison-corto-la-racha-sin-triunfos-de-tottenham-en-el-boxing-day/": {
       "account": "sports",
@@ -2988,7 +3060,9 @@
       "dueAt": "2026-12-27T10:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30da1d3e18cd50049b6062",
-      "createdAt": "2026-12-27T09:27:57.169Z"
+      "createdAt": "2026-12-27T09:27:57.169Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137126357406502983",
+      "sentAt": "2026-12-27T10:00:04.322Z"
     },
     "https://ranasports.com.ar/atletico-tucuman/informan-que-atletico-tucuman-acordo-con-boca-el-prestamo-de-maximiliano-zalazar/": {
       "account": "sports",
@@ -2998,7 +3072,9 @@
       "dueAt": "2026-12-27T09:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30da1cbdeb193644a10e4f",
-      "createdAt": "2026-12-27T09:27:56.922Z"
+      "createdAt": "2026-12-27T09:27:56.922Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137122575402647843",
+      "sentAt": "2026-12-27T09:45:02.603Z"
     },
     "https://ranasports.com.ar/deportivo-madryn/carlos-valenzuela-se-acerca-a-deportivo-madryn-tras-un-ano-sin-club/": {
       "account": "sports",
@@ -3008,7 +3084,9 @@
       "dueAt": "2026-12-27T09:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30da1c7ef1858d8505f823",
-      "createdAt": "2026-12-27T09:27:56.732Z"
+      "createdAt": "2026-12-27T09:27:56.732Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137118879545520578",
+      "sentAt": "2026-12-27T09:30:21.459Z"
     },
     "https://ranasports.com.ar/sport-boys/lucas-pratto-firmo-con-sport-boys-y-jugara-por-primera-vez-en-peru/": {
       "account": "sports",
