@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-27T01:57:34.845Z",
+  "updatedAt": "2026-12-27T08:47:50.532Z",
   "trends": [
     {
-      "query": "noticia",
-      "startedAt": "2026-12-27T01:30:00.000Z",
+      "query": "bel powley",
+      "startedAt": "2026-12-27T04:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "poceada chaqueña",
-      "startedAt": "2026-12-27T01:20:00.000Z",
+      "query": "donald trump cuba",
+      "startedAt": "2026-12-27T04:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "clippers - grizzlies",
+      "startedAt": "2026-12-27T03:30:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "la nación",
+      "startedAt": "2026-12-27T02:30:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "johnny galecki",
+      "startedAt": "2026-12-27T02:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "2027",
+      "startedAt": "2026-12-27T02:00:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "diciembre",
+      "startedAt": "2026-12-27T01:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "noticia",
+      "startedAt": "2026-12-27T01:30:00.000Z",
       "volume": 1000
     },
     {
       "query": "mavericks - suns",
       "startedAt": "2026-12-27T01:20:00.000Z",
-      "volume": 200
+      "volume": 500
     },
     {
       "query": "pablo moyano",
       "startedAt": "2026-12-27T01:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "reglamento",
-      "startedAt": "2026-12-27T01:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "bulls - pistons",
-      "startedAt": "2026-12-27T00:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "alerta roja tormentas",
-      "startedAt": "2026-12-27T00:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "emilia mernes",
-      "startedAt": "2026-12-27T00:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "recoleta",
-      "startedAt": "2026-12-27T00:10:00.000Z",
       "volume": 500
-    },
-    {
-      "query": "magic - raptors",
-      "startedAt": "2026-12-27T00:10:00.000Z",
-      "volume": 200
     }
   ]
 }
