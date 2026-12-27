@@ -9,7 +9,9 @@
       "dueAt": "2026-12-27T06:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30a594b240e18b874453f9",
-      "createdAt": "2026-12-27T05:43:48.988Z"
+      "createdAt": "2026-12-27T05:43:48.988Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2137067217049014651",
+      "sentAt": "2026-12-27T06:05:04.339Z"
     },
     "https://ranasports.com.ar/f1/chandhok-senalo-el-ritmo-de-carrera-como-la-diferencia-entre-norris-y-piastri/": {
       "account": "f1",
@@ -19,7 +21,9 @@
       "dueAt": "2026-12-27T05:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30a5946a8dfd2bf78c5300",
-      "createdAt": "2026-12-27T05:43:48.847Z"
+      "createdAt": "2026-12-27T05:43:48.847Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2137064692568797424",
+      "sentAt": "2026-12-27T05:55:02.254Z"
     },
     "https://ranasports.com.ar/f1/mari-boya-conto-como-fue-su-primer-test-con-aston-martin/": {
       "account": "f1",
@@ -29,7 +33,9 @@
       "dueAt": "2026-12-27T05:43:47.561Z",
       "mode": "shareNow",
       "bufferPostId": "6b30a5933b7750b7ea5144c6",
-      "createdAt": "2026-12-27T05:43:48.684Z"
+      "createdAt": "2026-12-27T05:43:48.684Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2137061864248856949",
+      "sentAt": "2026-12-27T05:43:47.940Z"
     },
     "https://ranasports.com.ar/futbol/independiente-confirmo-el-cuerpo-tecnico-completo-de-gustavo-alvarez/": {
       "account": "main",
@@ -39,7 +45,9 @@
       "dueAt": "2026-12-27T05:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30a199c0bef71c6911c96b",
-      "createdAt": "2026-12-27T05:26:49.154Z"
+      "createdAt": "2026-12-27T05:26:49.154Z",
+      "externalLink": "https://x.com/768913759301754880/status/2137063434881536082",
+      "sentAt": "2026-12-27T05:50:02.444Z"
     },
     "https://ranasports.com.ar/futbol/la-reserva-de-independiente-arrancaria-la-pretemporada-el-4-de-enero/": {
       "account": "main",
@@ -2912,6 +2920,26 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/sport-boys/lucas-pratto-firmo-con-sport-boys-y-jugara-por-primera-vez-en-peru/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/sport-boys/lucas-pratto-firmo-con-sport-boys-y-jugara-por-primera-vez-en-peru/",
+      "title": "LUCAS PRATTO FIRMÓ CON SPORT BOYS Y JUGARÁ POR PRIMERA VEZ EN PERÚ",
+      "articleDate": "2026-12-26T16:19:00.000Z",
+      "dueAt": "2026-12-27T08:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b30ac217c55a0d3257db4d0",
+      "createdAt": "2026-12-27T06:11:45.583Z"
+    },
+    "https://ranasports.com.ar/river/river-lidero-el-ranking-mundial-de-asistencia-por-cuarto-ano-consecutivo/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/river/river-lidero-el-ranking-mundial-de-asistencia-por-cuarto-ano-consecutivo/",
+      "title": "RIVER LIDERÓ EL RANKING MUNDIAL DE ASISTENCIA POR CUARTO AÑO CONSECUTIVO",
+      "articleDate": "2026-12-26T15:11:00.000Z",
+      "dueAt": "2026-12-27T08:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b30ac213b7750b7ea53c8b3",
+      "createdAt": "2026-12-27T06:11:45.251Z"
+    },
     "https://ranasports.com.ar/racing/racing-prepara-una-segunda-oferta-por-alexis-cuello/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/racing/racing-prepara-una-segunda-oferta-por-alexis-cuello/",
@@ -2990,7 +3018,9 @@
       "dueAt": "2026-12-27T06:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30a1997c55a0d3257a1384",
-      "createdAt": "2026-12-27T05:26:49.897Z"
+      "createdAt": "2026-12-27T05:26:49.897Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137065959554777408",
+      "sentAt": "2026-12-27T06:00:04.325Z"
     },
     "https://ranasports.com.ar/estudiantes-de-la-plata/el-prestamo-de-santiago-arzamendia-a-libertad-quedo-pendiente-de-la-revision-medica/": {
       "account": "sports",
@@ -3000,7 +3030,9 @@
       "dueAt": "2026-12-27T05:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30a19908ffecf39ec86ed0",
-      "createdAt": "2026-12-27T05:26:49.655Z"
+      "createdAt": "2026-12-27T05:26:49.655Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137062187243848120",
+      "sentAt": "2026-12-27T05:45:04.926Z"
     },
     "https://ranasports.com.ar/basquet/gilgeous-alexander-supero-a-kevin-durant-en-un-record-de-oklahoma-city/": {
       "account": "sports",
