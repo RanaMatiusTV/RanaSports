@@ -1,6 +1,36 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/independiente-confirmo-el-cuerpo-tecnico-completo-de-gustavo-alvarez/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-confirmo-el-cuerpo-tecnico-completo-de-gustavo-alvarez/",
+      "title": "INDEPENDIENTE CONFIRMÓ EL CUERPO TÉCNICO COMPLETO DE GUSTAVO ÁLVAREZ",
+      "articleDate": "2026-12-26T22:50:00.000Z",
+      "dueAt": "2026-12-27T05:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b30a199c0bef71c6911c96b",
+      "createdAt": "2026-12-27T05:26:49.154Z"
+    },
+    "https://ranasports.com.ar/futbol/la-reserva-de-independiente-arrancaria-la-pretemporada-el-4-de-enero/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/la-reserva-de-independiente-arrancaria-la-pretemporada-el-4-de-enero/",
+      "title": "LA RESERVA DE INDEPENDIENTE ARRANCARÍA LA PRETEMPORADA EL 4 DE ENERO",
+      "articleDate": "2026-12-26T20:35:00.000Z",
+      "dueAt": "2026-12-27T05:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b30a1987c55a0d3257a12b9",
+      "createdAt": "2026-12-27T05:26:48.972Z"
+    },
+    "https://ranasports.com.ar/futbol/los-cuatro-juveniles-que-alvarez-cito-a-la-pretemporada-de-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/los-cuatro-juveniles-que-alvarez-cito-a-la-pretemporada-de-independiente/",
+      "title": "LOS CUATRO JUVENILES QUE ÁLVAREZ CITÓ A LA PRETEMPORADA DE INDEPENDIENTE",
+      "articleDate": "2026-12-26T19:11:00.000Z",
+      "dueAt": "2026-12-27T05:26:47.693Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b30a197c0bef71c6911c96a",
+      "createdAt": "2026-12-27T05:26:48.779Z"
+    },
     "https://ranasports.com.ar/futbol/independiente-debe-definir-el-futuro-de-16-futbolistas-que-terminan-sus-prestamos/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-debe-definir-el-futuro-de-16-futbolistas-que-terminan-sus-prestamos/",
@@ -2848,6 +2878,96 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/un-autogol-insolito-abrio-el-triunfo-del-aston-villa-de-buendia-ante-leeds/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/un-autogol-insolito-abrio-el-triunfo-del-aston-villa-de-buendia-ante-leeds/",
+      "title": "UN AUTOGOL INSÓLITO ABRIÓ EL TRIUNFO DEL ASTON VILLA DE BUENDÍA ANTE LEEDS",
+      "articleDate": "2026-12-26T16:02:00.000Z",
+      "dueAt": "2026-12-27T07:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b30a19b6a8dfd2bf78b19d3",
+      "createdAt": "2026-12-27T05:26:51.466Z"
+    },
+    "https://ranasports.com.ar/ferro/informan-que-ferro-acordo-la-llegada-de-matias-esquivel-desde-el-futbol-europeo/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/ferro/informan-que-ferro-acordo-la-llegada-de-matias-esquivel-desde-el-futbol-europeo/",
+      "title": "FERRO ACORDÓ LA LLEGADA DE MATÍAS ESQUIVEL DESDE EL FÚTBOL EUROPEO",
+      "articleDate": "2026-12-26T14:42:00.000Z",
+      "dueAt": "2026-12-27T07:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b30a19b6a8dfd2bf78b19bc",
+      "createdAt": "2026-12-27T05:26:51.213Z"
+    },
+    "https://ranasports.com.ar/judo/el-psg-reconocio-a-su-judoca-dayyan-boulemtafes-por-rescatar-a-dos-esquiadores/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/judo/el-psg-reconocio-a-su-judoca-dayyan-boulemtafes-por-rescatar-a-dos-esquiadores/",
+      "title": "EL PSG RECONOCIÓ A SU JUDOCA DAYYAN BOULEMTAFES POR RESCATAR A DOS ESQUIADORES",
+      "articleDate": "2026-12-26T14:16:00.000Z",
+      "dueAt": "2026-12-27T07:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b30a19a37f76de5f0c6b613",
+      "createdAt": "2026-12-27T05:26:50.909Z"
+    },
+    "https://ranasports.com.ar/union-de-santa-fe/union-incorporo-a-bautista-goitia-juvenil-de-river/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/union-de-santa-fe/union-incorporo-a-bautista-goitia-juvenil-de-river/",
+      "title": "UNIÓN INCORPORÓ A BAUTISTA GOITÍA, JUVENIL DE RIVER",
+      "articleDate": "2026-12-26T13:23:00.000Z",
+      "dueAt": "2026-12-27T06:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b30a19a37f76de5f0c6b612",
+      "createdAt": "2026-12-27T05:26:50.678Z"
+    },
+    "https://ranasports.com.ar/racing/informan-que-racing-aviso-a-atletico-tucuman-que-repescara-a-ignacio-galvan/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/racing/informan-que-racing-aviso-a-atletico-tucuman-que-repescara-a-ignacio-galvan/",
+      "title": "RACING AVISÓ A ATLÉTICO TUCUMÁN QUE BUSCA REPESCAR A IGNACIO GALVÁN",
+      "articleDate": "2026-12-26T13:21:00.000Z",
+      "dueAt": "2026-12-27T06:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b30a19a6a8dfd2bf78b1997",
+      "createdAt": "2026-12-27T05:26:50.457Z"
+    },
+    "https://ranasports.com.ar/mma/dustin-poirier-conto-que-sufrio-secuelas-neurologicas-tras-su-carrera-en-ufc/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/mma/dustin-poirier-conto-que-sufrio-secuelas-neurologicas-tras-su-carrera-en-ufc/",
+      "title": "DUSTIN POIRIER CONTÓ QUE SUFRIÓ SECUELAS NEUROLÓGICAS TRAS SU CARRERA EN UFC",
+      "articleDate": "2026-12-26T12:31:00.000Z",
+      "dueAt": "2026-12-27T06:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b30a19a08ffecf39ec86ed1",
+      "createdAt": "2026-12-27T05:26:50.180Z"
+    },
+    "https://ranasports.com.ar/racing/racing-espera-cobrar-el-40-del-pase-de-maximiliano-romero-tras-su-llegada-a-leon/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/racing/racing-espera-cobrar-el-40-del-pase-de-maximiliano-romero-tras-su-llegada-a-leon/",
+      "title": "RACING ESPERA COBRAR EL 40% DEL PASE DE MAXIMILIANO ROMERO TRAS SU LLEGADA A LEÓN",
+      "articleDate": "2026-12-26T11:47:00.000Z",
+      "dueAt": "2026-12-27T06:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b30a1997c55a0d3257a1384",
+      "createdAt": "2026-12-27T05:26:49.897Z"
+    },
+    "https://ranasports.com.ar/estudiantes-de-la-plata/el-prestamo-de-santiago-arzamendia-a-libertad-quedo-pendiente-de-la-revision-medica/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/estudiantes-de-la-plata/el-prestamo-de-santiago-arzamendia-a-libertad-quedo-pendiente-de-la-revision-medica/",
+      "title": "EL PRÉSTAMO DE SANTIAGO ARZAMENDIA A LIBERTAD QUEDÓ PENDIENTE DE LA REVISIÓN MÉDICA",
+      "articleDate": "2026-12-26T05:27:00.000Z",
+      "dueAt": "2026-12-27T05:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b30a19908ffecf39ec86ed0",
+      "createdAt": "2026-12-27T05:26:49.655Z"
+    },
+    "https://ranasports.com.ar/basquet/gilgeous-alexander-supero-a-kevin-durant-en-un-record-de-oklahoma-city/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/basquet/gilgeous-alexander-supero-a-kevin-durant-en-un-record-de-oklahoma-city/",
+      "title": "GILGEOUS-ALEXANDER SUPERÓ A KEVIN DURANT EN UN RÉCORD DE OKLAHOMA CITY",
+      "articleDate": "2026-12-26T05:25:00.000Z",
+      "dueAt": "2026-12-27T05:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b30a1993b7750b7ea5014b8",
+      "createdAt": "2026-12-27T05:26:49.404Z"
+    },
     "https://ranasports.com.ar/basquet/jokic-logro-su-tercer-triple-doble-de-navidad-y-quedo-segundo-en-el-registro-historico/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/basquet/jokic-logro-su-tercer-triple-doble-de-navidad-y-quedo-segundo-en-el-registro-historico/",
@@ -2856,7 +2976,9 @@
       "dueAt": "2026-12-27T04:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b307936b240e18b87377067",
-      "createdAt": "2026-12-27T02:34:30.296Z"
+      "createdAt": "2026-12-27T02:34:30.296Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137042039644537316",
+      "sentAt": "2026-12-27T04:25:01.508Z"
     },
     "https://ranasports.com.ar/nfl/seattle-vencio-a-los-rams-y-se-afirmo-en-el-ultimo-puesto-de-playoffs-de-la-nfc/": {
       "account": "sports",
@@ -2866,7 +2988,9 @@
       "dueAt": "2026-12-27T04:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30793537f76de5f0bac97e",
-      "createdAt": "2026-12-27T02:34:30.044Z"
+      "createdAt": "2026-12-27T02:34:30.044Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137038263743361450",
+      "sentAt": "2026-12-27T04:10:01.156Z"
     },
     "https://ranasports.com.ar/river/river-traslada-los-entrenamientos-de-primera-al-predio-cantilo/": {
       "account": "sports",
@@ -2876,7 +3000,9 @@
       "dueAt": "2026-12-27T03:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3079356a8dfd2bf77edd0d",
-      "createdAt": "2026-12-27T02:34:29.839Z"
+      "createdAt": "2026-12-27T02:34:29.839Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137034487598834027",
+      "sentAt": "2026-12-27T03:55:00.827Z"
     },
     "https://ranasports.com.ar/nfl/dj-moore-volvio-tras-lastimarse-y-le-dio-el-triunfo-a-buffalo-ante-denver/": {
       "account": "sports",
@@ -2886,7 +3012,9 @@
       "dueAt": "2026-12-27T03:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30793537f76de5f0bac97b",
-      "createdAt": "2026-12-27T02:34:29.613Z"
+      "createdAt": "2026-12-27T02:34:29.613Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137030733495501284",
+      "sentAt": "2026-12-27T03:40:05.784Z"
     },
     "https://ranasports.com.ar/godoy-cruz/informan-un-acuerdo-de-palabra-entre-godoy-cruz-y-eldense-por-martin-pino/": {
       "account": "sports",
@@ -2896,7 +3024,9 @@
       "dueAt": "2026-12-27T03:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30793508ffecf39ebc3e39",
-      "createdAt": "2026-12-27T02:34:29.393Z"
+      "createdAt": "2026-12-27T02:34:29.393Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137026946357670068",
+      "sentAt": "2026-12-27T03:25:02.937Z"
     },
     "https://ranasports.com.ar/basquet/lebron-y-bronny-james-protagonizaron-el-primer-duelo-entre-padre-e-hijo-en-la-nba/": {
       "account": "sports",
@@ -2906,7 +3036,9 @@
       "dueAt": "2026-12-27T03:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3079353b7750b7ea4418f6",
-      "createdAt": "2026-12-27T02:34:29.172Z"
+      "createdAt": "2026-12-27T02:34:29.172Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137023179692327336",
+      "sentAt": "2026-12-27T03:10:04.859Z"
     },
     "https://ranasports.com.ar/ferrocarril-midland/midland-presento-a-agustin-stancato-como-su-octavo-refuerzo/": {
       "account": "sports",
@@ -2916,7 +3048,9 @@
       "dueAt": "2026-12-27T02:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b307934e8ca6160c7118519",
-      "createdAt": "2026-12-27T02:34:28.971Z"
+      "createdAt": "2026-12-27T02:34:28.971Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137019389153046535",
+      "sentAt": "2026-12-27T02:55:01.107Z"
     },
     "https://ranasports.com.ar/futbol/el-reino-unido-anuncio-que-prohibira-los-patrocinios-de-casas-de-apuestas-sin-licencia/": {
       "account": "sports",
@@ -2926,7 +3060,9 @@
       "dueAt": "2026-12-27T02:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b30793408ffecf39ebc3e38",
-      "createdAt": "2026-12-27T02:34:28.781Z"
+      "createdAt": "2026-12-27T02:34:28.781Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137015635863306468",
+      "sentAt": "2026-12-27T02:40:06.228Z"
     },
     "https://ranasports.com.ar/boca/leandro-paredes-limito-los-comentarios-de-su-publicacion-por-el-olimpia-de-oro/": {
       "account": "sports",
