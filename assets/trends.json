@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-27T08:47:50.532Z",
+  "updatedAt": "2026-12-27T16:08:50.828Z",
   "trends": [
     {
-      "query": "bel powley",
-      "startedAt": "2026-12-27T04:50:00.000Z",
+      "query": "manchester united - nottingham forest",
+      "startedAt": "2026-12-27T15:40:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "2025",
+      "startedAt": "2026-12-27T15:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "donald trump cuba",
-      "startedAt": "2026-12-27T04:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "clippers - grizzlies",
-      "startedAt": "2026-12-27T03:30:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "la nación",
-      "startedAt": "2026-12-27T02:30:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "johnny galecki",
-      "startedAt": "2026-12-27T02:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "2027",
-      "startedAt": "2026-12-27T02:00:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "diciembre",
-      "startedAt": "2026-12-27T01:50:00.000Z",
+      "query": "enzo francescoli",
+      "startedAt": "2026-12-27T15:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "noticia",
-      "startedAt": "2026-12-27T01:30:00.000Z",
+      "query": "al-nassr - al wasl",
+      "startedAt": "2026-12-27T15:10:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "golpe de estado",
+      "startedAt": "2026-12-27T14:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "anderlecht",
+      "startedAt": "2026-12-27T14:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "chelsea",
+      "startedAt": "2026-12-27T14:00:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "san miguel de tucumán",
+      "startedAt": "2026-12-27T14:00:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "estafa",
+      "startedAt": "2026-12-27T13:40:00.000Z",
       "volume": 1000
     },
     {
-      "query": "mavericks - suns",
-      "startedAt": "2026-12-27T01:20:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "pablo moyano",
-      "startedAt": "2026-12-27T01:20:00.000Z",
-      "volume": 500
+      "query": "hilary swank",
+      "startedAt": "2026-12-27T13:40:00.000Z",
+      "volume": 100
     }
   ]
 }
