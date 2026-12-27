@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-26T22:46:48.439Z",
+  "updatedAt": "2026-12-27T01:57:34.845Z",
   "trends": [
     {
-      "query": "buque de guerra",
-      "startedAt": "2026-12-26T22:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "río paraguay",
-      "startedAt": "2026-12-26T22:20:00.000Z",
+      "query": "noticia",
+      "startedAt": "2026-12-27T01:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "jazz - pacers",
-      "startedAt": "2026-12-26T22:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "macaulay culkin",
-      "startedAt": "2026-12-26T22:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "erling haaland",
-      "startedAt": "2026-12-26T22:00:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "dólar hoy",
-      "startedAt": "2026-12-26T22:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "goleador",
-      "startedAt": "2026-12-26T21:40:00.000Z",
+      "query": "poceada chaqueña",
+      "startedAt": "2026-12-27T01:20:00.000Z",
       "volume": 1000
     },
     {
-      "query": "ruta nacional 34",
-      "startedAt": "2026-12-26T21:30:00.000Z",
+      "query": "mavericks - suns",
+      "startedAt": "2026-12-27T01:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "city",
-      "startedAt": "2026-12-26T21:20:00.000Z",
-      "volume": 2000
+      "query": "pablo moyano",
+      "startedAt": "2026-12-27T01:20:00.000Z",
+      "volume": 200
     },
     {
-      "query": "scott eastwood",
-      "startedAt": "2026-12-26T21:10:00.000Z",
+      "query": "reglamento",
+      "startedAt": "2026-12-27T01:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "bulls - pistons",
+      "startedAt": "2026-12-27T00:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "alerta roja tormentas",
+      "startedAt": "2026-12-27T00:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "emilia mernes",
+      "startedAt": "2026-12-27T00:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "recoleta",
+      "startedAt": "2026-12-27T00:10:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "magic - raptors",
+      "startedAt": "2026-12-27T00:10:00.000Z",
       "volume": 200
     }
   ]
