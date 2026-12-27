@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-27T16:08:50.828Z",
+  "updatedAt": "2026-12-27T20:39:18.548Z",
   "trends": [
     {
-      "query": "manchester united - nottingham forest",
-      "startedAt": "2026-12-27T15:40:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "2025",
-      "startedAt": "2026-12-27T15:20:00.000Z",
+      "query": "aerolíneas argentinas",
+      "startedAt": "2026-12-27T20:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "enzo francescoli",
-      "startedAt": "2026-12-27T15:20:00.000Z",
+      "query": "rockets - thunder",
+      "startedAt": "2026-12-27T20:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "martín demichelis",
+      "startedAt": "2026-12-27T19:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "lily collins",
+      "startedAt": "2026-12-27T19:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "al-nassr - al wasl",
-      "startedAt": "2026-12-27T15:10:00.000Z",
-      "volume": 2000
+      "query": "six kings slam",
+      "startedAt": "2026-12-27T19:30:00.000Z",
+      "volume": 100
     },
     {
-      "query": "golpe de estado",
-      "startedAt": "2026-12-27T14:20:00.000Z",
-      "volume": 200
+      "query": "meteored",
+      "startedAt": "2026-12-27T19:00:00.000Z",
+      "volume": 5000
     },
     {
-      "query": "anderlecht",
-      "startedAt": "2026-12-27T14:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "chelsea",
-      "startedAt": "2026-12-27T14:00:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "san miguel de tucumán",
-      "startedAt": "2026-12-27T14:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "estafa",
-      "startedAt": "2026-12-27T13:40:00.000Z",
+      "query": "club sport emelec",
+      "startedAt": "2026-12-27T18:30:00.000Z",
       "volume": 1000
     },
     {
-      "query": "hilary swank",
-      "startedAt": "2026-12-27T13:40:00.000Z",
+      "query": "lisandro martínez",
+      "startedAt": "2026-12-27T18:20:00.000Z",
       "volume": 100
+    },
+    {
+      "query": "posiciones de premier league",
+      "startedAt": "2026-12-27T18:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "crystal palace - arsenal",
+      "startedAt": "2026-12-27T18:10:00.000Z",
+      "volume": 20000
     }
   ]
 }
