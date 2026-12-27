@@ -4451,7 +4451,7 @@
         },
         {
           "title": "Futsal masculino · Primera",
-          "description": "Plantel oficial de inicio de temporada (03/02/2026), con movimientos informados durante el año. No es el plantel confirmado para 2027.",
+          "description": "Nómina oficial de inicio de temporada (03/02/2026), con movimientos informados durante el año y bajas oficiales de diciembre. Los jugadores con salida confirmada se conservan identificados en rojo. No es el plantel definitivo para 2027.",
           "people": [
             {
               "name": "Enzo Zorrilla",
@@ -4464,12 +4464,28 @@
               "transfer": "outgoing"
             },
             {
+              "name": "Guido Consoni",
+              "role": "Arquero",
+              "bio": {
+                "birth": "1990-04-09",
+                "source": "https://clubaindependiente.com.ar/futbol/futsal/noticias/1775486818_goleo-y-se-llevo-el-clasico"
+              },
+              "status": "Salida confirmada por el club · 18/12/2026",
+              "transfer": "outgoing",
+              "statusSource": "https://x.com/futsalcai/status/2133940732712898781",
+              "note": "No continuará en la temporada 2027."
+            },
+            {
               "name": "Alejandro Aunchayna",
               "role": "Cierre"
             },
             {
               "name": "Facundo Bonari",
-              "role": "Cierre"
+              "role": "Cierre",
+              "status": "Salida confirmada por el club · 16/12/2026",
+              "transfer": "outgoing",
+              "statusSource": "https://x.com/futsalcai/status/2133213423433662654",
+              "note": "No continuará en la temporada 2027."
             },
             {
               "name": "Martín Giménez",
@@ -4485,7 +4501,11 @@
             },
             {
               "name": "Facundo Gassmann",
-              "role": "Ala"
+              "role": "Ala",
+              "status": "Salida confirmada por el club · 16/12/2026",
+              "transfer": "outgoing",
+              "statusSource": "https://x.com/futsalcai/status/2133251826229424270",
+              "note": "No continuará en la temporada 2027."
             },
             {
               "name": "Mateo Flores Iengo",
@@ -4497,7 +4517,11 @@
             },
             {
               "name": "Gonzalo Alarcón",
-              "role": "Ala"
+              "role": "Ala",
+              "status": "Salida confirmada por el club · 17/12/2026",
+              "transfer": "outgoing",
+              "statusSource": "https://x.com/futsalcai/status/2133585954900234694",
+              "note": "No continuará en la temporada 2027."
             },
             {
               "name": "Santino Paganini",
@@ -4505,7 +4529,11 @@
             },
             {
               "name": "Oscar Fernández",
-              "role": "Pívot"
+              "role": "Pívot",
+              "status": "Salida confirmada por el club · 22/12/2026",
+              "transfer": "outgoing",
+              "statusSource": "https://x.com/futsalcai/status/2135436811950342149",
+              "note": "No continuará en la temporada 2027."
             },
             {
               "name": "Tomás Fernández",
@@ -4538,7 +4566,29 @@
             }
           ],
           "discipline": "Futsal",
-          "category": "Masculino · Primera"
+          "category": "Masculino · Primera",
+          "sources": [
+            {
+              "label": "Facundo Bonari · salida oficial 16/12/2026",
+              "url": "https://x.com/futsalcai/status/2133213423433662654"
+            },
+            {
+              "label": "Facundo Gassmann · salida oficial 16/12/2026",
+              "url": "https://x.com/futsalcai/status/2133251826229424270"
+            },
+            {
+              "label": "Gonzalo Alarcón · salida oficial 17/12/2026",
+              "url": "https://x.com/futsalcai/status/2133585954900234694"
+            },
+            {
+              "label": "Guido Consoni · salida oficial 18/12/2026",
+              "url": "https://x.com/futsalcai/status/2133940732712898781"
+            },
+            {
+              "label": "Oscar Fernández · salida oficial 22/12/2026",
+              "url": "https://x.com/futsalcai/status/2135436811950342149"
+            }
+          ]
         },
         {
           "title": "Básquet masculino · Liga Metro",
