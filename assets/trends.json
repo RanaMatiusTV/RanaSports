@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-28T00:16:58.911Z",
+  "updatedAt": "2026-12-28T06:49:00.295Z",
   "trends": [
     {
-      "query": "corrientes",
-      "startedAt": "2026-12-27T23:50:00.000Z",
+      "query": "milei",
+      "startedAt": "2026-12-28T04:10:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "marta fort",
+      "startedAt": "2026-12-28T03:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "tsunami meteorológico brasil",
+      "startedAt": "2026-12-28T03:20:00.000Z",
       "volume": 500
     },
     {
-      "query": "nora colosimo",
-      "startedAt": "2026-12-27T23:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "28 de diciembre",
-      "startedAt": "2026-12-27T23:50:00.000Z",
+      "query": "imanol machuca",
+      "startedAt": "2026-12-28T03:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "spurs - hawks",
-      "startedAt": "2026-12-27T23:40:00.000Z",
+      "query": "cuando es el dia de los inocentes",
+      "startedAt": "2026-12-28T03:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "heat - hornets",
-      "startedAt": "2026-12-27T23:30:00.000Z",
-      "volume": 200
+      "query": "gaspi",
+      "startedAt": "2026-12-28T03:00:00.000Z",
+      "volume": 1000
     },
     {
-      "query": "cavaliers - wizards",
-      "startedAt": "2026-12-27T23:30:00.000Z",
-      "volume": 100
+      "query": "mendoza",
+      "startedAt": "2026-12-28T02:30:00.000Z",
+      "volume": 1000
     },
     {
-      "query": "río de janeiro",
-      "startedAt": "2026-12-27T23:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "funcionario público",
-      "startedAt": "2026-12-27T23:10:00.000Z",
+      "query": "clippers - 76ers",
+      "startedAt": "2026-12-28T02:30:00.000Z",
       "volume": 500
     },
     {
-      "query": "jonatan gómez",
-      "startedAt": "2026-12-27T23:10:00.000Z",
-      "volume": 200
+      "query": "lucas blondel",
+      "startedAt": "2026-12-28T02:20:00.000Z",
+      "volume": 100
     },
     {
-      "query": "deportivo riestra",
-      "startedAt": "2026-12-27T23:10:00.000Z",
+      "query": "corrupción",
+      "startedAt": "2026-12-28T02:10:00.000Z",
       "volume": 100
     }
   ]
