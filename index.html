@@ -389,7 +389,7 @@
       if(person.loanClubStatus){const detail=add(ident,'div','rrpl-loan-status',person.loanClubStatus);const statusURL=sourceURL(person.loanClubStatusSource);if(statusURL){detail.append(document.createTextNode(' · '));const link=add(detail,'a',null,'Fuente');link.href=statusURL;link.target='_blank';link.rel='noopener noreferrer';}}
      }
      renderBioStats(ident,person);
-     if(person.playerInfo||person.marketValue)renderMarket(ident,person);
+     if(person.playerInfo||person.marketValue||person.marketValueChecked||person.externalTarget)renderMarket(ident,person);
      if(person.contract||person.playerInfo){
       const contract=add(ident,'span','rrpl-contract');
       const label=add(contract,'strong',null,'Vínculo: ');
@@ -533,6 +533,10 @@
   })}))};
   marketList.replaceChildren();
   add(marketList,'h3',null,'Posibles incorporaciones');
+  if(Number.isFinite(marketExchange?.eurToUsd)&&marketExchange.eurToUsd>0){
+   const note=add(marketList,'p','rrpl-sub-note','Valores de mercado estimados del pase completo, no precios de transferencia ni salarios. Conversión orientativa a dólares: 1 EUR = '+marketExchange.eurToUsd.toLocaleString('es-AR',{maximumFractionDigits:4})+' USD al '+formatMarketDate(marketExchange.date)+' · ');
+   const url=sourceURL(marketExchange.source);if(url){const a=add(note,'a',null,'BCE');a.href=url;a.target='_blank';a.rel='noopener noreferrer';}
+  }
   const targetList=[...targets.values()];
   if(targetList.length){renderPeople(marketList,targetList);renderSources(marketList,targetList.map(p=>({label:p.name,url:p.statusSource})));}else add(marketList,'p',null,'No hay posibles incorporaciones registradas por el momento.');
   exchangeNote.replaceChildren();
@@ -617,7 +621,7 @@
   const status=add(contents,'p','rrpl-loading','Cargando los listados…');
   status.setAttribute('role','status');
   try{
-   const r=await fetch('/assets/plantel-data.json?v=20261228-loan-clubs',{cache:'no-store'});
+   const r=await fetch('/assets/plantel-data.json?v=20261228-market-values',{cache:'no-store'});
    if(!r.ok)throw new Error(String(r.status));
    render(await r.json());loaded=true;
   }catch{

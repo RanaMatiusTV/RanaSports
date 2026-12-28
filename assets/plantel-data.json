@@ -11238,7 +11238,15 @@
       "statusSource": "https://noticiasargentinas.com/deportes/independiente-se-metio-en-la-disputa-por-agustin-marchesin_a6b31c6f3030377e86abd0f14",
       "photo": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b31c6f3030377e86abd0f14/facebook?v=f59cc1444cf1ac138d9ec9ad708b77a6&s=74c10fc1c9fd18090ff75a2931e7373f",
       "photoSource": "https://noticiasargentinas.com/deportes/independiente-se-metio-en-la-disputa-por-agustin-marchesin_a6b31c6f3030377e86abd0f14",
-      "externalTarget": true
+      "externalTarget": true,
+      "marketValue": {
+        "amount": 350000,
+        "currency": "EUR",
+        "date": "2026-12-14",
+        "source": "https://www.transfermarkt.com.ar/agustin-marchesin/profil/spieler/54534",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 54534
+      }
     },
     {
       "name": "Nicolás Tripichio",
@@ -11249,7 +11257,15 @@
       "statusSource": "https://elintransigente.com/2026/12/26/independiente-abrio-conversaciones-san-lorenzo-refuerzo/",
       "photo": "https://pbs.twimg.com/media/HaQ4wuUW8AA_DZV?format=jpg&name=large",
       "photoSource": "https://www.tycsports.com/san-lorenzo/san-lorenzo-casos-cuello-farias-tripichio-chances-de-que-se-vayan-id776315.html",
-      "externalTarget": true
+      "externalTarget": true,
+      "marketValue": {
+        "amount": 2000000,
+        "currency": "EUR",
+        "date": "2026-12-14",
+        "source": "https://www.transfermarkt.com.ar/nicolas-tripichio/profil/spieler/275614",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 275614
+      }
     },
     {
       "name": "Alexis Cuello",
@@ -11260,7 +11276,15 @@
       "statusSource": "https://www.tycsports.com/san-lorenzo/san-lorenzo-casos-cuello-farias-tripichio-chances-de-que-se-vayan-id776315.html",
       "photo": "https://ranasports.com.ar/assets/img/cuello-san-lorenzo.webp",
       "photoSource": "https://www.tycsports.com/san-lorenzo/san-lorenzo-casos-cuello-farias-tripichio-chances-de-que-se-vayan-id776315.html",
-      "externalTarget": true
+      "externalTarget": true,
+      "marketValue": {
+        "amount": 4000000,
+        "currency": "EUR",
+        "date": "2026-12-14",
+        "source": "https://www.transfermarkt.com.ar/alexis-cuello/profil/spieler/636783",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 636783
+      }
     },
     {
       "name": "Nicolás Tagliafico",
@@ -11271,7 +11295,15 @@
       "statusSource": "https://tn.com.ar/deportes/futbol/2026/12/22/el-presidente-de-independiente-hablo-de-los-rumores-sobre-la-posible-llegada-de-mauro-icardi-y-confirmo-la-salida-de-una-figura/",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Tagliafico_with_Lyon_in_2022.png?download=1",
       "photoSource": "https://lapaginamillonaria.com/mercado-de-pases/river-avanzo-en-silencio-por-nicolas-tagliafico-y-podria-ser-el-primer-refuerzo-para-2027-los-detalles",
-      "externalTarget": true
+      "externalTarget": true,
+      "marketValue": {
+        "amount": 3000000,
+        "currency": "EUR",
+        "date": "2026-12-08",
+        "source": "https://www.transfermarkt.com.ar/nicolas-tagliafico/profil/spieler/131225",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 131225
+      }
     },
     {
       "name": "Sergio Barreto",
@@ -11282,7 +11314,15 @@
       "statusSource": "https://www.dobleamarilla.com.ar/liga-/no-es-tagliafico--el-defensor-que-intentara-repatriar-independiente-en-2027_a6b26f82c2c26f03a7c62cc8f",
       "photo": "https://cdn-cubimetrix.sfo3.cdn.digitaloceanspaces.com/uploads/2026/08/766662206_1804463007704135_7474027090567288048_n-768x512.jpg",
       "photoSource": "https://criteriohidalgo.com/la-copa/pachuca-reportan-que-sergio-barreto-aparece-nuevamente-en-el-radar-de-independiente",
-      "externalTarget": true
+      "externalTarget": true,
+      "marketValue": {
+        "amount": 3000000,
+        "currency": "EUR",
+        "date": "2026-05-20",
+        "source": "https://www.transfermarkt.com.ar/sergio-barreto/profil/spieler/556047",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 556047
+      }
     },
     {
       "name": "Alan Franco (Argentina)",
@@ -11293,7 +11333,15 @@
       "statusSource": "https://elintransigente.com/2026/12/26/independiente-acelera-mercado-pases-va-buscar-cuatro-refuerzos/",
       "photo": "https://cdn.saopaulofc.net/2026/07/190526_a_franco_012-jpg-1600x466.jpeg",
       "photoSource": "https://www.saopaulofc.net/sao-paulo-empresta-alan-franco-ao-tigres-mex/",
-      "externalTarget": true
+      "externalTarget": true,
+      "marketValue": {
+        "amount": 4000000,
+        "currency": "EUR",
+        "date": "2026-05-26",
+        "source": "https://www.transfermarkt.com.ar/alan-franco/profil/spieler/503343",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 503343
+      }
     },
     {
       "name": "Alan Franco (Ecuador)",
@@ -11304,7 +11352,15 @@
       "statusSource": "https://bolavip.com/futbol-ecuador/alan-franco-dejaria-brasil-para-dar-el-salto-a-un-gigante-de-argentina",
       "photo": "https://media.bolavip.com/wp-content/uploads/sites/26/2026/12/25173927/Alan-Franco-740x416.webp",
       "photoSource": "https://bolavip.com/futbol-ecuador/alan-franco-dejaria-brasil-para-dar-el-salto-a-un-gigante-de-argentina",
-      "externalTarget": true
+      "externalTarget": true,
+      "marketValue": {
+        "amount": 4000000,
+        "currency": "EUR",
+        "date": "2026-12-09",
+        "source": "https://www.transfermarkt.com.ar/alan-franco/profil/spieler/400960",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 400960
+      }
     },
     {
       "name": "Lucas Blondel",
@@ -11315,7 +11371,15 @@
       "statusSource": "https://bolavip.com/ar/boca/lucas-blondel-debe-volver-a-boca-y-hablo-de-su-futuro-del-club-no-me-han-comunicado-nada",
       "photo": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/09121233/Lucas-Blondel-1200x740.webp",
       "photoSource": "https://bolavip.com/ar/boca/lucas-blondel-debe-volver-a-boca-y-hablo-de-su-futuro-del-club-no-me-han-comunicado-nada",
-      "externalTarget": true
+      "externalTarget": true,
+      "marketValue": {
+        "amount": 1700000,
+        "currency": "EUR",
+        "date": "2026-12-14",
+        "source": "https://www.transfermarkt.com.ar/lucas-blondel/profil/spieler/503348",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 503348
+      }
     },
     {
       "name": "Cristian Tarragona",
@@ -11326,7 +11390,15 @@
       "statusSource": "https://www.airedesantafe.com.ar/deportes/mientras-negocia-union-cristian-tarragona-habria-sido-ofrecido-un-grande-del-futbol-argentino-n680515",
       "photo": "https://media.airedesantafe.com.ar/p/db22761f5eb1d878de8c04eaeb87b1a1/adjuntos/268/imagenes/003/945/0003945710/1200x0/smart/cristian-tarragona-gol-union-talleres.jpg",
       "photoSource": "https://www.airedesantafe.com.ar/deportes/mientras-negocia-union-cristian-tarragona-habria-sido-ofrecido-un-grande-del-futbol-argentino-n680515",
-      "externalTarget": true
+      "externalTarget": true,
+      "marketValue": {
+        "amount": 200000,
+        "currency": "EUR",
+        "date": "2026-12-14",
+        "source": "https://www.transfermarkt.com.ar/cristian-tarragona/profil/spieler/422698",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 422698
+      }
     },
     {
       "name": "Alan Cantero",
@@ -11337,7 +11409,15 @@
       "statusSource": "https://www.infobae.com/peru/deportes/2026/12/27/mr-peet-revelo-que-falta-para-que-alianza-lima-fiche-a-defensa-de-independiente-pablo-guede-ya-manifesto-su-gusto-por-el-jugador/",
       "photo": "https://media.bolavip.com/wp-content/uploads/sites/25/2026/12/27102946/Alan-Cantero-saldria-a-Independiente-740x416.webp",
       "photoSource": "https://bolavip.com/pe/alianza-lima/gigante-sudamericano-gusta-de-alan-cantero-esto-serviria-para-fichar-al-crack-que-quiere-pablo-guede",
-      "externalTarget": true
+      "externalTarget": true,
+      "marketValue": {
+        "amount": 700000,
+        "currency": "EUR",
+        "date": "2026-11-17",
+        "source": "https://www.transfermarkt.com.ar/alan-cantero/profil/spieler/836494",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 836494
+      }
     },
     {
       "name": "Felipe Loyola",
@@ -11348,7 +11428,15 @@
       "statusSource": "https://www.tvn.cl/deportes/futbol-internacional/ninguna-posibilidad-el-primer-reves-de-gustavo-alvarez-en-independiente-",
       "photo": "https://www.tvn.cl/tvn/site/artic/20261222/imag/foto_0000000720261222152534/PS_10359711.jpg",
       "photoSource": "https://www.tvn.cl/deportes/futbol-internacional/ninguna-posibilidad-el-primer-reves-de-gustavo-alvarez-en-independiente-",
-      "externalTarget": true
+      "externalTarget": true,
+      "marketValue": {
+        "amount": 4500000,
+        "currency": "EUR",
+        "date": "2026-12-15",
+        "source": "https://www.transfermarkt.com.ar/felipe-loyola/profil/spieler/843286",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 843286
+      }
     },
     {
       "name": "Mauro Icardi",
@@ -11359,7 +11447,15 @@
       "statusSource": "https://tn.com.ar/deportes/futbol/2026/12/22/el-presidente-de-independiente-hablo-de-los-rumores-sobre-la-posible-llegada-de-mauro-icardi-y-confirmo-la-salida-de-una-figura/",
       "photo": "https://tn.com.ar/resizer/v2/icardi-quedo-libre-luego-de-finalizar-su-contrato-en-el-galatasaray-foto-reuters-WG4ABWFNZBHKPPFLCQY53LWND4.jpg?auth=566c0be6fd64fdcaab921007cb59f40643635dca100780c7b7a55b9cc34c7c78&width=767",
       "photoSource": "https://www.eldia.com/deportes/sin-club-icardi-suena-para-reforzar-al-rojo-deportes_1797886861/amp",
-      "externalTarget": true
+      "externalTarget": true,
+      "marketValue": {
+        "amount": 3000000,
+        "currency": "EUR",
+        "date": "2026-10-06",
+        "source": "https://www.transfermarkt.com.ar/mauro-icardi/profil/spieler/68863",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 68863
+      }
     },
     {
       "name": "Agustín Módica",
@@ -11370,7 +11466,15 @@
       "statusSource": "https://elintransigente.com/2026/12/26/independiente-abrio-conversaciones-san-lorenzo-refuerzo/",
       "photo": "https://media.losandes.com.ar/p/2e315fb096626db154f0ee4382bed4fe/adjuntos/368/imagenes/100/756/0100756390/1000x0/smart/el-heroe-del-lobo-agustin-modica-marco-un-golazo-afuera-del-area-darle-gimnasia-y-esgrima-un-triunfo-clave-newells.png",
       "photoSource": "https://www.losandes.com.ar/deportes/el-futbol-mendocino-podria-perder-sus-dos-temibles-goleadores-agustin-modica-y-alex-arce-n6018340",
-      "externalTarget": true
+      "externalTarget": true,
+      "marketValue": {
+        "amount": 6000000,
+        "currency": "EUR",
+        "date": "2026-12-14",
+        "source": "https://www.transfermarkt.com.ar/agustin-modica/profil/spieler/1184570",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 1184570
+      }
     },
     {
       "name": "Álex Arce",
@@ -11381,7 +11485,15 @@
       "statusSource": "https://elintransigente.com/2026/12/26/independiente-abrio-conversaciones-san-lorenzo-refuerzo/",
       "photo": "https://media.losandes.com.ar/p/d6e3d6871c4d3dba2bd4c58d794e4efc/adjuntos/368/imagenes/100/748/0100748113/1000x0/smart/el-goleador-la-lepra-llego-los-20-tantos-la-temporada-convertir-el-penal-que-le-da-la-ventaja-al-equipo-berti-atletico-tucuman-y-ahora-lo-mete-las-semifinales-la-copa-argentina.png",
       "photoSource": "https://www.losandes.com.ar/deportes/el-futbol-mendocino-podria-perder-sus-dos-temibles-goleadores-agustin-modica-y-alex-arce-n6018340",
-      "externalTarget": true
+      "externalTarget": true,
+      "marketValue": {
+        "amount": 3500000,
+        "currency": "EUR",
+        "date": "2026-12-14",
+        "source": "https://www.transfermarkt.com.ar/alex-arce/profil/spieler/970518",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 970518
+      }
     }
   ]
 }
