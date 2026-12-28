@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/lucas-ferreira-esta-en-la-mira-de-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/lucas-ferreira-esta-en-la-mira-de-independiente/",
+      "title": "LUCAS FERREIRA ESTÁ EN LA MIRA DE INDEPENDIENTE",
+      "articleDate": "2026-12-27T19:46:00.000Z",
+      "dueAt": "2026-12-28T15:47:54.874Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3284aabea3262700e7076a",
+      "createdAt": "2026-12-28T15:47:56.069Z"
+    },
     "https://ranasports.com.ar/futbol/agustin-marchesin-esta-en-el-radar-de-independiente/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/agustin-marchesin-esta-en-el-radar-de-independiente/",
@@ -3002,7 +3012,9 @@
       "bufferPostId": "6b326571ceb6a7ba67e77da2",
       "createdAt": "2026-12-28T13:34:41.961Z",
       "recoveredFromPostId": "6b3249ee5e47106afe686587",
-      "recoveryDate": "2026-12-28"
+      "recoveryDate": "2026-12-28",
+      "externalLink": "https://x.com/2109735358208327680/status/2137559202507727145",
+      "sentAt": "2026-12-28T14:40:02.649Z"
     },
     "https://ranasports.com.ar/futbol/benfica-busca-retener-a-enzo-barrenechea-ante-el-interes-de-river/": {
       "account": "sports",
@@ -3012,7 +3024,9 @@
       "dueAt": "2026-12-28T14:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3255eb08f19e7bb3f817b4",
-      "createdAt": "2026-12-28T12:28:27.830Z"
+      "createdAt": "2026-12-28T12:28:27.830Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137555423259398578",
+      "sentAt": "2026-12-28T14:25:01.612Z"
     },
     "https://ranasports.com.ar/futbol/argentinos-juniors-presento-a-fernando-martinez-como-su-primer-refuerzo/": {
       "account": "sports",
@@ -3022,7 +3036,9 @@
       "dueAt": "2026-12-28T14:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b32524a68f15583ca29e25c",
-      "createdAt": "2026-12-28T12:12:58.699Z"
+      "createdAt": "2026-12-28T12:12:58.699Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137551653251219669",
+      "sentAt": "2026-12-28T14:10:02.741Z"
     },
     "https://ranasports.com.ar/motogp/diogo-moreira-pidio-disculpas-tras-el-choque-y-el-positivo-de-alcoholemia-en-lleida/": {
       "account": "sports",
