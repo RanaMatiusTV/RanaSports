@@ -1,0 +1,116 @@
+name: Recover exact failed RanaSportsAR X post 2026-12-28
+on:
+  push:
+    paths: ['.github/workflows/recover-x-20261228.yml']
+permissions:
+  contents: write
+concurrency:
+  group: ranasports-distribute-x
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Recover only exact failed IDs without remote media
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const path='.github/x-publish-state.json';
+          const state=JSON.parse(fs.readFileSync(path,'utf8'));
+          const cfg=JSON.parse(fs.readFileSync('config/x-distribution.json','utf8'));
+          const token=process.env.BUFFER_API_KEY;
+          const org=state.buffer?.organizationId, channel=state.buffer?.sportsChannelId;
+          const targets=[
+           ["https://ranasports.com.ar/basquet/las-bengalas-obligaron-a-suspender-la-final-femenina-entre-galatasaray-y-fenerbahce/","6b3249ee5e47106afe686587"]
+          ];
+          const q=v=>JSON.stringify(String(v));
+          const write=()=>fs.writeFileSync(path,JSON.stringify(state,null,2)+'\n');
+          const day=t=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/Argentina/Buenos_Aires',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(t));
+          async function api(query){
+           const r=await fetch('https://api.buffer.com',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},body:JSON.stringify({query})});
+           const x=await r.json(); if(!r.ok||x.errors?.length)throw Error(x.errors?.map(e=>e.message).join('; ')||'HTTP '+r.status);return x.data;
+          }
+          async function get(id){return (await api('query RecoveryPost {post(input:{id:'+q(id)+'}){id text status dueAt externalLink}}')).post}
+          async function allPosts(){
+           let cursor='', posts=[];
+           for(let n=0;n<10;n++){
+            const after=cursor?',after:'+q(cursor):'';
+            const query='query RecoveryAudit {posts(first:100'+after+',input:{organizationId:'+q(org)+',filter:{channelIds:['+q(channel)+'],status:[error,sent,scheduled,sending],startDate:'+q('2026-12-27T03:00:00Z')+',endDate:'+q('2026-12-30T03:00:00Z')+'},sort:[{field:dueAt,direction:desc}]}){edges{node{id text status dueAt externalLink}}pageInfo{hasNextPage endCursor}}}';
+            const p=(await api(query)).posts;
+            if(!p?.edges||!p.pageInfo)throw Error('Buffer devolvió listado incompleto');
+            posts.push(...p.edges.map(e=>e.node).filter(Boolean)); if(!p.pageInfo.hasNextPage)return posts;
+            cursor=p.pageInfo.endCursor;if(!cursor)throw Error('Cursor faltante');
+           }
+           throw Error('Listado excede límite de seguridad; no crear posts');
+          }
+          function slot(posts,pol){
+           const now=Date.now(),gap=pol.minGapMinutes*60000;
+           const active=posts.filter(p=>['sent','scheduled','sending'].includes(p.status)&&Number.isFinite(Date.parse(p.dueAt)));
+           const times=active.map(p=>Date.parse(p.dueAt));
+           if(active.filter(p=>['scheduled','sending'].includes(p.status)&&Date.parse(p.dueAt)>now).length>=pol.maxFutureQueued)throw Error('Cola llena, sin cambiar frecuencia ni capacidad');
+           // Append after the established active queue, never insert a new conflict.
+           let t=Math.ceil(Math.max(now+120000,...times.map(x=>x+gap))/300000)*300000;
+           for(let tries=0;tries<288;tries++,t+=300000){
+            if(times.some(x=>Math.abs(x-t)<gap))continue;
+            if(times.filter(x=>Math.floor(x/3600000)===Math.floor(t/3600000)).length>=pol.hourlyMax)continue;
+            if(pol.dailyMax!=null&&times.filter(x=>day(x)===day(t)).length>=pol.dailyMax)continue;
+            if(t>now+(pol.queueHorizonMinutes||125)*60000)throw Error('No hay hueco dentro del horizonte de la cola actual');
+            return new Date(t).toISOString();
+           }
+           throw Error('No hay hueco que respete los límites actuales');
+          }
+          (async()=>{
+           if(!token||!org||!channel||!cfg.enabled||cfg.dryRun)throw Error('Sin credenciales o distribución habilitada');
+           const list=(await api('query RecoveryChannel {channels(input:{organizationId:'+q(org)+'}){id name displayName service}}')).channels;
+           if(!list?.some(c=>c.id===channel&&String(c.service).toLowerCase()==='twitter'&&[c.name,c.displayName].some(v=>String(v).replace(/^@/,'').toLowerCase()==='ranasportsar')))throw Error('Canal no verificado como RanaSportsAR');
+           const posts=await allPosts(),pol=cfg.accounts.sports;
+           for(const [url,id] of targets){
+            const item=state.processed?.[url];
+            if(!item||item.account!=='sports')throw Error('Artículo no coincide con registro local');
+            if(item.sentAt||item.externalLink){console.log('ALREADY_VERIFIED '+url);continue;}
+            if(item.bufferPostId!==id){
+             const actual=await get(item.bufferPostId);console.log('EXISTING_REPLACEMENT '+url+' '+actual?.status+' '+(actual?.externalLink||''));continue;
+            }
+            const orig=await get(id);
+            if(!orig?.id||orig.id!==id||!(orig.text||'').includes(url))throw Error('No coincide post original '+url);
+            const dup=posts.find(p=>p.id!==id&&['sent','scheduled','sending'].includes(p.status)&&(p.text||'').includes(url));
+            if(orig.status==='sent'||orig.status==='scheduled'||orig.status==='sending'||dup){
+             const active=dup||orig;state.processed[url]={...item,bufferPostId:active.id,dueAt:active.dueAt||item.dueAt,externalLink:active.externalLink||undefined};write();
+             console.log('NO_DUPLICATE '+url+' '+active.status+' '+(active.externalLink||''));continue;
+            }
+            if(orig.status!=='error'||orig.externalLink)throw Error('Estado original no confirmado como error: '+orig.status);
+            const due=slot(posts,pol);
+            const r=(await api('mutation Recovery {createPost(input:{channelId:'+q(channel)+',text:'+q(orig.text)+',schedulingType:automatic,mode:customScheduled,dueAt:'+q(due)+'}){... on PostActionSuccess{post{id status dueAt externalLink}} ... on MutationError{message}}}')).createPost;
+            const created=r?.post;
+            if(!created?.id)throw Error(r?.message||'Buffer no creó el post');
+            // Persist the replacement before verification, so a failed read cannot cause a repeat.
+            state.processed[url]={...item,bufferPostId:created.id,recoveredFromPostId:id,recoveryDate:'2026-12-28',dueAt:created.dueAt||due,createdAt:new Date().toISOString(),mode:'customScheduled',externalLink:created.externalLink||undefined};
+            write();
+            const verified=await get(created.id);
+            if(!verified?.id||!(verified.text||'').includes(url))throw Error('Reemplazo aceptado pero no verificable '+url);
+            if(!['scheduled','sending','sent'].includes(verified.status))throw Error('Reemplazo tiene estado '+verified.status+' '+url);
+            posts.push(verified);
+            if(verified.externalLink){state.processed[url].externalLink=verified.externalLink;write();}
+            console.log('RECOVERY_VERIFIED '+url+' id='+verified.id+' status='+verified.status+' dueAt='+verified.dueAt+' externalLink='+(verified.externalLink||'pending'));
+           }
+          })().catch(e=>{console.error('RECOVERY_STOP '+e.message);process.exitCode=1});
+          NODE
+      - name: Persist exact replacement IDs to deduplicate subsequent runs
+        if: always()
+        run: |
+          if git diff --quiet -- .github/x-publish-state.json; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add .github/x-publish-state.json
+          git commit -m 'Track Dec 28 exact X recovery post'
+          git pull --rebase origin main
+          git push origin main
