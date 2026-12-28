@@ -21,7 +21,9 @@
       "dueAt": "2026-12-28T11:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3249eb71989f3988192875",
-      "createdAt": "2026-12-28T11:37:16.014Z"
+      "createdAt": "2026-12-28T11:37:16.014Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2137516414692958257",
+      "sentAt": "2026-12-28T11:50:01.209Z"
     },
     "https://ranasports.com.ar/f1/jody-scheckter-respaldo-a-hamilton-al-analizar-la-dupla-de-ferrari/": {
       "account": "f1",
@@ -2990,6 +2992,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/motogp/diogo-moreira-pidio-disculpas-tras-el-choque-y-el-positivo-de-alcoholemia-en-lleida/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/motogp/diogo-moreira-pidio-disculpas-tras-el-choque-y-el-positivo-de-alcoholemia-en-lleida/",
+      "title": "DIOGO MOREIRA PIDIÓ DISCULPAS TRAS EL CHOQUE Y EL POSITIVO DE ALCOHOLEMIA EN LLEIDA",
+      "articleDate": "2026-12-27T14:58:00.000Z",
+      "dueAt": "2026-12-28T13:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b324ee808f19e7bb3f4ae02",
+      "createdAt": "2026-12-28T11:58:32.275Z"
+    },
     "https://ranasports.com.ar/recopa-sudamericana/palmeiras-acordo-la-llegada-de-lucas-barbosa-antes-de-la-recopa-ante-boca/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/recopa-sudamericana/palmeiras-acordo-la-llegada-de-lucas-barbosa-antes-de-la-recopa-ante-boca/",
@@ -3068,7 +3080,9 @@
       "dueAt": "2026-12-28T11:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3249ed566862e1b5c7d592",
-      "createdAt": "2026-12-28T11:37:17.868Z"
+      "createdAt": "2026-12-28T11:37:17.868Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137517671184806328",
+      "sentAt": "2026-12-28T11:55:00.795Z"
     },
     "https://ranasports.com.ar/futbol/dibu-martinez-salvo-a-chelsea-sobre-la-linea-en-el-triunfo-ante-coventry/": {
       "account": "sports",
