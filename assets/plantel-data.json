@@ -11494,6 +11494,28 @@
         "sourceLabel": "Transfermarkt",
         "playerId": 970518
       }
+    },
+    {
+      "name": "Lucas Ferreira",
+      "role": "Defensor central · Peñarol (a préstamo de Defensa y Justicia)",
+      "transfer": "negotiation",
+      "status": "Interés informado · sin oferta confirmada",
+      "note": "Trascendió el interés de Independiente por el zaguero uruguayo de 26 años. Peñarol intenta renegociar su continuidad y Ferreira expresó su deseo de permanecer allí. No hay oferta formal, acuerdo ni incorporación confirmados.",
+      "statusSource": "https://www.futbolargentino.com/primera-division/noticias/independiente-busca-refuerzos-en-uruguay-618305",
+      "photo": "https://cdn.futbolargentino.com/sdi/2026/12/27/independiente-busca-refuerzos-en-uruguay-1371463.jpg",
+      "photoSource": "https://www.futbolargentino.com/primera-division/noticias/independiente-busca-refuerzos-en-uruguay-618305",
+      "externalTarget": true,
+      "birth": "16/06/2000",
+      "contract": "Préstamo a Peñarol hasta 31/12/2026, con opción de compra. Contrato con Defensa y Justicia hasta 31/12/2028. Transfermarkt indica que Danubio conserva el 50% de los derechos económicos.",
+      "contractSource": "https://www.transfermarkt.com.ar/lucas-ferreira/profil/spieler/750733",
+      "marketValue": {
+        "amount": 1500000,
+        "currency": "EUR",
+        "date": "2026-12-18",
+        "source": "https://www.transfermarkt.com.ar/lucas-ferreira/profil/spieler/750733",
+        "sourceLabel": "Transfermarkt",
+        "playerId": 750733
+      }
     }
   ]
 }
