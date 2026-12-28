@@ -3995,7 +3995,8 @@ H7134|https://caatlanta.com.ar/wp-content/uploads/2026/12/HakVtkOWkAAAdfh.jpg
 K7134|https://imgmedia.libero.pe/640x352/libero/original/2026/12/27/6b3173b1d3f1e107840d1f6d.webp
 CHRONOLOGY_CHECK|ATLANTA CONFIRMÓ LA LLEGADA A PRÉSTAMO DE MISAEL SOSA|27/12/2026|17:37
 EXPECTED_TITLE|DOMINGO MIOTTI APORTÓ SIETE PUNTOS EN EL TRIUNFO DE MONTPELLIER ANTE BAYONNE
-H7135|https://cdnartic.ar/F_-IADjGt6Jqr1h1yqitaQrVHCI%3D/1500x0/filters%3Ano_upscale%28%29%3Aformat%28webp%29%3Aquality%2860%29/https%3A/eleco.cdnartic.ar/media/2026/12/montpellier_bayonne.webp
+H7135|https://www.aplenorugby.com.ar/static/images/8f6441c81ae25db0b8ab416f30ddde3f_1798391180.jpg
+K7135|https://www.aplenorugby.com.ar/static/images/40b70e77791594d5d4c16852ae352e7f_1798390852.jpg
 CHRONOLOGY_CHECK|DOMINGO MIOTTI APORTÓ SIETE PUNTOS EN EL TRIUNFO DE MONTPELLIER ANTE BAYONNE|27/12/2026|19:54
 EXPECTED_TITLE|EL FLACO LÓPEZ HOMENAJEÓ A MARTÍN PALERMO DESDE SU PUEBLO NATAL
 H7136|https://media.urgente24.com/p/7647e7e4c91cce2d07e16162109df018/adjuntos/319/imagenes/003/527/0003527751/1200x0/706x96%3A726x116/flaco-lopez.png
