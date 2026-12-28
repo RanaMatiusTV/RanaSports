@@ -152,6 +152,11 @@
  const add=(parent,tag,cls,text)=>{const n=el(tag,cls,text);parent.append(n);return n};
  const style=el('style');
  style.textContent=`
+ #rrPlantel .rrpl-first-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 9px}
+ #rrPlantel .rrpl-first-actions .rrpl-team-label{margin:0}
+ #rrPlantel .rrpl-market-shortcut{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;padding:6px 11px;border:1px solid #b31336;border-radius:7px;background:#b31336;color:#fff;font:800 11px/1.3 Arial,sans-serif;letter-spacing:.015em;text-decoration:none;white-space:nowrap;min-height:30px}
+ #rrPlantel .rrpl-market-shortcut:hover,#rrPlantel .rrpl-market-shortcut:focus-visible{background:#d50027;outline:2px solid var(--red,#d50027);outline-offset:2px}
+
  :is(#rrPlantel,#rrMarketWatch) .rrpl-loan-club{font-size:13px;line-height:1.4;color:var(--text);margin:4px 0 2px;overflow-wrap:anywhere}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-loan-club strong{font-weight:750}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-loan-status{font-size:12px;line-height:1.4;color:var(--muted);margin:0 0 5px;overflow-wrap:anywhere}
@@ -307,7 +312,7 @@
  add(marketIntro,'p',null,'Posibles refuerzos: sondeos, intereses y negociaciones sin incorporación confirmada. No forman parte del Plantel.');
  const marketList=add(marketPanel,'div','rrpl-group');marketList.style.padding='12px';
  feed.insertBefore(marketPanel,anchor);
- const marketLink=add(intro,'a',null,'Ver posibles refuerzos en Mercado de pases →');marketLink.href='#independiente:mercado';marketLink.style.display='inline-block';marketLink.style.marginTop='8px';
+
 
  const sourceURL=value=>{
   try{const u=new URL(value);return /^(https?):$/.test(u.protocol)?u.href:null}catch{return null}
@@ -578,7 +583,12 @@
      if(populated)return;populated=true;
     if(collapsible){
      if(!sub.hidePlayers){
-      add(box,'h4','rrpl-team-label','DEPORTISTAS');
+      if(group.title==='Fútbol'&&sub.category==='Masculino · Primera'){
+       const row=add(box,'div','rrpl-first-actions');
+       add(row,'h4','rrpl-team-label','DEPORTISTAS');
+       const shortcut=add(row,'a','rrpl-market-shortcut','MERCADO DE PASES');
+       shortcut.href='/seccion/mercado/#independiente:mercado';
+      }else add(box,'h4','rrpl-team-label','DEPORTISTAS');
       if(Array.isArray(sub.subsections)&&sub.subsections.length){
        const playerGrid=add(box,'div','rrpl-player-grid');
        for(const pos of sub.subsections){const part=add(playerGrid,'section','rrpl-player-part');add(part,'h5','rrpl-position-label',pos.title);renderPeople(part,pos.people);if(pos.description)add(part,'p','rrpl-sub-note',pos.description);}
