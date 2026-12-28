@@ -2992,6 +2992,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/benfica-busca-retener-a-enzo-barrenechea-ante-el-interes-de-river/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/benfica-busca-retener-a-enzo-barrenechea-ante-el-interes-de-river/",
+      "title": "BENFICA BUSCA RETENER A ENZO BARRENECHEA ANTE EL INTERÉS DE RIVER",
+      "articleDate": "2026-12-27T17:13:00.000Z",
+      "dueAt": "2026-12-28T14:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3255eb08f19e7bb3f817b4",
+      "createdAt": "2026-12-28T12:28:27.830Z"
+    },
     "https://ranasports.com.ar/futbol/argentinos-juniors-presento-a-fernando-martinez-como-su-primer-refuerzo/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/argentinos-juniors-presento-a-fernando-martinez-como-su-primer-refuerzo/",
@@ -3070,7 +3080,9 @@
       "dueAt": "2026-12-28T12:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3249eedb0813d082cb6ed9",
-      "createdAt": "2026-12-28T11:37:18.445Z"
+      "createdAt": "2026-12-28T11:37:18.445Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137525222978806189",
+      "sentAt": "2026-12-28T12:25:01.264Z"
     },
     "https://ranasports.com.ar/futbol/heinze-arengo-en-espanol-a-la-defensa-del-arsenal-antes-del-empate-con-crystal-palace/": {
       "account": "sports",
