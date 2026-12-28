@@ -2992,6 +2992,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/argentinos-juniors-presento-a-fernando-martinez-como-su-primer-refuerzo/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/argentinos-juniors-presento-a-fernando-martinez-como-su-primer-refuerzo/",
+      "title": "ARGENTINOS JUNIORS PRESENTÓ A FERNANDO MARTÍNEZ COMO SU PRIMER REFUERZO",
+      "articleDate": "2026-12-27T14:36:00.000Z",
+      "dueAt": "2026-12-28T14:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b32524a68f15583ca29e25c",
+      "createdAt": "2026-12-28T12:12:58.699Z"
+    },
     "https://ranasports.com.ar/motogp/diogo-moreira-pidio-disculpas-tras-el-choque-y-el-positivo-de-alcoholemia-en-lleida/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/motogp/diogo-moreira-pidio-disculpas-tras-el-choque-y-el-positivo-de-alcoholemia-en-lleida/",
@@ -3070,7 +3080,9 @@
       "dueAt": "2026-12-28T12:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3249eedb0813d082cb6ed8",
-      "createdAt": "2026-12-28T11:37:18.100Z"
+      "createdAt": "2026-12-28T11:37:18.100Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137521464764944468",
+      "sentAt": "2026-12-28T12:10:05.262Z"
     },
     "https://ranasports.com.ar/tenis/sol-larraya-guidi-conto-como-vivio-su-primer-titulo-profesional/": {
       "account": "sports",
