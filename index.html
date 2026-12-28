@@ -152,6 +152,11 @@
  const add=(parent,tag,cls,text)=>{const n=el(tag,cls,text);parent.append(n);return n};
  const style=el('style');
  style.textContent=`
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-loan-club{font-size:13px;line-height:1.4;color:var(--text);margin:4px 0 2px;overflow-wrap:anywhere}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-loan-club strong{font-weight:750}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-loan-status{font-size:12px;line-height:1.4;color:var(--muted);margin:0 0 5px;overflow-wrap:anywhere}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-loan-club a,:is(#rrPlantel,#rrMarketWatch) .rrpl-loan-status a{color:var(--muted);text-decoration:underline;font-weight:400}
+
  :is(#rrPlantel,#rrMarketWatch)[hidden]{display:none!important}
  .rr-plantel-open #rrFixtureShortcut{display:none!important}
  :is(#rrPlantel,#rrMarketWatch){min-width:0;margin:0 0 24px;color:var(--text)}
@@ -375,6 +380,14 @@
      const ident=add(li,'div','rrpl-ident');
      add(ident,'div','rrpl-name',person.name||'Pendiente de confirmación');
      if(person.role)add(ident,'span','rrpl-role',person.role);
+     if(person.loanClub){
+      const loan=add(ident,'div','rrpl-loan-club');
+      add(loan,'strong',null,'Último club a préstamo: ');
+      loan.append(document.createTextNode(person.loanClub));
+      const url=sourceURL(person.loanClubSource);
+      if(url){loan.append(document.createTextNode(' · '));const link=add(loan,'a',null,'Fuente');link.href=url;link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label','Fuente del club de préstamo de '+person.name);}
+      if(person.loanClubStatus){const detail=add(ident,'div','rrpl-loan-status',person.loanClubStatus);const statusURL=sourceURL(person.loanClubStatusSource);if(statusURL){detail.append(document.createTextNode(' · '));const link=add(detail,'a',null,'Fuente');link.href=statusURL;link.target='_blank';link.rel='noopener noreferrer';}}
+     }
      renderBioStats(ident,person);
      if(person.playerInfo||person.marketValue)renderMarket(ident,person);
      if(person.contract||person.playerInfo){
@@ -604,7 +617,7 @@
   const status=add(contents,'p','rrpl-loading','Cargando los listados…');
   status.setAttribute('role','status');
   try{
-   const r=await fetch('/assets/plantel-data.json?v=20261228-separate-market',{cache:'no-store'});
+   const r=await fetch('/assets/plantel-data.json?v=20261228-loan-clubs',{cache:'no-store'});
    if(!r.ok)throw new Error(String(r.status));
    render(await r.json());loaded=true;
   }catch{
