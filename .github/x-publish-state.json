@@ -1,6 +1,36 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/agustin-marchesin-esta-en-el-radar-de-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/agustin-marchesin-esta-en-el-radar-de-independiente/",
+      "title": "AGUSTÍN MARCHESÍN ESTÁ EN EL RADAR DE INDEPENDIENTE",
+      "articleDate": "2026-12-28T02:29:00.000Z",
+      "dueAt": "2026-12-28T11:37:16.195Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3249ecf9cc51f51ed50100",
+      "createdAt": "2026-12-28T11:37:17.349Z"
+    },
+    "https://ranasports.com.ar/f1/gunther-steiner-explico-por-que-los-v8-de-2030-no-sonaran-como-los-de-antes/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/gunther-steiner-explico-por-que-los-v8-de-2030-no-sonaran-como-los-de-antes/",
+      "title": "GÜNTHER STEINER EXPLICÓ POR QUÉ LOS V8 DE 2030 NO SONARÁN COMO LOS DE ANTES",
+      "articleDate": "2026-12-27T15:32:00.000Z",
+      "dueAt": "2026-12-28T11:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3249eb71989f3988192875",
+      "createdAt": "2026-12-28T11:37:16.014Z"
+    },
+    "https://ranasports.com.ar/f1/jody-scheckter-respaldo-a-hamilton-al-analizar-la-dupla-de-ferrari/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/jody-scheckter-respaldo-a-hamilton-al-analizar-la-dupla-de-ferrari/",
+      "title": "JODY SCHECKTER RESPALDÓ A HAMILTON AL ANALIZAR LA DUPLA DE FERRARI",
+      "articleDate": "2026-12-27T15:20:00.000Z",
+      "dueAt": "2026-12-28T11:37:14.659Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3249ea566862e1b5c7d318",
+      "createdAt": "2026-12-28T11:37:15.757Z"
+    },
     "https://ranasports.com.ar/f1/max-verstappen-conto-que-le-hablo-a-su-familia-de-dejar-la-formula-1/": {
       "account": "f1",
       "formattedFor": "https://f1.ranasports.com.ar/f1/max-verstappen-conto-que-le-hablo-a-su-familia-de-dejar-la-formula-1/",
@@ -2956,6 +2986,96 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/recopa-sudamericana/palmeiras-acordo-la-llegada-de-lucas-barbosa-antes-de-la-recopa-ante-boca/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/recopa-sudamericana/palmeiras-acordo-la-llegada-de-lucas-barbosa-antes-de-la-recopa-ante-boca/",
+      "title": "PALMEIRAS ACORDÓ LA LLEGADA DE LUCAS BARBOSA ANTES DE LA RECOPA ANTE BOCA",
+      "articleDate": "2026-12-28T01:56:00.000Z",
+      "dueAt": "2026-12-28T13:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3249ef292e10551fd7699f",
+      "createdAt": "2026-12-28T11:37:19.909Z"
+    },
+    "https://ranasports.com.ar/lanus/lanus-anuncio-que-recibira-hinchas-visitantes-en-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/lanus/lanus-anuncio-que-recibira-hinchas-visitantes-en-2027/",
+      "title": "LANÚS ANUNCIÓ QUE RECIBIRÁ HINCHAS VISITANTES EN 2027",
+      "articleDate": "2026-12-28T01:31:00.000Z",
+      "dueAt": "2026-12-28T13:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3249efc62895d0de6c4130",
+      "createdAt": "2026-12-28T11:37:19.571Z"
+    },
+    "https://ranasports.com.ar/futbol/el-manchester-united-vencio-al-nottingham-forest-y-salio-de-la-zona-de-descenso/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/el-manchester-united-vencio-al-nottingham-forest-y-salio-de-la-zona-de-descenso/",
+      "title": "EL MANCHESTER UNITED VENCIÓ AL NOTTINGHAM FOREST Y SALIÓ DE LA ZONA DE DESCENSO",
+      "articleDate": "2026-12-27T23:47:00.000Z",
+      "dueAt": "2026-12-28T13:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3249ef71989f398819287a",
+      "createdAt": "2026-12-28T11:37:19.223Z"
+    },
+    "https://ranasports.com.ar/basquet/las-bengalas-obligaron-a-suspender-la-final-femenina-entre-galatasaray-y-fenerbahce/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/basquet/las-bengalas-obligaron-a-suspender-la-final-femenina-entre-galatasaray-y-fenerbahce/",
+      "title": "LAS BENGALAS OBLIGARON A SUSPENDER LA FINAL FEMENINA ENTRE GALATASARAY Y FENERBAHÇE",
+      "articleDate": "2026-12-27T22:57:00.000Z",
+      "dueAt": "2026-12-28T12:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3249ee5e47106afe686587",
+      "createdAt": "2026-12-28T11:37:18.994Z"
+    },
+    "https://ranasports.com.ar/futbol/gustavo-quinteros-puso-a-la-sudamericana-entre-sus-prioridades-en-velez/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/gustavo-quinteros-puso-a-la-sudamericana-entre-sus-prioridades-en-velez/",
+      "title": "GUSTAVO QUINTEROS PUSO A LA SUDAMERICANA ENTRE SUS PRIORIDADES EN VÉLEZ",
+      "articleDate": "2026-12-27T22:32:00.000Z",
+      "dueAt": "2026-12-28T12:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3249eef9cc51f51ed50154",
+      "createdAt": "2026-12-28T11:37:18.681Z"
+    },
+    "https://ranasports.com.ar/futbol/el-entorno-de-lionel-messi-contacto-a-la-familia-que-pidio-ayuda-por-las-inundaciones-en-corrientes/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/el-entorno-de-lionel-messi-contacto-a-la-familia-que-pidio-ayuda-por-las-inundaciones-en-corrientes/",
+      "title": "EL ENTORNO DE LIONEL MESSI CONTACTÓ A LA FAMILIA QUE PIDIÓ AYUDA POR LAS INUNDACIONES EN CORRIENTES",
+      "articleDate": "2026-12-27T21:42:00.000Z",
+      "dueAt": "2026-12-28T12:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3249eedb0813d082cb6ed9",
+      "createdAt": "2026-12-28T11:37:18.445Z"
+    },
+    "https://ranasports.com.ar/futbol/heinze-arengo-en-espanol-a-la-defensa-del-arsenal-antes-del-empate-con-crystal-palace/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/heinze-arengo-en-espanol-a-la-defensa-del-arsenal-antes-del-empate-con-crystal-palace/",
+      "title": "HEINZE ARENGÓ EN ESPAÑOL A LA DEFENSA DEL ARSENAL ANTES DEL EMPATE CON CRYSTAL PALACE",
+      "articleDate": "2026-12-27T21:30:00.000Z",
+      "dueAt": "2026-12-28T12:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3249eedb0813d082cb6ed8",
+      "createdAt": "2026-12-28T11:37:18.100Z"
+    },
+    "https://ranasports.com.ar/tenis/sol-larraya-guidi-conto-como-vivio-su-primer-titulo-profesional/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/tenis/sol-larraya-guidi-conto-como-vivio-su-primer-titulo-profesional/",
+      "title": "SOL LARRAYA GUIDI CONTÓ CÓMO VIVIÓ SU PRIMER TÍTULO PROFESIONAL",
+      "articleDate": "2026-12-27T19:51:00.000Z",
+      "dueAt": "2026-12-28T11:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3249ed566862e1b5c7d592",
+      "createdAt": "2026-12-28T11:37:17.868Z"
+    },
+    "https://ranasports.com.ar/futbol/dibu-martinez-salvo-a-chelsea-sobre-la-linea-en-el-triunfo-ante-coventry/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/dibu-martinez-salvo-a-chelsea-sobre-la-linea-en-el-triunfo-ante-coventry/",
+      "title": "DIBU MARTÍNEZ SALVÓ A CHELSEA SOBRE LA LÍNEA EN EL TRIUNFO ANTE COVENTRY",
+      "articleDate": "2026-12-27T16:27:00.000Z",
+      "dueAt": "2026-12-28T11:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3249ed292e10551fd7699c",
+      "createdAt": "2026-12-28T11:37:17.617Z"
+    },
     "https://ranasports.com.ar/futbol/la-federacion-de-nigeria-confirmo-la-muerte-del-futbolista-godfrey-bitok-stephen/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/la-federacion-de-nigeria-confirmo-la-muerte-del-futbolista-godfrey-bitok-stephen/",
@@ -2964,7 +3084,9 @@
       "dueAt": "2026-12-28T09:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b320fa5566862e1b5afdd70",
-      "createdAt": "2026-12-28T07:28:37.766Z"
+      "createdAt": "2026-12-28T07:28:37.766Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137481233848295499",
+      "sentAt": "2026-12-28T09:30:13.444Z"
     },
     "https://ranasports.com.ar/godoy-cruz/godoy-cruz-tiene-acordada-la-cesion-de-joaquin-ruiz-desde-boca/": {
       "account": "sports",
@@ -2974,7 +3096,9 @@
       "dueAt": "2026-12-28T09:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b320fa55d02b9003d9766f6",
-      "createdAt": "2026-12-28T07:28:37.569Z"
+      "createdAt": "2026-12-28T07:28:37.569Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137477437231358199",
+      "sentAt": "2026-12-28T09:15:08.254Z"
     },
     "https://ranasports.com.ar/platense/platense-tiene-acordado-el-prestamo-de-renzo-giampaoli/": {
       "account": "sports",
@@ -2984,7 +3108,9 @@
       "dueAt": "2026-12-28T09:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b320fa5c62895d0de5410ec",
-      "createdAt": "2026-12-28T07:28:37.377Z"
+      "createdAt": "2026-12-28T07:28:37.377Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137473752879206587",
+      "sentAt": "2026-12-28T09:00:29.820Z"
     },
     "https://ranasports.com.ar/futbol/ramiro-garcia-termina-su-contrato-con-boca-y-busca-club/": {
       "account": "sports",
@@ -2994,7 +3120,9 @@
       "dueAt": "2026-12-28T08:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b320fa5f9cc51f51ebc71cb",
-      "createdAt": "2026-12-28T07:28:37.169Z"
+      "createdAt": "2026-12-28T07:28:37.169Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137469893255508071",
+      "sentAt": "2026-12-28T08:45:09.676Z"
     },
     "https://ranasports.com.ar/tenis/etcheverry-abre-el-ano-en-la-united-cup-y-cerundolo-apunta-a-adelaida/": {
       "account": "sports",
@@ -3004,7 +3132,9 @@
       "dueAt": "2026-12-28T08:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b320fa4db0813d082b2ea59",
-      "createdAt": "2026-12-28T07:28:36.899Z"
+      "createdAt": "2026-12-28T07:28:36.899Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137466152288751843",
+      "sentAt": "2026-12-28T08:30:17.702Z"
     },
     "https://ranasports.com.ar/futbol/maresca-puso-en-evaluacion-el-arco-del-city-tras-otro-error-de-donnarumma/": {
       "account": "sports",
@@ -3014,7 +3144,9 @@
       "dueAt": "2026-12-28T08:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b320fa471989f398800f1f9",
-      "createdAt": "2026-12-28T07:28:36.612Z"
+      "createdAt": "2026-12-28T07:28:36.612Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137462316916457873",
+      "sentAt": "2026-12-28T08:15:03.321Z"
     },
     "https://ranasports.com.ar/liga-saudi/al-hilal-confirmo-que-simone-inzaghi-fue-operado-de-urgencia/": {
       "account": "sports",
@@ -3024,7 +3156,9 @@
       "dueAt": "2026-12-28T08:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b320fa471989f398800f1f1",
-      "createdAt": "2026-12-28T07:28:36.444Z"
+      "createdAt": "2026-12-28T07:28:36.444Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137458555783361001",
+      "sentAt": "2026-12-28T08:00:06.770Z"
     },
     "https://ranasports.com.ar/racing/racing-evalua-la-continuidad-de-richard-sanchez-mientras-olimpia-busca-retenerlo/": {
       "account": "sports",
@@ -3034,7 +3168,9 @@
       "dueAt": "2026-12-28T07:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b320fa4c62895d0de5410e3",
-      "createdAt": "2026-12-28T07:28:36.270Z"
+      "createdAt": "2026-12-28T07:28:36.270Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137454798030958635",
+      "sentAt": "2026-12-28T07:45:10.673Z"
     },
     "https://ranasports.com.ar/futbol/el-representante-de-facundo-farias-busca-una-salida-de-san-lorenzo/": {
       "account": "sports",
@@ -3044,7 +3180,9 @@
       "dueAt": "2026-12-28T07:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b320fa3292e10551fbf251b",
-      "createdAt": "2026-12-28T07:28:36.060Z"
+      "createdAt": "2026-12-28T07:28:36.060Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137451029683658983",
+      "sentAt": "2026-12-28T07:30:12.236Z"
     },
     "https://ranasports.com.ar/futbol/unai-emery-dijo-que-alejandro-garnacho-quiere-salir-de-aston-villa/": {
       "account": "sports",
