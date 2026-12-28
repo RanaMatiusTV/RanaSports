@@ -3057,10 +3057,12 @@
       "formattedFor": "https://ranasports.com.ar/basquet/las-bengalas-obligaron-a-suspender-la-final-femenina-entre-galatasaray-y-fenerbahce/",
       "title": "LAS BENGALAS OBLIGARON A SUSPENDER LA FINAL FEMENINA ENTRE GALATASARAY Y FENERBAHÇE",
       "articleDate": "2026-12-27T22:57:00.000Z",
-      "dueAt": "2026-12-28T12:55:00.000Z",
+      "dueAt": "2026-12-28T14:40:00.000Z",
       "mode": "customScheduled",
-      "bufferPostId": "6b3249ee5e47106afe686587",
-      "createdAt": "2026-12-28T11:37:18.994Z"
+      "bufferPostId": "6b326571ceb6a7ba67e77da2",
+      "createdAt": "2026-12-28T13:34:41.961Z",
+      "recoveredFromPostId": "6b3249ee5e47106afe686587",
+      "recoveryDate": "2026-12-28"
     },
     "https://ranasports.com.ar/futbol/gustavo-quinteros-puso-a-la-sudamericana-entre-sus-prioridades-en-velez/": {
       "account": "sports",
