@@ -11182,6 +11182,149 @@
       "photo": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b31c6f3030377e86abd0f14/facebook?v=f59cc1444cf1ac138d9ec9ad708b77a6&s=74c10fc1c9fd18090ff75a2931e7373f",
       "photoSource": "https://noticiasargentinas.com/deportes/independiente-se-metio-en-la-disputa-por-agustin-marchesin_a6b31c6f3030377e86abd0f14",
       "externalTarget": true
+    },
+    {
+      "name": "Nicolás Tripichio",
+      "role": "Lateral derecho / mediocampista · San Lorenzo",
+      "transfer": "negotiation",
+      "status": "Conversaciones informadas · sin oferta confirmada",
+      "note": "El 24/12 San Lorenzo negó haber recibido gestiones. El 26/12 se informó una apertura de conversaciones por pedido del DT. Tiene contrato hasta diciembre de 2028; no hay oferta formal ni acuerdo anunciado.",
+      "statusSource": "https://elintransigente.com/2026/12/26/independiente-abrio-conversaciones-san-lorenzo-refuerzo/",
+      "photo": "https://pbs.twimg.com/media/HaQ4wuUW8AA_DZV?format=jpg&name=large",
+      "photoSource": "https://www.tycsports.com/san-lorenzo/san-lorenzo-casos-cuello-farias-tripichio-chances-de-que-se-vayan-id776315.html",
+      "externalTarget": true
+    },
+    {
+      "name": "Alexis Cuello",
+      "role": "Delantero · San Lorenzo",
+      "transfer": "negotiation",
+      "status": "Interés confirmado por San Lorenzo",
+      "note": "El presidente de San Lorenzo reconoció el interés del Rojo y de Racing el 24/12. Racing avanzó el 26/12. Contrato hasta diciembre de 2027; no hay oferta ni acuerdo de Independiente anunciado.",
+      "statusSource": "https://www.tycsports.com/san-lorenzo/san-lorenzo-casos-cuello-farias-tripichio-chances-de-que-se-vayan-id776315.html",
+      "photo": "https://ranasports.com.ar/assets/img/cuello-san-lorenzo.webp",
+      "photoSource": "https://www.tycsports.com/san-lorenzo/san-lorenzo-casos-cuello-farias-tripichio-chances-de-que-se-vayan-id776315.html",
+      "externalTarget": true
+    },
+    {
+      "name": "Nicolás Tagliafico",
+      "role": "Lateral izquierdo · Olympique de Lyon",
+      "transfer": "negotiation",
+      "status": "Gestiones con el entorno confirmadas",
+      "note": "Nakis confirmó conversaciones de Agüero con el entorno. Tiene vínculo con Lyon hasta junio de 2027 y River también fue vinculado al futbolista. No hay acuerdo de incorporación.",
+      "statusSource": "https://tn.com.ar/deportes/futbol/2026/12/22/el-presidente-de-independiente-hablo-de-los-rumores-sobre-la-posible-llegada-de-mauro-icardi-y-confirmo-la-salida-de-una-figura/",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Tagliafico_with_Lyon_in_2022.png?download=1",
+      "photoSource": "https://lapaginamillonaria.com/mercado-de-pases/river-avanzo-en-silencio-por-nicolas-tagliafico-y-podria-ser-el-primer-refuerzo-para-2027-los-detalles",
+      "externalTarget": true
+    },
+    {
+      "name": "Sergio Barreto",
+      "role": "Defensor central · Pachuca",
+      "transfer": "negotiation",
+      "status": "Sondeo informado",
+      "note": "El Rojo consultó por el exjugador del club. Su contrato en México vence en junio de 2027. No se anunció oferta ni acuerdo de regreso.",
+      "statusSource": "https://www.dobleamarilla.com.ar/liga-/no-es-tagliafico--el-defensor-que-intentara-repatriar-independiente-en-2027_a6b26f82c2c26f03a7c62cc8f",
+      "photo": "https://cdn-cubimetrix.sfo3.cdn.digitaloceanspaces.com/uploads/2026/08/766662206_1804463007704135_7474027090567288048_n-768x512.jpg",
+      "photoSource": "https://criteriohidalgo.com/la-copa/pachuca-reportan-que-sergio-barreto-aparece-nuevamente-en-el-radar-de-independiente",
+      "externalTarget": true
+    },
+    {
+      "name": "Alan Franco (Argentina)",
+      "role": "Defensor central · Tigres UANL",
+      "transfer": "negotiation",
+      "status": "Nombre mencionado · sin sondeo confirmado",
+      "note": "El exdefensor del Rojo fue mencionado el 26/12 como alternativa. Está cedido a Tigres desde São Paulo, dueño de su pase hasta diciembre de 2028. No se informó una gestión formal del Rojo.",
+      "statusSource": "https://elintransigente.com/2026/12/26/independiente-acelera-mercado-pases-va-buscar-cuatro-refuerzos/",
+      "photo": "https://cdn.saopaulofc.net/2026/07/190526_a_franco_012-jpg-1600x466.jpeg",
+      "photoSource": "https://www.saopaulofc.net/sao-paulo-empresta-alan-franco-ao-tigres-mex/",
+      "externalTarget": true
+    },
+    {
+      "name": "Alan Franco (Ecuador)",
+      "role": "Mediocampista / lateral · Atlético Mineiro",
+      "transfer": "negotiation",
+      "status": "Versión periodística · sin gestión confirmada",
+      "note": "Una versión del 25/12 lo vinculó al Rojo por el pedido del entrenador. Es el volante ecuatoriano de Atlético Mineiro, no el defensor argentino homónimo. No hay oferta ni contacto confirmado.",
+      "statusSource": "https://bolavip.com/futbol-ecuador/alan-franco-dejaria-brasil-para-dar-el-salto-a-un-gigante-de-argentina",
+      "photo": "https://media.bolavip.com/wp-content/uploads/sites/26/2026/12/25173927/Alan-Franco-740x416.webp",
+      "photoSource": "https://bolavip.com/futbol-ecuador/alan-franco-dejaria-brasil-para-dar-el-salto-a-un-gigante-de-argentina",
+      "externalTarget": true
+    },
+    {
+      "name": "Lucas Blondel",
+      "role": "Lateral derecho · Boca (regreso de Huracán)",
+      "transfer": "negotiation",
+      "status": "Interés informado · Argentinos presentó oferta",
+      "note": "Fue incluido en la carpeta del Rojo el 21/12. El 28/12 se informó una propuesta de Argentinos Juniors. No consta que Independiente haya ofertado ni que se haya cerrado una incorporación.",
+      "statusSource": "https://bolavip.com/ar/boca/lucas-blondel-debe-volver-a-boca-y-hablo-de-su-futuro-del-club-no-me-han-comunicado-nada",
+      "photo": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/09121233/Lucas-Blondel-1200x740.webp",
+      "photoSource": "https://bolavip.com/ar/boca/lucas-blondel-debe-volver-a-boca-y-hablo-de-su-futuro-del-club-no-me-han-comunicado-nada",
+      "externalTarget": true
+    },
+    {
+      "name": "Cristian Tarragona",
+      "role": "Centrodelantero · Unión",
+      "transfer": "negotiation",
+      "status": "Ofrecido · sin oferta del Rojo confirmada",
+      "note": "Su nombre fue acercado a la secretaría técnica. El contrato con Unión vence el 31/12; negocia continuidad y Newell's presentó una propuesta. No se confirmó oferta ni acuerdo del Rojo.",
+      "statusSource": "https://www.airedesantafe.com.ar/deportes/mientras-negocia-union-cristian-tarragona-habria-sido-ofrecido-un-grande-del-futbol-argentino-n680515",
+      "photo": "https://media.airedesantafe.com.ar/p/db22761f5eb1d878de8c04eaeb87b1a1/adjuntos/268/imagenes/003/945/0003945710/1200x0/smart/cristian-tarragona-gol-union-talleres.jpg",
+      "photoSource": "https://www.airedesantafe.com.ar/deportes/mientras-negocia-union-cristian-tarragona-habria-sido-ofrecido-un-grande-del-futbol-argentino-n680515",
+      "externalTarget": true
+    },
+    {
+      "name": "Alan Cantero",
+      "role": "Delantero / extremo · Alianza Lima",
+      "transfer": "negotiation",
+      "status": "Sondeo informado · canje no prosperó",
+      "note": "Se informó interés y una posibilidad de intercambio por Fedorco. Esa fórmula no avanzó según una versión del 26/12 y el 27/12 se mantenía la posibilidad sujeta a evaluación del DT. Sin acuerdo independiente por Cantero. Contrato hasta diciembre de 2028.",
+      "statusSource": "https://www.infobae.com/peru/deportes/2026/12/27/mr-peet-revelo-que-falta-para-que-alianza-lima-fiche-a-defensa-de-independiente-pablo-guede-ya-manifesto-su-gusto-por-el-jugador/",
+      "photo": "https://media.bolavip.com/wp-content/uploads/sites/25/2026/12/27102946/Alan-Cantero-saldria-a-Independiente-740x416.webp",
+      "photoSource": "https://bolavip.com/pe/alianza-lima/gigante-sudamericano-gusta-de-alan-cantero-esto-serviria-para-fichar-al-crack-que-quiere-pablo-guede",
+      "externalTarget": true
+    },
+    {
+      "name": "Felipe Loyola",
+      "role": "Mediocampista · Pisa",
+      "transfer": "negotiation",
+      "status": "Deseo del DT · regreso complicado",
+      "note": "Álvarez quiere recuperar al chileno, pero el 22/12 se informó que su regreso en esta temporada es muy difícil. El 26/12 volvió a aparecer como nombre a consultar. No hay oferta ni acuerdo.",
+      "statusSource": "https://www.tvn.cl/deportes/futbol-internacional/ninguna-posibilidad-el-primer-reves-de-gustavo-alvarez-en-independiente-",
+      "photo": "https://www.tvn.cl/tvn/site/artic/20261222/imag/foto_0000000720261222152534/PS_10359711.jpg",
+      "photoSource": "https://www.tvn.cl/deportes/futbol-internacional/ninguna-posibilidad-el-primer-reves-de-gustavo-alvarez-en-independiente-",
+      "externalTarget": true
+    },
+    {
+      "name": "Mauro Icardi",
+      "role": "Centrodelantero · libre al momento de la versión",
+      "transfer": "negotiation",
+      "status": "Ofrecimiento trascendido · sin contacto del presidente",
+      "note": "Se informó que podría ser ofrecido. El 22/12 Nakis aclaró que no mantuvo contacto con el delantero. No hay negociación abierta ni oferta confirmada; sigue siendo un rumor.",
+      "statusSource": "https://tn.com.ar/deportes/futbol/2026/12/22/el-presidente-de-independiente-hablo-de-los-rumores-sobre-la-posible-llegada-de-mauro-icardi-y-confirmo-la-salida-de-una-figura/",
+      "photo": "https://tn.com.ar/resizer/v2/icardi-quedo-libre-luego-de-finalizar-su-contrato-en-el-galatasaray-foto-reuters-WG4ABWFNZBHKPPFLCQY53LWND4.jpg?auth=566c0be6fd64fdcaab921007cb59f40643635dca100780c7b7a55b9cc34c7c78&width=767",
+      "photoSource": "https://www.eldia.com/deportes/sin-club-icardi-suena-para-reforzar-al-rojo-deportes_1797886861/amp",
+      "externalTarget": true
+    },
+    {
+      "name": "Agustín Módica",
+      "role": "Centrodelantero · Gimnasia de Mendoza",
+      "transfer": "negotiation",
+      "status": "Nombre mencionado · sin gestión confirmada",
+      "note": "Fue mencionado el 26/12 entre posibles alternativas para el puesto de nueve. Athletico Paranaense también hizo una propuesta por él. No hay sondeo ni oferta del Rojo confirmados.",
+      "statusSource": "https://elintransigente.com/2026/12/26/independiente-abrio-conversaciones-san-lorenzo-refuerzo/",
+      "photo": "https://media.losandes.com.ar/p/2e315fb096626db154f0ee4382bed4fe/adjuntos/368/imagenes/100/756/0100756390/1000x0/smart/el-heroe-del-lobo-agustin-modica-marco-un-golazo-afuera-del-area-darle-gimnasia-y-esgrima-un-triunfo-clave-newells.png",
+      "photoSource": "https://www.losandes.com.ar/deportes/el-futbol-mendocino-podria-perder-sus-dos-temibles-goleadores-agustin-modica-y-alex-arce-n6018340",
+      "externalTarget": true
+    },
+    {
+      "name": "Álex Arce",
+      "role": "Centrodelantero · Independiente Rivadavia",
+      "transfer": "negotiation",
+      "status": "Nombre mencionado · sin gestión confirmada",
+      "note": "Fue mencionado el 26/12 como alternativa para el Rojo, sin que conste una consulta formal. River también lo evalúa. Tiene contrato con el club mendocino hasta fines de 2028.",
+      "statusSource": "https://elintransigente.com/2026/12/26/independiente-abrio-conversaciones-san-lorenzo-refuerzo/",
+      "photo": "https://media.losandes.com.ar/p/d6e3d6871c4d3dba2bd4c58d794e4efc/adjuntos/368/imagenes/100/748/0100748113/1000x0/smart/el-goleador-la-lepra-llego-los-20-tantos-la-temporada-convertir-el-penal-que-le-da-la-ventaja-al-equipo-berti-atletico-tucuman-y-ahora-lo-mete-las-semifinales-la-copa-argentina.png",
+      "photoSource": "https://www.losandes.com.ar/deportes/el-futbol-mendocino-podria-perder-sus-dos-temibles-goleadores-agustin-modica-y-alex-arce-n6018340",
+      "externalTarget": true
     }
   ]
 }
