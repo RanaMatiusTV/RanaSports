@@ -2992,6 +2992,18 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/basquet/las-bengalas-obligaron-a-suspender-la-final-femenina-entre-galatasaray-y-fenerbahce/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/basquet/las-bengalas-obligaron-a-suspender-la-final-femenina-entre-galatasaray-y-fenerbahce/",
+      "title": "LAS BENGALAS OBLIGARON A SUSPENDER LA FINAL FEMENINA ENTRE GALATASARAY Y FENERBAHÇE",
+      "articleDate": "2026-12-27T22:57:00.000Z",
+      "dueAt": "2026-12-28T14:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b326571ceb6a7ba67e77da2",
+      "createdAt": "2026-12-28T13:34:41.961Z",
+      "recoveredFromPostId": "6b3249ee5e47106afe686587",
+      "recoveryDate": "2026-12-28"
+    },
     "https://ranasports.com.ar/futbol/benfica-busca-retener-a-enzo-barrenechea-ante-el-interes-de-river/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/benfica-busca-retener-a-enzo-barrenechea-ante-el-interes-de-river/",
@@ -3020,7 +3032,9 @@
       "dueAt": "2026-12-28T13:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b324ee808f19e7bb3f4ae02",
-      "createdAt": "2026-12-28T11:58:32.275Z"
+      "createdAt": "2026-12-28T11:58:32.275Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137547871725474102",
+      "sentAt": "2026-12-28T13:55:01.151Z"
     },
     "https://ranasports.com.ar/recopa-sudamericana/palmeiras-acordo-la-llegada-de-lucas-barbosa-antes-de-la-recopa-ante-boca/": {
       "account": "sports",
@@ -3030,7 +3044,9 @@
       "dueAt": "2026-12-28T13:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3249ef292e10551fd7699f",
-      "createdAt": "2026-12-28T11:37:19.909Z"
+      "createdAt": "2026-12-28T11:37:19.909Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137544124748157259",
+      "sentAt": "2026-12-28T13:40:07.898Z"
     },
     "https://ranasports.com.ar/lanus/lanus-anuncio-que-recibira-hinchas-visitantes-en-2027/": {
       "account": "sports",
@@ -3040,7 +3056,9 @@
       "dueAt": "2026-12-28T13:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3249efc62895d0de6c4130",
-      "createdAt": "2026-12-28T11:37:19.571Z"
+      "createdAt": "2026-12-28T11:37:19.571Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137540339053302058",
+      "sentAt": "2026-12-28T13:25:05.220Z"
     },
     "https://ranasports.com.ar/futbol/el-manchester-united-vencio-al-nottingham-forest-y-salio-de-la-zona-de-descenso/": {
       "account": "sports",
@@ -3050,19 +3068,9 @@
       "dueAt": "2026-12-28T13:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3249ef71989f398819287a",
-      "createdAt": "2026-12-28T11:37:19.223Z"
-    },
-    "https://ranasports.com.ar/basquet/las-bengalas-obligaron-a-suspender-la-final-femenina-entre-galatasaray-y-fenerbahce/": {
-      "account": "sports",
-      "formattedFor": "https://ranasports.com.ar/basquet/las-bengalas-obligaron-a-suspender-la-final-femenina-entre-galatasaray-y-fenerbahce/",
-      "title": "LAS BENGALAS OBLIGARON A SUSPENDER LA FINAL FEMENINA ENTRE GALATASARAY Y FENERBAHÇE",
-      "articleDate": "2026-12-27T22:57:00.000Z",
-      "dueAt": "2026-12-28T14:40:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6b326571ceb6a7ba67e77da2",
-      "createdAt": "2026-12-28T13:34:41.961Z",
-      "recoveredFromPostId": "6b3249ee5e47106afe686587",
-      "recoveryDate": "2026-12-28"
+      "createdAt": "2026-12-28T11:37:19.223Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137536570051707242",
+      "sentAt": "2026-12-28T13:10:06.664Z"
     },
     "https://ranasports.com.ar/futbol/gustavo-quinteros-puso-a-la-sudamericana-entre-sus-prioridades-en-velez/": {
       "account": "sports",
@@ -3072,7 +3080,9 @@
       "dueAt": "2026-12-28T12:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3249eef9cc51f51ed50154",
-      "createdAt": "2026-12-28T11:37:18.681Z"
+      "createdAt": "2026-12-28T11:37:18.681Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137529031494967675",
+      "sentAt": "2026-12-28T12:40:09.313Z"
     },
     "https://ranasports.com.ar/futbol/el-entorno-de-lionel-messi-contacto-a-la-familia-que-pidio-ayuda-por-las-inundaciones-en-corrientes/": {
       "account": "sports",
