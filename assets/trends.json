@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-29T16:47:34.960Z",
+  "updatedAt": "2026-12-29T22:42:23.892Z",
   "trends": [
     {
-      "query": "raul castro",
-      "startedAt": "2026-12-29T16:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "ripio",
-      "startedAt": "2026-12-29T16:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "peaje",
-      "startedAt": "2026-12-29T16:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "ford",
-      "startedAt": "2026-12-29T15:10:00.000Z",
+      "query": "erling haaland",
+      "startedAt": "2026-12-29T22:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "uatre",
-      "startedAt": "2026-12-29T15:00:00.000Z",
+      "query": "lluvia",
+      "startedAt": "2026-12-29T22:10:00.000Z",
+      "volume": 5000
+    },
+    {
+      "query": "río paraguay",
+      "startedAt": "2026-12-29T21:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "hackeo ripio",
+      "startedAt": "2026-12-29T21:40:00.000Z",
       "volume": 1000
     },
     {
-      "query": "ander herrera",
-      "startedAt": "2026-12-29T14:30:00.000Z",
+      "query": "posiciones de tottenham contra brighton & hove albion football club",
+      "startedAt": "2026-12-29T21:30:00.000Z",
       "volume": 2000
     },
     {
-      "query": "diego britos abogado asesinado",
-      "startedAt": "2026-12-29T14:10:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "tenis",
-      "startedAt": "2026-12-29T14:10:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "alina fernández",
-      "startedAt": "2026-12-29T14:10:00.000Z",
+      "query": "ivana icardi",
+      "startedAt": "2026-12-29T21:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "francisco paoltroni",
-      "startedAt": "2026-12-29T13:50:00.000Z",
+      "query": "rulli",
+      "startedAt": "2026-12-29T21:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "camila morrone",
+      "startedAt": "2026-12-29T21:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "benfica vs",
+      "startedAt": "2026-12-29T21:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "southampton - west ham",
+      "startedAt": "2026-12-29T21:10:00.000Z",
       "volume": 200
     }
   ]
