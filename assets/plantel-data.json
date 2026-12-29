@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-29",
-  "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes. En fútbol masculino, una ficha por futbolista de Primera o Reserva; los primeros contratos sin ascenso confirmado permanecen en su categoría. Los registros históricos de Primera se conservan al cambiar de categoría. Los sondeos y posibles incorporaciones externas se consultan exclusivamente en Mercado de pases hasta su incorporación confirmada.",
+  "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes. En fútbol masculino, una ficha por futbolista de Primera o Reserva; los primeros contratos sin ascenso confirmado permanecen en su categoría. Los registros históricos de Primera se conservan al cambiar de categoría. Los sondeos y posibles incorporaciones externas se consultan exclusivamente en Mercado de pases hasta su incorporación confirmada. El distintivo PRETEMPORADA identifica a los 36 futbolistas de la nómina informada el 29/12/2026; entrenar con Primera no implica promoción ni continuidad definitiva.",
   "groups": [
     {
       "title": "Plantel de Primera",
-      "description": "Nómina oficial del club: 36 futbolistas registrados al cierre de 2026. Dorsales del último registro publicado, contrastados con las planillas del Clausura 2026 cuando hubo diferencias. Bajas y retornos en transición; el plantel vuelve el 26/12 y la lista definitiva 2027 aún no fue confirmada. Situación contractual individual, fechas y porcentajes únicamente cuando hay respaldo público. Los colores distinguen novedades del mercado; una versión informada no constituye una transferencia confirmada. Estadísticas acumuladas en Primera de Independiente, todas las competiciones oficiales hasta el cierre de la actividad de 2026. Excluyen amistosos, Reserva y partidos en otros clubes. Minutos reconstruidos de planillas de partido (tiempo reglamentario y alargue, sin descuento); en trayectorias con cobertura histórica incompleta se usa el registro publicado en la ficha individual. Las asistencias y los minutos pueden variar según la fuente. Los datos no conciliados se aclaran en la ficha; los no corroborados no se muestran como cero. Los jugadores registrados en Primera no se repiten en Reserva o inferiores; si cambian de categoría, llevan sus estadísticas históricas del primer equipo.",
+      "description": "Nómina oficial del club: 36 futbolistas registrados al cierre de 2026. Dorsales del último registro publicado, contrastados con las planillas del Clausura 2026 cuando hubo diferencias. Bajas y retornos en transición; la pretemporada comenzó el 26/12 y la lista definitiva 2027 aún no fue confirmada. Situación contractual individual, fechas y porcentajes únicamente cuando hay respaldo público. Los colores distinguen novedades del mercado; una versión informada no constituye una transferencia confirmada. Estadísticas acumuladas en Primera de Independiente, todas las competiciones oficiales hasta el cierre de la actividad de 2026. Excluyen amistosos, Reserva y partidos en otros clubes. Minutos reconstruidos de planillas de partido (tiempo reglamentario y alargue, sin descuento); en trayectorias con cobertura histórica incompleta se usa el registro publicado en la ficha individual. Las asistencias y los minutos pueden variar según la fuente. Los datos no conciliados se aclaran en la ficha; los no corroborados no se muestran como cero. Los jugadores registrados en Primera no se repiten en Reserva o inferiores; si cambian de categoría, llevan sus estadísticas históricas del primer equipo.",
       "sections": [
         {
           "title": "Arqueros",
@@ -89,6 +89,11 @@
                 "source": "https://www.transfermarkt.com.ar/santiago-mele/profil/spieler/320739",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 320739
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -121,6 +126,11 @@
                 "date": "2026-12-26",
                 "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
                 "sourceLabel": "Transfermarkt"
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -206,6 +216,11 @@
                 "source": "https://www.transfermarkt.com.ar/juan-arrayago/profil/spieler/1533085",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1533085
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -316,6 +331,11 @@
                 "source": "https://www.transfermarkt.com.ar/leonardo-godoy/profil/spieler/369556",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 369556
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -352,6 +372,11 @@
                 "source": "https://www.transfermarkt.com.ar/facundo-zabala/profil/spieler/660140",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 660140
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -419,6 +444,11 @@
                 "source": "https://www.transfermarkt.com.ar/sebastian-valdez/profil/spieler/538374",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 538374
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -459,6 +489,11 @@
                 "source": "https://www.transfermarkt.com.ar/franco-calderon/profil/spieler/667616",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 667616
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -495,6 +530,11 @@
                 "source": "https://www.transfermarkt.com.ar/jonathan-de-irastorza/profil/spieler/1240380",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1240380
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -571,6 +611,11 @@
                 "source": "https://www.transfermarkt.com.ar/juan-fedorco/profil/spieler/997070",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 997070
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -644,7 +689,12 @@
                 "sourceLabel": "Transfermarkt",
                 "playerId": 697041
               },
-              "contractExtraSource": "https://x.com/JuanchiEgido/status/2136821724024848534"
+              "contractExtraSource": "https://x.com/JuanchiEgido/status/2136821724024848534",
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
+              }
             }
           ]
         },
@@ -685,6 +735,11 @@
                 "source": "https://www.transfermarkt.com.ar/facundo-cruz/profil/spieler/1267027",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1267027
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -719,6 +774,11 @@
                 "date": "2026-12-26",
                 "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
                 "sourceLabel": "Transfermarkt"
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -759,6 +819,11 @@
                 "source": "https://www.transfermarkt.com.ar/ivan-marcone/profil/spieler/90451",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 90451
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -795,6 +860,11 @@
                 "source": "https://www.transfermarkt.com.ar/mateo-perez-curci/profil/spieler/1298516",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1298516
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -835,6 +905,11 @@
                 "source": "https://www.transfermarkt.com.ar/david-martinez/profil/spieler/1123368",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1123368
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -872,6 +947,11 @@
                 "source": "https://www.transfermarkt.com.ar/maximiliano-meza/profil/spieler/282476",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 282476
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -908,6 +988,11 @@
                 "source": "https://www.transfermarkt.com.ar/tomas-parmo/profil/spieler/1225756",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1225756
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -946,6 +1031,11 @@
                 "source": "https://www.transfermarkt.com.ar/lautaro-millan/profil/spieler/1240381",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1240381
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -982,6 +1072,11 @@
                 "source": "https://www.transfermarkt.com.ar/joel-medina/profil/spieler/1298534",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1298534
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -1020,6 +1115,11 @@
                 "source": "https://www.transfermarkt.com.ar/luciano-cabral/profil/spieler/322610",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 322610
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             }
           ]
@@ -1065,6 +1165,11 @@
                 "source": "https://www.transfermarkt.com.ar/imanol-machuca/profil/spieler/829968",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 829968
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -1146,6 +1251,11 @@
                 "source": "https://www.transfermarkt.com.ar/chimy-avila/profil/spieler/167721",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 167721
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -1182,6 +1292,11 @@
                 "source": "https://www.transfermarkt.com.ar/santiago-montiel/profil/spieler/974336",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 974336
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -1218,6 +1333,11 @@
                 "source": "https://www.transfermarkt.com.ar/felipe-tempone/profil/spieler/1377262",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1377262
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -1254,6 +1374,11 @@
                 "source": "https://www.transfermarkt.com.ar/nahuel-junco/profil/spieler/1322832",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1322832
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -1284,8 +1409,8 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
                 "note": "Asistencias según planillas ESPN (otro proveedor registra dos)."
               },
-              "status": "Ausencia con aviso · motivo personal",
-              "note": "No estuvo en la primera práctica de pretemporada el 26/12/2026 por motivos personales, con aviso al club. Sin implicancias contractuales informadas.",
+              "status": "Ausencia con aviso el 26/12 · incluido en nómina del 29/12",
+              "note": "No estuvo en la primera práctica de pretemporada el 26/12/2026 por motivos personales, con aviso al club. Sin implicancias contractuales informadas. Figura en la nómina de pretemporada informada el 29/12.",
               "statusSource": "https://x.com/Mati_Martinez/status/2136846982606172669",
               "marketValue": {
                 "amount": 1500000,
@@ -1294,13 +1419,18 @@
                 "source": "https://www.transfermarkt.com.ar/josias-palais/profil/spieler/1298503",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 1298503
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
               "name": "Matías Abaldo",
               "number": "19",
               "status": "Negociación con Aris Salónica en pausa",
-              "note": "Pidió frenar las conversaciones el 24/12 para evaluar las condiciones. Ausente con aviso en el inicio de pretemporada del 26/12 por documentación. No hay salida confirmada.",
+              "note": "Pidió frenar las conversaciones el 24/12 para evaluar las condiciones. Ausente con aviso en el inicio de pretemporada del 26/12 por documentación. No hay salida confirmada. Figura en la nómina de pretemporada informada el 29/12.",
               "contract": "Propio · 80% del pase; contrato informado hasta 31/12/2029. Negociación de préstamo con Aris Salónica en pausa.",
               "contractSource": "https://www.tycsports.com/independiente/matias-abaldo-independiente-grecia-mercado-de-pases--id776303.html",
               "transfer": "negotiation",
@@ -1334,6 +1464,11 @@
                 "source": "https://www.transfermarkt.com.ar/matias-abaldo/profil/spieler/928647",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 928647
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -1600,7 +1735,12 @@
               "loanClub": "Argentinos Juniors",
               "loanClubSource": "https://www.infiernorojo.com/independiente/regreso-a-avellaneda-o-un-nuevo-prestamo/",
               "loanClubStatus": "Ya entrenó en Independiente el 26/12",
-              "loanClubStatusSource": "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-47-0-el-primer-rival-de-madryn-inicio-la-pretemporada"
+              "loanClubStatusSource": "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-47-0-el-primer-rival-de-madryn-inicio-la-pretemporada",
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
+              }
             },
             {
               "name": "Federico Vera",
@@ -1644,7 +1784,12 @@
               "loanClub": "Huracán",
               "loanClubSource": "https://www.deportv.gob.ar/futbol/mercado-pases-2027-club-club-movimientos-liga-profesional-nid:19754",
               "loanClubStatus": "Ya entrenó en Independiente el 26/12",
-              "loanClubStatusSource": "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-47-0-el-primer-rival-de-madryn-inicio-la-pretemporada"
+              "loanClubStatusSource": "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-47-0-el-primer-rival-de-madryn-inicio-la-pretemporada",
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
+              }
             },
             {
               "name": "Diego Tarzia",
@@ -1728,7 +1873,12 @@
               "loanClub": "Sarmiento de Junín",
               "loanClubSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
               "loanClubStatus": "Ya entrenó en Independiente el 26/12",
-              "loanClubStatusSource": "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-47-0-el-primer-rival-de-madryn-inicio-la-pretemporada"
+              "loanClubStatusSource": "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-47-0-el-primer-rival-de-madryn-inicio-la-pretemporada",
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
+              }
             },
             {
               "name": "Jhonny Quiñónez",
@@ -1854,7 +2004,12 @@
               "loanClub": "Newell’s Old Boys",
               "loanClubSource": "https://www.deportv.gob.ar/futbol/mercado-pases-2027-club-club-movimientos-liga-profesional-nid:19754",
               "loanClubStatus": "Ya entrenó en Independiente el 26/12",
-              "loanClubStatusSource": "https://www.infiernorojo.com/independiente/mazzantti-con-un-futuro-incierto-en-independiente/"
+              "loanClubStatusSource": "https://www.infiernorojo.com/independiente/mazzantti-con-un-futuro-incierto-en-independiente/",
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
+              }
             },
             {
               "name": "Braian Martínez",
@@ -2246,6 +2401,10 @@
         {
           "label": "Estadísticas individuales · Liga Profesional 2026 (corte 6/12/2026)",
           "url": "https://statz.ai/es/team/independiente/squad"
+        },
+        {
+          "label": "Nómina de pretemporada informada el 29/12",
+          "url": "https://x.com/JuanchiEgido/status/2137960108575412399"
         }
       ],
       "legend": [
@@ -3735,6 +3894,11 @@
                 "date": "2026-12-26",
                 "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
                 "sourceLabel": "Transfermarkt"
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -3850,7 +4014,12 @@
             {
               "name": "Tiziano Gabriel Chamma",
               "role": "Defensor",
-              "status": "Publicado en ficha del club · vigencia por confirmar"
+              "status": "Publicado en ficha del club · vigencia por confirmar",
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
+              }
             },
             {
               "name": "Facundo Nair Paredes Rodríguez",
@@ -3934,6 +4103,11 @@
                 "date": "2026-12-26",
                 "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
                 "sourceLabel": "Transfermarkt"
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -4011,6 +4185,11 @@
                 "date": "2026-12-26",
                 "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
                 "sourceLabel": "Transfermarkt"
+              },
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
             },
             {
@@ -5576,7 +5755,12 @@
           "description": "Nómina parcial de futbolistas identificados en las formaciones de noviembre y diciembre de 2026, y registros previos de septiembre. No es lista definitiva 2027.",
           "people": [
             {
-              "name": "Mateo Lorenzo"
+              "name": "Mateo Lorenzo",
+              "preseason": {
+                "active": true,
+                "date": "2026-12-29",
+                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
+              }
             },
             {
               "name": "Juan Perea"

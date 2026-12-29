@@ -217,6 +217,8 @@
  :is(#rrPlantel,#rrMarketWatch) .rrpl-photo-viewer a{display:inline-block;margin-top:10px;color:var(--text);font-size:12px;text-decoration:underline}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-portrait:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}\n :is(#rrPlantel,#rrMarketWatch) .rrpl-person .rrpl-portrait+.rrpl-number{min-width:22px;padding:5px 3px}\n :is(#rrPlantel,#rrMarketWatch) .rrpl-ident{flex:1;min-width:0}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-name{font-size:13px;line-height:1.4;font-weight:800;overflow-wrap:anywhere}
+ #rrPlantel .rrpl-preseason{display:inline-flex;align-items:center;width:max-content;max-width:100%;margin:3px 0 2px;padding:3px 7px;border:1px solid #82b7df;border-radius:4px;background:#153d5c;color:#fff!important;font-weight:800;font-size:10px;letter-spacing:.025em;line-height:1.25;text-decoration:none;vertical-align:top}
+ #rrPlantel a.rrpl-preseason:hover,#rrPlantel a.rrpl-preseason:focus-visible{text-decoration:underline;outline:2px solid #82b7df;outline-offset:2px}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-role,:is(#rrPlantel,#rrMarketWatch) .rrpl-note{display:block;color:var(--muted);font-size:11px;line-height:1.4;margin-top:2px;overflow-wrap:anywhere}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-status{display:inline-block;color:var(--text);font-size:10px;line-height:1.35;border:1px solid var(--line);border-radius:4px;padding:2px 5px;margin:4px 0 0;overflow-wrap:anywhere}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-number{flex:none;min-width:25px;box-sizing:border-box;text-align:center;color:#fff;background:#b70b2c;font-size:11px;font-weight:800;padding:5px;border-radius:5px}
@@ -385,6 +387,7 @@
      }
      const ident=add(li,'div','rrpl-ident');
      add(ident,'div','rrpl-name',person.name||'Pendiente de confirmación');
+     if(person.preseason?.active===true){const url=sourceURL(person.preseason.source);const badge=add(ident,url?'a':'span','rrpl-preseason','PRETEMPORADA');badge.title='Nómina informada el 29/12/2026; no implica incorporación definitiva a Primera.';if(url){badge.href=url;badge.target='_blank';badge.rel='noopener noreferrer';badge.setAttribute('aria-label','PRETEMPORADA: '+person.name+' — fuente de la nómina del 29/12/2026');}}
      if(person.role)add(ident,'span','rrpl-role',person.role);
      if(person.loanClub){
       const loan=add(ident,'div','rrpl-loan-club');
@@ -632,7 +635,7 @@
   const status=add(contents,'p','rrpl-loading','Cargando los listados…');
   status.setAttribute('role','status');
   try{
-   const r=await fetch('/assets/plantel-data.json?v=20261228-market-values',{cache:'no-store'});
+   const r=await fetch('/assets/plantel-data.json?v=20261229-pretemporada',{cache:'no-store'});
    if(!r.ok)throw new Error(String(r.status));
    render(await r.json());loaded=true;
   }catch{
