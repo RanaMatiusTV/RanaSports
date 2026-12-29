@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/mateo-lorenzo-el-arquero-de-quinta-que-hace-la-pretemporada-con-la-primera-de-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/mateo-lorenzo-el-arquero-de-quinta-que-hace-la-pretemporada-con-la-primera-de-independiente/",
+      "title": "MATEO LORENZO, EL ARQUERO DE QUINTA QUE HACE LA PRETEMPORADA CON LA PRIMERA DE INDEPENDIENTE",
+      "articleDate": "2026-12-29T17:13:00.000Z",
+      "dueAt": "2026-12-29T18:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33fd80f825697b22601206",
+      "createdAt": "2026-12-29T18:35:44.732Z"
+    },
     "https://ranasports.com.ar/futbol/los-36-futbolistas-que-realizan-la-pretemporada-de-independiente/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/los-36-futbolistas-que-realizan-la-pretemporada-de-independiente/",
@@ -19,7 +29,9 @@
       "dueAt": "2026-12-29T18:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33f65e8c7ad6599fe09d81",
-      "createdAt": "2026-12-29T18:05:18.432Z"
+      "createdAt": "2026-12-29T18:05:18.432Z",
+      "externalLink": "https://x.com/768913759301754880/status/2137979526332248075",
+      "sentAt": "2026-12-29T18:30:15.629Z"
     },
     "https://ranasports.com.ar/f1/briatore-fijo-a-mclaren-como-referencia-para-alpine-en-2027/": {
       "account": "f1",
@@ -39,7 +51,9 @@
       "dueAt": "2026-12-29T18:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33f65cee76f8b08e12552b",
-      "createdAt": "2026-12-29T18:05:17.215Z"
+      "createdAt": "2026-12-29T18:05:17.215Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2137979525275296186",
+      "sentAt": "2026-12-29T18:30:15.365Z"
     },
     "https://ranasports.com.ar/f1/ben-sulayem-dijo-que-planteo-reemplazar-a-pilotos-que-faltaran-a-qatar-o-abu-dabi/": {
       "account": "f1",
@@ -3284,6 +3298,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/excursionistas/excursionistas-renovo-a-gabriel-tellas-hasta-fines-de-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/excursionistas/excursionistas-renovo-a-gabriel-tellas-hasta-fines-de-2027/",
+      "title": "EXCURSIONISTAS RENOVÓ A GABRIEL TELLAS HASTA FINES DE 2027",
+      "articleDate": "2026-12-29T11:28:00.000Z",
+      "dueAt": "2026-12-29T20:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33fd80929979eff761b942",
+      "createdAt": "2026-12-29T18:35:45.045Z"
+    },
     "https://ranasports.com.ar/gimnasia-y-esgrima-de-chivilcoy/gimnasia-de-chivilcoy-sumo-seis-refuerzos-para-el-torneo-federal-a/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/gimnasia-y-esgrima-de-chivilcoy/gimnasia-de-chivilcoy-sumo-seis-refuerzos-para-el-torneo-federal-a/",
@@ -3372,7 +3396,9 @@
       "dueAt": "2026-12-29T18:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33ed1e929979eff7596f10",
-      "createdAt": "2026-12-29T17:25:50.807Z"
+      "createdAt": "2026-12-29T17:25:50.807Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137978224214708340",
+      "sentAt": "2026-12-29T18:25:05.272Z"
     },
     "https://ranasports.com.ar/futbol/river-tiene-a-alvaro-montoro-entre-sus-objetivos-para-2027/": {
       "account": "sports",
