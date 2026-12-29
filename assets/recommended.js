@@ -1,10 +1,11 @@
 /* Recomendaciones automáticas para notas de RanaSports. */
 (() => {
- const detail=document.querySelector('#newsDetail');
+ const detail=document.querySelector('#newsDetail')||document.querySelector('#detail');
  if(!detail)return;
  const script=document.querySelector('script[src*="assets/recommended.js"]');
  const siteBase=new URL('../',script?.src||location.href);
- const CSV_URL=new URL('assets/news-live.csv',siteBase).href;
+ const portal=document.documentElement.classList.contains('rana-rojo-theme')?'rojo':document.documentElement.classList.contains('rana-f1-theme')?'f1':'sports';
+ const CSV_URL=new URL('assets/news-live.csv',portal==='rojo'?'https://ranasports.com.ar/':siteBase).href;
  const normalize=value=>(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
  const STOP=new Set('a al algo ante bajo con contra como de del desde donde durante e el ella ellas ellos en entre era es esa ese eso esta este esto fue ha hay la las le les lo los mas me mi muy ni no o para pero por que se sin sobre su sus te tu un una unas uno unos y ya hoy ayer manana tras ante cada este esta estos estas ese esa esos esas aquel aquella aquellos aquellas ser son fue fueron sera partido partidos fecha juego equipo equipos futbol noticia noticias'.split(' '));
 
@@ -39,7 +40,7 @@
   const bytes=new TextEncoder().encode(identity);
   return btoa(Array.from(bytes,b=>String.fromCharCode(b)).join('')).replaceAll('+','-').replaceAll('/','_').replace(/=+$/,'');
  }
- function articleURL(item){const routes=window.RS_ARTICLE_ROUTES||{},categories=[item.category,...Object.keys(categoryAlias).filter(key=>categoryAlias[key]===item.category)];for(const category of categories){const path=routes[articleId(item,category)];if(path&&/^\/[a-z0-9-]+\/[a-z0-9-]+\/$/.test(path))return new URL(path.slice(1),siteBase).href;}const u=new URL('noticia.html',siteBase);u.searchParams.set('n',articleId(item));return u.href;}
+ function articleURL(item){if(portal==='f1'&&item.route&&/^\/f1\/[a-z0-9-]+\/$/.test(item.route))return new URL(item.route,location.origin).href;const routes=window.RS_ARTICLE_ROUTES||{},categories=[item.category,...Object.keys(categoryAlias).filter(key=>categoryAlias[key]===item.category)];for(const category of categories){const path=routes[articleId(item,category)];if(path&&/^\/[a-z0-9-]+\/[a-z0-9-]+\/$/.test(path))return new URL(path.slice(1),siteBase).href;}const u=new URL('noticia.html',siteBase);u.searchParams.set('n',articleId(item));return u.href;}
  function words(value){return new Set(normalize(value).replace(/[^a-z0-9ñ]+/g,' ').split(/\s+/).filter(word=>word.length>=3&&!STOP.has(word)));}
  function overlap(a,b){let total=0;for(const word of a)if(b.has(word))total++;return total;}
  function readNews(text){
@@ -49,7 +50,7 @@
    if(normalize(values[at('Publicar')])!=='si')return [];
    let category=normalize(values[at('Categoría')]);category=categoryAlias[category]||category;
    const date=timestamp(values[at('Fecha')],values[at('Hora')]),title=(values[at('Título')]||'').trim(),summary=(values[at('Resumen')]||'').trim();
-   if(!category||date===null||!title||!summary)return [];
+   if(!category||date===null||!title||!summary||date>Date.now()||(portal==='rojo'&&category!=='independiente'))return [];
    return [{category,sport:(values[at('Categoría')]||category).trim(),date,title,summary,image:imageURL(values[at('URL imagen')])}];
   }).sort((a,b)=>b.date-a.date);
  }
@@ -68,15 +69,17 @@
   const style=document.createElement('style');style.id='recommended-styles';style.textContent=`
    .recommended-news{margin:34px 0 8px;padding-top:22px;border-top:1px solid var(--line,#2a313a)}
    .recommended-news h2{margin:0 0 16px;font-size:clamp(20px,3vw,27px);letter-spacing:-.3px}
-   .recommended-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-   .recommended-card{min-width:0;border:1px solid var(--line,#2a313a);border-radius:10px;overflow:hidden;background:var(--panel,#10151c)}
-   .recommended-card>a{display:block;color:inherit;text-decoration:none;height:100%}
-   .recommended-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#171d24}
-   .recommended-body{padding:12px 13px 14px}
-   .recommended-sport{display:block;margin-bottom:7px;color:var(--muted,#9ba6b2);font-size:10px;font-weight:900;letter-spacing:.5px;text-transform:uppercase}
-   .recommended-title{display:block;font-size:15px;line-height:1.22;font-weight:850;color:var(--text,#fff)}
+   .recommended-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
+   .recommended-grid .recommended-card{box-sizing:border-box;min-width:0;min-height:0;margin:0;padding:0;border:1px solid var(--line,#2a313a);border-radius:10px;overflow:hidden;background:var(--panel,#10151c)}
+   .recommended-grid .recommended-card>a{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 120px;min-width:0;color:inherit;text-decoration:none;height:100%;padding:0;margin:0}
+   .recommended-visual{position:relative;display:block;min-width:0;min-height:0;width:100%;aspect-ratio:16/9;overflow:hidden;background:var(--panel2,#171d24)}
+   .recommended-grid .recommended-image{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;min-width:0!important;min-height:0!important;aspect-ratio:auto!important;object-fit:cover!important;object-position:center;margin:0!important;border-radius:0!important}
+   .recommended-body{box-sizing:border-box;display:block;min-width:0;min-height:0;overflow:hidden;padding:12px 13px 14px}
+   .recommended-sport{display:block;margin:0 0 7px;color:var(--muted,#9ba6b2);font:900 10px/1.2 Arial,Helvetica,system-ui,sans-serif;letter-spacing:.5px;text-transform:uppercase;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+   .recommended-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;overflow-wrap:anywhere;font:850 15px/1.22 Arial,Helvetica,system-ui,sans-serif;color:var(--text,#fff)}
    .recommended-card:hover .recommended-title{text-decoration:underline}
-   @media(max-width:699px){.recommended-news{margin-top:28px}.recommended-grid{grid-template-columns:1fr}.recommended-card>a{display:grid;grid-template-columns:124px 1fr}.recommended-image{height:100%;aspect-ratio:auto;min-height:92px}.recommended-body{padding:11px 12px}.recommended-title{font-size:14px}}
+   .recommended-card>a:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+   @media(max-width:699px){.recommended-news{margin-top:28px}.recommended-grid{grid-template-columns:1fr;grid-auto-rows:112px}.recommended-grid .recommended-card>a{grid-template-columns:clamp(92px,29vw,124px) minmax(0,1fr);grid-template-rows:minmax(0,1fr)}.recommended-visual{height:100%;aspect-ratio:auto}.recommended-body{padding:11px 12px}.recommended-title{font-size:14px}}
   `;document.head.append(style);
  }
  function render(news){
@@ -91,19 +94,22 @@
   for(const item of picks){
    const card=document.createElement('article');card.className='recommended-card';
    const a=document.createElement('a');a.href=articleURL(item);
-   if(item.image){const img=document.createElement('img');img.className='recommended-image';img.src=item.image;img.alt='';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.addEventListener('error',()=>img.remove(),{once:true});a.append(img);}
+   const visual=document.createElement('span');visual.className='recommended-visual';visual.setAttribute('aria-hidden','true');
+   if(item.image){const img=document.createElement('img');img.className='recommended-image';img.src=portal==='f1'?imageURL(item.image):item.image;img.alt='';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.addEventListener('error',()=>img.remove(),{once:true});visual.append(img);}
+   a.append(visual);a.setAttribute('aria-label',item.title);a.title=item.title;
    const body=document.createElement('span');body.className='recommended-body';
    const sport=document.createElement('span');sport.className='recommended-sport';sport.textContent=item.sport;
    const title=document.createElement('span');title.className='recommended-title';title.textContent=item.title;
    body.append(sport,title);a.append(body);card.append(a);grid.append(card);
   }
   section.append(heading,grid);
-  const cta=document.querySelector('.article-cta');if(cta)cta.before(section);else detail.after(section);
+  const cta=document.querySelector('.article-cta');if(cta)cta.before(section);else if(portal==='f1')detail.append(section);else detail.after(section);
  }
  // Recommendations use the bounded live snapshot and start near the article footer.
  let started=false;
  function load(){
   if(started)return;started=true;
+  if(portal==='f1'){render(window.RS_RECOMMENDATION_ITEMS||[]);return;}
   fetch(CSV_URL,{cache:'default',credentials:'omit'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text();}).then(readNews).then(news=>{
    const run=()=>render(news);
    if('requestIdleCallback' in window)requestIdleCallback(run,{timeout:1500});else setTimeout(run,0);
@@ -111,8 +117,9 @@
  }
  let observer;
  function schedule(){
+  if(portal==='f1'&&!document.querySelector('.recommended-news')){started=false;if(observer){observer.disconnect();observer=null;}}
   if(started||observer||!window.RS_ARTICLE_DATA)return;
-  const target=document.querySelector('.article-cta')||detail;
+  const target=document.querySelector('.article-cta')||detail.querySelector('.sources')||detail;
   if(!('IntersectionObserver' in window)){load();return;}
   observer=new IntersectionObserver(entries=>{
    if(entries.some(e=>e.isIntersecting)){observer.disconnect();observer=null;load();}
