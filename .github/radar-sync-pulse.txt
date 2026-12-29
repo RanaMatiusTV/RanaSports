@@ -4145,3 +4145,7 @@ H7153|https://www.ecuagol.com/media/cache/sm/uploads/2026/DICIEMBRE/Internaciona
 EXPECTED_EMBED|7153|28/12/2026|DEPORTIVO CALI EVALÚA UN PRÉSTAMO POR JHONNY QUIÑÓNEZ|https://clubaindependiente.com.ar/cache/plantel/quinonez.jpg
 K7153|https://clubaindependiente.com.ar/cache/plantel/quinonez.jpg
 CHRONOLOGY_CHECK|DEPORTIVO CALI EVALÚA UN PRÉSTAMO POR JHONNY QUIÑÓNEZ|28/12/2026|20:20
+
+2026-12-28 21:36 ART | Horario real de ampliación Retegui
+EXPECTED_TITLE|CARLOS RETEGUI CONTÓ QUE LE DIAGNOSTICARON CÁNCER
+CHRONOLOGY_CHECK|CARLOS RETEGUI CONTÓ QUE LE DIAGNOSTICARON CÁNCER|28/12/2026|21:31
