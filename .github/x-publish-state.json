@@ -49,7 +49,9 @@
       "dueAt": "2026-12-29T18:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33f65c83506ddaddda7a51",
-      "createdAt": "2026-12-29T18:05:16.806Z"
+      "createdAt": "2026-12-29T18:05:16.806Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2137976971963277359",
+      "sentAt": "2026-12-29T18:20:06.616Z"
     },
     "https://ranasports.com.ar/f1/sepang-nego-negociaciones-para-abrir-la-formula-1-en-2027/": {
       "account": "f1",
@@ -71,7 +73,9 @@
       "dueAt": "2026-12-29T18:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33f65aee76f8b08e1253fc",
-      "createdAt": "2026-12-29T18:05:14.760Z"
+      "createdAt": "2026-12-29T18:05:14.760Z",
+      "externalLink": "https://x.com/768913759301754880/status/2137976972009431502",
+      "sentAt": "2026-12-29T18:20:06.621Z"
     },
     "https://ranasports.com.ar/futbol/damian-albil-proyecto-una-reconstruccion-de-independiente-en-dos-o-tres-mercados/": {
       "account": "main",
@@ -81,7 +85,9 @@
       "dueAt": "2026-12-29T18:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33f65a2a68e87cc673385f",
-      "createdAt": "2026-12-29T18:05:14.443Z"
+      "createdAt": "2026-12-29T18:05:14.443Z",
+      "externalLink": "https://x.com/768913759301754880/status/2137975238423892004",
+      "sentAt": "2026-12-29T18:13:13.438Z"
     },
     "https://ranasports.com.ar/futbol/independiente-confirmo-a-alan-rebek-y-demian-alaniz-al-frente-del-futsal/": {
       "account": "main",
@@ -3278,6 +3284,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/gimnasia-y-esgrima-de-chivilcoy/gimnasia-de-chivilcoy-sumo-seis-refuerzos-para-el-torneo-federal-a/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/gimnasia-y-esgrima-de-chivilcoy/gimnasia-de-chivilcoy-sumo-seis-refuerzos-para-el-torneo-federal-a/",
+      "title": "GIMNASIA DE CHIVILCOY SUMÓ SEIS REFUERZOS PARA EL TORNEO FEDERAL A",
+      "articleDate": "2026-12-29T07:06:00.000Z",
+      "dueAt": "2026-12-29T20:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33fa5bee76f8b08e1477a1",
+      "createdAt": "2026-12-29T18:22:19.254Z"
+    },
     "https://ranasports.com.ar/costa-brava-de-general-pico/costa-brava-sumo-tres-refuerzos-y-confirmo-dos-bajas/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/costa-brava-de-general-pico/costa-brava-sumo-tres-refuerzos-y-confirmo-dos-bajas/",
@@ -3366,7 +3382,9 @@
       "dueAt": "2026-12-29T18:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33e882131484acae116ec8",
-      "createdAt": "2026-12-29T17:06:11.037Z"
+      "createdAt": "2026-12-29T17:06:11.037Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137975238520348794",
+      "sentAt": "2026-12-29T18:13:13.381Z"
     },
     "https://ranasports.com.ar/futbol/hernan-etman-renuncio-a-la-comision-directiva-de-san-lorenzo/": {
       "account": "sports",
