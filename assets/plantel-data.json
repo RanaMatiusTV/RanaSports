@@ -1773,7 +1773,7 @@
             },
             {
               "name": "Jhonny Quiñónez",
-              "status": "Deportivo Cali pidió condiciones · salida en evaluación",
+              "status": "Deportivo Cali evalúa un préstamo · sin acuerdo",
               "contract": "Propio · 50% del pase. Contrato hasta diciembre de 2027, según información publicada. Cesión a Barcelona SC hasta 31/12/2026; futuro pendiente.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-presento-a-su-nuevo-refuerzo-con-una-cargada-para-racing-id557331.html",
               "transfer": "negotiation",
@@ -1799,8 +1799,8 @@
                 "source": "https://www.besoccer.com/player/r-quinonez-ruiz-j-376837",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "statusSource": "https://x.com/Lucho_Picholis/status/2136641241869631773",
-              "note": "Se informó que no se presentaría al inicio de la pretemporada y que se le buscará otra alternativa. Deportivo Cali es una opción; no hay oferta firme ni acuerdo de transferencia.",
+              "statusSource": "https://www.deportesrcn.com/futbol/liga-betplay/cali-oferto-por-volante-mundialista-con-ecuador-cual-fue-la-respuesta-161028",
+              "note": "El 28/12 se informó una posible propuesta de cesión desde Cali; otras versiones señalan falta de aprobación de su dirigencia. Barcelona SC no ejercería la opción; cesión hasta el 31/12. No hay traspaso ni destino confirmados.",
               "contractExtraSource": "https://api.ecuagol.com/public/index.php/noticias/ligapro/barcelona-sc-no-compraria-el-pase-de-jhonny-quinonez/227908/",
               "marketValue": {
                 "amount": 800000,
@@ -11515,6 +11515,33 @@
         "source": "https://www.transfermarkt.com.ar/lucas-ferreira/profil/spieler/750733",
         "sourceLabel": "Transfermarkt",
         "playerId": 750733
+      }
+    },
+    {
+      "name": "Felipe Faúndez",
+      "role": "Lateral derecho · O’Higgins (Chile)",
+      "transfer": "negotiation",
+      "status": "Interés informado · sin oferta confirmada",
+      "note": "Alternativa condicionada a una eventual salida de Santiago Arias o Leonardo Godoy, según publicaciones del 28/12. No hay acuerdo ni incorporación. Renovó en agosto hasta diciembre de 2029.",
+      "statusSource": "https://redgol.cl/internacional/ohiggins-felipe-faundez-avanza-rumbo-a-independiente-de-gustavo-alvarez-fichaje",
+      "contract": "O’Higgins · contrato hasta 31/12/2029; renovación informada el 04/08/2026.",
+      "contractSource": "https://www.elrancaguino.cl/2026/08/04/ohiggins-anuncia-importantes-renovaciones/",
+      "photo": "https://media.redgol.cl/wp-content/uploads/sites/8/2026/12/28091446/PS_1194605-4000x2857.webp",
+      "photoSource": "https://redgol.cl/internacional/ohiggins-felipe-faundez-avanza-rumbo-a-independiente-de-gustavo-alvarez-fichaje",
+      "externalTarget": true,
+      "bio": {
+        "birth": "2006-03-27",
+        "place": "Rengo, Chile",
+        "height": 1.77,
+        "source": "https://www.transfermarkt.com.ar/felipe-faundez/profil/spieler/1119917"
+      },
+      "marketValue": {
+        "amount": 800000,
+        "currency": "EUR",
+        "date": "2026-12-24",
+        "source": "https://www.alairelibre.cl/futbol/campeonato-nacional/ranking-sub-24-futbol-chileno-exportables-indice-aal-2026/",
+        "sourceLabel": "Transfermarkt (citado por Al Aire Libre, consulta 24/12)",
+        "playerId": 1119917
       }
     }
   ]
