@@ -41,7 +41,7 @@ def refresh_archive_index(dest, entries):
     for when,title,url in sorted(entries,key=lambda item:(item[0],item[1]),reverse=True):
         if url not in grouped: grouped[url]=(when,title)
     # Never replace a large historical index with an unexpectedly tiny partial feed.
-    old_count=len(re.findall(r'<li><time\\b',match.group(0)))
+    old_count=len(set(re.findall(r'<li><time[^>]*>[^<]*</time>\s*<a[^>]*>([^<]*)</a>',match.group(0))))
     if old_count>=100 and len(grouped)<old_count*0.9:
         print(f'::warning::Archive looks partial ({len(grouped)} versus {old_count}); archive unchanged')
         return
@@ -80,6 +80,7 @@ def main():
             if not title or not summary or not when:continue
             stamp=int(when.timestamp()*1000)
             route=next((routes.get(token(c,stamp,title)) for c in [s.lower(),norm(category),'formula '+s[-1]] if isinstance(routes.get(token(c,stamp,title)),str) and re.fullmatch(r'/[a-z0-9-]+/[a-z0-9-]+/',routes[token(c,stamp,title)])),None)
+            main_canonical='https://ranasports.com.ar'+route if route else None
             # Match the route selection used by assets/f1-20261223-fast-home-v1.js.
             if not route or not re.fullmatch(r'/f1/[a-z0-9-]+/',route):
                 slug=re.sub(r'[^a-z0-9]+','-',norm(title)).strip('-')[:72]+'-'+b36(stamp)
@@ -88,7 +89,7 @@ def main():
             else:canonical='https://ranasports.com.ar'+route
             if route in seen:continue
             seen.add(route)
-            entries.append((when,title,canonical))
+            entries.append((when,title,main_canonical or canonical))
             path=dest/route.strip('/')/'index.html'
             if path.is_file() and MARKER not in path.read_text(encoding='utf-8'):
                 existing+=1;continue
