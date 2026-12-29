@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes. En fútbol masculino, una ficha por futbolista de Primera o Reserva; los primeros contratos sin ascenso confirmado permanecen en su categoría. Los registros históricos de Primera se conservan al cambiar de categoría. Los sondeos y posibles incorporaciones externas se consultan exclusivamente en Mercado de pases hasta su incorporación confirmada.",
   "groups": [
     {
@@ -1689,47 +1689,6 @@
               "loanClubStatusSource": "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-47-0-el-primer-rival-de-madryn-inicio-la-pretemporada"
             },
             {
-              "name": "Kevin López",
-              "status": "Situación por definir",
-              "contract": "Propio · contrato CAI hasta 31/12/2027 según registro público. Cesión a San Martín (Tucumán) hasta 31/12/2026; posible extensión sin confirmar.",
-              "contractSource": "https://www.transfermarkt.co/kevin-lopez/profil/spieler/931942",
-              "transfer": "negotiation",
-              "photo": "https://clubaindependiente.com.ar/img/plantel/2023/08_kevin_lopez.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "bio": {
-                "birth": "2001-12-28",
-                "place": "Ciudad de Córdoba, Córdoba",
-                "height": 1.7,
-                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/kevinlopez"
-              },
-              "stats": {
-                "label": "Primera de Independiente · total oficial",
-                "played": 25,
-                "minutes": 1025,
-                "goals": 0,
-                "assists": 1,
-                "source": "https://es.besoccer.com/jugador/k-lopez-3232414",
-                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
-                "note": "25 partidos registrados en las planillas y ficha individual; otra publicación informó 26."
-              },
-              "contractExtraSource": "https://www.lagaceta.com.ar/nota/1167834/deportes/cuenta-regresiva-san-martin-apuntaria-ex-delantero-santo-define-lo-kevin-lopez.html",
-              "marketValue": {
-                "amount": 250000,
-                "currency": "EUR",
-                "date": "2026-12-22",
-                "source": "https://www.transfermarkt.com.ar/kevin-lopez/profil/spieler/931942",
-                "sourceLabel": "Transfermarkt",
-                "playerId": 931942
-              },
-              "loanClub": "San Martín de Tucumán",
-              "loanClubSource": "https://www.delacunaalinfierno.com.ar/2026/11/que-jugadores-vuelven-independiente-en.html"
-            },
-            {
               "name": "Santiago Salle",
               "status": "Situación por definir",
               "contract": "Propio · contrato hasta diciembre de 2027. Último préstamo en Sarmiento, regreso previsto al cierre de 2026.",
@@ -1882,8 +1841,8 @@
                 "source": "https://es.besoccer.com/jugador/w-mazzantti-352328",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "note": "Se sumó al plantel de Gustavo Álvarez el 26/12 después de jugar a préstamo en Newell’s. Su inclusión definitiva para 2027 sigue en evaluación.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2136889561007460378",
+              "note": "Se entrena en Villa Domínico desde el 26/12. Gustavo Álvarez evalúa su continuidad. Newell’s busca otra cesión y hay interés informado de Peñarol, sin oferta formal conocida.",
+              "statusSource": "https://www.infiernorojo.com/independiente/mazzantti-con-un-futuro-incierto-en-independiente/",
               "marketValue": {
                 "amount": 2200000,
                 "currency": "EUR",
@@ -1895,7 +1854,7 @@
               "loanClub": "Newell’s Old Boys",
               "loanClubSource": "https://www.deportv.gob.ar/futbol/mercado-pases-2027-club-club-movimientos-liga-profesional-nid:19754",
               "loanClubStatus": "Ya entrenó en Independiente el 26/12",
-              "loanClubStatusSource": "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-47-0-el-primer-rival-de-madryn-inicio-la-pretemporada"
+              "loanClubStatusSource": "https://www.infiernorojo.com/independiente/mazzantti-con-un-futuro-incierto-en-independiente/"
             },
             {
               "name": "Braian Martínez",
@@ -2167,6 +2126,50 @@
               "loanClub": "Huracán",
               "loanClubSource": "https://www.tycsports.com/independiente/pussetto-independiente-y-vuelve-a-huracan-id752305.html",
               "loanClubStatus": "Continúa cedido"
+            },
+            {
+              "name": "Kevin López",
+              "status": "Cesión renovada en San Martín de Tucumán hasta diciembre de 2027",
+              "contract": "Propio · contrato CAI hasta 31/12/2027 según registro público. Cesión a San Martín de Tucumán extendida hasta diciembre de 2027.",
+              "contractSource": "https://www.transfermarkt.co/kevin-lopez/profil/spieler/931942",
+              "transfer": "outgoing",
+              "photo": "https://clubaindependiente.com.ar/img/plantel/2023/08_kevin_lopez.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ],
+              "bio": {
+                "birth": "2001-12-28",
+                "place": "Ciudad de Córdoba, Córdoba",
+                "height": 1.7,
+                "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/kevinlopez"
+              },
+              "stats": {
+                "label": "Primera de Independiente · total oficial",
+                "played": 25,
+                "minutes": 1025,
+                "goals": 0,
+                "assists": 1,
+                "source": "https://es.besoccer.com/jugador/k-lopez-3232414",
+                "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente",
+                "note": "25 partidos registrados en las planillas y ficha individual; otra publicación informó 26."
+              },
+              "contractExtraSource": "https://www.lagaceta.com.ar/nota/1167834/deportes/cuenta-regresiva-san-martin-apuntaria-ex-delantero-santo-define-lo-kevin-lopez.html",
+              "marketValue": {
+                "amount": 250000,
+                "currency": "EUR",
+                "date": "2026-12-22",
+                "source": "https://www.transfermarkt.com.ar/kevin-lopez/profil/spieler/931942",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 931942
+              },
+              "loanClub": "San Martín de Tucumán",
+              "loanClubSource": "https://www.infiernorojo.com/independiente/el-jugador-de-independiente-que-seguira-a-prestamo-en-san-martin-de-tucuman/",
+              "statusSource": "https://www.infiernorojo.com/independiente/el-jugador-de-independiente-que-seguira-a-prestamo-en-san-martin-de-tucuman/",
+              "loanClubStatus": "Continúa cedido; sin regreso a Independiente en esta ventana",
+              "loanClubStatusSource": "https://www.infiernorojo.com/independiente/el-jugador-de-independiente-que-seguira-a-prestamo-en-san-martin-de-tucuman/"
             }
           ]
         }
@@ -2685,8 +2688,18 @@
               "status": "Salida informada el 10/12"
             },
             {
-              "name": "Pendiente de confirmación",
-              "role": "Nuevo director técnico 2027"
+              "name": "Alan Rebek",
+              "role": "Director técnico de Primera masculina",
+              "status": "Confirmado por Futsal CAI",
+              "statusSource": "https://www.infiernorojo.com/independiente/el-futsal-tiene-nuevo-dt/",
+              "source": "https://www.infiernorojo.com/independiente/el-futsal-tiene-nuevo-dt/"
+            },
+            {
+              "name": "Demian Alaniz",
+              "role": "Director técnico de Primera masculina",
+              "status": "Confirmado por Futsal CAI",
+              "statusSource": "https://www.infiernorojo.com/independiente/el-futsal-tiene-nuevo-dt/",
+              "source": "https://www.infiernorojo.com/independiente/el-futsal-tiene-nuevo-dt/"
             },
             {
               "name": "Guido Ferrero",
