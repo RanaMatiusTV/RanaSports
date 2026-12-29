@@ -3076,6 +3076,26 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/hockey/carlos-retegui-conto-que-le-diagnosticaron-cancer/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/hockey/carlos-retegui-conto-que-le-diagnosticaron-cancer/",
+      "title": "CARLOS RETEGUI CONTÓ QUE LE DIAGNOSTICARON CÁNCER",
+      "articleDate": "2026-12-29T00:31:00.000Z",
+      "dueAt": "2026-12-29T06:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33356c2e0f5d2fa0526c96",
+      "createdAt": "2026-12-29T04:22:04.127Z"
+    },
+    "https://ranasports.com.ar/futbol/fallecio-ana-gabriela-la-esposa-del-futbolista-julian-quinones/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/fallecio-ana-gabriela-la-esposa-del-futbolista-julian-quinones/",
+      "title": "FALLECIÓ ANA GABRIELA, LA ESPOSA DEL FUTBOLISTA JULIÁN QUIÑONES",
+      "articleDate": "2026-12-28T21:16:00.000Z",
+      "dueAt": "2026-12-29T06:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33356bf01cea63a0d244bd",
+      "createdAt": "2026-12-29T04:22:03.886Z"
+    },
     "https://ranasports.com.ar/tenis/djokovic-y-musetti-definiran-el-six-kings-slam-tras-eliminar-a-zverev-y-alcaraz/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/tenis/djokovic-y-musetti-definiran-el-six-kings-slam-tras-eliminar-a-zverev-y-alcaraz/",
@@ -3144,7 +3164,9 @@
       "dueAt": "2026-12-29T04:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33290713c76ae0621625f2",
-      "createdAt": "2026-12-29T03:29:11.362Z"
+      "createdAt": "2026-12-29T03:29:11.362Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137765561895460941",
+      "sentAt": "2026-12-29T04:20:02.523Z"
     },
     "https://ranasports.com.ar/futbol/psv-mejoro-su-oferta-por-kevin-de-bruyne/": {
       "account": "sports",
@@ -3154,7 +3176,9 @@
       "dueAt": "2026-12-29T04:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3329065a6ad1030a1a6d7a",
-      "createdAt": "2026-12-29T03:29:11.061Z"
+      "createdAt": "2026-12-29T03:29:11.061Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137761793351029068",
+      "sentAt": "2026-12-29T04:05:04.068Z"
     },
     "https://ranasports.com.ar/futbol/demichelis-explico-que-cambio-en-leipzig-tras-el-5-4-ante-leverkusen/": {
       "account": "sports",
@@ -3164,7 +3188,9 @@
       "dueAt": "2026-12-29T03:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33290687798c4a5e76a381",
-      "createdAt": "2026-12-29T03:29:10.746Z"
+      "createdAt": "2026-12-29T03:29:10.746Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137758007882633412",
+      "sentAt": "2026-12-29T03:50:01.540Z"
     },
     "https://ranasports.com.ar/futbol/argentinos-juniors-presento-una-oferta-por-lucas-blondel/": {
       "account": "sports",
