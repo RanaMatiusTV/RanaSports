@@ -270,9 +270,9 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "transfer": "negotiation",
-              "status": "Posible salida · negociación pendiente",
-              "note": "Ausencia autorizada en el inicio de la pretemporada el 26/12; tiene permiso para sumarse el lunes 28/12. Se informó una deuda salarial y que se evalúa buscarle otro destino, con interés de clubes colombianos. Tiene un año más de contrato; no hay salida ni acuerdo confirmados.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2136881548842664030",
+              "status": "No se presentó · reclamo salarial",
+              "note": "Ausente con permiso el 26/12. El 28/12 Damián Albil confirmó que Arias decidió no presentarse hasta resolver la deuda salarial. Hay interés de clubes colombianos, especialmente Independiente Medellín; no se confirmó rescisión ni salida. Contrato hasta 31/12/2027.",
+              "statusSource": "https://www.tycsports.com/independiente/un-jugador-de-independiente-no-se-presento-a-entrenar-por-una-deuda-y-podria-irse-id776556.html",
               "marketValue": {
                 "amount": 1000000,
                 "currency": "EUR",
@@ -561,9 +561,9 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "transfer": "negotiation",
-              "status": "Negociación por un préstamo · sin acuerdo",
-              "note": "Alianza Lima negocia incorporarlo a préstamo, pedido atribuido a Pablo Guede, quien lo dirigió en Puebla. La información difundida el 26/12 indica que no avanzó la fórmula que incluía a Alan Cantero. No se confirmó una salida ni un acuerdo por la cesión.",
-              "statusSource": "https://www.infobae.com/peru/deportes/2026/12/26/alianza-lima-intercambiara-a-alan-cantero-club-blanquiazul-inicia-negociaciones-por-defensor-de-independiente/",
+              "status": "Préstamo en negociación · visto bueno del jugador",
+              "note": "El 28/12 se informó que Fedorco aceptó la posibilidad de jugar en Alianza Lima, pedido de Pablo Guede. Se negocia una cesión por un año, con cifra trascendida cercana a US$100.000; falta acuerdo entre clubes. Sin firma ni salida confirmadas.",
+              "statusSource": "https://depor.com/futbol-peruano/descentralizado/alianza-lima-juan-manuel-fedorco-ultima-detalles-para-llevarselo-que-falta-para-que-concrete-el-prestamo-fichajes-liga-1-2027-noticia/",
               "marketValue": {
                 "amount": 700000,
                 "currency": "EUR",
@@ -11404,9 +11404,9 @@
       "name": "Alan Cantero",
       "role": "Delantero / extremo · Alianza Lima",
       "transfer": "negotiation",
-      "status": "Sondeo informado · canje no prosperó",
-      "note": "Se informó interés y una posibilidad de intercambio por Fedorco. Esa fórmula no avanzó según una versión del 26/12 y el 27/12 se mantenía la posibilidad sujeta a evaluación del DT. Sin acuerdo independiente por Cantero. Contrato hasta diciembre de 2028.",
-      "statusSource": "https://www.infobae.com/peru/deportes/2026/12/27/mr-peet-revelo-que-falta-para-que-alianza-lima-fiche-a-defensa-de-independiente-pablo-guede-ya-manifesto-su-gusto-por-el-jugador/",
+      "status": "Canje descartado según reportes · sin acuerdo",
+      "note": "Se informó una posibilidad de intercambio por Fedorco. El 28/12 se indicó que la fórmula no prosperó y que las gestiones se concentran en la cesión del defensor. No hay oferta ni incorporación confirmadas por Cantero.",
+      "statusSource": "https://depor.com/futbol-peruano/descentralizado/alianza-lima-juan-manuel-fedorco-ultima-detalles-para-llevarselo-que-falta-para-que-concrete-el-prestamo-fichajes-liga-1-2027-noticia/",
       "photo": "https://media.bolavip.com/wp-content/uploads/sites/25/2026/12/27102946/Alan-Cantero-saldria-a-Independiente-740x416.webp",
       "photoSource": "https://bolavip.com/pe/alianza-lima/gigante-sudamericano-gusta-de-alan-cantero-esto-serviria-para-fichar-al-crack-que-quiere-pablo-guede",
       "externalTarget": true,
