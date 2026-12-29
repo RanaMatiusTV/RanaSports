@@ -123,6 +123,13 @@ def existing_static_urls(filename):
                 urls.append(loc)
     if not urls:
         raise ValueError("Cannot rebuild an empty static sitemap")
+    # Include the substantial original election report when its self-canonical page exists.
+    report = "/especiales/elecciones-independiente-2026.html"
+    page = Path(report.lstrip("/"))
+    if page.is_file():
+        content = page.read_text(encoding="utf-8")
+        if ('rel="canonical" href="' + BASE + report + '"') in content and not re.search(r'<meta[^>]+content="[^"]*noindex', content, re.I) and BASE + report not in urls:
+            urls.append(BASE + report)
     return urls
 
 
