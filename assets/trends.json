@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-28T17:45:52.267Z",
+  "updatedAt": "2026-12-29T01:16:52.843Z",
   "trends": [
     {
-      "query": "clima de la ciudad de córdoba",
-      "startedAt": "2026-12-28T17:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "comercio",
-      "startedAt": "2026-12-28T17:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "fidel castro",
-      "startedAt": "2026-12-28T16:30:00.000Z",
+      "query": "jason statham",
+      "startedAt": "2026-12-29T01:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "prófugo",
-      "startedAt": "2026-12-28T16:10:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "el dolar hoy",
-      "startedAt": "2026-12-28T16:10:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "gualeguaychú",
-      "startedAt": "2026-12-28T16:10:00.000Z",
+      "query": "celtics - cavaliers",
+      "startedAt": "2026-12-29T00:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "frío",
-      "startedAt": "2026-12-28T16:00:00.000Z",
-      "volume": 10000
-    },
-    {
-      "query": "la toretto",
-      "startedAt": "2026-12-28T15:50:00.000Z",
+      "query": "jubilación",
+      "startedAt": "2026-12-29T00:20:00.000Z",
       "volume": 5000
     },
     {
-      "query": "sandra pettovello",
-      "startedAt": "2026-12-28T15:10:00.000Z",
-      "volume": 5000
+      "query": "la niña",
+      "startedAt": "2026-12-29T00:20:00.000Z",
+      "volume": 200
     },
     {
-      "query": "2027",
-      "startedAt": "2026-12-28T15:00:00.000Z",
-      "volume": 5000
+      "query": "cronograma",
+      "startedAt": "2026-12-29T00:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "31 de diciembre",
+      "startedAt": "2026-12-29T00:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "raptors - pelicans",
+      "startedAt": "2026-12-29T00:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "victoria villarruel",
+      "startedAt": "2026-12-29T00:00:00.000Z",
+      "volume": 20000
+    },
+    {
+      "query": "grand theft auto vi",
+      "startedAt": "2026-12-29T00:00:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "lucas martínez quarta",
+      "startedAt": "2026-12-28T23:20:00.000Z",
+      "volume": 200
     }
   ]
 }
