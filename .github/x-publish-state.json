@@ -1,6 +1,56 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/independiente-sondea-por-nicolas-tripichio-sin-una-oferta-formal/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-sondea-por-nicolas-tripichio-sin-una-oferta-formal/",
+      "title": "INDEPENDIENTE SONDEA POR NICOLÁS TRIPICHIO SIN UNA OFERTA FORMAL",
+      "articleDate": "2026-12-29T16:56:00.000Z",
+      "dueAt": "2026-12-29T17:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33e881f825697b2255be8b",
+      "createdAt": "2026-12-29T17:06:09.304Z"
+    },
+    "https://ranasports.com.ar/f1/los-jefes-de-equipo-eligieron-a-verstappen-como-el-mejor-piloto-de-2026/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/los-jefes-de-equipo-eligieron-a-verstappen-como-el-mejor-piloto-de-2026/",
+      "title": "LOS JEFES DE EQUIPO ELIGIERON A VERSTAPPEN COMO EL MEJOR PILOTO DE 2026",
+      "articleDate": "2026-12-29T11:00:00.000Z",
+      "dueAt": "2026-12-29T17:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33e8802a68e87cc66cb39b",
+      "createdAt": "2026-12-29T17:06:09.021Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-sondeo-a-boca-por-milton-gimenez/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-sondeo-a-boca-por-milton-gimenez/",
+      "title": "INDEPENDIENTE SONDEÓ A BOCA POR MILTON GIMÉNEZ",
+      "articleDate": "2026-12-29T10:48:00.000Z",
+      "dueAt": "2026-12-29T17:06:07.571Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b33e87ff825697b2255be88",
+      "createdAt": "2026-12-29T17:06:08.793Z"
+    },
+    "https://ranasports.com.ar/f1/red-bull-lidero-las-mejoras-de-f1-y-aston-martin-presento-el-mayor-paquete/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/red-bull-lidero-las-mejoras-de-f1-y-aston-martin-presento-el-mayor-paquete/",
+      "title": "RED BULL LIDERÓ LAS MEJORAS DE F1 Y ASTON MARTIN PRESENTÓ EL MAYOR PAQUETE",
+      "articleDate": "2026-12-29T07:14:00.000Z",
+      "dueAt": "2026-12-29T17:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33e87e929979eff756fc08",
+      "createdAt": "2026-12-29T17:06:07.239Z"
+    },
+    "https://ranasports.com.ar/f1/tombazis-destaco-que-la-formula-1-se-emparejo-en-la-segunda-mitad-de-2026/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/tombazis-destaco-que-la-formula-1-se-emparejo-en-la-segunda-mitad-de-2026/",
+      "title": "TOMBAZIS DESTACÓ QUE LA FÓRMULA 1 SE EMPAREJÓ EN LA SEGUNDA MITAD DE 2026",
+      "articleDate": "2026-12-28T18:16:00.000Z",
+      "dueAt": "2026-12-29T17:06:05.398Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b33e87df825697b2255be55",
+      "createdAt": "2026-12-29T17:06:06.560Z"
+    },
     "https://ranasports.com.ar/futbol/deportivo-cali-evalua-un-prestamo-por-jhonny-quinonez/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/deportivo-cali-evalua-un-prestamo-por-jhonny-quinonez/",
@@ -3076,6 +3126,56 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/river-tiene-a-alvaro-montoro-entre-sus-objetivos-para-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/river-tiene-a-alvaro-montoro-entre-sus-objetivos-para-2027/",
+      "title": "RIVER TIENE A ÁLVARO MONTORO ENTRE SUS OBJETIVOS PARA 2027",
+      "articleDate": "2026-12-29T10:07:00.000Z",
+      "dueAt": "2026-12-29T18:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33e882131484acae116ec8",
+      "createdAt": "2026-12-29T17:06:11.037Z"
+    },
+    "https://ranasports.com.ar/futbol/hernan-etman-renuncio-a-la-comision-directiva-de-san-lorenzo/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/hernan-etman-renuncio-a-la-comision-directiva-de-san-lorenzo/",
+      "title": "HERNÁN ETMAN RENUNCIÓ A LA COMISIÓN DIRECTIVA DE SAN LORENZO",
+      "articleDate": "2026-12-28T16:27:00.000Z",
+      "dueAt": "2026-12-29T17:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33e8828c7ad6599fd9b920",
+      "createdAt": "2026-12-29T17:06:10.763Z"
+    },
+    "https://ranasports.com.ar/newell-s-old-boys/newell-s-confirmo-que-matias-coccaro-sigue-con-trabajos-diferenciados/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/newell-s-old-boys/newell-s-confirmo-que-matias-coccaro-sigue-con-trabajos-diferenciados/",
+      "title": "NEWELL'S CONFIRMÓ QUE MATÍAS CÓCCARO SIGUE CON TRABAJOS DIFERENCIADOS",
+      "articleDate": "2026-12-28T16:20:00.000Z",
+      "dueAt": "2026-12-29T17:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33e882816c717eb7346a1e",
+      "createdAt": "2026-12-29T17:06:10.410Z"
+    },
+    "https://ranasports.com.ar/union-de-santa-fe/julian-palacios-quedo-imputado-tras-un-choque-con-dos-heridos-en-general-pico/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/union-de-santa-fe/julian-palacios-quedo-imputado-tras-un-choque-con-dos-heridos-en-general-pico/",
+      "title": "JULIÁN PALACIOS QUEDÓ IMPUTADO TRAS UN CHOQUE CON DOS HERIDOS EN GENERAL PICO",
+      "articleDate": "2026-12-28T14:00:00.000Z",
+      "dueAt": "2026-12-29T17:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33e881f825697b2255be91",
+      "createdAt": "2026-12-29T17:06:10.122Z"
+    },
+    "https://ranasports.com.ar/ajedrez/candela-francisco-sumo-cinco-puntos-en-diez-rondas-del-mundial-de-blitz/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/ajedrez/candela-francisco-sumo-cinco-puntos-en-diez-rondas-del-mundial-de-blitz/",
+      "title": "CANDELA FRANCISCO SUMÓ CINCO PUNTOS EN DIEZ RONDAS DEL MUNDIAL DE BLITZ",
+      "articleDate": "2026-12-29T16:48:00.000Z",
+      "dueAt": "2026-12-29T17:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33e881f825697b2255be8e",
+      "createdAt": "2026-12-29T17:06:09.821Z"
+    },
     "https://ranasports.com.ar/boca/boca-negocia-con-racing-de-estrasburgo-por-mateo-del-blanco/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/boca/boca-negocia-con-racing-de-estrasburgo-por-mateo-del-blanco/",
@@ -3084,7 +3184,9 @@
       "dueAt": "2026-12-29T09:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3378282e0f5d2fa06bb70d",
-      "createdAt": "2026-12-29T09:06:48.927Z"
+      "createdAt": "2026-12-29T09:06:48.927Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137842322649895410",
+      "sentAt": "2026-12-29T09:25:03.758Z"
     },
     "https://ranasports.com.ar/futbol/fiorentina-confirmo-charlas-con-real-madrid-por-mastantuono/": {
       "account": "sports",
@@ -3094,7 +3196,9 @@
       "dueAt": "2026-12-29T09:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3378287cf40506c88dc331",
-      "createdAt": "2026-12-29T09:06:48.578Z"
+      "createdAt": "2026-12-29T09:06:48.578Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137838541090509260",
+      "sentAt": "2026-12-29T09:10:02.118Z"
     },
     "https://ranasports.com.ar/motogp/honda-evalua-medidas-tras-el-choque-de-diogo-moreira-en-lleida/": {
       "account": "sports",
