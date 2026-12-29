@@ -1,6 +1,86 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/los-36-futbolistas-que-realizan-la-pretemporada-de-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/los-36-futbolistas-que-realizan-la-pretemporada-de-independiente/",
+      "title": "LOS 36 FUTBOLISTAS QUE REALIZAN LA PRETEMPORADA DE INDEPENDIENTE",
+      "articleDate": "2026-12-29T17:13:00.000Z",
+      "dueAt": "2026-12-29T18:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33f65e929979eff75dfa55",
+      "createdAt": "2026-12-29T18:05:18.851Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-tiene-encaminados-tres-amistosos-para-la-pretemporada/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-tiene-encaminados-tres-amistosos-para-la-pretemporada/",
+      "title": "INDEPENDIENTE TIENE ENCAMINADOS TRES AMISTOSOS PARA LA PRETEMPORADA",
+      "articleDate": "2026-12-29T16:19:00.000Z",
+      "dueAt": "2026-12-29T18:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33f65e8c7ad6599fe09d81",
+      "createdAt": "2026-12-29T18:05:18.432Z"
+    },
+    "https://ranasports.com.ar/f1/briatore-fijo-a-mclaren-como-referencia-para-alpine-en-2027/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/briatore-fijo-a-mclaren-como-referencia-para-alpine-en-2027/",
+      "title": "BRIATORE FIJÓ A MCLAREN COMO REFERENCIA PARA ALPINE EN 2027",
+      "articleDate": "2026-12-29T14:25:00.000Z",
+      "dueAt": "2026-12-29T18:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33f65d929979eff75dfa43",
+      "createdAt": "2026-12-29T18:05:18.080Z"
+    },
+    "https://ranasports.com.ar/f1/checo-perez-senalo-su-mayor-desafio-en-el-debut-de-cadillac/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/checo-perez-senalo-su-mayor-desafio-en-el-debut-de-cadillac/",
+      "title": "CHECO PÉREZ SEÑALÓ SU MAYOR DESAFÍO EN EL DEBUT DE CADILLAC",
+      "articleDate": "2026-12-29T13:30:00.000Z",
+      "dueAt": "2026-12-29T18:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33f65cee76f8b08e12552b",
+      "createdAt": "2026-12-29T18:05:17.215Z"
+    },
+    "https://ranasports.com.ar/f1/ben-sulayem-dijo-que-planteo-reemplazar-a-pilotos-que-faltaran-a-qatar-o-abu-dabi/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/ben-sulayem-dijo-que-planteo-reemplazar-a-pilotos-que-faltaran-a-qatar-o-abu-dabi/",
+      "title": "BEN SULAYEM DIJO QUE PLANTEÓ REEMPLAZAR A PILOTOS QUE FALTARAN A QATAR O ABU DABI",
+      "articleDate": "2026-12-29T13:20:00.000Z",
+      "dueAt": "2026-12-29T18:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33f65c83506ddaddda7a51",
+      "createdAt": "2026-12-29T18:05:16.806Z"
+    },
+    "https://ranasports.com.ar/f1/sepang-nego-negociaciones-para-abrir-la-formula-1-en-2027/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/sepang-nego-negociaciones-para-abrir-la-formula-1-en-2027/",
+      "title": "SEPANG NEGÓ NEGOCIACIONES PARA ABRIR LA FÓRMULA 1 EN 2027",
+      "articleDate": "2026-12-29T12:39:00.000Z",
+      "dueAt": "2026-12-29T18:05:14.970Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b33f65a131484acae1849f7",
+      "createdAt": "2026-12-29T18:05:16.158Z"
+    },
+    "https://ranasports.com.ar/futbol/luciano-nakis-se-reunio-con-federico-mancuello/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/luciano-nakis-se-reunio-con-federico-mancuello/",
+      "title": "LUCIANO NAKIS SE REUNIÓ CON FEDERICO MANCUELLO",
+      "articleDate": "2026-12-28T21:35:00.000Z",
+      "dueAt": "2026-12-29T18:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33f65aee76f8b08e1253fc",
+      "createdAt": "2026-12-29T18:05:14.760Z"
+    },
+    "https://ranasports.com.ar/futbol/damian-albil-proyecto-una-reconstruccion-de-independiente-en-dos-o-tres-mercados/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/damian-albil-proyecto-una-reconstruccion-de-independiente-en-dos-o-tres-mercados/",
+      "title": "DAMIÁN ALBIL PROYECTÓ UNA RECONSTRUCCIÓN DE INDEPENDIENTE EN DOS O TRES MERCADOS",
+      "articleDate": "2026-12-28T21:24:00.000Z",
+      "dueAt": "2026-12-29T18:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33f65a2a68e87cc673385f",
+      "createdAt": "2026-12-29T18:05:14.443Z"
+    },
     "https://ranasports.com.ar/futbol/independiente-confirmo-a-alan-rebek-y-demian-alaniz-al-frente-del-futsal/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-confirmo-a-alan-rebek-y-demian-alaniz-al-frente-del-futsal/",
@@ -9,7 +89,9 @@
       "dueAt": "2026-12-29T18:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33ed1e929979eff7596efa",
-      "createdAt": "2026-12-29T17:25:50.534Z"
+      "createdAt": "2026-12-29T17:25:50.534Z",
+      "externalLink": "https://x.com/768913759301754880/status/2137972034411892860",
+      "sentAt": "2026-12-29T18:00:29.489Z"
     },
     "https://ranasports.com.ar/futbol/independiente-extendio-el-prestamo-de-kevin-lopez-en-san-martin-de-tucuman/": {
       "account": "main",
@@ -19,7 +101,9 @@
       "dueAt": "2026-12-29T17:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33ed1e929979eff7596ef9",
-      "createdAt": "2026-12-29T17:25:50.332Z"
+      "createdAt": "2026-12-29T17:25:50.332Z",
+      "externalLink": "https://x.com/768913759301754880/status/2137969411046691157",
+      "sentAt": "2026-12-29T17:50:03.953Z"
     },
     "https://ranasports.com.ar/futbol/independiente-evalua-a-walter-mazzantti-tras-su-regreso-de-newell-s/": {
       "account": "main",
@@ -29,7 +113,9 @@
       "dueAt": "2026-12-29T17:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33ed1d929979eff7596ef4",
-      "createdAt": "2026-12-29T17:25:49.973Z"
+      "createdAt": "2026-12-29T17:25:49.973Z",
+      "externalLink": "https://x.com/768913759301754880/status/2137966886880956844",
+      "sentAt": "2026-12-29T17:40:02.186Z"
     },
     "https://ranasports.com.ar/futbol/independiente-recordo-a-su-campeon-invicto-de-1926-a-cien-anos-del-titulo/": {
       "account": "main",
@@ -40,7 +126,7 @@
       "mode": "customScheduled",
       "bufferPostId": "6b33ed1df825697b22582279",
       "createdAt": "2026-12-29T17:25:49.519Z",
-      "externalLink": "https://twitter.com/RanaMatiusTV/status/2137964427068522516",
+      "externalLink": "https://x.com/768913759301754880/status/2137964427068522516",
       "sentAt": "2026-12-29T17:30:15.675Z"
     },
     "https://ranasports.com.ar/f1/red-bull-renovo-a-pierre-wache-y-ben-hodgkinson/": {
@@ -51,7 +137,9 @@
       "dueAt": "2026-12-29T17:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33ed1d2a68e87cc66eab01",
-      "createdAt": "2026-12-29T17:25:49.142Z"
+      "createdAt": "2026-12-29T17:25:49.142Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2137966886432256208",
+      "sentAt": "2026-12-29T17:40:02.040Z"
     },
     "https://ranasports.com.ar/futbol/independiente-sondea-por-nicolas-tripichio-sin-una-oferta-formal/": {
       "account": "main",
@@ -74,7 +162,7 @@
       "mode": "customScheduled",
       "bufferPostId": "6b33e8802a68e87cc66cb39b",
       "createdAt": "2026-12-29T17:06:09.021Z",
-      "externalLink": "https://twitter.com/RanaF1TV/status/2137964432030310462",
+      "externalLink": "https://x.com/2095690134515572737/status/2137964432030310462",
       "sentAt": "2026-12-29T17:30:16.916Z"
     },
     "https://ranasports.com.ar/futbol/independiente-sondeo-a-boca-por-milton-gimenez/": {
@@ -3188,6 +3276,56 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/costa-brava-de-general-pico/costa-brava-sumo-tres-refuerzos-y-confirmo-dos-bajas/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/costa-brava-de-general-pico/costa-brava-sumo-tres-refuerzos-y-confirmo-dos-bajas/",
+      "title": "COSTA BRAVA SUMÓ TRES REFUERZOS Y CONFIRMÓ DOS BAJAS",
+      "articleDate": "2026-12-29T06:28:00.000Z",
+      "dueAt": "2026-12-29T20:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33f6618c7ad6599fe09dc0",
+      "createdAt": "2026-12-29T18:05:21.487Z"
+    },
+    "https://ranasports.com.ar/mls/sergio-rochet-acordo-su-llegada-al-inter-miami-de-messi/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/mls/sergio-rochet-acordo-su-llegada-al-inter-miami-de-messi/",
+      "title": "SERGIO ROCHET ACORDÓ SU LLEGADA AL INTER MIAMI DE MESSI",
+      "articleDate": "2026-12-29T01:31:00.000Z",
+      "dueAt": "2026-12-29T19:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33f660929979eff75dfe4f",
+      "createdAt": "2026-12-29T18:05:21.137Z"
+    },
+    "https://ranasports.com.ar/aldosivi/aldosivi-encamino-el-prestamo-del-zaguero-agustin-vazquez/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/aldosivi/aldosivi-encamino-el-prestamo-del-zaguero-agustin-vazquez/",
+      "title": "ALDOSIVI ENCAMINÓ EL PRÉSTAMO DEL ZAGUERO AGUSTÍN VÁZQUEZ",
+      "articleDate": "2026-12-29T01:17:00.000Z",
+      "dueAt": "2026-12-29T19:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33f6608c7ad6599fe09dbd",
+      "createdAt": "2026-12-29T18:05:20.722Z"
+    },
+    "https://ranasports.com.ar/racing/racing-recibio-sondeos-de-argentinos-y-universidad-de-chile-por-nazareno-colombo/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/racing/racing-recibio-sondeos-de-argentinos-y-universidad-de-chile-por-nazareno-colombo/",
+      "title": "RACING RECIBIÓ SONDEOS DE ARGENTINOS Y UNIVERSIDAD DE CHILE POR NAZARENO COLOMBO",
+      "articleDate": "2026-12-28T21:50:00.000Z",
+      "dueAt": "2026-12-29T19:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33f66083506ddaddda7b21",
+      "createdAt": "2026-12-29T18:05:20.440Z"
+    },
+    "https://ranasports.com.ar/futbol/atletico-y-san-martin-de-tucuman-disputaran-dos-clasicos-con-ambas-hinchadas/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/atletico-y-san-martin-de-tucuman-disputaran-dos-clasicos-con-ambas-hinchadas/",
+      "title": "ATLÉTICO Y SAN MARTÍN DE TUCUMÁN DISPUTARÁN DOS CLÁSICOS CON AMBAS HINCHADAS",
+      "articleDate": "2026-12-28T21:42:00.000Z",
+      "dueAt": "2026-12-29T19:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33f65f2a68e87cc6733e49",
+      "createdAt": "2026-12-29T18:05:19.958Z"
+    },
     "https://ranasports.com.ar/los-andes/los-andes-renovo-a-daniel-franco-y-despidio-a-gonzalo-cozzoni/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/los-andes/los-andes-renovo-a-daniel-franco-y-despidio-a-gonzalo-cozzoni/",
@@ -3236,7 +3374,9 @@
       "dueAt": "2026-12-29T17:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33e8828c7ad6599fd9b920",
-      "createdAt": "2026-12-29T17:06:10.763Z"
+      "createdAt": "2026-12-29T17:06:10.763Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137970673876152400",
+      "sentAt": "2026-12-29T17:55:05.034Z"
     },
     "https://ranasports.com.ar/newell-s-old-boys/newell-s-confirmo-que-matias-coccaro-sigue-con-trabajos-diferenciados/": {
       "account": "sports",
@@ -3246,7 +3386,9 @@
       "dueAt": "2026-12-29T17:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33e882816c717eb7346a1e",
-      "createdAt": "2026-12-29T17:06:10.410Z"
+      "createdAt": "2026-12-29T17:06:10.410Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137966888411938907",
+      "sentAt": "2026-12-29T17:40:02.606Z"
     },
     "https://ranasports.com.ar/union-de-santa-fe/julian-palacios-quedo-imputado-tras-un-choque-con-dos-heridos-en-general-pico/": {
       "account": "sports",
