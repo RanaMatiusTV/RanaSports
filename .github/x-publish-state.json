@@ -1,6 +1,56 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/independiente-confirmo-a-alan-rebek-y-demian-alaniz-al-frente-del-futsal/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-confirmo-a-alan-rebek-y-demian-alaniz-al-frente-del-futsal/",
+      "title": "INDEPENDIENTE CONFIRMÓ A ALAN REBEK Y DEMIAN ALANIZ AL FRENTE DEL FUTSAL",
+      "articleDate": "2026-12-29T14:05:00.000Z",
+      "dueAt": "2026-12-29T18:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33ed1e929979eff7596efa",
+      "createdAt": "2026-12-29T17:25:50.534Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-extendio-el-prestamo-de-kevin-lopez-en-san-martin-de-tucuman/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-extendio-el-prestamo-de-kevin-lopez-en-san-martin-de-tucuman/",
+      "title": "INDEPENDIENTE EXTENDIÓ EL PRÉSTAMO DE KEVIN LÓPEZ EN SAN MARTÍN DE TUCUMÁN",
+      "articleDate": "2026-12-29T14:04:00.000Z",
+      "dueAt": "2026-12-29T17:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33ed1e929979eff7596ef9",
+      "createdAt": "2026-12-29T17:25:50.332Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-evalua-a-walter-mazzantti-tras-su-regreso-de-newell-s/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-evalua-a-walter-mazzantti-tras-su-regreso-de-newell-s/",
+      "title": "INDEPENDIENTE EVALÚA A WALTER MAZZANTTI TRAS SU REGRESO DE NEWELL’S",
+      "articleDate": "2026-12-29T13:40:00.000Z",
+      "dueAt": "2026-12-29T17:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33ed1d929979eff7596ef4",
+      "createdAt": "2026-12-29T17:25:49.973Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-recordo-a-su-campeon-invicto-de-1926-a-cien-anos-del-titulo/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-recordo-a-su-campeon-invicto-de-1926-a-cien-anos-del-titulo/",
+      "title": "INDEPENDIENTE RECORDÓ A SU CAMPEÓN INVICTO DE 1926 A CIEN AÑOS DEL TÍTULO",
+      "articleDate": "2026-12-29T06:42:00.000Z",
+      "dueAt": "2026-12-29T17:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33ed1df825697b22582279",
+      "createdAt": "2026-12-29T17:25:49.519Z"
+    },
+    "https://ranasports.com.ar/f1/red-bull-renovo-a-pierre-wache-y-ben-hodgkinson/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/red-bull-renovo-a-pierre-wache-y-ben-hodgkinson/",
+      "title": "RED BULL RENOVÓ A PIERRE WACHÉ Y BEN HODGKINSON",
+      "articleDate": "2026-12-28T20:00:00.000Z",
+      "dueAt": "2026-12-29T17:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33ed1d2a68e87cc66eab01",
+      "createdAt": "2026-12-29T17:25:49.142Z"
+    },
     "https://ranasports.com.ar/futbol/independiente-sondea-por-nicolas-tripichio-sin-una-oferta-formal/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-sondea-por-nicolas-tripichio-sin-una-oferta-formal/",
@@ -9,7 +59,9 @@
       "dueAt": "2026-12-29T17:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33e881f825697b2255be8b",
-      "createdAt": "2026-12-29T17:06:09.304Z"
+      "createdAt": "2026-12-29T17:06:09.304Z",
+      "externalLink": "https://x.com/768913759301754880/status/2137961868941554121",
+      "sentAt": "2026-12-29T17:20:05.785Z"
     },
     "https://ranasports.com.ar/f1/los-jefes-de-equipo-eligieron-a-verstappen-como-el-mejor-piloto-de-2026/": {
       "account": "f1",
@@ -41,7 +93,9 @@
       "dueAt": "2026-12-29T17:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33e87e929979eff756fc08",
-      "createdAt": "2026-12-29T17:06:07.239Z"
+      "createdAt": "2026-12-29T17:06:07.239Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2137961869348392964",
+      "sentAt": "2026-12-29T17:20:05.892Z"
     },
     "https://ranasports.com.ar/f1/tombazis-destaco-que-la-formula-1-se-emparejo-en-la-segunda-mitad-de-2026/": {
       "account": "f1",
@@ -3130,6 +3184,36 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/los-andes/los-andes-renovo-a-daniel-franco-y-despidio-a-gonzalo-cozzoni/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/los-andes/los-andes-renovo-a-daniel-franco-y-despidio-a-gonzalo-cozzoni/",
+      "title": "LOS ANDES RENOVÓ A DANIEL FRANCO Y DESPIDIÓ A GONZALO COZZONI",
+      "articleDate": "2026-12-29T11:12:00.000Z",
+      "dueAt": "2026-12-29T18:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33ed1f131484acae139dd6",
+      "createdAt": "2026-12-29T17:25:51.451Z"
+    },
+    "https://ranasports.com.ar/union-de-santa-fe/union-presento-a-alejo-macelli-y-lo-firmo-hasta-2028/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/union-de-santa-fe/union-presento-a-alejo-macelli-y-lo-firmo-hasta-2028/",
+      "title": "UNIÓN PRESENTÓ A ALEJO MACELLI Y LO FIRMÓ HASTA 2028",
+      "articleDate": "2026-12-29T01:19:00.000Z",
+      "dueAt": "2026-12-29T18:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33ed1e131484acae139dd5",
+      "createdAt": "2026-12-29T17:25:51.094Z"
+    },
+    "https://ranasports.com.ar/talleres-de-cordoba/talleres-avanza-por-el-regreso-de-joaquin-mosqueira-desde-union/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/talleres-de-cordoba/talleres-avanza-por-el-regreso-de-joaquin-mosqueira-desde-union/",
+      "title": "TALLERES AVANZA POR EL REGRESO DE JOAQUÍN MOSQUEIRA DESDE UNIÓN",
+      "articleDate": "2026-12-29T01:03:00.000Z",
+      "dueAt": "2026-12-29T18:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b33ed1e929979eff7596f10",
+      "createdAt": "2026-12-29T17:25:50.807Z"
+    },
     "https://ranasports.com.ar/futbol/river-tiene-a-alvaro-montoro-entre-sus-objetivos-para-2027/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/river-tiene-a-alvaro-montoro-entre-sus-objetivos-para-2027/",
@@ -3168,7 +3252,9 @@
       "dueAt": "2026-12-29T17:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33e881f825697b2255be91",
-      "createdAt": "2026-12-29T17:06:10.122Z"
+      "createdAt": "2026-12-29T17:06:10.122Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137963132668502125",
+      "sentAt": "2026-12-29T17:25:07.088Z"
     },
     "https://ranasports.com.ar/ajedrez/candela-francisco-sumo-cinco-puntos-en-diez-rondas-del-mundial-de-blitz/": {
       "account": "sports",
@@ -3178,7 +3264,9 @@
       "dueAt": "2026-12-29T17:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b33e881f825697b2255be8e",
-      "createdAt": "2026-12-29T17:06:09.821Z"
+      "createdAt": "2026-12-29T17:06:09.821Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2137960894093013003",
+      "sentAt": "2026-12-29T17:16:13.465Z"
     },
     "https://ranasports.com.ar/boca/boca-negocia-con-racing-de-estrasburgo-por-mateo-del-blanco/": {
       "account": "sports",
