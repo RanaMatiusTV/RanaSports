@@ -4250,3 +4250,4 @@ H7171|https://www.radiogol.com.ar/wp-content/uploads/2026/08/mosqueirajpg.webp
 CHRONOLOGY_CHECK|TALLERES AVANZA POR EL REGRESO DE JOAQUÍN MOSQUEIRA DESDE UNIÓN|28/12/2026|22:03
 
 CORRECCIÓN|29/12/2026|0 altas nuevas|regenerar cuatro rutas legibles de RanaRojo|8f43a2d0
+CONTROL DE PORTADA|29/12/2026|0 altas|canónicas iguales a tarjetas RanaRojo
