@@ -11252,9 +11252,9 @@
       "name": "Nicolás Tripichio",
       "role": "Lateral derecho / mediocampista · San Lorenzo",
       "transfer": "negotiation",
-      "status": "Conversaciones informadas · sin oferta confirmada",
-      "note": "El 24/12 San Lorenzo negó haber recibido gestiones. El 26/12 se informó una apertura de conversaciones por pedido del DT. Tiene contrato hasta diciembre de 2028; no hay oferta formal ni acuerdo anunciado.",
-      "statusSource": "https://elintransigente.com/2026/12/26/independiente-abrio-conversaciones-san-lorenzo-refuerzo/",
+      "status": "Sondeos informados · sin oferta formal",
+      "note": "El 28/12, Marcelo Culotta confirmó sondeos pero aclaró que no hubo una gestión directa de Independiente. La alternativa de incluir a Walter Mazzantti fue informada por fuentes partidarias; no consta una propuesta formal ni acuerdo. Tiene contrato hasta diciembre de 2028.",
+      "statusSource": "https://www.tycsports.com/san-lorenzo/culotta-san-lorenzo-cuello-tripichio-mercado-de-pases-racing-independiente-id776485.html",
       "photo": "https://pbs.twimg.com/media/HaQ4wuUW8AA_DZV?format=jpg&name=large",
       "photoSource": "https://www.tycsports.com/san-lorenzo/san-lorenzo-casos-cuello-farias-tripichio-chances-de-que-se-vayan-id776315.html",
       "externalTarget": true,
@@ -11542,6 +11542,25 @@
         "source": "https://www.alairelibre.cl/futbol/campeonato-nacional/ranking-sub-24-futbol-chileno-exportables-indice-aal-2026/",
         "sourceLabel": "Transfermarkt (citado por Al Aire Libre, consulta 24/12)",
         "playerId": 1119917
+      }
+    },
+    {
+      "name": "Milton Giménez",
+      "role": "Delantero · Boca Juniors",
+      "transfer": "negotiation",
+      "externalTarget": true,
+      "status": "Sondeo informado · sin oferta formal",
+      "note": "Independiente consultó a Boca por las condiciones de una salida definitiva. No hay oferta formal ni incorporación confirmada.",
+      "statusSource": "https://elintransigente.com/2026/12/29/independiente-quiere-milton-gimenez-riquelme-le-puso-precio/",
+      "photo": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Milton20GimC3A9nez-4.webp?fit=1200%2C740&quality=95&ssl=1",
+      "photoSource": "https://elintransigente.com/2026/12/29/independiente-quiere-milton-gimenez-riquelme-le-puso-precio/",
+      "marketValue": {
+        "amount": 2500000,
+        "currency": "EUR",
+        "date": "2026-12-29",
+        "source": "https://www.transfermarkt.com.ar/milton-gimenez/profil/spieler/730779",
+        "sourceLabel": "Transfermarkt (estimación de referencia; revisión publicada 22/05/2026)",
+        "playerId": 730779
       }
     }
   ]
