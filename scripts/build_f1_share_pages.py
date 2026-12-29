@@ -24,6 +24,45 @@ def format_date(day,hour):
         try:return dt.datetime.strptime(day+' '+hour,fmt).replace(tzinfo=dt.timezone(dt.timedelta(hours=-3)))
         except ValueError:pass
     return None
+# Keep the existing crawlable thematic archive in sync with the published feed.
+# Only canonical article links are listed; generated social/legacy aliases stay intact.
+MONTHS_ES=('enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre')
+def refresh_archive_index(dest, entries):
+    index=dest/'noticias'/'index.html'
+    if not index.is_file() or not entries:
+        print('::warning::Missing thematic archive index or no published articles; archive unchanged')
+        return
+    old=index.read_text(encoding='utf-8')
+    match=re.search(r'(<main\b[^>]*>.*?)<section\b[^>]*>.*?(</main>)',old,re.S|re.I)
+    if not match:
+        print('::warning::Unexpected thematic archive markup; archive unchanged')
+        return
+    grouped={}
+    for when,title,url in sorted(entries,key=lambda item:(item[0],item[1]),reverse=True):
+        if url not in grouped: grouped[url]=(when,title)
+    # Never replace a large historical index with an unexpectedly tiny partial feed.
+    old_count=len(re.findall(r'<li><time\\b',match.group(0)))
+    if old_count>=100 and len(grouped)<old_count*0.9:
+        print(f'::warning::Archive looks partial ({len(grouped)} versus {old_count}); archive unchanged')
+        return
+    sections=[]
+    previous=None
+    escape=lambda value:html.escape(str(value),quote=True)
+    for url,(when,title) in grouped.items():
+        month=(when.year,when.month)
+        if month!=previous:
+            if previous is not None:sections.append('</ul></section>')
+            sections.append(f'<section><h2>{MONTHS_ES[when.month-1]} de {when.year}</h2><ul>')
+            previous=month
+        sections.append(f'<li><time datetime="{when.date().isoformat()}">{when.strftime("%d/%m/%Y")}</time> <a href="{escape(url)}">{escape(title)}</a></li>')
+    if previous is not None:sections.append('</ul></section>')
+    new=old[:match.start()]+match.group(1)+''.join(sections)+match.group(2)+old[match.end():]
+    if 'google-adsense-account' not in new:
+        new=new.replace('</head>','<meta name="google-adsense-account" content="ca-pub-5023403337037198"></head>',1)
+    if '/legal/privacidad.html' not in new:
+        new=new.replace('</footer>',' · <a href="https://ranasports.com.ar/legal/privacidad.html">Privacidad</a> · <a href="https://ranasports.com.ar/legal/politica-editorial.html">Política editorial</a> · <a href="https://ranasports.com.ar/legal/contacto.html">Contacto</a> · <a href="https://ranasports.com.ar/legal/acerca-de.html">Acerca de</a></footer>',1)
+    if new!=old:index.write_text(new,encoding='utf-8')
+    print(f'Thematic archive: {len(grouped)} canonical links')
 def main():
     source,archive,dest=map(Path,sys.argv[1:4])
     payload=source.read_text(encoding='utf-8').strip()
@@ -31,7 +70,7 @@ def main():
     try: aliases=json.loads(source.with_name('article-route-aliases.json').read_text(encoding='utf-8'))
     except (OSError,ValueError): aliases={}
     e=lambda x:html.escape(str(x),quote=True)
-    count=0;existing=0;seen=set()
+    count=0;existing=0;seen=set();entries=[]
     with archive.open(encoding='utf-8-sig',newline='') as f:
         for row in csv.DictReader(f):
             get=lambda k:str(row.get(k) or '').strip()
@@ -49,6 +88,7 @@ def main():
             else:canonical='https://ranasports.com.ar'+route
             if route in seen:continue
             seen.add(route)
+            entries.append((when,title,canonical))
             path=dest/route.strip('/')/'index.html'
             if path.is_file() and MARKER not in path.read_text(encoding='utf-8'):
                 existing+=1;continue
@@ -63,5 +103,6 @@ def main():
                 if output.exists() and MARKER not in output.read_text(encoding='utf-8'):continue
                 if not output.exists() or output.read_text(encoding='utf-8')!=content:
                     output.parent.mkdir(parents=True,exist_ok=True);output.write_text(content,encoding='utf-8');count+=1
+    refresh_archive_index(dest,entries)
     print(f'RanaF1: {len(seen)} URLs, {count} actualizadas, {existing} páginas históricas conservadas.')
 if __name__=='__main__':main()

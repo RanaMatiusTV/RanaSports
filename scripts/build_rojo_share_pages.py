@@ -3,7 +3,7 @@
 import base64,csv,datetime as dt,html,json,re,sys
 from pathlib import Path
 from urllib.parse import quote
-from build_f1_share_pages import norm,token,format_date,valid_url
+from build_f1_share_pages import norm,token,format_date,valid_url,refresh_archive_index
 BASE='https://rojo.ranasports.com.ar'
 MARKER='<!-- RanaRojo social preview v1; generated from published news -->'
 REVOKED={'WyJpbmRlcGVuZGllbnRlIiwxNzkwMzY0OTAwMDAwLCJEVVJPIEdPTFBFIFBBUkEgSU5ERVBFTkRJRU5URTogRkVSUk8gTEUgR0FOw5MgRU4gVklMTEEgRE9Nw41OSUNPIFBPUiBFTCBDTEFVU1VSQSBGRU1FTklOTyJd'}
@@ -37,7 +37,7 @@ def main():
     for identity,path in routes.items():
         if identity not in REVOKED and re.fullmatch(r'/futbol/[a-z0-9-]+/',path):route_identities.setdefault(path,[]).append(identity)
     e=lambda x:html.escape(str(x),quote=True)
-    count=0;existing=0;seen=set();articles=0
+    count=0;existing=0;seen=set();articles=0;entries=[]
     with archive.open(encoding='utf-8-sig',newline='') as f:
         for row in csv.DictReader(f):
             get=lambda k:str(row.get(k) or '').strip()
@@ -53,6 +53,7 @@ def main():
             actual_route=route if valid_route else alias
             if not actual_route:continue
             canonical='https://ranasports.com.ar'+route if valid_route else BASE+actual_route
+            entries.append((when,title,canonical))
             legacy=[compact_alias(i) for i in route_identities.get(route,[])] if valid_route else []
             paths=[actual_route,alias,*legacy,*[p for p in aliases.get(route,[]) if re.fullmatch(r'/futbol/[a-z0-9-]+/',p)]]
             paths=[p for p in paths if p]
@@ -71,5 +72,6 @@ def main():
                 content=f'''<!doctype html>{MARKER}<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title_full)}</title><meta name="description" content="{e(desc)}"><link rel="canonical" href="{e(canonical)}"><meta property="og:type" content="article"><meta property="og:site_name" content="RanaRojo"><meta property="og:locale" content="es_AR"><meta property="og:title" content="{e(title_full)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(url)}"><meta property="og:image" content="{e(image)}"><meta property="og:image:alt" content="{e(title)}"><meta property="article:published_time" content="{when.isoformat()}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title_full)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{e(image)}"><link rel="icon" href="/assets/icon-192.png"><style>body{{background:#210c14;color:#eee;font:16px/1.6 Arial,sans-serif;margin:0}}main{{max-width:800px;margin:auto;padding:24px}}img{{width:100%;height:auto}}a{{color:#ff6684}}</style></head><body><main><a href="/">RanaRojo</a><article><h1>{e(title)}</h1><time datetime="{when.isoformat()}">{when.strftime('%d/%m/%Y %H:%M')} (ARG)</time><img src="{e(image)}" alt="{e(title)}">{paragraphs}<p><a href="{e(target)}">Abrir noticia completa en RanaRojo</a></p></article></main><script>location.replace({json.dumps(target)});</script></body></html>'''
                 if not path.exists() or path.read_text(encoding='utf-8')!=content:
                     path.parent.mkdir(parents=True,exist_ok=True);path.write_text(content,encoding='utf-8');count+=1
+    refresh_archive_index(dest,entries)
     print(f'RanaRojo: {articles} artículos / {len(seen)} URLs; {count} actualizadas; {existing} páginas históricas conservadas.')
 if __name__=='__main__':main()
