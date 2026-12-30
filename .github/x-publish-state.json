@@ -9,7 +9,9 @@
       "dueAt": "2026-12-30T02:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b34600c929979eff78b29bc",
-      "createdAt": "2026-12-30T01:36:12.950Z"
+      "createdAt": "2026-12-30T01:36:12.950Z",
+      "externalLink": "https://x.com/768913759301754880/status/2138092770791174623",
+      "sentAt": "2026-12-30T02:00:15.218Z"
     },
     "https://ranasports.com.ar/futbol/independiente-confirmo-dos-amistosos-a-puertas-cerradas/": {
       "account": "main",
@@ -3373,6 +3375,96 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
+    },
+    "https://ranasports.com.ar/boca/boca-y-nacional-avanzan-para-disputar-una-nueva-copa-rioplatense-en-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/boca/boca-y-nacional-avanzan-para-disputar-una-nueva-copa-rioplatense-en-2027/",
+      "title": "BOCA Y NACIONAL AVANZAN PARA DISPUTAR UNA NUEVA COPA RIOPLATENSE EN 2027",
+      "articleDate": "2026-12-29T17:50:00.000Z",
+      "dueAt": "2026-12-30T05:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b347752131484acae4cca84",
+      "createdAt": "2026-12-30T03:15:30.338Z"
+    },
+    "https://ranasports.com.ar/futbol/huracan-de-san-rafael-demando-a-san-lorenzo-por-la-formacion-de-gaston-hernandez/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/huracan-de-san-rafael-demando-a-san-lorenzo-por-la-formacion-de-gaston-hernandez/",
+      "title": "HURACÁN DE SAN RAFAEL DEMANDÓ A SAN LORENZO POR LA FORMACIÓN DE GASTÓN HERNÁNDEZ",
+      "articleDate": "2026-12-29T16:49:00.000Z",
+      "dueAt": "2026-12-30T05:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b34775257756705bf914e44",
+      "createdAt": "2026-12-30T03:15:30.149Z"
+    },
+    "https://ranasports.com.ar/independiente-rivadavia/sebastian-peratta-confirmo-el-interes-de-river-por-alex-arce/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/independiente-rivadavia/sebastian-peratta-confirmo-el-interes-de-river-por-alex-arce/",
+      "title": "SEBASTIÁN PERATTA CONFIRMÓ EL INTERÉS DE RIVER POR ÁLEX ARCE",
+      "articleDate": "2026-12-29T15:46:00.000Z",
+      "dueAt": "2026-12-30T04:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b347751816c717eb770fb77",
+      "createdAt": "2026-12-30T03:15:29.899Z"
+    },
+    "https://ranasports.com.ar/futbol/agustin-ruberto-quedo-en-condiciones-de-hacer-la-pretemporada-con-river/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/agustin-ruberto-quedo-en-condiciones-de-hacer-la-pretemporada-con-river/",
+      "title": "AGUSTÍN RUBERTO QUEDÓ EN CONDICIONES DE HACER LA PRETEMPORADA CON RIVER",
+      "articleDate": "2026-12-29T14:45:00.000Z",
+      "dueAt": "2026-12-30T04:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b347751ee76f8b08e46258f",
+      "createdAt": "2026-12-30T03:15:29.674Z"
+    },
+    "https://ranasports.com.ar/futbol/river-abrio-una-nueva-preventa-de-entradas-para-el-amistoso-ante-inter-miami/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/river-abrio-una-nueva-preventa-de-entradas-para-el-amistoso-ante-inter-miami/",
+      "title": "RIVER ABRIÓ UNA NUEVA PREVENTA DE ENTRADAS PARA EL AMISTOSO ANTE INTER MIAMI",
+      "articleDate": "2026-12-29T13:40:00.000Z",
+      "dueAt": "2026-12-30T04:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b34775157756705bf914e42",
+      "createdAt": "2026-12-30T03:15:29.499Z"
+    },
+    "https://ranasports.com.ar/racing/racing-sondea-a-carlos-rotondi-para-reforzar-la-banda-izquierda/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/racing/racing-sondea-a-carlos-rotondi-para-reforzar-la-banda-izquierda/",
+      "title": "RACING SONDEA A CARLOS ROTONDI PARA REFORZAR LA BANDA IZQUIERDA",
+      "articleDate": "2026-12-29T13:11:00.000Z",
+      "dueAt": "2026-12-30T04:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b347751f825697b22906029",
+      "createdAt": "2026-12-30T03:15:29.255Z"
+    },
+    "https://ranasports.com.ar/futbol/lautaro-martinez-comparo-su-gol-a-inglaterra-con-los-de-maradona-en-1986/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/lautaro-martinez-comparo-su-gol-a-inglaterra-con-los-de-maradona-en-1986/",
+      "title": "LAUTARO MARTÍNEZ COMPARÓ SU GOL A INGLATERRA CON LOS DE MARADONA EN 1986",
+      "articleDate": "2026-12-29T13:00:00.000Z",
+      "dueAt": "2026-12-30T03:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b347750816c717eb770fb64",
+      "createdAt": "2026-12-30T03:15:29.021Z"
+    },
+    "https://ranasports.com.ar/futsal/nueva-elda-aclaro-que-la-compra-del-club-por-messi-fue-una-broma/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futsal/nueva-elda-aclaro-que-la-compra-del-club-por-messi-fue-una-broma/",
+      "title": "NUEVA ELDA ACLARÓ QUE LA COMPRA DEL CLUB POR MESSI FUE UNA BROMA",
+      "articleDate": "2026-12-29T12:13:00.000Z",
+      "dueAt": "2026-12-30T03:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b347750131484acae4cca5c",
+      "createdAt": "2026-12-30T03:15:28.834Z"
+    },
+    "https://ranasports.com.ar/boca/boca-acordo-el-prestamo-de-camilo-rey-domenech-a-universidad-de-chile/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/boca/boca-acordo-el-prestamo-de-camilo-rey-domenech-a-universidad-de-chile/",
+      "title": "BOCA ACORDÓ EL PRÉSTAMO DE CAMILO REY DOMENECH A UNIVERSIDAD DE CHILE",
+      "articleDate": "2026-12-29T00:51:00.000Z",
+      "dueAt": "2026-12-30T03:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3477502a68e87cc6a80f9f",
+      "createdAt": "2026-12-30T03:15:28.604Z"
     },
     "https://ranasports.com.ar/excursionistas/excursionistas-renovo-a-gabriel-tellas-hasta-fines-de-2027/": {
       "account": "sports",
