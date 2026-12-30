@@ -1,6 +1,36 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/formula-2/emerson-fittipaldi-jr-completo-la-dupla-de-ln4-fusion-para-la-formula-2-de-2027/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/formula-2/emerson-fittipaldi-jr-completo-la-dupla-de-ln4-fusion-para-la-formula-2-de-2027/",
+      "title": "EMERSON FITTIPALDI JR. COMPLETÓ LA DUPLA DE LN4 FUSION PARA LA FÓRMULA 2 DE 2027",
+      "articleDate": "2026-12-30T13:04:00.000Z",
+      "dueAt": "2026-12-30T21:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3578f0bb0f54f22d85ee48",
+      "createdAt": "2026-12-30T21:34:40.349Z"
+    },
+    "https://ranasports.com.ar/f1/rafael-camara-cerro-su-etapa-en-la-academia-de-ferrari-antes-de-su-primer-ano-completo-en-haas/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/rafael-camara-cerro-su-etapa-en-la-academia-de-ferrari-antes-de-su-primer-ano-completo-en-haas/",
+      "title": "RAFAEL CÂMARA CERRÓ SU ETAPA EN LA ACADEMIA DE FERRARI ANTES DE SU PRIMER AÑO COMPLETO EN HAAS",
+      "articleDate": "2026-12-30T12:25:00.000Z",
+      "dueAt": "2026-12-30T21:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3578f00ddb17bb3e16427b",
+      "createdAt": "2026-12-30T21:34:40.134Z"
+    },
+    "https://ranasports.com.ar/f1/pierre-wache-explico-el-problema-de-degradacion-que-red-bull-no-resolvio-en-2026/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/pierre-wache-explico-el-problema-de-degradacion-que-red-bull-no-resolvio-en-2026/",
+      "title": "PIERRE WACHÉ EXPLICÓ EL PROBLEMA DE DEGRADACIÓN QUE RED BULL NO RESOLVIÓ EN 2026",
+      "articleDate": "2026-12-30T09:09:00.000Z",
+      "dueAt": "2026-12-30T21:34:38.727Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3578eebb0f54f22d85ee1c",
+      "createdAt": "2026-12-30T21:34:39.844Z"
+    },
     "https://ranasports.com.ar/futbol/agustin-marchesin-y-el-acuerdo-de-palabra-con-independiente/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/agustin-marchesin-y-el-acuerdo-de-palabra-con-independiente/",
@@ -9,7 +39,9 @@
       "dueAt": "2026-12-30T21:02:37.456Z",
       "mode": "shareNow",
       "bufferPostId": "6b35716d066df54c82b64b08",
-      "createdAt": "2026-12-30T21:02:38.751Z"
+      "createdAt": "2026-12-30T21:02:38.751Z",
+      "externalLink": "https://x.com/768913759301754880/status/2138380259242197175",
+      "sentAt": "2026-12-30T21:02:37.789Z"
     },
     "https://ranasports.com.ar/f1/franco-colapinto-reconocio-su-mayor-error-de-2026-y-eligio-su-mejor-gran-premio/": {
       "account": "f1",
@@ -19,7 +51,9 @@
       "dueAt": "2026-12-30T21:02:36.048Z",
       "mode": "shareNow",
       "bufferPostId": "6b35716b897ea29066b6910a",
-      "createdAt": "2026-12-30T21:02:37.221Z"
+      "createdAt": "2026-12-30T21:02:37.221Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2138380253152108954",
+      "sentAt": "2026-12-30T21:02:36.405Z"
     },
     "https://ranasports.com.ar/futbol/independiente-abrio-conversaciones-por-el-regreso-de-fabricio-bustos/": {
       "account": "main",
@@ -3515,6 +3549,36 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
+    },
+    "https://ranasports.com.ar/ajedrez/magnus-carlsen-gano-su-decimo-mundial-de-blitz-y-zhu-jiner-se-corono-en-el-femenino/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/ajedrez/magnus-carlsen-gano-su-decimo-mundial-de-blitz-y-zhu-jiner-se-corono-en-el-femenino/",
+      "title": "MAGNUS CARLSEN GANÓ SU DÉCIMO MUNDIAL DE BLITZ Y ZHU JINER SE CORONÓ EN EL FEMENINO",
+      "articleDate": "2026-12-30T17:42:00.000Z",
+      "dueAt": "2026-12-30T22:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3578f16fcef7f14c312ade",
+      "createdAt": "2026-12-30T21:34:41.363Z"
+    },
+    "https://ranasports.com.ar/deportivo-madryn/deportivo-madryn-presento-a-valenzuela-candia-y-mansilla-para-su-debut-en-primera/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/deportivo-madryn/deportivo-madryn-presento-a-valenzuela-candia-y-mansilla-para-su-debut-en-primera/",
+      "title": "DEPORTIVO MADRYN PRESENTÓ A VALENZUELA, CANDIA Y MANSILLA PARA SU DEBUT EN PRIMERA",
+      "articleDate": "2026-12-30T13:09:00.000Z",
+      "dueAt": "2026-12-30T21:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3578f0efeef029ca460200",
+      "createdAt": "2026-12-30T21:34:41.055Z"
+    },
+    "https://ranasports.com.ar/primera-b-metropolitana/seguridad-prohibio-por-cuatro-anos-el-ingreso-a-estadios-a-18-personas-tras-incidentes/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/primera-b-metropolitana/seguridad-prohibio-por-cuatro-anos-el-ingreso-a-estadios-a-18-personas-tras-incidentes/",
+      "title": "SEGURIDAD PROHIBIÓ POR CUATRO AÑOS EL INGRESO A ESTADIOS A 18 PERSONAS TRAS INCIDENTES",
+      "articleDate": "2026-12-30T07:31:00.000Z",
+      "dueAt": "2026-12-30T21:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3578f01ce30ac4b7211a65",
+      "createdAt": "2026-12-30T21:34:40.666Z"
     },
     "https://ranasports.com.ar/futbol/caso-diogenes-vinicius-nuevos-testimonios-revelan-alertas-por-el-estado-del-mar/": {
       "account": "sports",
@@ -9361,22 +9425,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5e09bceb491e585f7f7a3",
       "createdAt": "2026-10-31T12:35:39.520Z"
-    },
-    "https://ranasports.com.ar/futbol/racing-gano-2-1-y-aldosivi-descendio-a-la-primera-nacional/": {
-      "account": "sports",
-      "title": "RACING GANÓ 2-1 Y ALDOSIVI DESCENDIÓ A LA PRIMERA NACIONAL",
-      "dueAt": "2026-10-31T12:35:36.234Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae5e098406ab8a018ba303f",
-      "createdAt": "2026-10-31T12:35:38.336Z"
-    },
-    "https://ranasports.com.ar/futbol/dibu-martinez-confirmo-que-estara-en-la-doble-fecha-fifa-de-noviembre/": {
-      "account": "sports",
-      "title": "DIBU MARTÍNEZ CONFIRMÓ QUE ESTARÁ EN LA DOBLE FECHA FIFA DE NOVIEMBRE",
-      "dueAt": "2026-10-31T06:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae5806aeaa24d6f9a59dc5e",
-      "createdAt": "2026-10-31T05:45:14.631Z"
     }
   },
   "nextAt": {
