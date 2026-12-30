@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "links": [
+    {
+      "from": "/futbol/buscan-al-arquero-del-santos-diogenes-tras-un-accidente-en-buzios/",
+      "to": "/futbol/encontraron-sin-vida-a-diogenes-el-arquero-del-santos-en-buzios/",
+      "portals": [
+        "sports"
+      ],
+      "title": "ENCONTRARON SIN VIDA A DIÓGENES, EL ARQUERO DEL SANTOS, EN BÚZIOS",
+      "sport": "FÚTBOL DE BRASIL",
+      "date": "2026-12-30T09:37:00-03:00",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/30/17986189606b34bf507701e_1798618960_3x2_md.jpg"
+    },
+    {
+      "from": "/futbol/independiente-tiene-encaminados-tres-amistosos-para-la-pretemporada/",
+      "to": "/futbol/independiente-confirmo-dos-amistosos-a-puertas-cerradas/",
+      "portals": [
+        "sports",
+        "rojo"
+      ],
+      "title": "INDEPENDIENTE CONFIRMÓ DOS AMISTOSOS A PUERTAS CERRADAS",
+      "sport": "INDEPENDIENTE",
+      "date": "2026-12-29T17:45:00-03:00",
+      "image": "https://www.ole.com.ar/images/2026/12/21/jufeo5Kio_2000x1500__1.jpg"
+    },
+    {
+      "from": "/futbol/agustin-marchesin-esta-en-el-radar-de-independiente/",
+      "to": "/futbol/se-complico-el-pase-de-agustin-marchesin-a-estudiantes/",
+      "portals": [
+        "sports",
+        "rojo"
+      ],
+      "title": "SE COMPLICÓ EL PASE DE AGUSTÍN MARCHESÍN A ESTUDIANTES",
+      "sport": "INDEPENDIENTE",
+      "date": "2026-12-29T17:15:00-03:00",
+      "image": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b31c6f3030377e86abd0f14/facebook?v=f59cc1444cf1ac138d9ec9ad708b77a6&s=74c10fc1c9fd18090ff75a2931e7373f"
+    }
+  ]
+}
