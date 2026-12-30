@@ -3448,6 +3448,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/la-marina-de-brasil-investiga-la-muerte-de-diogenes-vinicius-y-el-piloto-sigue-detenido/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/la-marina-de-brasil-investiga-la-muerte-de-diogenes-vinicius-y-el-piloto-sigue-detenido/",
+      "title": "LA MARINA DE BRASIL INVESTIGA LA MUERTE DE DIÓGENES VINICIUS Y EL PILOTO SIGUE DETENIDO",
+      "articleDate": "2026-12-30T14:13:00.000Z",
+      "dueAt": "2026-12-30T15:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b351d7d6fcef7f14c0522ea",
+      "createdAt": "2026-12-30T15:04:30.031Z"
+    },
     "https://ranasports.com.ar/deportivo-madryn/deportivo-madryn-tiene-a-gabriel-mercado-en-la-mira-para-mediados-de-2027/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/deportivo-madryn/deportivo-madryn-tiene-a-gabriel-mercado-en-la-mira-para-mediados-de-2027/",
@@ -3476,7 +3486,9 @@
       "dueAt": "2026-12-30T14:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b350bc4efeef029ca11726c",
-      "createdAt": "2026-12-30T13:48:52.750Z"
+      "createdAt": "2026-12-30T13:48:52.750Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138287775254241672",
+      "sentAt": "2026-12-30T14:55:07.901Z"
     },
     "https://ranasports.com.ar/futbol/frank-dario-kudelka-fue-presentado-y-marco-sus-objetivos-en-talleres/": {
       "account": "sports",
