@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-30T03:00:18.781Z",
+  "updatedAt": "2026-12-30T10:41:44.113Z",
   "trends": [
     {
-      "query": "ruta nacional 68",
-      "startedAt": "2026-12-30T02:40:00.000Z",
+      "query": "nicole neumann manu urcera",
+      "startedAt": "2026-12-30T10:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "clima posadas",
+      "startedAt": "2026-12-30T09:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "julieta prandi",
-      "startedAt": "2026-12-30T02:30:00.000Z",
+      "query": "clima hoy",
+      "startedAt": "2026-12-30T09:10:00.000Z",
+      "volume": 5000
+    },
+    {
+      "query": "clima buenos aires",
+      "startedAt": "2026-12-30T09:10:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "clima san juan",
+      "startedAt": "2026-12-30T09:10:00.000Z",
       "volume": 100
     },
     {
-      "query": "hernán coronel",
-      "startedAt": "2026-12-30T01:50:00.000Z",
-      "volume": 500
+      "query": "tiempo hoy",
+      "startedAt": "2026-12-30T09:00:00.000Z",
+      "volume": 1000
     },
     {
-      "query": "maría susini",
-      "startedAt": "2026-12-30T01:50:00.000Z",
+      "query": "el clima",
+      "startedAt": "2026-12-30T09:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "maru botana",
-      "startedAt": "2026-12-30T01:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "sedán",
-      "startedAt": "2026-12-30T01:50:00.000Z",
+      "query": "el tiempo hoy",
+      "startedAt": "2026-12-30T09:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "german martitegui",
-      "startedAt": "2026-12-30T01:40:00.000Z",
-      "volume": 200
+      "query": "clima bahia blanca",
+      "startedAt": "2026-12-30T08:30:00.000Z",
+      "volume": 100
     },
     {
-      "query": "mi telefe en vivo",
-      "startedAt": "2026-12-30T01:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "vinicius",
-      "startedAt": "2026-12-30T01:20:00.000Z",
+      "query": "encontraron a facundo herrera",
+      "startedAt": "2026-12-30T07:50:00.000Z",
       "volume": 2000
-    },
-    {
-      "query": "thunder - bucks",
-      "startedAt": "2026-12-30T01:20:00.000Z",
-      "volume": 200
     }
   ]
 }
