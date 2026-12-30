@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/independiente-confirmo-el-ultimo-dia-para-renovar-los-abonos-2027-con-descuento/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-confirmo-el-ultimo-dia-para-renovar-los-abonos-2027-con-descuento/",
+      "title": "INDEPENDIENTE CONFIRMÓ EL ÚLTIMO DÍA PARA RENOVAR LOS ABONOS 2027 CON DESCUENTO",
+      "articleDate": "2026-12-30T14:40:00.000Z",
+      "dueAt": "2026-12-30T14:47:10.469Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b35196eefeef029ca180e13",
+      "createdAt": "2026-12-30T14:47:11.577Z"
+    },
     "https://ranasports.com.ar/f1/ferrari-tiene-a-christian-horner-entre-los-candidatos-para-dirigir-su-equipo/": {
       "account": "f1",
       "formattedFor": "https://f1.ranasports.com.ar/f1/ferrari-tiene-a-christian-horner-entre-los-candidatos-para-dirigir-su-equipo/",
@@ -9,7 +19,9 @@
       "dueAt": "2026-12-30T14:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3508d01ce30ac4b7e99939",
-      "createdAt": "2026-12-30T13:36:16.634Z"
+      "createdAt": "2026-12-30T13:36:16.634Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2138273923292639560",
+      "sentAt": "2026-12-30T14:00:05.343Z"
     },
     "https://ranasports.com.ar/f1/george-russell-cuestiono-las-comparaciones-de-pulso-entre-pilotos-en-la-formula-1/": {
       "account": "f1",
@@ -3462,7 +3474,9 @@
       "dueAt": "2026-12-30T14:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b350bc40ddb17bb3ee13694",
-      "createdAt": "2026-12-30T13:48:52.500Z"
+      "createdAt": "2026-12-30T13:48:52.500Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138283992973529528",
+      "sentAt": "2026-12-30T14:40:06.139Z"
     },
     "https://ranasports.com.ar/automovilismo/dakar-2027-los-20-argentinos-que-competiran-en-portugal-y-marruecos/": {
       "account": "sports",
@@ -3472,7 +3486,9 @@
       "dueAt": "2026-12-30T14:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b350bc4bb0f54f22d4fd5e7",
-      "createdAt": "2026-12-30T13:48:52.101Z"
+      "createdAt": "2026-12-30T13:48:52.101Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138280197837234289",
+      "sentAt": "2026-12-30T14:25:01.287Z"
     },
     "https://ranasports.com.ar/futbol/di-carlo-ratifico-la-ampliacion-del-monumental-y-la-reorganizacion-del-futbol-de-river/": {
       "account": "sports",
@@ -3482,7 +3498,9 @@
       "dueAt": "2026-12-30T14:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3508d12d966fc1e3a023e8",
-      "createdAt": "2026-12-30T13:36:17.578Z"
+      "createdAt": "2026-12-30T13:36:17.578Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138276478311698456",
+      "sentAt": "2026-12-30T14:10:14.490Z"
     },
     "https://ranasports.com.ar/futbol/encontraron-sin-vida-a-diogenes-el-arquero-del-santos-en-buzios/": {
       "account": "sports",
@@ -3492,7 +3510,9 @@
       "dueAt": "2026-12-30T13:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3508d11ce30ac4b7e9993b",
-      "createdAt": "2026-12-30T13:36:17.279Z"
+      "createdAt": "2026-12-30T13:36:17.279Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138272649172095107",
+      "sentAt": "2026-12-30T13:55:01.550Z"
     },
     "https://ranasports.com.ar/ajedrez/candela-francisco-termino-35-en-el-mundial-femenino-de-blitz/": {
       "account": "sports",
