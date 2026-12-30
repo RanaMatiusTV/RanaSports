@@ -248,6 +248,8 @@ def main():
                 used.add(mapping[token])
         # Editorial updates retain their original public URLs.
         editorial_paths = {
+            ("2026-12-29 20:17", "BUSCAN AL ARQUERO DEL SANTOS DIÓGENES VINICIUS TRAS UN ACCIDENTE EN BÚZIOS"): "/futbol/buscan-al-arquero-del-santos-diogenes-tras-un-accidente-en-buzios/",
+            ("2026-12-30 09:37", "ENCONTRARON SIN VIDA A DIÓGENES VINICIUS, EL ARQUERO DEL SANTOS, EN BÚZIOS"): "/futbol/encontraron-sin-vida-a-diogenes-el-arquero-del-santos-en-buzios/",
             ("2026-12-27 13:19", "RACING SE REUNIÓ CON SAN LORENZO PARA NEGOCIAR POR ALEXIS CUELLO"): "/racing/racing-prepara-una-segunda-oferta-por-alexis-cuello/",
             ("2026-12-27 13:20", "DEPORTIVO MADRYN OFICIALIZÓ LA INCORPORACIÓN DE FERNANDO VALENZUELA"): "/deportivo-madryn/carlos-valenzuela-se-acerca-a-deportivo-madryn-tras-un-ano-sin-club/",
             ("2026-12-23 15:00", "FRANCO PAREDES VOLVIÓ A ENTRENARSE CON INDEPENDIENTE"): "/futbol/franco-paredes-volveria-a-independiente-tras-su-prestamo-en-argentinos-juniors/",
