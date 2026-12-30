@@ -3480,7 +3480,9 @@
       "dueAt": "2026-12-30T18:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35454d6fcef7f14c181f4d",
-      "createdAt": "2026-12-30T17:54:21.155Z"
+      "createdAt": "2026-12-30T17:54:21.155Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138334343185457579",
+      "sentAt": "2026-12-30T18:00:10.551Z"
     },
     "https://ranasports.com.ar/futbol/la-marina-de-brasil-investiga-la-muerte-de-diogenes-vinicius-y-el-piloto-sigue-detenido/": {
       "account": "sports",
