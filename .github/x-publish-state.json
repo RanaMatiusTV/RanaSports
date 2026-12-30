@@ -9,7 +9,9 @@
       "dueAt": "2026-12-30T14:47:10.469Z",
       "mode": "shareNow",
       "bufferPostId": "6b35196eefeef029ca180e13",
-      "createdAt": "2026-12-30T14:47:11.577Z"
+      "createdAt": "2026-12-30T14:47:11.577Z",
+      "externalLink": "https://x.com/768913759301754880/status/2138285774122422377",
+      "sentAt": "2026-12-30T14:47:10.789Z"
     },
     "https://ranasports.com.ar/f1/ferrari-tiene-a-christian-horner-entre-los-candidatos-para-dirigir-su-equipo/": {
       "account": "f1",
@@ -3445,6 +3447,16 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
+    },
+    "https://ranasports.com.ar/deportivo-madryn/deportivo-madryn-tiene-a-gabriel-mercado-en-la-mira-para-mediados-de-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/deportivo-madryn/deportivo-madryn-tiene-a-gabriel-mercado-en-la-mira-para-mediados-de-2027/",
+      "title": "DEPORTIVO MADRYN TIENE A GABRIEL MERCADO EN LA MIRA PARA MEDIADOS DE 2027",
+      "articleDate": "2026-12-29T18:48:00.000Z",
+      "dueAt": "2026-12-30T15:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b351ac26fcef7f14c03a591",
+      "createdAt": "2026-12-30T14:52:50.415Z"
     },
     "https://ranasports.com.ar/gimnasia-y-esgrima-la-plata/gimnasia-presento-su-proyecto-de-ampliacion-del-estadio-del-bosque/": {
       "account": "sports",
