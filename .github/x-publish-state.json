@@ -29,7 +29,9 @@
       "dueAt": "2026-12-30T13:36:14.975Z",
       "mode": "shareNow",
       "bufferPostId": "6b3508ceefeef029ca1015d6",
-      "createdAt": "2026-12-30T13:36:16.128Z"
+      "createdAt": "2026-12-30T13:36:16.128Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2138267925245046913",
+      "sentAt": "2026-12-30T13:36:15.282Z"
     },
     "https://ranasports.com.ar/futbol/independiente-sondeo-a-river-por-rafael-santos-borre/": {
       "account": "main",
@@ -39,7 +41,9 @@
       "dueAt": "2026-12-30T13:36:13.634Z",
       "mode": "shareNow",
       "bufferPostId": "6b3508cdbb0f54f22d4e62d5",
-      "createdAt": "2026-12-30T13:36:14.804Z"
+      "createdAt": "2026-12-30T13:36:14.804Z",
+      "externalLink": "https://x.com/768913759301754880/status/2138267919666532810",
+      "sentAt": "2026-12-30T13:36:14.028Z"
     },
     "https://ranasports.com.ar/futbol/claudio-rudecindo-cuestiono-a-gaston-gaudio-por-su-actitud-durante-el-escrutinio/": {
       "account": "main",
@@ -3428,6 +3432,46 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/gimnasia-y-esgrima-la-plata/gimnasia-presento-su-proyecto-de-ampliacion-del-estadio-del-bosque/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/gimnasia-y-esgrima-la-plata/gimnasia-presento-su-proyecto-de-ampliacion-del-estadio-del-bosque/",
+      "title": "GIMNASIA PRESENTÓ SU PROYECTO DE AMPLIACIÓN DEL ESTADIO DEL BOSQUE",
+      "articleDate": "2026-12-29T22:16:00.000Z",
+      "dueAt": "2026-12-30T15:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b350bc41ce30ac4b7eae726",
+      "createdAt": "2026-12-30T13:48:52.981Z"
+    },
+    "https://ranasports.com.ar/boca/atletico-mineiro-se-sumo-al-interes-de-boca-por-tiago-palacios/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/boca/atletico-mineiro-se-sumo-al-interes-de-boca-por-tiago-palacios/",
+      "title": "ATLÉTICO MINEIRO SE SUMÓ AL INTERÉS DE BOCA POR TIAGO PALACIOS",
+      "articleDate": "2026-12-29T20:32:00.000Z",
+      "dueAt": "2026-12-30T14:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b350bc4efeef029ca11726c",
+      "createdAt": "2026-12-30T13:48:52.750Z"
+    },
+    "https://ranasports.com.ar/futbol/frank-dario-kudelka-fue-presentado-y-marco-sus-objetivos-en-talleres/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/frank-dario-kudelka-fue-presentado-y-marco-sus-objetivos-en-talleres/",
+      "title": "FRANK DARÍO KUDELKA FUE PRESENTADO Y MARCÓ SUS OBJETIVOS EN TALLERES",
+      "articleDate": "2026-12-29T18:58:00.000Z",
+      "dueAt": "2026-12-30T14:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b350bc40ddb17bb3ee13694",
+      "createdAt": "2026-12-30T13:48:52.500Z"
+    },
+    "https://ranasports.com.ar/automovilismo/dakar-2027-los-20-argentinos-que-competiran-en-portugal-y-marruecos/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/automovilismo/dakar-2027-los-20-argentinos-que-competiran-en-portugal-y-marruecos/",
+      "title": "DAKAR 2027: LOS 20 ARGENTINOS QUE COMPETIRÁN EN PORTUGAL Y MARRUECOS",
+      "articleDate": "2026-12-29T13:53:00.000Z",
+      "dueAt": "2026-12-30T14:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b350bc4bb0f54f22d4fd5e7",
+      "createdAt": "2026-12-30T13:48:52.101Z"
+    },
     "https://ranasports.com.ar/futbol/di-carlo-ratifico-la-ampliacion-del-monumental-y-la-reorganizacion-del-futbol-de-river/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/di-carlo-ratifico-la-ampliacion-del-monumental-y-la-reorganizacion-del-futbol-de-river/",
@@ -3456,7 +3500,9 @@
       "dueAt": "2026-12-30T13:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3508d0897ea2906683fee7",
-      "createdAt": "2026-12-30T13:36:16.978Z"
+      "createdAt": "2026-12-30T13:36:16.978Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138268888416522636",
+      "sentAt": "2026-12-30T13:40:05.035Z"
     },
     "https://ranasports.com.ar/futbol/buscan-al-arquero-del-santos-diogenes-tras-un-accidente-en-buzios/": {
       "account": "sports",
