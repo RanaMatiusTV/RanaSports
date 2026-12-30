@@ -1,6 +1,36 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/toto-wolff-matizo-sus-criticas-sobre-la-propiedad-de-cadillac/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/toto-wolff-matizo-sus-criticas-sobre-la-propiedad-de-cadillac/",
+      "title": "TOTO WOLFF MATIZÓ SUS CRÍTICAS SOBRE LA PROPIEDAD DE CADILLAC",
+      "articleDate": "2026-12-29T16:15:00.000Z",
+      "dueAt": "2026-12-30T01:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b345aa62a68e87cc69da48f",
+      "createdAt": "2026-12-30T01:13:10.394Z"
+    },
+    "https://ranasports.com.ar/futbol/fausto-vera-esta-en-el-radar-de-independiente-sin-negociacion-formal/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/fausto-vera-esta-en-el-radar-de-independiente-sin-negociacion-formal/",
+      "title": "FAUSTO VERA ESTÁ EN EL RADAR DE INDEPENDIENTE SIN NEGOCIACIÓN FORMAL",
+      "articleDate": "2026-12-29T14:28:00.000Z",
+      "dueAt": "2026-12-30T01:13:09.089Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b345aa5131484acae433e2a",
+      "createdAt": "2026-12-30T01:13:10.195Z"
+    },
+    "https://ranasports.com.ar/f1/ben-sulayem-planteo-limitar-los-salarios-de-los-pilotos-de-formula-1/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/ben-sulayem-planteo-limitar-los-salarios-de-los-pilotos-de-formula-1/",
+      "title": "BEN SULAYEM PLANTEÓ LIMITAR LOS SALARIOS DE LOS PILOTOS DE FÓRMULA 1",
+      "articleDate": "2026-12-29T14:11:00.000Z",
+      "dueAt": "2026-12-30T01:13:07.722Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b345aa3f825697b22867ee9",
+      "createdAt": "2026-12-30T01:13:08.837Z"
+    },
     "https://ranasports.com.ar/futbol/mateo-lorenzo-el-arquero-de-quinta-que-hace-la-pretemporada-con-la-primera-de-independiente/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/mateo-lorenzo-el-arquero-de-quinta-que-hace-la-pretemporada-con-la-primera-de-independiente/",
