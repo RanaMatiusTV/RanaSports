@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/claudio-rudecindo-cuestiono-a-gaston-gaudio-por-su-actitud-durante-el-escrutinio/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/claudio-rudecindo-cuestiono-a-gaston-gaudio-por-su-actitud-durante-el-escrutinio/",
+      "title": "CLAUDIO RUDECINDO CUESTIONÓ A GASTÓN GAUDIO POR SU ACTITUD DURANTE EL ESCRUTINIO",
+      "articleDate": "2026-12-30T04:02:00.000Z",
+      "dueAt": "2026-12-30T11:26:03.430Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b34ea4b0ddb17bb3ed101a1",
+      "createdAt": "2026-12-30T11:26:04.520Z"
+    },
     "https://ranasports.com.ar/futbol/hugo-tocalli-desmintio-que-la-nueva-dirigencia-le-haya-ofrecido-un-cargo/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/hugo-tocalli-desmintio-que-la-nueva-dirigencia-le-haya-ofrecido-un-cargo/",
@@ -3424,7 +3434,9 @@
       "dueAt": "2026-12-30T11:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b34e5682d966fc1e38f44bd",
-      "createdAt": "2026-12-30T11:05:12.945Z"
+      "createdAt": "2026-12-30T11:05:12.945Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138234912847102287",
+      "sentAt": "2026-12-30T11:25:04.501Z"
     },
     "https://ranasports.com.ar/futbol/river-jugara-un-amistoso-ante-penarol-en-montevideo/": {
       "account": "sports",
@@ -3434,7 +3446,9 @@
       "dueAt": "2026-12-30T11:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b34e568897ea290667304e1",
-      "createdAt": "2026-12-30T11:05:12.406Z"
+      "createdAt": "2026-12-30T11:05:12.406Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138231126145511579",
+      "sentAt": "2026-12-30T11:10:01.686Z"
     },
     "https://ranasports.com.ar/boca/boca-y-nacional-avanzan-para-disputar-una-nueva-copa-rioplatense-en-2027/": {
       "account": "sports",
