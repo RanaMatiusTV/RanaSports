@@ -42,6 +42,42 @@
  }
  function articleURL(item){if(portal==='f1'&&item.route&&/^\/f1\/[a-z0-9-]+\/$/.test(item.route))return new URL(item.route,location.origin).href;const routes=window.RS_ARTICLE_ROUTES||{},categories=[item.category,...Object.keys(categoryAlias).filter(key=>categoryAlias[key]===item.category)];for(const category of categories){const path=routes[articleId(item,category)];if(path&&/^\/[a-z0-9-]+\/[a-z0-9-]+\/$/.test(path))return new URL(path.slice(1),siteBase).href;}const u=new URL('noticia.html',siteBase);u.searchParams.set('n',articleId(item));return u.href;}
  function words(value){return new Set(normalize(value).replace(/[^a-z0-9ñ]+/g,' ').split(/\s+/).filter(word=>word.length>=3&&!STOP.has(word)));}
+ // Relaciones editoriales explícitas: mantienen íntegra la nota anterior.
+ const UPDATES_URL='https://ranasports.com.ar/assets/article-updates.json';
+ let updateLinks=[],lastRecommendationNews=null,updatesRequested=false;
+ const validPath=p=>typeof p==='string'&&/^\/[a-z0-9-]+\/[a-z0-9-]+\/$/.test(p);
+ function currentPath(){
+  const canonical=document.querySelector('link[rel="canonical"]')?.href;
+  for(const address of [canonical,location.href]){try{const p=new URL(address,location.href).pathname;if(validPath(p))return p;}catch{}}
+  const item=window.RS_ARTICLE_DATA;if(item){try{const p=new URL(articleURL(item)).pathname;if(validPath(p))return p;}catch{}}
+  return '';
+ }
+ function latestUpdate(){
+  const path=currentPath();if(!path)return null;
+  const seen=new Set([path]);let at=path,latest=null;
+  for(let i=0;i<25;i++){
+   const choices=updateLinks.filter(e=>e&&e.from===at&&validPath(e.to)&&Array.isArray(e.portals)&&e.portals.includes(portal)&&!seen.has(e.to)&&e.title&&Number.isFinite(Date.parse(e.date))&&Date.parse(e.date)<=Date.now()).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
+   if(!choices.length)break;
+   latest=choices[0];at=latest.to;seen.add(at);
+  }
+  return latest?{...latest,href:new URL(latest.to,location.origin).href}:null;
+ }
+ function renderUpdateButton(){
+  const old=detail.querySelector('.article-update-box');const header=detail.querySelector('.article-header');
+  const item=latestUpdate();if(!item||!header){old?.remove();return;}
+  if(old?.dataset.target===item.href&&old.isConnected)return;
+  old?.remove();addStyles();
+  const box=document.createElement('aside');box.className='article-update-box';box.dataset.target=item.href;
+  const link=document.createElement('a');link.href=item.href;link.className='article-update-link';link.setAttribute('aria-label','ACTUALIZACIÓN: '+item.title);
+  const label=document.createElement('strong');label.textContent='ACTUALIZACIÓN →';
+  const title=document.createElement('span');title.textContent=item.title;
+  link.append(label,title);box.append(link);header.after(box);
+ }
+ function loadUpdates(){
+  if(updatesRequested)return;updatesRequested=true;
+  fetch(UPDATES_URL,{cache:'no-store',credentials:'omit'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();}).then(d=>{if(d?.version===1&&Array.isArray(d.links))updateLinks=d.links;renderUpdateButton();if(lastRecommendationNews)render(lastRecommendationNews);}).catch(()=>{});
+ }
+
  function overlap(a,b){let total=0;for(const word of a)if(b.has(word))total++;return total;}
  function readNews(text){
   const [head,...rows]=parseCSV(text);if(!head)return [];
@@ -67,6 +103,7 @@
  function addStyles(){
   if(document.querySelector('#recommended-styles'))return;
   const style=document.createElement('style');style.id='recommended-styles';style.textContent=`
+   .article-update-box{margin:10px 0 16px;min-width:0}.article-update-link{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line,#2a313a);border-left:4px solid var(--accent,var(--red,#5585bd));border-radius:8px;background:var(--panel,#10151c);color:var(--text,#fff);text-decoration:none;line-height:1.3}.article-update-link strong{font-size:11px;letter-spacing:.3px;white-space:nowrap}.article-update-link span{font-size:13px;font-weight:700;overflow-wrap:anywhere}.article-update-link:hover span{text-decoration:underline}.article-update-link:focus-visible{outline:2px solid currentColor;outline-offset:2px}@media(max-width:480px){.article-update-link{align-items:flex-start;gap:6px;flex-direction:column}}
    .recommended-news{margin:34px 0 8px;padding-top:22px;border-top:1px solid var(--line,#2a313a)}
    .recommended-news h2{margin:0 0 16px;font-size:clamp(20px,3vw,27px);letter-spacing:-.3px}
    .recommended-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
@@ -85,7 +122,10 @@
  function render(news){
   const requested=new URL(location.href).searchParams.get('n')||window.RS_ARTICLE_ID;
   const current=window.RS_ARTICLE_DATA||news.find(item=>articleId(item)===requested);if(!current)return;
-  const picks=news.filter(item=>!(item.title===current.title&&item.date===current.date)).map(item=>({item,score:score(current,item)})).sort((a,b)=>b.score-a.score||b.item.date-a.item.date).slice(0,3).map(x=>x.item);
+  lastRecommendationNews=news;
+  const update=latestUpdate();
+  const picks=news.filter(item=>!(item.title===current.title&&item.date===current.date)&&(!update||normalize(item.title)!==normalize(update.title))).map(item=>({item,score:score(current,item)})).sort((a,b)=>b.score-a.score||b.item.date-a.item.date).slice(0,update?2:3).map(x=>x.item);
+  if(update)picks.unshift({title:update.title,sport:'ACTUALIZACIÓN · '+(update.sport||''),image:imageURL(update.image||''),updateHref:update.href});
   if(!picks.length)return;
   document.querySelector('.recommended-news')?.remove();addStyles();
   const section=document.createElement('section');section.className='recommended-news';section.setAttribute('aria-labelledby','recommendedTitle');
@@ -93,7 +133,7 @@
   const grid=document.createElement('div');grid.className='recommended-grid';
   for(const item of picks){
    const card=document.createElement('article');card.className='recommended-card';
-   const a=document.createElement('a');a.href=articleURL(item);
+   const a=document.createElement('a');a.href=item.updateHref||articleURL(item);
    const visual=document.createElement('span');visual.className='recommended-visual';visual.setAttribute('aria-hidden','true');
    if(item.image){const img=document.createElement('img');img.className='recommended-image';img.src=portal==='f1'?imageURL(item.image):item.image;img.alt='';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.addEventListener('error',()=>img.remove(),{once:true});visual.append(img);}
    a.append(visual);a.setAttribute('aria-label',item.title);a.title=item.title;
@@ -126,6 +166,6 @@
   },{rootMargin:'500px 0px'});
   observer.observe(target);
  }
- document.addEventListener('ranasports:news-updated',schedule);
- schedule();
+ document.addEventListener('ranasports:news-updated',()=>{renderUpdateButton();schedule();});
+ loadUpdates();schedule();
 })();
