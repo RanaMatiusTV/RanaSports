@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-30T18:03:29.704Z",
+  "updatedAt": "2026-12-30T23:37:06.113Z",
   "trends": [
     {
-      "query": "josé elías",
-      "startedAt": "2026-12-30T17:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "arresto",
-      "startedAt": "2026-12-30T17:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "río de la plata",
-      "startedAt": "2026-12-30T17:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "pozo",
-      "startedAt": "2026-12-30T16:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "marchesin",
-      "startedAt": "2026-12-30T16:40:00.000Z",
+      "query": "noticias de boca",
+      "startedAt": "2026-12-30T23:20:00.000Z",
       "volume": 500
     },
     {
-      "query": "máxima de los países bajos",
-      "startedAt": "2026-12-30T16:40:00.000Z",
-      "volume": 200
+      "query": "paraná",
+      "startedAt": "2026-12-30T23:20:00.000Z",
+      "volume": 100
     },
     {
-      "query": "vagón",
-      "startedAt": "2026-12-30T16:30:00.000Z",
+      "query": "ricardo darín",
+      "startedAt": "2026-12-30T22:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "posiciones de ipswich town football club contra chelsea",
+      "startedAt": "2026-12-30T22:20:00.000Z",
       "volume": 2000
     },
     {
-      "query": "álvaro montoro",
-      "startedAt": "2026-12-30T16:30:00.000Z",
+      "query": "san lorenzo",
+      "startedAt": "2026-12-30T22:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "clima salta",
-      "startedAt": "2026-12-30T16:30:00.000Z",
+      "query": "alexis mac allister",
+      "startedAt": "2026-12-30T22:00:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "posiciones de premier league",
+      "startedAt": "2026-12-30T21:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "pensión no contributiva",
+      "startedAt": "2026-12-30T21:30:00.000Z",
       "volume": 200
     },
     {
-      "query": "alvaro montoro",
-      "startedAt": "2026-12-30T16:10:00.000Z",
-      "volume": 200
+      "query": "valeria mazza",
+      "startedAt": "2026-12-30T21:20:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "gianluigi buffon",
+      "startedAt": "2026-12-30T21:20:00.000Z",
+      "volume": 500
     }
   ]
 }
