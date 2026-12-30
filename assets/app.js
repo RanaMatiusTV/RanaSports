@@ -75,7 +75,12 @@ function sportsHighlightScore(card,now=Date.now()){
  // Prioridad editorial puntual: la noticia de la donación del Olimpia de Oro.
  // Caduca con la ventana normal de 24 horas; no cambia horarios ni otros portales.
  if(title==='faustino oro anuncio que donara su olimpia de oro a torre blanca tras el escandalo' && publishedAt(card)===Date.parse('2026-12-24T18:13:00-03:00'))return 1000000;
+ // Prioridad editorial puntual de RanaSports: desaparición del arquero de Santos.
+ // Respeta la ventana móvil de 24 horas y no interviene en RanaRojo ni RanaF1.
+ if(title==='buscan al arquero del santos diogenes tras un accidente en buzios' && publishedAt(card)===Date.parse('2026-12-29T20:17:00-03:00'))return 1000000;
  let score=Math.max(0,48-2*age)+(card.dataset.featured==='1'?140:0);
+ // Las desapariciones asociadas a accidentes o las búsquedas de personas tienen impacto general.
+ if(/\b(desaparicion|desaparecid[oa]s?)\b/.test(title)||(/\bbuscan\b/.test(title)&&/\b(accidente|choque|naufragio)\b/.test(title)))score+=650;
  const majorAward=/\bolimpia de oro\b|\bbalon de oro\b|\bthe best\b|\bmedalla de oro\b/.test(title);
  if(majorAward)score+=1000;
  const achievement=/\b(campeon(?:a|es)?|campeonato|consagro|record|historico|titulo(?:s)?|medalla(?:s)?|clasifico|ascendio)\b/.test(title);
