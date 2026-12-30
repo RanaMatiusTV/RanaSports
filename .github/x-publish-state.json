@@ -29,7 +29,9 @@
       "dueAt": "2026-12-30T21:34:38.727Z",
       "mode": "shareNow",
       "bufferPostId": "6b3578eebb0f54f22d85ee1c",
-      "createdAt": "2026-12-30T21:34:39.844Z"
+      "createdAt": "2026-12-30T21:34:39.844Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2138388317414563965",
+      "sentAt": "2026-12-30T21:34:39.016Z"
     },
     "https://ranasports.com.ar/futbol/agustin-marchesin-y-el-acuerdo-de-palabra-con-independiente/": {
       "account": "main",
@@ -3550,6 +3552,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/river-inicio-gestiones-por-un-prestamo-de-mateo-retegui/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/river-inicio-gestiones-por-un-prestamo-de-mateo-retegui/",
+      "title": "RIVER INICIÓ GESTIONES POR UN PRÉSTAMO DE MATEO RETEGUI",
+      "articleDate": "2026-12-30T20:45:00.000Z",
+      "dueAt": "2026-12-30T22:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b357add2d966fc1e3d7c659",
+      "createdAt": "2026-12-30T21:42:53.764Z"
+    },
     "https://ranasports.com.ar/ajedrez/magnus-carlsen-gano-su-decimo-mundial-de-blitz-y-zhu-jiner-se-corono-en-el-femenino/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/ajedrez/magnus-carlsen-gano-su-decimo-mundial-de-blitz-y-zhu-jiner-se-corono-en-el-femenino/",
@@ -3578,7 +3590,9 @@
       "dueAt": "2026-12-30T21:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3578f01ce30ac4b7211a65",
-      "createdAt": "2026-12-30T21:34:40.666Z"
+      "createdAt": "2026-12-30T21:34:40.666Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138389681003721164",
+      "sentAt": "2026-12-30T21:40:04.111Z"
     },
     "https://ranasports.com.ar/futbol/caso-diogenes-vinicius-nuevos-testimonios-revelan-alertas-por-el-estado-del-mar/": {
       "account": "sports",
@@ -9417,14 +9431,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5e09ca114574349a56f05",
       "createdAt": "2026-10-31T12:35:40.944Z"
-    },
-    "https://ranasports.com.ar/futbol/rosario-central-remonto-2-1-a-sarmiento-con-un-doblete-de-avila-y-lidera-la-anual/": {
-      "account": "sports",
-      "title": "ROSARIO CENTRAL REMONTÓ 2-1 A SARMIENTO CON UN DOBLETE DE ÁVILA Y LIDERA LA ANUAL",
-      "dueAt": "2026-10-31T12:40:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae5e09bceb491e585f7f7a3",
-      "createdAt": "2026-10-31T12:35:39.520Z"
     }
   },
   "nextAt": {
