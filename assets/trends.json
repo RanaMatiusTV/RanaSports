@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-29T22:42:23.892Z",
+  "updatedAt": "2026-12-30T03:00:18.781Z",
   "trends": [
     {
-      "query": "erling haaland",
-      "startedAt": "2026-12-29T22:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "lluvia",
-      "startedAt": "2026-12-29T22:10:00.000Z",
-      "volume": 5000
-    },
-    {
-      "query": "río paraguay",
-      "startedAt": "2026-12-29T21:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "hackeo ripio",
-      "startedAt": "2026-12-29T21:40:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "posiciones de tottenham contra brighton & hove albion football club",
-      "startedAt": "2026-12-29T21:30:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "ivana icardi",
-      "startedAt": "2026-12-29T21:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "rulli",
-      "startedAt": "2026-12-29T21:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "camila morrone",
-      "startedAt": "2026-12-29T21:30:00.000Z",
+      "query": "ruta nacional 68",
+      "startedAt": "2026-12-30T02:40:00.000Z",
       "volume": 100
     },
     {
-      "query": "benfica vs",
-      "startedAt": "2026-12-29T21:20:00.000Z",
+      "query": "julieta prandi",
+      "startedAt": "2026-12-30T02:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "hernán coronel",
+      "startedAt": "2026-12-30T01:50:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "maría susini",
+      "startedAt": "2026-12-30T01:50:00.000Z",
       "volume": 200
     },
     {
-      "query": "southampton - west ham",
-      "startedAt": "2026-12-29T21:10:00.000Z",
+      "query": "maru botana",
+      "startedAt": "2026-12-30T01:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "sedán",
+      "startedAt": "2026-12-30T01:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "german martitegui",
+      "startedAt": "2026-12-30T01:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "mi telefe en vivo",
+      "startedAt": "2026-12-30T01:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "vinicius",
+      "startedAt": "2026-12-30T01:20:00.000Z",
+      "volume": 2000
+    },
+    {
+      "query": "thunder - bucks",
+      "startedAt": "2026-12-30T01:20:00.000Z",
       "volume": 200
     }
   ]
