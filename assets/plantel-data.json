@@ -2284,8 +2284,8 @@
             },
             {
               "name": "Kevin López",
-              "status": "Cesión renovada en San Martín de Tucumán hasta diciembre de 2027",
-              "contract": "Propio · contrato CAI hasta 31/12/2027 según registro público. Cesión a San Martín de Tucumán extendida hasta diciembre de 2027.",
+              "status": "Cesión renovada en San Martín de Tucumán hasta diciembre de 2027 · opción informada de USD 500.000 por 80%",
+              "contract": "Propio · contrato CAI hasta 31/12/2027 según registro público. Cesión a San Martín de Tucumán extendida hasta diciembre de 2027, sin cargo y con opción de USD 500.000 por el 80% según información periodística del 29/12; sin confirmación institucional del monto.",
               "contractSource": "https://www.transfermarkt.co/kevin-lopez/profil/spieler/931942",
               "transfer": "outgoing",
               "photo": "https://clubaindependiente.com.ar/img/plantel/2023/08_kevin_lopez.jpg",
@@ -2322,9 +2322,9 @@
               },
               "loanClub": "San Martín de Tucumán",
               "loanClubSource": "https://www.infiernorojo.com/independiente/el-jugador-de-independiente-que-seguira-a-prestamo-en-san-martin-de-tucuman/",
-              "statusSource": "https://www.infiernorojo.com/independiente/el-jugador-de-independiente-que-seguira-a-prestamo-en-san-martin-de-tucuman/",
-              "loanClubStatus": "Continúa cedido; sin regreso a Independiente en esta ventana",
-              "loanClubStatusSource": "https://www.infiernorojo.com/independiente/el-jugador-de-independiente-que-seguira-a-prestamo-en-san-martin-de-tucuman/"
+              "statusSource": "https://x.com/Mati_Martinez/status/2138033191130747217",
+              "loanClubStatus": "Continúa cedido; opción de compra informada por USD 500.000 por 80%, no ejercida",
+              "loanClubStatusSource": "https://x.com/Mati_Martinez/status/2138033191130747217"
             }
           ]
         }
@@ -11430,9 +11430,9 @@
       "name": "Agustín Marchesín",
       "role": "Arquero · posible refuerzo",
       "transfer": "negotiation",
-      "status": "Interés informado · sin oferta confirmada",
-      "note": "Se informó un contacto de Independiente por el arquero. Estudiantes también mantiene gestiones. No hay confirmación de oferta, firma ni incorporación al Rojo.",
-      "statusSource": "https://noticiasargentinas.com/deportes/independiente-se-metio-en-la-disputa-por-agustin-marchesin_a6b31c6f3030377e86abd0f14",
+      "status": "Interés informado · se complicó el pase a Estudiantes",
+      "note": "El 29/12 se informó una complicación en la negociación de Agustín Marchesín con Estudiantes de La Plata. Independiente había efectuado un contacto anteriormente; no hay nueva oferta ni incorporación confirmada.",
+      "statusSource": "https://tn.com.ar/deportes/futbol/2026/12/29/el-mercado-de-pases-de-independiente-gustavo-alvarez-busca-reforzar-al-plantel-con-jugadores-de-boca-y-river/",
       "photo": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b31c6f3030377e86abd0f14/facebook?v=f59cc1444cf1ac138d9ec9ad708b77a6&s=74c10fc1c9fd18090ff75a2931e7373f",
       "photoSource": "https://noticiasargentinas.com/deportes/independiente-se-metio-en-la-disputa-por-agustin-marchesin_a6b31c6f3030377e86abd0f14",
       "externalTarget": true,
