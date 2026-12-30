@@ -11813,6 +11813,33 @@
         "sourceLabel": "Transfermarkt (última revisión publicada localizada: 26/05/2026)",
         "playerId": 323831
       }
+    },
+    {
+      "name": "Fabricio Bustos",
+      "role": "Lateral derecho · Coritiba (no continúa en 2027)",
+      "externalTarget": true,
+      "transfer": "negotiation",
+      "status": "Conversaciones informadas · sin acuerdo",
+      "note": "El 30/12 se informó que Independiente abrió conversaciones para su regreso. Coritiba no renovará su contrato al término de 2026. Sin oferta pública ni incorporación confirmada.",
+      "statusSource": "https://x.com/Mati_Martinez/status/2138368458278777200",
+      "contract": "Coritiba · vence 31/12/2026; no renovación",
+      "contractSource": "https://www.umdoisesportes.com.br/coritiba/coritiba-contratos-lista/",
+      "photo": "https://media.tycsports.com/files/2026/12/07/1010204/fabricio-bustos_416x234.webp",
+      "photoSource": "https://www.tycsports.com/futbol-de-brasil/fabricio-bustos-quedo-libre-en-brasil-tras-su-breve-paso-por-coritiba-y-espera-por-un-nuevo-destino-id774504.html",
+      "bio": {
+        "birth": "1996-04-28",
+        "place": "Ucacha, Córdoba, Argentina",
+        "height": 1.67,
+        "source": "https://www.transfermarkt.com.ar/fabricio-bustos/profil/spieler/275381"
+      },
+      "marketValue": {
+        "amount": 2000000,
+        "currency": "EUR",
+        "date": "2026-05-22",
+        "source": "https://www.transfermarkt.com.ar/fabricio-bustos/profil/spieler/275381",
+        "sourceLabel": "Transfermarkt (última revisión publicada: 22/05/2026)",
+        "playerId": 275381
+      }
     }
   ]
 }
