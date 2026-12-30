@@ -72,48 +72,56 @@ function sportsHighlightScore(card,now=Date.now()){
  const title=(card.querySelector('h3')?.textContent||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  const age=(now-publishedAt(card))/3600000;
  if(!Number.isFinite(age)||age<0||age>24)return -Infinity;
- // Prioridad editorial puntual: la noticia de la donación del Olimpia de Oro.
- // Caduca con la ventana normal de 24 horas; no cambia horarios ni otros portales.
- if(title==='faustino oro anuncio que donara su olimpia de oro a torre blanca tras el escandalo' && publishedAt(card)===Date.parse('2026-12-24T18:13:00-03:00'))return 1000000;
- // Prioridad editorial puntual de RanaSports: desaparición del arquero de Santos.
- // Respeta la ventana móvil de 24 horas y no interviene en RanaRojo ni RanaF1.
- if(title==='buscan al arquero del santos diogenes tras un accidente en buzios' && publishedAt(card)===Date.parse('2026-12-29T20:17:00-03:00'))return 1000000;
- let score=Math.max(0,48-2*age)+(card.dataset.featured==='1'?140:0);
- // Las desapariciones asociadas a accidentes o las búsquedas de personas tienen impacto general.
- if(/\b(desaparicion|desaparecid[oa]s?)\b/.test(title)||(/\bbuscan\b/.test(title)&&/\b(accidente|choque|naufragio)\b/.test(title)))score+=650;
- const majorAward=/\bolimpia de oro\b|\bbalon de oro\b|\bthe best\b|\bmedalla de oro\b/.test(title);
- if(majorAward)score+=1000;
- const achievement=/\b(campeon(?:a|es)?|campeonato|consagro|record|historico|titulo(?:s)?|medalla(?:s)?|clasifico|ascendio)\b/.test(title);
- if(achievement)score+=220;
- if(/\b(gano|conquisto|vencio|derroto|se consagro|levanto)\b/.test(title)&&/\b(copa|supercopa|mundial|final|torneo|grand slam|dakar|olimpia)\b/.test(title))score+=260;
- if(/\b(seleccion argentina|seleccion nacional|argentina|albiceleste|los pumas|las leonas)\b/.test(title))score+=160;
- if(/\b(messi|colapinto|cristiano ronaldo|dibu martinez|faustino oro|bolmaro|ginobili|julian alvarez)\b/.test(title))score+=95;
- if(/\b(conmocion cerebral|grave accidente|murio|fallecio|fallecimiento)\b/.test(title))score+=265;
- if(/\b(libertadores|champions league|mundial|juegos olimpicos|clasico|supercopa|formula 1)\b/.test(title))score+=55;
- const routine=/\b(habria|podria|tendria|estaria|interes|mira|buscar(?:ia|an)?|negociacion|mercado de pases|representante|contrato|renovacion|refuerzo|prestamo|pretemporada|cuerpo tecnico|presentad[oa]|reunion|entrenamiento|reserva|inferiores|sede social|comision directiva|cogobierno|despedida)\b/.test(title);
- if(routine&&!majorAward&&!achievement)score-=160;
+ // Fecha de la novedad y relevancia real; la ventana móvil no es un permiso para fijar historias.
+ const fresh=180-7.5*age;
+ const editorial=card.dataset.featured==='1'?100:0;
+ let score=fresh+editorial;
+ const disappearance=/\b(desaparicion|desaparecid[oa]s?)\b/.test(title)||(/\bbuscan\b/.test(title)&&/\b(accidente|choque|naufragio)\b/.test(title));
+ const grave=/\b(murio|fallecio|fallecimiento|cancer|grave accidente|conmocion cerebral|estado critico|internado de urgencia)\b/.test(title);
+ const injuryCrash=/\b(accidente|choque|siniestro|naufragio)\b/.test(title)&&/\b(herid[oa]s?|imputad[oa]|hospitalizad[oa]s?|rescate)\b/.test(title);
+ const serious=disappearance||grave||injuryCrash;
+ const retrospective=/\b(efemeride|centenario|aniversario|a (?:\d+|cien|veinte|treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa) anos|recordo|conmemoro|evoco|recordamos|homenajeo|comparo)\b/.test(title);
+ // Las efemérides y declaraciones retrospectivas se publican, pero no suman puntos por títulos de épocas pasadas.
+ if(retrospective&&!serious)return fresh+Math.min(editorial,40)-430;
+ if(disappearance)score+=650;
+ else if(grave)score+=540;
+ else if(injuryCrash)score+=360;
+ const majorAward=/\b(olimpia de oro|balon de oro|the best|medalla de oro)\b/.test(title);
+ const achievement=/\b(se consagro|se corono|campeon(?:a|es)?|bat(?:io|io el) (?:un |el )?record|clasifico|ascendio|medalla(?:s)?)\b/.test(title);
+ const result=/\b(gano|conquisto|vencio|derroto|se impuso|triunfo|victoria|remonto|clasifico|elimino|empato)\b/.test(title);
+ if(majorAward)score+=420;
+ if(achievement)score+=260;
+ if(result&&/\b(copa|supercopa|mundial|final|torneo|grand slam|dakar|olimpia)\b/.test(title))score+=220;
+ else if(result)score+=100;
+ if(/\b(debuto|debut|marco|asistio|golazo|doblete|triplete|sumo .{0,50} puntos|podio)\b/.test(title))score+=145;
+ if(/\b(seleccion argentina|seleccion nacional|argentinas?|albiceleste|los pumas|las leonas)\b/.test(title))score+=100;
+ if(/\b(messi|colapinto|cristiano ronaldo|dibu martinez|faustino oro|bolmaro|ginobili|julian alvarez)\b/.test(title))score+=80;
+ if(/\b(libertadores|champions league|mundial|juegos olimpicos|clasico|supercopa|formula 1|premier league)\b/.test(title))score+=45;
+ const routine=/\b(habria|podria|tendria|estaria|interes|mira|sonde(?:o|a|os)|buscar(?:ia|an)?|negociacion|mercado de pases|representante|contrato|renovacion|renovo|refuerzo(?:s)?|prestamo|pretemporada|amistoso(?:s)?|cuerpo tecnico|presentad[oa]|reunion|entrenamiento|reserva|inferiores|sede social|comision directiva|cogobierno|despedida|preventa)\b/.test(title);
+ if(routine&&!majorAward&&!achievement&&!serious)score-=145;
  const club=card.dataset.rrClub==='1'||Boolean(card.dataset.clubs);
- if(club&&!achievement&&!majorAward&&!/\b(messi|seleccion argentina|mundial|libertadores|champions|campeon|fallecio|murio|conmocion cerebral)\b/.test(title))score-=35;
+ if(club&&!achievement&&!majorAward&&!serious&&!result&&!/\b(messi|seleccion argentina|mundial|libertadores|champions|debuto)\b/.test(title))score-=25;
  return score;
 }
 function sportsHighlightTopic(card){
- if(card.dataset.rrClub==='1')return 'independiente';
- if(card.dataset.football==='1')return 'futbol';
+ if(card.dataset.football==='1'||card.dataset.rrClub==='1')return 'futbol';
  return card.dataset.sport||card.dataset.sportgroup||card.dataset.category||'otros';
 }
 function pickSportsHighlights(visible,now=Date.now()){
  const ranked=visible.map((card,index)=>({card,index,score:sportsHighlightScore(card,now),topic:sportsHighlightTopic(card)}))
   .filter(x=>Number.isFinite(x.score))
   .sort((a,b)=>b.score-a.score||a.index-b.index);
- if(!ranked.length)return [];
+ if(!ranked.length||ranked[0].score<0)return [];
  const chosen=[ranked[0]],used=new Set([ranked[0].topic]);
- // At least two distinct subjects when sufficiently important stories exist.
- for(const item of ranked){
-  if(chosen.length>=3)break;
-  if(chosen.includes(item)||used.has(item.topic)||item.score<30)continue;
+ // Diversidad solo entre noticias de actualidad e impacto comparables: jamás fuerza una noticia débil.
+ while(chosen.length<3){
+  const next=ranked.find(x=>!chosen.includes(x));
+  if(!next)break;
+  const comparable=ranked.find(x=>!chosen.includes(x)&&!used.has(x.topic)&&x.score>=Math.max(80,next.score-45));
+  const item=comparable||next;
+  if(item.score<0)break;
   chosen.push(item);used.add(item.topic);
  }
- for(const item of ranked){if(chosen.length>=3)break;if(!chosen.includes(item))chosen.push(item);}
  return chosen.map(x=>x.card);
 }
 
