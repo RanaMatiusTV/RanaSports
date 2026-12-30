@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes. En fútbol masculino, una ficha por futbolista de Primera o Reserva; los primeros contratos sin ascenso confirmado permanecen en su categoría. Los registros históricos de Primera se conservan al cambiar de categoría. Los sondeos y posibles incorporaciones externas se consultan exclusivamente en Mercado de pases hasta su incorporación confirmada. El distintivo PRETEMPORADA identifica a los 36 futbolistas de la nómina informada el 29/12/2026; entrenar con Primera no implica promoción ni continuidad definitiva.",
   "groups": [
     {
@@ -11785,6 +11785,32 @@
         "source": "https://www.transfermarkt.com.ar/fausto-vera/profil/spieler/491701",
         "sourceLabel": "Transfermarkt (última revisión publicada: 22/05/2026)",
         "playerId": 491701
+      }
+    },
+    {
+      "name": "Rafael Santos Borré",
+      "role": "Delantero centro · River Plate",
+      "externalTarget": true,
+      "transfer": "negotiation",
+      "status": "Sondeo informado · sin oferta confirmada",
+      "note": "Independiente consultó las condiciones. El delantero tiene contrato con River y expresó que quiere continuar en Núñez. No hay acuerdo ni incorporación.",
+      "statusSource": "https://www.tycsports.com/river-plate/independiente-nueve-boca-river-pregunto-rafael-santos-borre-milton-gimenez-id776652.html",
+      "contract": "River Plate · hasta diciembre de 2029",
+      "contractSource": "https://www.transfermarkt.com/rafael-borre/profil/spieler/323831",
+      "photo": "https://www.infobae.com/resizer/v2/RCQE5FCDHJDBTHOCTYOVLHULAE.jpg?auth=a2f0eaa13b2d54527ea66f0dac04f5f59e7050aae69b636fe42dea288cc3e938&smart=true&width=350&height=233&quality=85",
+      "photoSource": "https://www.infobae.com/deportes/2026/12/29/independiente-negocia-por-un-goleador-de-river-plate-y-un-arquero-de-boca-juniors/",
+      "bio": {
+        "birth": "1995-09-15",
+        "place": "Barranquilla, Colombia",
+        "source": "https://www.transfermarkt.com/rafael-borre/profil/spieler/323831"
+      },
+      "marketValue": {
+        "amount": 3500000,
+        "currency": "EUR",
+        "date": "2026-12-30",
+        "source": "https://www.transfermarkt.com/rafael-borre/profil/spieler/323831",
+        "sourceLabel": "Transfermarkt (última revisión publicada localizada: 26/05/2026)",
+        "playerId": 323831
       }
     }
   ]
