@@ -11759,6 +11759,33 @@
         "sourceLabel": "Transfermarkt (estimación de referencia; revisión publicada 22/05/2026)",
         "playerId": 730779
       }
+    },
+    {
+      "name": "Fausto Vera",
+      "role": "Mediocampista central · Atlético Mineiro (préstamo a River hasta el 31/12/2026)",
+      "externalTarget": true,
+      "transfer": "negotiation",
+      "status": "Interés reconocido · sin gestión formal",
+      "note": "Damián Albil reconoció que está en evaluación y aclaró que no se inició ninguna gestión. Al terminar la cesión en River debe regresar a Atlético Mineiro, dueño de su pase. Sin oferta ni incorporación.",
+      "statusSource": "https://www.tycsports.com/river-plate/fausto-vera-no-sigue-en-river-e-interesa-en-independiente-id776624.html",
+      "contract": "Atlético Mineiro · hasta diciembre de 2027",
+      "contractSource": "https://www.transfermarkt.com.ar/fausto-vera/profil/spieler/491701",
+      "photo": "https://media.tycsports.com/files/2026/12/29/1013853/fausto-vera_416x234.webp?v=1",
+      "photoSource": "https://www.tycsports.com/river-plate/fausto-vera-no-sigue-en-river-e-interesa-en-independiente-id776624.html",
+      "bio": {
+        "birth": "2000-03-26",
+        "place": "Hurlingham, Argentina",
+        "height": 1.8,
+        "source": "https://www.transfermarkt.com.ar/fausto-vera/profil/spieler/491701"
+      },
+      "marketValue": {
+        "amount": 4500000,
+        "currency": "EUR",
+        "date": "2026-12-29",
+        "source": "https://www.transfermarkt.com.ar/fausto-vera/profil/spieler/491701",
+        "sourceLabel": "Transfermarkt (última revisión publicada: 22/05/2026)",
+        "playerId": 491701
+      }
     }
   ]
 }
