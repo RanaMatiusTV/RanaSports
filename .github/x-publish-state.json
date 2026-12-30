@@ -1,6 +1,46 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/ferrari-tiene-a-christian-horner-entre-los-candidatos-para-dirigir-su-equipo/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/ferrari-tiene-a-christian-horner-entre-los-candidatos-para-dirigir-su-equipo/",
+      "title": "FERRARI TIENE A CHRISTIAN HORNER ENTRE LOS CANDIDATOS PARA DIRIGIR SU EQUIPO",
+      "articleDate": "2026-12-30T10:30:00.000Z",
+      "dueAt": "2026-12-30T14:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3508d01ce30ac4b7e99939",
+      "createdAt": "2026-12-30T13:36:16.634Z"
+    },
+    "https://ranasports.com.ar/f1/george-russell-cuestiono-las-comparaciones-de-pulso-entre-pilotos-en-la-formula-1/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/george-russell-cuestiono-las-comparaciones-de-pulso-entre-pilotos-en-la-formula-1/",
+      "title": "GEORGE RUSSELL CUESTIONÓ LAS COMPARACIONES DE PULSO ENTRE PILOTOS EN LA FÓRMULA 1",
+      "articleDate": "2026-12-30T08:15:00.000Z",
+      "dueAt": "2026-12-30T13:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3508d0066df54c8283218f",
+      "createdAt": "2026-12-30T13:36:16.400Z"
+    },
+    "https://ranasports.com.ar/f1/el-gran-premio-de-las-vegas-pago-reembolsos-por-las-practicas-de-2023/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/el-gran-premio-de-las-vegas-pago-reembolsos-por-las-practicas-de-2023/",
+      "title": "EL GRAN PREMIO DE LAS VEGAS PAGÓ REEMBOLSOS POR LAS PRÁCTICAS DE 2023",
+      "articleDate": "2026-12-29T17:21:00.000Z",
+      "dueAt": "2026-12-30T13:36:14.975Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3508ceefeef029ca1015d6",
+      "createdAt": "2026-12-30T13:36:16.128Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-sondeo-a-river-por-rafael-santos-borre/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-sondeo-a-river-por-rafael-santos-borre/",
+      "title": "INDEPENDIENTE SONDEÓ A RIVER POR RAFAEL SANTOS BORRÉ",
+      "articleDate": "2026-12-29T16:21:00.000Z",
+      "dueAt": "2026-12-30T13:36:13.634Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3508cdbb0f54f22d4e62d5",
+      "createdAt": "2026-12-30T13:36:14.804Z"
+    },
     "https://ranasports.com.ar/futbol/claudio-rudecindo-cuestiono-a-gaston-gaudio-por-su-actitud-durante-el-escrutinio/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/claudio-rudecindo-cuestiono-a-gaston-gaudio-por-su-actitud-durante-el-escrutinio/",
@@ -9,7 +49,9 @@
       "dueAt": "2026-12-30T11:26:03.430Z",
       "mode": "shareNow",
       "bufferPostId": "6b34ea4b0ddb17bb3ed101a1",
-      "createdAt": "2026-12-30T11:26:04.520Z"
+      "createdAt": "2026-12-30T11:26:04.520Z",
+      "externalLink": "https://x.com/768913759301754880/status/2138235161091137690",
+      "sentAt": "2026-12-30T11:26:03.689Z"
     },
     "https://ranasports.com.ar/futbol/hugo-tocalli-desmintio-que-la-nueva-dirigencia-le-haya-ofrecido-un-cargo/": {
       "account": "main",
@@ -3386,6 +3428,36 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/di-carlo-ratifico-la-ampliacion-del-monumental-y-la-reorganizacion-del-futbol-de-river/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/di-carlo-ratifico-la-ampliacion-del-monumental-y-la-reorganizacion-del-futbol-de-river/",
+      "title": "DI CARLO RATIFICÓ LA AMPLIACIÓN DEL MONUMENTAL Y LA REORGANIZACIÓN DEL FÚTBOL DE RIVER",
+      "articleDate": "2026-12-29T18:26:00.000Z",
+      "dueAt": "2026-12-30T14:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3508d12d966fc1e3a023e8",
+      "createdAt": "2026-12-30T13:36:17.578Z"
+    },
+    "https://ranasports.com.ar/futbol/encontraron-sin-vida-a-diogenes-el-arquero-del-santos-en-buzios/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/encontraron-sin-vida-a-diogenes-el-arquero-del-santos-en-buzios/",
+      "title": "ENCONTRARON SIN VIDA A DIÓGENES, EL ARQUERO DEL SANTOS, EN BÚZIOS",
+      "articleDate": "2026-12-30T13:32:00.000Z",
+      "dueAt": "2026-12-30T13:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3508d11ce30ac4b7e9993b",
+      "createdAt": "2026-12-30T13:36:17.279Z"
+    },
+    "https://ranasports.com.ar/ajedrez/candela-francisco-termino-35-en-el-mundial-femenino-de-blitz/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/ajedrez/candela-francisco-termino-35-en-el-mundial-femenino-de-blitz/",
+      "title": "CANDELA FRANCISCO TERMINÓ 35.ª EN EL MUNDIAL FEMENINO DE BLITZ",
+      "articleDate": "2026-12-30T13:23:00.000Z",
+      "dueAt": "2026-12-30T13:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3508d0897ea2906683fee7",
+      "createdAt": "2026-12-30T13:36:16.978Z"
+    },
     "https://ranasports.com.ar/futbol/buscan-al-arquero-del-santos-diogenes-tras-un-accidente-en-buzios/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/buscan-al-arquero-del-santos-diogenes-tras-un-accidente-en-buzios/",
@@ -3394,7 +3466,9 @@
       "dueAt": "2026-12-30T12:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b34e56aefeef029caff0ebe",
-      "createdAt": "2026-12-30T11:05:14.694Z"
+      "createdAt": "2026-12-30T11:05:14.694Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138249998445728003",
+      "sentAt": "2026-12-30T12:25:01.195Z"
     },
     "https://ranasports.com.ar/liga-portugal/prestianni-marco-y-asistio-en-el-triunfo-de-benfica-ante-sporting/": {
       "account": "sports",
@@ -3404,7 +3478,9 @@
       "dueAt": "2026-12-30T12:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b34e56a066df54c8271ab59",
-      "createdAt": "2026-12-30T11:05:14.349Z"
+      "createdAt": "2026-12-30T11:05:14.349Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138246248729632942",
+      "sentAt": "2026-12-30T12:10:07.191Z"
     },
     "https://ranasports.com.ar/futbol/geronimo-rulli-debuto-en-la-premier-con-el-arco-en-cero-ante-everton/": {
       "account": "sports",
@@ -3414,7 +3490,9 @@
       "dueAt": "2026-12-30T11:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b34e569efeef029caff0e7d",
-      "createdAt": "2026-12-30T11:05:13.819Z"
+      "createdAt": "2026-12-30T11:05:13.819Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138242455270998397",
+      "sentAt": "2026-12-30T11:55:02.778Z"
     },
     "https://ranasports.com.ar/godoy-cruz/de-muner-revelo-que-messi-llamo-personalmente-a-martin-pino/": {
       "account": "sports",
@@ -3424,7 +3502,9 @@
       "dueAt": "2026-12-30T11:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b34e5690ddb17bb3ecea1a8",
-      "createdAt": "2026-12-30T11:05:13.424Z"
+      "createdAt": "2026-12-30T11:05:13.424Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138238678463856960",
+      "sentAt": "2026-12-30T11:40:02.353Z"
     },
     "https://ranasports.com.ar/futbol/casacion-dejo-firmes-los-procesamientos-de-tapia-y-toviggino-en-la-causa-de-la-afa/": {
       "account": "sports",
