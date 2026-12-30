@@ -1,6 +1,26 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/agustin-marchesin-se-acerca-a-independiente-tras-complicarse-su-llegada-a-estudiantes/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/agustin-marchesin-se-acerca-a-independiente-tras-complicarse-su-llegada-a-estudiantes/",
+      "title": "AGUSTÍN MARCHESÍN SE ACERCA A INDEPENDIENTE TRAS COMPLICARSE SU LLEGADA A ESTUDIANTES",
+      "articleDate": "2026-12-30T15:01:00.000Z",
+      "dueAt": "2026-12-30T15:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b351f9b066df54c828e0ab2",
+      "createdAt": "2026-12-30T15:13:31.160Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-no-contara-con-el-chaco-martinez-y-dos-clubes-consultaron-por-el/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-no-contara-con-el-chaco-martinez-y-dos-clubes-consultaron-por-el/",
+      "title": "INDEPENDIENTE NO CONTARÁ CON EL CHACO MARTÍNEZ Y DOS CLUBES CONSULTARON POR ÉL",
+      "articleDate": "2026-12-30T14:28:00.000Z",
+      "dueAt": "2026-12-30T15:13:29.885Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b351f996fcef7f14c06330b",
+      "createdAt": "2026-12-30T15:13:30.979Z"
+    },
     "https://ranasports.com.ar/futbol/independiente-confirmo-el-ultimo-dia-para-renovar-los-abonos-2027-con-descuento/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-confirmo-el-ultimo-dia-para-renovar-los-abonos-2027-con-descuento/",
@@ -3476,7 +3496,9 @@
       "dueAt": "2026-12-30T15:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b350bc41ce30ac4b7eae726",
-      "createdAt": "2026-12-30T13:48:52.981Z"
+      "createdAt": "2026-12-30T13:48:52.981Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138292230272012380",
+      "sentAt": "2026-12-30T15:12:50.098Z"
     },
     "https://ranasports.com.ar/boca/atletico-mineiro-se-sumo-al-interes-de-boca-por-tiago-palacios/": {
       "account": "sports",
