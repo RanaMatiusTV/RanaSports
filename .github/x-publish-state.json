@@ -9,7 +9,9 @@
       "dueAt": "2026-12-30T15:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b351f9b066df54c828e0ab2",
-      "createdAt": "2026-12-30T15:13:31.160Z"
+      "createdAt": "2026-12-30T15:13:31.160Z",
+      "externalLink": "https://x.com/768913759301754880/status/2138295319397831143",
+      "sentAt": "2026-12-30T15:25:06.556Z"
     },
     "https://ranasports.com.ar/futbol/independiente-no-contara-con-el-chaco-martinez-y-dos-clubes-consultaron-por-el/": {
       "account": "main",
@@ -19,7 +21,9 @@
       "dueAt": "2026-12-30T15:13:29.885Z",
       "mode": "shareNow",
       "bufferPostId": "6b351f996fcef7f14c06330b",
-      "createdAt": "2026-12-30T15:13:30.979Z"
+      "createdAt": "2026-12-30T15:13:30.979Z",
+      "externalLink": "https://x.com/768913759301754880/status/2138292398656504219",
+      "sentAt": "2026-12-30T15:13:30.211Z"
     },
     "https://ranasports.com.ar/futbol/independiente-confirmo-el-ultimo-dia-para-renovar-los-abonos-2027-con-descuento/": {
       "account": "main",
@@ -3468,6 +3472,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/investigan-si-diogenes-vinicius-se-arrojo-al-mar-para-rescatar-a-su-hijo/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/investigan-si-diogenes-vinicius-se-arrojo-al-mar-para-rescatar-a-su-hijo/",
+      "title": "INVESTIGAN SI DIÓGENES VINICIUS SE ARROJÓ AL MAR PARA RESCATAR A SU HIJO",
+      "articleDate": "2026-12-30T14:58:00.000Z",
+      "dueAt": "2026-12-30T18:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35454d6fcef7f14c181f4d",
+      "createdAt": "2026-12-30T17:54:21.155Z"
+    },
     "https://ranasports.com.ar/futbol/la-marina-de-brasil-investiga-la-muerte-de-diogenes-vinicius-y-el-piloto-sigue-detenido/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/la-marina-de-brasil-investiga-la-muerte-de-diogenes-vinicius-y-el-piloto-sigue-detenido/",
@@ -3476,7 +3490,9 @@
       "dueAt": "2026-12-30T15:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b351d7d6fcef7f14c0522ea",
-      "createdAt": "2026-12-30T15:04:30.031Z"
+      "createdAt": "2026-12-30T15:04:30.031Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138299122931126385",
+      "sentAt": "2026-12-30T15:40:13.424Z"
     },
     "https://ranasports.com.ar/deportivo-madryn/deportivo-madryn-tiene-a-gabriel-mercado-en-la-mira-para-mediados-de-2027/": {
       "account": "sports",
@@ -3486,7 +3502,9 @@
       "dueAt": "2026-12-30T15:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b351ac26fcef7f14c03a591",
-      "createdAt": "2026-12-30T14:52:50.415Z"
+      "createdAt": "2026-12-30T14:52:50.415Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138295319230099568",
+      "sentAt": "2026-12-30T15:25:06.517Z"
     },
     "https://ranasports.com.ar/gimnasia-y-esgrima-la-plata/gimnasia-presento-su-proyecto-de-ampliacion-del-estadio-del-bosque/": {
       "account": "sports",
