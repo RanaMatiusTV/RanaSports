@@ -77,13 +77,15 @@ function sportsHighlightScore(card,now=Date.now()){
  const editorial=card.dataset.featured==='1'?100:0;
  let score=fresh+editorial;
  const disappearance=/\b(desaparicion|desaparecid[oa]s?)\b/.test(title)||(/\bbuscan\b/.test(title)&&/\b(accidente|choque|naufragio)\b/.test(title));
- const grave=/\b(murio|fallecio|fallecimiento|cancer|grave accidente|conmocion cerebral|estado critico|internado de urgencia)\b/.test(title);
+ const fatal=/\b(murio|murieron|fallecio|fallecieron|fallecimiento|sin vida|muerte de|hallad[oa] muert[oa]|encontrad[oa] muert[oa])\b/.test(title);
+ const grave=fatal||/\b(cancer|grave accidente|conmocion cerebral|estado critico|internado de urgencia)\b/.test(title);
  const injuryCrash=/\b(accidente|choque|siniestro|naufragio)\b/.test(title)&&/\b(herid[oa]s?|imputad[oa]|hospitalizad[oa]s?|rescate)\b/.test(title);
  const serious=disappearance||grave||injuryCrash;
  const retrospective=/\b(efemeride|centenario|aniversario|a (?:\d+|cien|veinte|treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa) anos|recordo|conmemoro|evoco|recordamos|homenajeo|comparo)\b/.test(title);
  // Las efemérides y declaraciones retrospectivas se publican, pero no suman puntos por títulos de épocas pasadas.
  if(retrospective&&!serious)return fresh+Math.min(editorial,40)-430;
- if(disappearance)score+=650;
+ if(fatal)score+=720;
+ else if(disappearance)score+=650;
  else if(grave)score+=540;
  else if(injuryCrash)score+=360;
  const majorAward=/\b(olimpia de oro|balon de oro|the best|medalla de oro)\b/.test(title);
@@ -108,8 +110,15 @@ function sportsHighlightTopic(card){
  return card.dataset.sport||card.dataset.sportgroup||card.dataset.category||'otros';
 }
 function pickSportsHighlights(visible,now=Date.now()){
- const ranked=visible.map((card,index)=>({card,index,score:sportsHighlightScore(card,now),topic:sportsHighlightTopic(card)}))
+ const normalized=card=>(card.querySelector('h3')?.textContent||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const pending=t=>/\b(desaparicion|desaparecid[oa]s?|buscan|busqueda)\b/.test(t);
+ const resolved=t=>/\b(sin vida|murio|fallecio|encontrad[oa] muert[oa]|hallad[oa] muert[oa]|encontrad[oa] con vida|hallad[oa] con vida)\b/.test(t);
+ const keywords=t=>new Set(t.split(/[^a-z0-9]+/).filter(w=>w.length>=4&&!/^(arquero|jugador|futbolista|accidente|choque|naufragio|buscan|busqueda|desaparicion|desaparecido|encontraron|encontrado|hallaron|hallado|vida|tras|muerto|murio|fallecio|confirma|confirmaron|luego)$/.test(w)));
+ const sameStory=(a,b)=>{const x=keywords(a),y=keywords(b);return [...x].filter(w=>y.has(w)).length>=2};
+ const ranked=visible.map((card,index)=>({card,index,score:sportsHighlightScore(card,now),topic:sportsHighlightTopic(card),title:normalized(card)}))
   .filter(x=>Number.isFinite(x.score))
+  // Una búsqueda ya resuelta sigue en Últimas Noticias, pero no compite con su desenlace en portada.
+  .filter((x,_,all)=>!pending(x.title)||resolved(x.title)||!all.some(y=>y!==x&&publishedAt(y.card)>publishedAt(x.card)&&resolved(y.title)&&sameStory(x.title,y.title)))
   .sort((a,b)=>b.score-a.score||a.index-b.index);
  if(!ranked.length||ranked[0].score<0)return [];
  const chosen=[ranked[0]],used=new Set([ranked[0].topic]);
