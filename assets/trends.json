@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-30T10:41:44.113Z",
+  "updatedAt": "2026-12-30T18:03:29.704Z",
   "trends": [
     {
-      "query": "nicole neumann manu urcera",
-      "startedAt": "2026-12-30T10:20:00.000Z",
+      "query": "josé elías",
+      "startedAt": "2026-12-30T17:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "arresto",
+      "startedAt": "2026-12-30T17:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "río de la plata",
+      "startedAt": "2026-12-30T17:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "pozo",
+      "startedAt": "2026-12-30T16:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "clima posadas",
-      "startedAt": "2026-12-30T09:40:00.000Z",
-      "volume": 100
+      "query": "marchesin",
+      "startedAt": "2026-12-30T16:40:00.000Z",
+      "volume": 500
     },
     {
-      "query": "clima hoy",
-      "startedAt": "2026-12-30T09:10:00.000Z",
-      "volume": 5000
-    },
-    {
-      "query": "clima buenos aires",
-      "startedAt": "2026-12-30T09:10:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "clima san juan",
-      "startedAt": "2026-12-30T09:10:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "tiempo hoy",
-      "startedAt": "2026-12-30T09:00:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "el clima",
-      "startedAt": "2026-12-30T09:00:00.000Z",
+      "query": "máxima de los países bajos",
+      "startedAt": "2026-12-30T16:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "el tiempo hoy",
-      "startedAt": "2026-12-30T09:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "clima bahia blanca",
-      "startedAt": "2026-12-30T08:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "encontraron a facundo herrera",
-      "startedAt": "2026-12-30T07:50:00.000Z",
+      "query": "vagón",
+      "startedAt": "2026-12-30T16:30:00.000Z",
       "volume": 2000
+    },
+    {
+      "query": "álvaro montoro",
+      "startedAt": "2026-12-30T16:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "clima salta",
+      "startedAt": "2026-12-30T16:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "alvaro montoro",
+      "startedAt": "2026-12-30T16:10:00.000Z",
+      "volume": 200
     }
   ]
 }
