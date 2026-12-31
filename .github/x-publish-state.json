@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/camilo-baldini-el-elegido-para-la-gerencia-general-de-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/camilo-baldini-el-elegido-para-la-gerencia-general-de-independiente/",
+      "title": "CAMILO BALDINI, EL ELEGIDO PARA LA GERENCIA GENERAL DE INDEPENDIENTE",
+      "articleDate": "2026-12-30T11:20:00.000Z",
+      "dueAt": "2026-12-31T02:57:55.222Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b35c4b32d966fc1e3f5a0e9",
+      "createdAt": "2026-12-31T02:57:56.329Z"
+    },
     "https://ranasports.com.ar/f1/los-pilotos-de-formula-1-eligieron-a-max-verstappen-como-el-mejor-de-2026/": {
       "account": "f1",
       "formattedFor": "https://f1.ranasports.com.ar/f1/los-pilotos-de-formula-1-eligieron-a-max-verstappen-como-el-mejor-de-2026/",
@@ -3579,6 +3589,96 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
+    },
+    "https://ranasports.com.ar/futbol/fernando-cavenaghi-renuncio-a-la-presidencia-de-racing-de-montevideo/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/fernando-cavenaghi-renuncio-a-la-presidencia-de-racing-de-montevideo/",
+      "title": "FERNANDO CAVENAGHI RENUNCIÓ A LA PRESIDENCIA DE RACING DE MONTEVIDEO",
+      "articleDate": "2026-12-30T16:25:00.000Z",
+      "dueAt": "2026-12-31T05:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35c4b6897ea29066d83c93",
+      "createdAt": "2026-12-31T02:57:58.553Z"
+    },
+    "https://ranasports.com.ar/futbol/el-santos-tiene-previsto-respetar-el-contrato-de-diogenes-vinicius-hasta-2028/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/el-santos-tiene-previsto-respetar-el-contrato-de-diogenes-vinicius-hasta-2028/",
+      "title": "EL SANTOS TIENE PREVISTO RESPETAR EL CONTRATO DE DIÓGENES VINICIUS HASTA 2028",
+      "articleDate": "2026-12-30T14:52:00.000Z",
+      "dueAt": "2026-12-31T04:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35c4b65871fb99d5a37ec7",
+      "createdAt": "2026-12-31T02:57:58.323Z"
+    },
+    "https://ranasports.com.ar/futbol/la-serie-rio-de-la-plata-confirmo-su-fixture-con-ocho-equipos-argentinos/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/la-serie-rio-de-la-plata-confirmo-su-fixture-con-ocho-equipos-argentinos/",
+      "title": "LA SERIE RÍO DE LA PLATA CONFIRMÓ SU FIXTURE CON OCHO EQUIPOS ARGENTINOS",
+      "articleDate": "2026-12-30T14:08:00.000Z",
+      "dueAt": "2026-12-31T04:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35c4b55871fb99d5a37ec6",
+      "createdAt": "2026-12-31T02:57:58.097Z"
+    },
+    "https://ranasports.com.ar/tenis/javier-frana-confirmo-el-equipo-argentino-para-enfrentar-a-eslovaquia-en-la-copa-davis/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/tenis/javier-frana-confirmo-el-equipo-argentino-para-enfrentar-a-eslovaquia-en-la-copa-davis/",
+      "title": "JAVIER FRANA CONFIRMÓ EL EQUIPO ARGENTINO PARA ENFRENTAR A ESLOVAQUIA EN LA COPA DAVIS",
+      "articleDate": "2026-12-30T14:01:00.000Z",
+      "dueAt": "2026-12-31T04:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35c4b50ddb17bb3e33d1f2",
+      "createdAt": "2026-12-31T02:57:57.832Z"
+    },
+    "https://ranasports.com.ar/boca/el-burgos-ficho-a-ezequiel-gonzalez-de-boca-y-lo-cedio-al-recreativo-de-huelva/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/boca/el-burgos-ficho-a-ezequiel-gonzalez-de-boca-y-lo-cedio-al-recreativo-de-huelva/",
+      "title": "EL BURGOS FICHÓ A EZEQUIEL GONZÁLEZ DE BOCA Y LO CEDIÓ AL RECREATIVO DE HUELVA",
+      "articleDate": "2026-12-30T13:38:00.000Z",
+      "dueAt": "2026-12-31T04:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35c4b50ddb17bb3e33d1f1",
+      "createdAt": "2026-12-31T02:57:57.601Z"
+    },
+    "https://ranasports.com.ar/boca/boca-negocia-con-barracas-central-por-briasco-simoni-y-ceballos/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/boca/boca-negocia-con-barracas-central-por-briasco-simoni-y-ceballos/",
+      "title": "BOCA NEGOCIA CON BARRACAS CENTRAL POR BRIASCO, SIMONI Y CEBALLOS",
+      "articleDate": "2026-12-30T13:16:00.000Z",
+      "dueAt": "2026-12-31T03:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35c4b56fcef7f14c4f1a9b",
+      "createdAt": "2026-12-31T02:57:57.382Z"
+    },
+    "https://ranasports.com.ar/juventud-unida-universitario/juventud-unida-universitario-confirmo-a-hernan-medina-como-entrenador/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/juventud-unida-universitario/juventud-unida-universitario-confirmo-a-hernan-medina-como-entrenador/",
+      "title": "JUVENTUD UNIDA UNIVERSITARIO CONFIRMÓ A HERNÁN MEDINA COMO ENTRENADOR",
+      "articleDate": "2026-12-30T12:28:00.000Z",
+      "dueAt": "2026-12-31T03:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35c4b5066df54c82d7f0ea",
+      "createdAt": "2026-12-31T02:57:57.156Z"
+    },
+    "https://ranasports.com.ar/futbol/san-lorenzo-busca-cumplir-el-pago-a-ignacio-piatti-con-un-adelanto-de-la-afa/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/san-lorenzo-busca-cumplir-el-pago-a-ignacio-piatti-con-un-adelanto-de-la-afa/",
+      "title": "SAN LORENZO BUSCA CUMPLIR EL PAGO A IGNACIO PIATTI CON UN ADELANTO DE LA AFA",
+      "articleDate": "2026-12-30T11:38:00.000Z",
+      "dueAt": "2026-12-31T03:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35c4b4bb0f54f22da3adf9",
+      "createdAt": "2026-12-31T02:57:56.866Z"
+    },
+    "https://ranasports.com.ar/futbol/alvaro-montoro-dio-el-visto-bueno-para-negociar-su-llegada-a-river/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/alvaro-montoro-dio-el-visto-bueno-para-negociar-su-llegada-a-river/",
+      "title": "ÁLVARO MONTORO DIO EL VISTO BUENO PARA NEGOCIAR SU LLEGADA A RIVER",
+      "articleDate": "2026-12-30T04:00:00.000Z",
+      "dueAt": "2026-12-31T03:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35c4b4897ea29066d83c6a",
+      "createdAt": "2026-12-31T02:57:56.647Z"
     },
     "https://ranasports.com.ar/futbol/river-inicio-gestiones-por-un-prestamo-de-mateo-retegui/": {
       "account": "sports",
@@ -9393,78 +9493,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae756f08755094b828d5f14",
       "createdAt": "2026-11-01T15:12:48.928Z"
-    },
-    "https://ranasports.com.ar/tenis/julia-riera-cayo-ante-grabher-en-semifinales-de-curitiba-por-doble-6-3/": {
-      "account": "sports",
-      "title": "JULIA RIERA CAYÓ ANTE GRABHER EN SEMIFINALES DE CURITIBA POR DOBLE 6-3",
-      "dueAt": "2026-11-01T15:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae756f07924eda132d137e2",
-      "createdAt": "2026-11-01T15:12:48.392Z"
-    },
-    "https://ranasports.com.ar/futbol/morena-beltran-denuncio-amenazas-de-muerte-durante-estudiantes-instituto/": {
-      "account": "sports",
-      "title": "MORENA BELTRÁN DENUNCIÓ AMENAZAS DE MUERTE DURANTE ESTUDIANTES-INSTITUTO",
-      "dueAt": "2026-11-01T15:12:43.670Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae756eb7924eda132d136ba",
-      "createdAt": "2026-11-01T15:12:45.833Z"
-    },
-    "https://ranasports.com.ar/futbol/talleres-goleo-3-0-a-riestra-con-tres-remates-de-afuera-del-area-y-corto-su-mala-racha/": {
-      "account": "sports",
-      "title": "TALLERES GOLEÓ 3-0 A RIESTRA CON TRES REMATES DE AFUERA DEL ÁREA Y CORTÓ SU MALA RACHA",
-      "dueAt": "2026-11-01T07:40:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae6ec2e37c1acd2a0f19483",
-      "createdAt": "2026-11-01T07:37:18.988Z"
-    },
-    "https://ranasports.com.ar/futbol/velez-ganaba-2-0-pero-san-lorenzo-se-lo-empato-2-2-y-complico-su-pelea-por-la-anual/": {
-      "account": "sports",
-      "title": "VÉLEZ GANABA 2-0, PERO SAN LORENZO SE LO EMPATÓ 2-2 Y COMPLICÓ SU PELEA POR LA ANUAL",
-      "dueAt": "2026-11-01T07:37:15.955Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae6ec2b1ee172cd6de5229c",
-      "createdAt": "2026-11-01T07:37:18.080Z"
-    },
-    "https://ranasports.com.ar/boxeo/canelo-vencio-a-mbilli-por-decision-unanime-y-recupero-el-titulo-supermediano/": {
-      "account": "sports",
-      "title": "CANELO VENCIÓ A MBILLI POR DECISIÓN UNÁNIME Y RECUPERÓ EL TÍTULO SUPERMEDIANO",
-      "dueAt": "2026-11-01T01:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae6920c21c807e9d595753d",
-      "createdAt": "2026-11-01T01:12:44.908Z"
-    },
-    "https://ranasports.com.ar/futbol/godoy-cruz-gano-2-1-en-el-descuento-y-jugara-la-final-del-ascenso-ante-tristan-suarez/": {
-      "account": "sports",
-      "title": "GODOY CRUZ GANÓ 2-1 EN EL DESCUENTO Y JUGARÁ LA FINAL DEL ASCENSO ANTE TRISTÁN SUÁREZ",
-      "dueAt": "2026-11-01T01:12:42.373Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae6920a1ee172cd6dd1ef4f",
-      "createdAt": "2026-11-01T01:12:44.463Z"
-    },
-    "https://ranasports.com.ar/boca/aranda-recibio-los-botines-de-messi-y-suena-con-estrenarlos-en-la-final/": {
-      "account": "sports",
-      "title": "ARANDA RECIBIÓ LOS BOTINES DE MESSI Y SUEÑA CON ESTRENARLOS EN LA FINAL",
-      "dueAt": "2026-10-31T18:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae6292c21c807e9d5787101",
-      "createdAt": "2026-10-31T17:45:16.322Z"
-    },
-    "https://ranasports.com.ar/futbol/conmebol-cambio-el-horario-de-la-final-entre-boca-y-atletico-mineiro/": {
-      "account": "sports",
-      "title": "CONMEBOL CAMBIÓ EL HORARIO DE LA FINAL ENTRE BOCA Y ATLÉTICO MINEIRO: SERÁ A LAS 20",
-      "dueAt": "2026-10-31T17:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae6292b21c807e9d57870ab",
-      "createdAt": "2026-10-31T17:45:15.910Z"
-    },
-    "https://ranasports.com.ar/polideportivo/arrancan-los-juegos-olimpicos-de-la-juventud-dakar-2026-con-42-argentinos/": {
-      "account": "sports",
-      "title": "ARRANCAN LOS JUEGOS OLÍMPICOS DE LA JUVENTUD DAKAR 2026 CON 42 ARGENTINOS",
-      "dueAt": "2026-10-31T13:10:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae5e09ca114574349a56f05",
-      "createdAt": "2026-10-31T12:35:40.944Z"
     }
   },
   "nextAt": {
