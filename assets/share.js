@@ -103,7 +103,7 @@
   prior?.remove();
   const main=wrap.querySelector('.rs-share-main');if(!main)return;
   wrap.classList.add('rs-rojo-share-row');
-  const a=document.createElement('a');a.className='rs-rojo-article-cta';a.href='https://rojo.ranasports.com.ar/';a.textContent='TODO DEL ROJO';a.title='Más noticias de Independiente en RanaRojo';
+  const a=document.createElement('a');a.className='rs-rojo-article-cta';a.href='https://rojo.ranasports.com.ar/';a.textContent='MÁS EN RANAROJO';a.title='Más noticias de Independiente en RanaRojo';
   main.after(a);
  }
  mount();document.addEventListener('ranasports:news-updated',mount);new MutationObserver(mount).observe(detail,{childList:true,subtree:true});
