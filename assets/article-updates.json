@@ -216,6 +216,30 @@
       "sport": "RACING DE CÓRDOBA",
       "date": "2026-12-29T11:46:00-03:00",
       "image": "https://media.tycsports.com/files/2026/12/30/1014052/pedro-velurtas_1440x810.webp"
+    },
+    {
+      "from": "/futbol/independiente-sondeo-a-boca-por-milton-gimenez/",
+      "to": "/futbol/independiente-apunta-a-un-prestamo-por-milton-gimenez/",
+      "portals": [
+        "sports",
+        "rojo"
+      ],
+      "title": "INDEPENDIENTE APUNTA A UN PRÉSTAMO POR MILTON GIMÉNEZ",
+      "sport": "INDEPENDIENTE",
+      "date": "2026-12-31T12:19:00-03:00",
+      "image": "https://cdn.futbolargentino.com/sdi/2026/12/29/independiente-quiere-a-milton-gimenez-1371678.jpg"
+    },
+    {
+      "from": "/futbol/marcone-acepto-la-propuesta-para-seguir-en-independiente-y-resta-la-firma/",
+      "to": "/futbol/marcone-tiene-encaminada-su-renovacion-con-un-plan-para-la-deuda/",
+      "portals": [
+        "sports",
+        "rojo"
+      ],
+      "title": "MARCONE TIENE ENCAMINADA SU RENOVACIÓN CON UN PLAN PARA LA DEUDA",
+      "sport": "INDEPENDIENTE",
+      "date": "2026-12-31T14:34:00-03:00",
+      "image": "https://media.tycsports.com/files/2026/12/16/1011839/ivan-marcone_1440x810.webp"
     }
   ]
 }
