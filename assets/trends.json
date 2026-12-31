@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-30T23:37:06.113Z",
+  "updatedAt": "2026-12-31T03:53:26.231Z",
   "trends": [
     {
-      "query": "noticias de boca",
-      "startedAt": "2026-12-30T23:20:00.000Z",
+      "query": "new year's eve",
+      "startedAt": "2026-12-31T03:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "kevin feige",
+      "startedAt": "2026-12-31T02:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "valentín yankelevich",
+      "startedAt": "2026-12-31T02:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "warriors - rockets",
+      "startedAt": "2026-12-31T02:10:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "jazz - knicks",
+      "startedAt": "2026-12-31T02:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "suns - 76ers",
+      "startedAt": "2026-12-31T01:50:00.000Z",
       "volume": 500
     },
     {
-      "query": "paraná",
-      "startedAt": "2026-12-30T23:20:00.000Z",
-      "volume": 100
+      "query": "maru botana",
+      "startedAt": "2026-12-31T01:40:00.000Z",
+      "volume": 200
     },
     {
-      "query": "ricardo darín",
-      "startedAt": "2026-12-30T22:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "posiciones de ipswich town football club contra chelsea",
-      "startedAt": "2026-12-30T22:20:00.000Z",
+      "query": "lotería de santa fe",
+      "startedAt": "2026-12-31T01:30:00.000Z",
       "volume": 2000
     },
     {
-      "query": "san lorenzo",
-      "startedAt": "2026-12-30T22:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "alexis mac allister",
-      "startedAt": "2026-12-30T22:00:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "posiciones de premier league",
-      "startedAt": "2026-12-30T21:30:00.000Z",
+      "query": "loteria de cordoba",
+      "startedAt": "2026-12-31T01:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "pensión no contributiva",
-      "startedAt": "2026-12-30T21:30:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "valeria mazza",
-      "startedAt": "2026-12-30T21:20:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "gianluigi buffon",
-      "startedAt": "2026-12-30T21:20:00.000Z",
-      "volume": 500
+      "query": "mls",
+      "startedAt": "2026-12-31T01:30:00.000Z",
+      "volume": 100
     }
   ]
 }
