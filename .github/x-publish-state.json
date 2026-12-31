@@ -1,6 +1,56 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/marcone-tiene-encaminada-su-renovacion-con-un-plan-para-la-deuda/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/marcone-tiene-encaminada-su-renovacion-con-un-plan-para-la-deuda/",
+      "title": "MARCONE TIENE ENCAMINADA SU RENOVACIÓN CON UN PLAN PARA LA DEUDA",
+      "articleDate": "2026-12-31T17:34:00.000Z",
+      "dueAt": "2026-12-31T18:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3694155ba8f613239566a6",
+      "createdAt": "2026-12-31T17:42:45.255Z"
+    },
+    "https://ranasports.com.ar/futbol/jalil-elias-es-la-prioridad-para-reforzar-el-mediocampo-de-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/jalil-elias-es-la-prioridad-para-reforzar-el-mediocampo-de-independiente/",
+      "title": "JALIL ELÍAS ES LA PRIORIDAD PARA REFORZAR EL MEDIOCAMPO DE INDEPENDIENTE",
+      "articleDate": "2026-12-31T17:01:00.000Z",
+      "dueAt": "2026-12-31T18:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b369414897ea29066312782",
+      "createdAt": "2026-12-31T17:42:44.959Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-apunta-a-un-prestamo-por-milton-gimenez/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-apunta-a-un-prestamo-por-milton-gimenez/",
+      "title": "INDEPENDIENTE APUNTA A UN PRÉSTAMO POR MILTON GIMÉNEZ",
+      "articleDate": "2026-12-31T15:19:00.000Z",
+      "dueAt": "2026-12-31T18:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b369414bb0f54f22dff6f3a",
+      "createdAt": "2026-12-31T17:42:44.746Z"
+    },
+    "https://ranasports.com.ar/futbol/santiago-salle-tiene-encaminada-su-continuidad-en-sarmiento/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/santiago-salle-tiene-encaminada-su-continuidad-en-sarmiento/",
+      "title": "SANTIAGO SALLE TIENE ENCAMINADA SU CONTINUIDAD EN SARMIENTO",
+      "articleDate": "2026-12-31T15:04:00.000Z",
+      "dueAt": "2026-12-31T17:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3694141ce30ac4b7991031",
+      "createdAt": "2026-12-31T17:42:44.467Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-abrio-conversaciones-por-juan-carlos-portillo/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-abrio-conversaciones-por-juan-carlos-portillo/",
+      "title": "INDEPENDIENTE ABRIÓ CONVERSACIONES POR JUAN CARLOS PORTILLO",
+      "articleDate": "2026-12-31T13:59:00.000Z",
+      "dueAt": "2026-12-31T17:42:43.144Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3694135ba8f613239565a2",
+      "createdAt": "2026-12-31T17:42:44.248Z"
+    },
     "https://ranasports.com.ar/futbol/el-futuro-de-santiago-mele-en-independiente-esta-en-evaluacion/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/el-futuro-de-santiago-mele-en-independiente-esta-en-evaluacion/",
@@ -3684,7 +3734,9 @@
       "dueAt": "2026-12-31T16:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b36606ee2ea5b4836521801",
-      "createdAt": "2026-12-31T14:02:22.770Z"
+      "createdAt": "2026-12-31T14:02:22.770Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138666684655325525",
+      "sentAt": "2026-12-31T16:00:46.940Z"
     },
     "https://ranasports.com.ar/futbol/san-lorenzo-pide-dinero-en-efectivo-por-alexis-cuello-y-racing-ofrece-a-colombo/": {
       "account": "sports",
@@ -3694,7 +3746,9 @@
       "dueAt": "2026-12-31T15:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b36606d2d966fc1e33764b7",
-      "createdAt": "2026-12-31T14:02:22.087Z"
+      "createdAt": "2026-12-31T14:02:22.087Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138662757964636639",
+      "sentAt": "2026-12-31T15:45:10.831Z"
     },
     "https://ranasports.com.ar/quilmes/quilmes-incorporo-al-arquero-lautaro-maldonado-para-2027/": {
       "account": "sports",
@@ -3704,7 +3758,9 @@
       "dueAt": "2026-12-31T15:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b36606d0ddb17bb3e73cdc7",
-      "createdAt": "2026-12-31T14:02:21.381Z"
+      "createdAt": "2026-12-31T14:02:21.381Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138659052787790131",
+      "sentAt": "2026-12-31T15:30:27.474Z"
     },
     "https://ranasports.com.ar/natacion/ulises-saravia-gano-en-san-sebastian-con-record-argentino-de-100-metros-espalda/": {
       "account": "sports",
@@ -3714,7 +3770,9 @@
       "dueAt": "2026-12-31T15:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b365487897ea2906612a204",
-      "createdAt": "2026-12-31T13:11:35.909Z"
+      "createdAt": "2026-12-31T13:11:35.909Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138655274604916864",
+      "sentAt": "2026-12-31T15:15:26.654Z"
     },
     "https://ranasports.com.ar/union-de-santa-fe/union-confirmo-la-salida-de-cristian-tarragona-y-explico-por-que-no-renovo-su-contrato/": {
       "account": "sports",
@@ -3724,7 +3782,9 @@
       "dueAt": "2026-12-31T15:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3651981ce30ac4b778749a",
-      "createdAt": "2026-12-31T12:59:04.759Z"
+      "createdAt": "2026-12-31T12:59:04.759Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138651564319400093",
+      "sentAt": "2026-12-31T15:00:42.187Z"
     },
     "https://ranasports.com.ar/futbol/el-santos-confirmo-que-la-despedida-de-diogenes-vinicius-sera-el-1-de-enero/": {
       "account": "sports",
@@ -3734,7 +3794,9 @@
       "dueAt": "2026-12-31T14:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3651985871fb99d5dbdc66",
-      "createdAt": "2026-12-31T12:59:04.413Z"
+      "createdAt": "2026-12-31T12:59:04.413Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138647718763307012",
+      "sentAt": "2026-12-31T14:45:25.427Z"
     },
     "https://ranasports.com.ar/olimpo/olimpo-confirmo-a-marco-gonzalez-como-entrenador-para-el-federal-a-2027/": {
       "account": "sports",
@@ -3744,7 +3806,9 @@
       "dueAt": "2026-12-31T14:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b365198897ea2906610db6d",
-      "createdAt": "2026-12-31T12:59:04.133Z"
+      "createdAt": "2026-12-31T12:59:04.133Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138643879263904168",
+      "sentAt": "2026-12-31T14:30:09.720Z"
     },
     "https://ranasports.com.ar/deportivo-madryn/gabriel-mercado-desmintio-su-llegada-a-deportivo-madryn/": {
       "account": "sports",
@@ -3754,7 +3818,9 @@
       "dueAt": "2026-12-31T14:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b365197bb0f54f22ddd85e7",
-      "createdAt": "2026-12-31T12:59:03.859Z"
+      "createdAt": "2026-12-31T12:59:03.859Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138640136145399982",
+      "sentAt": "2026-12-31T14:15:17.266Z"
     },
     "https://ranasports.com.ar/futbol/alexis-mac-allister-marco-en-la-remontada-historica-del-liverpool-ante-aston-villa/": {
       "account": "sports",
