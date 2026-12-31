@@ -9,7 +9,9 @@
       "dueAt": "2026-12-31T19:44:20.392Z",
       "mode": "shareNow",
       "bufferPostId": "6b36b094897ea290663f40aa",
-      "createdAt": "2026-12-31T19:44:21.508Z"
+      "createdAt": "2026-12-31T19:44:21.508Z",
+      "externalLink": "https://x.com/768913759301754880/status/2138722945958649898",
+      "sentAt": "2026-12-31T19:44:20.678Z"
     },
     "https://ranasports.com.ar/futbol/marcone-tiene-encaminada-su-renovacion-con-un-plan-para-la-deuda/": {
       "account": "main",
@@ -3745,6 +3747,76 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
+    },
+    "https://ranasports.com.ar/mitre-de-santiago-del-estero/joaquin-castellano-se-convirtio-en-el-sexto-refuerzo-de-mitre/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/mitre-de-santiago-del-estero/joaquin-castellano-se-convirtio-en-el-sexto-refuerzo-de-mitre/",
+      "title": "JOAQUÍN CASTELLANO SE CONVIRTIÓ EN EL SEXTO REFUERZO DE MITRE",
+      "articleDate": "2026-12-31T00:36:00.000Z",
+      "dueAt": "2026-12-31T21:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b36b2a71ce30ac4b7a7f0d9",
+      "createdAt": "2026-12-31T19:53:11.780Z"
+    },
+    "https://ranasports.com.ar/san-martin-de-san-juan/san-martin-de-san-juan-acordo-la-llegada-de-alejo-mainero/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/san-martin-de-san-juan/san-martin-de-san-juan-acordo-la-llegada-de-alejo-mainero/",
+      "title": "SAN MARTÍN DE SAN JUAN ACORDÓ LA LLEGADA DE ALEJO MAINERO",
+      "articleDate": "2026-12-30T23:05:00.000Z",
+      "dueAt": "2026-12-31T21:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b36b2a72d966fc1e35ebdeb",
+      "createdAt": "2026-12-31T19:53:11.570Z"
+    },
+    "https://ranasports.com.ar/futbol/viral-moises-caicedo-abrio-la-goleada-del-chelsea-con-un-insolito-desvio/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/viral-moises-caicedo-abrio-la-goleada-del-chelsea-con-un-insolito-desvio/",
+      "title": "VIRAL: MOISÉS CAICEDO ABRIÓ LA GOLEADA DEL CHELSEA CON UN INSÓLITO DESVÍO",
+      "articleDate": "2026-12-30T20:58:00.000Z",
+      "dueAt": "2026-12-31T20:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b36b2a7897ea290663ffc43",
+      "createdAt": "2026-12-31T19:53:11.359Z"
+    },
+    "https://ranasports.com.ar/mitre-de-santiago-del-estero/mitre-sumo-al-delantero-jose-barreto-de-cara-a-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/mitre-de-santiago-del-estero/mitre-sumo-al-delantero-jose-barreto-de-cara-a-2027/",
+      "title": "MITRE SUMÓ AL DELANTERO JOSÉ BARRETO DE CARA A 2027",
+      "articleDate": "2026-12-30T20:40:00.000Z",
+      "dueAt": "2026-12-31T20:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b36b2a7bb0f54f22d0e11fb",
+      "createdAt": "2026-12-31T19:53:11.125Z"
+    },
+    "https://ranasports.com.ar/racing/fortaleza-presento-una-propuesta-por-ignacio-rodriguez-de-racing/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/racing/fortaleza-presento-una-propuesta-por-ignacio-rodriguez-de-racing/",
+      "title": "FORTALEZA PRESENTÓ UNA PROPUESTA POR IGNACIO RODRÍGUEZ DE RACING",
+      "articleDate": "2026-12-30T19:55:00.000Z",
+      "dueAt": "2026-12-31T20:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b36b2a6897ea290663ffc31",
+      "createdAt": "2026-12-31T19:53:10.894Z"
+    },
+    "https://ranasports.com.ar/estudiantes-de-la-plata/estudiantes-oficializo-la-renovacion-de-alexis-castro-hasta-2028/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/estudiantes-de-la-plata/estudiantes-oficializo-la-renovacion-de-alexis-castro-hasta-2028/",
+      "title": "ESTUDIANTES OFICIALIZÓ LA RENOVACIÓN DE ALEXIS CASTRO HASTA 2028",
+      "articleDate": "2026-12-30T18:59:00.000Z",
+      "dueAt": "2026-12-31T20:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b36b2a6583649d13540d4c2",
+      "createdAt": "2026-12-31T19:53:10.664Z"
+    },
+    "https://ranasports.com.ar/newell-s/la-abuela-de-gonzalo-rios-adelanto-su-fichaje-por-newell-s-en-plena-entrevista-de-tv/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/newell-s/la-abuela-de-gonzalo-rios-adelanto-su-fichaje-por-newell-s-en-plena-entrevista-de-tv/",
+      "title": "LA ABUELA DE GONZALO RÍOS ADELANTÓ SU FICHAJE POR NEWELL'S EN PLENA ENTREVISTA DE TV",
+      "articleDate": "2026-12-31T16:46:00.000Z",
+      "dueAt": "2026-12-31T19:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b36b2a6897ea290663ffc2e",
+      "createdAt": "2026-12-31T19:53:10.399Z"
     },
     "https://ranasports.com.ar/racing/racing-acordo-su-primer-amistoso-de-2027-ante-gimnasia-de-mendoza/": {
       "account": "sports",
@@ -9695,62 +9767,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6aea4bdd46499f925e7c09b3",
       "createdAt": "2026-11-03T21:02:21.376Z"
-    },
-    "https://ranasports.com.ar/boca/boca-pone-a-la-venta-las-entradas-para-la-final-de-la-sudamericana-ante-atletico-mineiro/": {
-      "account": "sports",
-      "title": "BOCA PONE A LA VENTA LAS ENTRADAS PARA LA FINAL DE LA SUDAMERICANA ANTE ATLÉTICO MINEIRO",
-      "dueAt": "2026-11-03T21:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aea4bdadd6313a10719bcbd",
-      "createdAt": "2026-11-03T21:02:19.089Z"
-    },
-    "https://ranasports.com.ar/futbol/oficial/": {
-      "account": "sports",
-      "title": "OFICIAL: INDEPENDIENTE JUGARÁ EL VIERNES ANTE RIESTRA Y BOCA DEFINIRÁ LA TABLA ANUAL EL SÁBADO",
-      "dueAt": "2026-11-03T21:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aea4bd9a8918d96047f3a72",
-      "createdAt": "2026-11-03T21:02:17.704Z"
-    },
-    "https://ranasports.com.ar/futbol/platense-le-gano-2-0-a-central-cordoba-y-mantiene-viva-la-ilusion-de-los-playoffs/": {
-      "account": "sports",
-      "title": "PLATENSE LE GANÓ 2-0 A CENTRAL CÓRDOBA Y MANTIENE VIVA LA ILUSIÓN DE LOS PLAYOFFS",
-      "dueAt": "2026-11-03T21:02:14.311Z",
-      "mode": "shareNow",
-      "bufferPostId": "6aea4bd5170b6e898edc20b7",
-      "createdAt": "2026-11-03T21:02:16.651Z"
-    },
-    "https://ranasports.com.ar/futbol/independiente-rivadavia-remonto-ante-banfield-gano-3-1-y-sigue-en-zona-de-playoffs/": {
-      "account": "sports",
-      "title": "INDEPENDIENTE RIVADAVIA REMONTÓ ANTE BANFIELD, GANÓ 3-1 Y SIGUE EN ZONA DE PLAYOFFS",
-      "dueAt": "2026-11-03T16:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae9f986ce22073f3376eb50",
-      "createdAt": "2026-11-03T15:11:02.307Z"
-    },
-    "https://ranasports.com.ar/futsal/argentina-goleo-9-2-a-senegal-en-el-debut-del-futsal-de-dakar-2026/": {
-      "account": "sports",
-      "title": "ARGENTINA GOLEÓ 9-2 A SENEGAL EN EL DEBUT DEL FUTSAL DE DAKAR 2026",
-      "dueAt": "2026-11-03T15:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae9f98501362e3aae9f5438",
-      "createdAt": "2026-11-03T15:11:01.659Z"
-    },
-    "https://ranasports.com.ar/futbol/murio-jesus-de-miguel-delantero-del-tenerife-tras-un-choque-con-el-arquero-del-andorra/": {
-      "account": "sports",
-      "title": "MURIÓ JESÚS DE MIGUEL, DELANTERO DEL TENERIFE, TRAS UN CHOQUE CON EL ARQUERO DEL ANDORRA",
-      "dueAt": "2026-11-03T15:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae9f983ce22073f3376ead1",
-      "createdAt": "2026-11-03T15:10:59.674Z"
-    },
-    "https://ranasports.com.ar/futbol/espana-suspendio-los-partidos-de-copa-del-rey-y-copa-de-la-reina-por-la-muerte-de-jesus-de/": {
-      "account": "sports",
-      "title": "ESPAÑA SUSPENDIÓ LOS PARTIDOS DE COPA DEL REY Y COPA DE LA REINA POR LA MUERTE DE JESÚS DE MIGUEL",
-      "dueAt": "2026-11-03T15:10:56.004Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae9f97f5a8533248e6c9dcc",
-      "createdAt": "2026-11-03T15:10:59.144Z"
     }
   },
   "nextAt": {
