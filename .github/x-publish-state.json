@@ -3748,6 +3748,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/boca/leandro-paredes-fue-elegido-rey-de-america-2026-y-boca-corto-una-sequia-de-22-anos/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/boca/leandro-paredes-fue-elegido-rey-de-america-2026-y-boca-corto-una-sequia-de-22-anos/",
+      "title": "LEANDRO PAREDES FUE ELEGIDO REY DE AMÉRICA 2026 Y BOCA CORTÓ UNA SEQUÍA DE 22 AÑOS",
+      "articleDate": "2026-12-31T07:00:00.000Z",
+      "dueAt": "2026-12-31T21:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b36b5a1bb0f54f22d0fb2e2",
+      "createdAt": "2026-12-31T20:05:53.362Z"
+    },
     "https://ranasports.com.ar/mitre-de-santiago-del-estero/joaquin-castellano-se-convirtio-en-el-sexto-refuerzo-de-mitre/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/mitre-de-santiago-del-estero/joaquin-castellano-se-convirtio-en-el-sexto-refuerzo-de-mitre/",
@@ -3816,7 +3826,9 @@
       "dueAt": "2026-12-31T19:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b36b2a6897ea290663ffc2e",
-      "createdAt": "2026-12-31T19:53:10.399Z"
+      "createdAt": "2026-12-31T19:53:10.399Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138725639385452786",
+      "sentAt": "2026-12-31T19:55:02.842Z"
     },
     "https://ranasports.com.ar/racing/racing-acordo-su-primer-amistoso-de-2027-ante-gimnasia-de-mendoza/": {
       "account": "sports",
@@ -9759,14 +9771,6 @@
       "mode": "shareNow",
       "bufferPostId": "6aea894787b7c6d24c82e616",
       "createdAt": "2026-11-04T01:24:24.474Z"
-    },
-    "https://ranasports.com.ar/futbol/barcelona-aston-villa-y-atletico-bayern-los-grandes-cruces-de-la-champions-de-este-martes/": {
-      "account": "sports",
-      "title": "BARCELONA-ASTON VILLA Y ATLÉTICO-BAYERN, LOS GRANDES CRUCES DE LA CHAMPIONS DE ESTE MARTES",
-      "dueAt": "2026-11-03T22:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aea4bdd46499f925e7c09b3",
-      "createdAt": "2026-11-03T21:02:21.376Z"
     }
   },
   "nextAt": {
