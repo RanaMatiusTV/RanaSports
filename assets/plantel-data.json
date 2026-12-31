@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "intro": "Información organizada por deporte y categoría. Cada equipo incluye deportistas y cuerpo técnico. Las nóminas oficiales, las convocatorias parciales y los registros históricos se distinguen al pie; no implican continuidad confirmada para 2027. Los retratos enlazan a sus fuentes y las iniciales señalan fotos pendientes. En fútbol masculino, una ficha por futbolista de Primera o Reserva; los primeros contratos sin ascenso confirmado permanecen en su categoría. Los registros históricos de Primera se conservan al cambiar de categoría. Los sondeos y posibles incorporaciones externas se consultan exclusivamente en Mercado de pases hasta su incorporación confirmada. El distintivo PRETEMPORADA identifica a los 36 futbolistas de la nómina informada el 29/12/2026; entrenar con Primera no implica promoción ni continuidad definitiva.",
   "groups": [
     {
@@ -787,8 +787,8 @@
             },
             {
               "name": "Iván Marcone",
-              "status": "Renovación encaminada · resta firma",
-              "note": "El 23/12 su entorno transmitió optimismo respecto de la renovación; aún sin anuncio oficial.",
+              "status": "Renovación encaminada y plan de deuda informado · resta firma",
+              "note": "El 31/12 trascendió que firmará en las próximas horas hasta diciembre de 2027 con reducción salarial y un esquema para regularizar la deuda. Sin anuncio oficial ni montos/plazos confirmados.",
               "number": "23",
               "contract": "Propio · vence 31/12/2026. Renovación hasta diciembre 2027 encaminada, sin firma oficial.",
               "contractSource": "https://www.tycsports.com/independiente/ivan-marcone-cerca-de-renovar-en-independiente-id775471.html",
@@ -815,7 +815,7 @@
                 "source": "https://www.tycsports.com/independiente/ivan-marcone-cerca-de-renovar-en-independiente-id775471.html",
                 "detailSource": "https://es.besoccer.com/jugador/i-marcone-71698"
               },
-              "statusSource": "https://x.com/Mati_Martinez/status/2135881006754226492",
+              "statusSource": "https://elcrackdeportivo.com.ar/independiente/luciano-nakis-definio-el-futuro-de-ivan-marcone-en-independiente-20261231-0014.html",
               "marketValue": {
                 "amount": 350000,
                 "currency": "EUR",
@@ -1839,7 +1839,7 @@
             },
             {
               "name": "Santiago Salle",
-              "status": "Situación por definir",
+              "status": "Continuidad a préstamo en Sarmiento informada · no oficial",
               "contract": "Propio · contrato hasta diciembre de 2027. Último préstamo en Sarmiento, regreso previsto al cierre de 2026.",
               "contractSource": "https://www.infoeme.com/nota/2024-7-16-19-51-0-santiago-salle-en-el-rojo-por-varios-anos-mas",
               "transfer": "negotiation",
@@ -1876,13 +1876,15 @@
               },
               "loanClub": "Sarmiento de Junín",
               "loanClubSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "loanClubStatus": "Ya entrenó en Independiente el 26/12",
-              "loanClubStatusSource": "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-47-0-el-primer-rival-de-madryn-inicio-la-pretemporada",
+              "loanClubStatus": "Entrenó con Independiente el 26/12; nueva cesión a Sarmiento informada el 31/12, pendiente de oficialización",
+              "loanClubStatusSource": "https://x.com/MuyCAI",
               "preseason": {
                 "active": true,
                 "date": "2026-12-29",
                 "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
-              }
+              },
+              "note": "El 31/12 se informó que el futbolista seguirá en Sarmiento por otro año. No se difundieron contrato ni condiciones de la nueva cesión.",
+              "statusSource": "https://x.com/MuyCAI"
             },
             {
               "name": "Jhonny Quiñónez",
@@ -11759,9 +11761,9 @@
       "role": "Delantero · Boca Juniors",
       "transfer": "negotiation",
       "externalTarget": true,
-      "status": "Sondeo informado · sin oferta formal",
-      "note": "Independiente consultó a Boca por las condiciones de una salida definitiva. No hay oferta formal ni incorporación confirmada.",
-      "statusSource": "https://elintransigente.com/2026/12/29/independiente-quiere-milton-gimenez-riquelme-le-puso-precio/",
+      "status": "Préstamo en evaluación · sin oferta oficial",
+      "note": "El 31/12 trascendió que es uno de los delanteros solicitados por Gustavo Álvarez y que se intentará una cesión. Boca pretende resolver su salida mediante transferencia definitiva; sin acuerdo ni oferta formal confirmada.",
+      "statusSource": "https://x.com/Mati_Martinez",
       "photo": "https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/Milton20GimC3A9nez-4.webp?fit=1200%2C740&quality=95&ssl=1",
       "photoSource": "https://elintransigente.com/2026/12/29/independiente-quiere-milton-gimenez-riquelme-le-puso-precio/",
       "marketValue": {
@@ -11851,6 +11853,60 @@
         "source": "https://www.transfermarkt.com.ar/fabricio-bustos/profil/spieler/275381",
         "sourceLabel": "Transfermarkt (última revisión publicada: 22/05/2026)",
         "playerId": 275381
+      }
+    },
+    {
+      "name": "Juan Carlos Portillo",
+      "role": "Defensor central / mediocampista · River Plate",
+      "externalTarget": true,
+      "transfer": "negotiation",
+      "status": "Conversaciones iniciales informadas · River pretende retenerlo",
+      "note": "El 31/12 se informó que Independiente abrió conversaciones por pedido de Gustavo Álvarez. River desea mantenerlo; no hay oferta aceptada ni incorporación oficial. Se recupera de una lesión de ligamentos.",
+      "statusSource": "https://x.com/GerGarciaGrova/status/2138636045604503586",
+      "contract": "River Plate · hasta 31/12/2028",
+      "contractSource": "https://www.transfermarkt.com.ar/juan-carlos-portillo/profil/spieler/830842",
+      "photo": "https://www.365scores.com/es/news/wp-content/uploads/2026/12/GettyImages-2235544293-1024x683.jpg",
+      "photoSource": "https://www.365scores.com/es/news/independiente-juan-carlos-portillo/",
+      "bio": {
+        "birth": "2000-05-18",
+        "place": "Puerto Rico, Misiones, Argentina",
+        "height": 1.82,
+        "source": "https://www.transfermarkt.com.ar/juan-carlos-portillo/profil/spieler/830842"
+      },
+      "marketValue": {
+        "amount": 3200000,
+        "currency": "EUR",
+        "date": "2026-05-22",
+        "source": "https://www.transfermarkt.com.ar/juan-carlos-portillo/profil/spieler/830842",
+        "sourceLabel": "Transfermarkt (última revisión publicada: 22/05/2026)",
+        "playerId": 830842
+      }
+    },
+    {
+      "name": "Jalil Elías",
+      "role": "Mediocampista central · Estudiantes de La Plata",
+      "externalTarget": true,
+      "transfer": "negotiation",
+      "status": "Prioridad informada · sin acuerdo",
+      "note": "El 31/12 trascendió que es la prioridad para reforzar el mediocampo. Estudiantes tiene su contrato hasta diciembre de 2027. No existe oferta aceptada ni incorporación confirmada.",
+      "statusSource": "https://x.com/LSrago",
+      "contract": "Estudiantes de La Plata · hasta 31/12/2027",
+      "contractSource": "https://x.com/EdelpOficial/status/2095311472779768190",
+      "photo": "https://www.infiernorojo.com/independiente/wp-content/uploads/2026/12/Jalil-Elias-dimensiones.png",
+      "photoSource": "https://www.infiernorojo.com/independiente/un-viejo-anhelo-que-vuelve-a-sonar-en-independiente/",
+      "bio": {
+        "birth": "1996-04-25",
+        "place": "Rosario, Santa Fe, Argentina",
+        "height": 1.75,
+        "source": "https://www.transfermarkt.com.ar/jalil-elias/profil/spieler/376859/sort/matches"
+      },
+      "marketValue": {
+        "amount": 1800000,
+        "currency": "EUR",
+        "date": "2026-05-22",
+        "source": "https://www.transfermarkt.com.ar/jalil-elias/profil/spieler/376859/sort/matches",
+        "sourceLabel": "Transfermarkt (estimación publicada: 22/05/2026; anterior a llegada a Estudiantes)",
+        "playerId": 376859
       }
     }
   ]
