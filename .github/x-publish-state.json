@@ -1,6 +1,26 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/los-pilotos-de-formula-1-eligieron-a-max-verstappen-como-el-mejor-de-2026/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/los-pilotos-de-formula-1-eligieron-a-max-verstappen-como-el-mejor-de-2026/",
+      "title": "LOS PILOTOS DE FÓRMULA 1 ELIGIERON A MAX VERSTAPPEN COMO EL MEJOR DE 2026",
+      "articleDate": "2026-12-30T15:43:00.000Z",
+      "dueAt": "2026-12-31T01:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35a93c0ddb17bb3e29dfc5",
+      "createdAt": "2026-12-31T01:00:45.123Z"
+    },
+    "https://ranasports.com.ar/f1/max-verstappen-cuestiono-el-reglamento-y-comparo-los-autos-de-formula-1-con-los-de-formula-3/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/max-verstappen-cuestiono-el-reglamento-y-comparo-los-autos-de-formula-1-con-los-de-formula-3/",
+      "title": "MAX VERSTAPPEN CUESTIONÓ EL REGLAMENTO Y COMPARÓ LOS AUTOS DE FÓRMULA 1 CON LOS DE FÓRMULA 3",
+      "articleDate": "2026-12-30T10:01:00.000Z",
+      "dueAt": "2026-12-31T01:00:41.911Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b35a9391ce30ac4b735c9a0",
+      "createdAt": "2026-12-31T01:00:43.237Z"
+    },
     "https://ranasports.com.ar/formula-2/emerson-fittipaldi-jr-completo-la-dupla-de-ln4-fusion-para-la-formula-2-de-2027/": {
       "account": "f1",
       "formattedFor": "https://f1.ranasports.com.ar/formula-2/emerson-fittipaldi-jr-completo-la-dupla-de-ln4-fusion-para-la-formula-2-de-2027/",
