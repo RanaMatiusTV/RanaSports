@@ -3640,6 +3640,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/gaston-avila-esta-en-la-mira-de-river-para-reforzar-la-defensa/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/gaston-avila-esta-en-la-mira-de-river-para-reforzar-la-defensa/",
+      "title": "GASTÓN ÁVILA ESTÁ EN LA MIRA DE RIVER PARA REFORZAR LA DEFENSA",
+      "articleDate": "2026-12-30T19:51:00.000Z",
+      "dueAt": "2026-12-31T06:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35d8a72d966fc1e3fc8df7",
+      "createdAt": "2026-12-31T04:23:04.074Z"
+    },
     "https://ranasports.com.ar/futbol/el-santos-postergo-la-despedida-de-diogenes-y-su-familia-tras-el-accidente-de-buzios/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/el-santos-postergo-la-despedida-de-diogenes-y-su-familia-tras-el-accidente-de-buzios/",
@@ -3718,7 +3728,9 @@
       "dueAt": "2026-12-31T04:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35c4b50ddb17bb3e33d1f2",
-      "createdAt": "2026-12-31T02:57:57.832Z"
+      "createdAt": "2026-12-31T02:57:57.832Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138489080761508321",
+      "sentAt": "2026-12-31T04:15:02.935Z"
     },
     "https://ranasports.com.ar/boca/el-burgos-ficho-a-ezequiel-gonzalez-de-boca-y-lo-cedio-al-recreativo-de-huelva/": {
       "account": "sports",
@@ -9553,14 +9565,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae796aab7d22b897a0c2804",
       "createdAt": "2026-11-01T19:44:43.049Z"
-    },
-    "https://ranasports.com.ar/futbol/arsenal-vencio-1-0-a-liverpool-en-anfield-despues-de-14-anos-y-quedo-lider/": {
-      "account": "sports",
-      "title": "ARSENAL VENCIÓ 1-0 A LIVERPOOL EN ANFIELD DESPUÉS DE 14 AÑOS Y QUEDÓ LÍDER",
-      "dueAt": "2026-11-01T20:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae796a9b7d22b897a0c27d0",
-      "createdAt": "2026-11-01T19:44:41.857Z"
     }
   },
   "nextAt": {
