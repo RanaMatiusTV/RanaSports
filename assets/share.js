@@ -77,3 +77,5 @@
 
 
 ;(()=>{if(window.RS_SECTION_SHARE_READY||document.querySelector('script[src*="share-sections-20261223.js"]'))return;const s=document.createElement('script');s.src='/assets/share-sections-20261223.js';s.defer=true;document.head.append(s)})();
+
+;(()=>{if(!document.querySelector('#newsDetail,#detail')||document.querySelector('script[src*="/assets/article-ads.js"]'))return;const s=document.createElement('script');s.src='/assets/article-ads.js?v=20261231-inarticle-v1';s.defer=true;document.head.append(s)})();
