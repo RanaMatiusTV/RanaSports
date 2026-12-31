@@ -35,13 +35,14 @@
     "sports": {
       "label": "RanaSports: todas las noticias generales sin caducidad (excluye RanaRojo y RanaF1)",
       "dailyTargetMin": null,
-      "dailyMax": 30,
+      "dailyMax": null,
       "hourlyMax": 4,
       "minGapMinutes": 15,
       "activationAt": "2026-10-12T20:52:00.000Z",
       "backlogFrom": "2026-12-23T03:00:00.000Z",
       "maxFutureQueued": 9,
-      "queueHorizonMinutes": 125
+      "queueHorizonMinutes": 125,
+      "rollingMax24h": 49
     }
   },
   "selection": {
