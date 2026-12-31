@@ -3640,6 +3640,36 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/el-manchester-united-de-pochettino-vencio-a-sunderland-y-se-alejo-del-descenso/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/el-manchester-united-de-pochettino-vencio-a-sunderland-y-se-alejo-del-descenso/",
+      "title": "EL MANCHESTER UNITED DE POCHETTINO VENCIÓ A SUNDERLAND Y SE ALEJÓ DEL DESCENSO",
+      "articleDate": "2026-12-30T21:42:00.000Z",
+      "dueAt": "2026-12-31T07:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35e1c1bb0f54f22dadf329",
+      "createdAt": "2026-12-31T05:01:53.818Z"
+    },
+    "https://ranasports.com.ar/futbol/arsenal-remonto-ante-fulham-y-cerro-el-ano-con-seis-puntos-de-ventaja-en-la-premier/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/arsenal-remonto-ante-fulham-y-cerro-el-ano-con-seis-puntos-de-ventaja-en-la-premier/",
+      "title": "ARSENAL REMONTÓ ANTE FULHAM Y CERRÓ EL AÑO CON SEIS PUNTOS DE VENTAJA EN LA PREMIER",
+      "articleDate": "2026-12-30T21:22:00.000Z",
+      "dueAt": "2026-12-31T06:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35e1c15871fb99d5aded64",
+      "createdAt": "2026-12-31T05:01:53.526Z"
+    },
+    "https://ranasports.com.ar/futbol/la-esposa-de-diogenes-vinicius-desmintio-que-hayan-saltado-voluntariamente-de-la-lancha/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/la-esposa-de-diogenes-vinicius-desmintio-que-hayan-saltado-voluntariamente-de-la-lancha/",
+      "title": "LA ESPOSA DE DIÓGENES VINICIUS DESMINTIÓ QUE HAYAN SALTADO VOLUNTARIAMENTE DE LA LANCHA",
+      "articleDate": "2026-12-30T21:21:00.000Z",
+      "dueAt": "2026-12-31T06:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35e1c00ddb17bb3e3d9202",
+      "createdAt": "2026-12-31T05:01:53.125Z"
+    },
     "https://ranasports.com.ar/futbol/gaston-avila-esta-en-la-mira-de-river-para-reforzar-la-defensa/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/gaston-avila-esta-en-la-mira-de-river-para-reforzar-la-defensa/",
@@ -3698,7 +3728,9 @@
       "dueAt": "2026-12-31T05:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35c4b6897ea29066d83c93",
-      "createdAt": "2026-12-31T02:57:58.553Z"
+      "createdAt": "2026-12-31T02:57:58.553Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138500417268982012",
+      "sentAt": "2026-12-31T05:00:05.701Z"
     },
     "https://ranasports.com.ar/futbol/el-santos-tiene-previsto-respetar-el-contrato-de-diogenes-vinicius-hasta-2028/": {
       "account": "sports",
@@ -3708,7 +3740,9 @@
       "dueAt": "2026-12-31T04:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35c4b65871fb99d5a37ec7",
-      "createdAt": "2026-12-31T02:57:58.323Z"
+      "createdAt": "2026-12-31T02:57:58.323Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138496631095889940",
+      "sentAt": "2026-12-31T04:45:03.015Z"
     },
     "https://ranasports.com.ar/futbol/la-serie-rio-de-la-plata-confirmo-su-fixture-con-ocho-equipos-argentinos/": {
       "account": "sports",
@@ -3718,7 +3752,9 @@
       "dueAt": "2026-12-31T04:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35c4b55871fb99d5a37ec6",
-      "createdAt": "2026-12-31T02:57:58.097Z"
+      "createdAt": "2026-12-31T02:57:58.097Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138492871263097247",
+      "sentAt": "2026-12-31T04:30:06.616Z"
     },
     "https://ranasports.com.ar/tenis/javier-frana-confirmo-el-equipo-argentino-para-enfrentar-a-eslovaquia-en-la-copa-davis/": {
       "account": "sports",
@@ -9541,30 +9577,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae7cd432da2578c188addce",
       "createdAt": "2026-11-01T23:37:39.796Z"
-    },
-    "https://ranasports.com.ar/futbol/real-madrid-goleo-3-0-a-racing-de-santander-con-un-golazo-de-diomande/": {
-      "account": "sports",
-      "title": "REAL MADRID GOLEÓ 3-0 A RACING DE SANTANDER CON UN GOLAZO DE DIOMANDE",
-      "dueAt": "2026-11-01T23:40:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae7cd4201fa08ffbe7279ca",
-      "createdAt": "2026-11-01T23:37:38.366Z"
-    },
-    "https://ranasports.com.ar/boca/boca-gano-1-0-el-superclasico-ante-river-que-termino-con-nueve-jugadores/": {
-      "account": "sports",
-      "title": "BOCA GANÓ 1-0 EL SUPERCLÁSICO ANTE RIVER, QUE TERMINÓ CON NUEVE JUGADORES",
-      "dueAt": "2026-11-01T23:37:35.754Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae7cd3f779ee9f13cbfdbca",
-      "createdAt": "2026-11-01T23:37:37.879Z"
-    },
-    "https://ranasports.com.ar/rugby/hindu-vencio-16-12-a-casi-y-jugara-la-final-del-top-14-ante-newman/": {
-      "account": "sports",
-      "title": "HINDÚ VENCIÓ 16-12 A CASI Y JUGARÁ LA FINAL DEL TOP 14 ANTE NEWMAN",
-      "dueAt": "2026-11-01T20:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae796aab7d22b897a0c2804",
-      "createdAt": "2026-11-01T19:44:43.049Z"
     }
   },
   "nextAt": {
