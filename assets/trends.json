@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-31T12:17:07.208Z",
+  "updatedAt": "2026-12-31T19:56:26.382Z",
   "trends": [
     {
-      "query": "río de la plata",
-      "startedAt": "2026-12-31T11:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "planeta gigante",
-      "startedAt": "2026-12-31T11:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "peter walker actor",
-      "startedAt": "2026-12-31T10:50:00.000Z",
-      "volume": 1000
-    },
-    {
-      "query": "periodismo deportivo",
-      "startedAt": "2026-12-31T10:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "loto plus",
-      "startedAt": "2026-12-31T10:20:00.000Z",
+      "query": "lionel messi",
+      "startedAt": "2026-12-31T19:30:00.000Z",
       "volume": 500
     },
     {
-      "query": "vélez",
-      "startedAt": "2026-12-31T09:30:00.000Z",
+      "query": "matías biscay",
+      "startedAt": "2026-12-31T19:30:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "inter de miami",
+      "startedAt": "2026-12-31T19:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "domingo cavallo",
+      "startedAt": "2026-12-31T19:10:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "alejandro garnacho",
+      "startedAt": "2026-12-31T19:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "javier milei",
+      "startedAt": "2026-12-31T18:30:00.000Z",
       "volume": 1000
     },
     {
-      "query": "unión tranviarios automotor",
-      "startedAt": "2026-12-31T09:10:00.000Z",
-      "volume": 100
+      "query": "decreto",
+      "startedAt": "2026-12-31T18:20:00.000Z",
+      "volume": 200
     },
     {
-      "query": "icardi",
-      "startedAt": "2026-12-31T08:50:00.000Z",
-      "volume": 1000
+      "query": "giuliano simeone",
+      "startedAt": "2026-12-31T17:50:00.000Z",
+      "volume": 500
     },
     {
-      "query": "ruleta",
-      "startedAt": "2026-12-31T06:20:00.000Z",
-      "volume": 100
+      "query": "andrea bocelli",
+      "startedAt": "2026-12-31T17:30:00.000Z",
+      "volume": 500
     },
     {
-      "query": "warriors",
-      "startedAt": "2026-12-31T05:30:00.000Z",
-      "volume": 100
+      "query": "al ittihad",
+      "startedAt": "2026-12-31T17:30:00.000Z",
+      "volume": 200
     }
   ]
 }
