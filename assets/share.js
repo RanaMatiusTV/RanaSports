@@ -90,20 +90,21 @@
   return (detail.querySelector('.meta .badge')?.textContent||'').trim().toLowerCase();
  };
  const css=document.createElement('style');css.id='rs-rojo-article-cta-style';css.textContent=`
- .rs-rojo-article-cta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:24px 0 18px;padding:15px 16px;border:1px solid #ba1738;border-radius:12px;background:rgba(186,23,56,.08);box-sizing:border-box}
- .rs-rojo-article-cta strong{display:block;color:var(--text,inherit);font-size:.95rem;font-weight:800;line-height:1.35}
- .rs-rojo-article-cta a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box;background:#b70e2f;color:#fff!important;font-weight:800;font-size:.88rem;border-radius:8px;padding:10px 14px;text-decoration:none!important;text-align:center;line-height:1.25}
- .rs-rojo-article-cta a:hover{background:#990a26}.rs-rojo-article-cta a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
- @media(max-width:540px){.rs-rojo-article-cta a{width:100%}}
+ .rs-share-wrap.rs-rojo-share-row{display:inline-flex;align-items:center;gap:7px;flex-wrap:wrap;max-width:100%;vertical-align:middle}
+ .rs-rojo-article-cta{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:34px;border:1px solid #b70e2f;border-radius:999px;background:#b70e2f;color:#fff!important;font:inherit;font-size:.78rem;font-weight:900;letter-spacing:.04em;padding:9px 13px;line-height:1.15;text-decoration:none!important;white-space:nowrap}
+ .rs-rojo-article-cta:hover{background:#990a26;border-color:#990a26}.rs-rojo-article-cta:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+ @media(max-width:699px){.rs-rojo-article-cta{padding:8px 12px;min-height:32px}}
  `;document.head.append(css);
  function mount(){
-  const prior=detail.querySelector(':scope > .rs-rojo-article-cta');
-  if(category()!=='independiente'||!detail.querySelector('.article-body')){prior?.remove();return;}
-  if(prior)return;
-  const body=detail.querySelector('.article-body'),box=document.createElement('aside');box.className='rs-rojo-article-cta';box.setAttribute('aria-label','Más información sobre Independiente');
-  const label=document.createElement('strong');label.textContent='Toda la actualidad del Rojo';
-  const a=document.createElement('a');a.href='https://rojo.ranasports.com.ar/';a.textContent='Más noticias de Independiente en RanaRojo →';
-  box.append(label,a);body.after(box);
+  const wrap=detail.querySelector('.rs-share-wrap');
+  const prior=detail.querySelector('.rs-rojo-article-cta');
+  if(category()!=='independiente'||!wrap){prior?.remove();wrap?.classList.remove('rs-rojo-share-row');return;}
+  if(prior&&prior.parentElement===wrap&&prior.tagName==='A')return;
+  prior?.remove();
+  const main=wrap.querySelector('.rs-share-main');if(!main)return;
+  wrap.classList.add('rs-rojo-share-row');
+  const a=document.createElement('a');a.className='rs-rojo-article-cta';a.href='https://rojo.ranasports.com.ar/';a.textContent='TODO DEL ROJO';a.title='Más noticias de Independiente en RanaRojo';
+  main.after(a);
  }
  mount();document.addEventListener('ranasports:news-updated',mount);new MutationObserver(mount).observe(detail,{childList:true,subtree:true});
 })();
