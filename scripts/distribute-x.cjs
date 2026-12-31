@@ -474,7 +474,25 @@ function isBreakingNews(item) {
     || /\b(derrota|victoria|titulo|eliminacion)\b/.test(title) && /\b(confirmada|sufrio|historica|final|boca|river|racing|independiente|argentina)\b/.test(title);
 }
 
+// Protect the provider's rolling 24-hour allowance, including already-reserved future posts.
+function withinRollingAllowance(existing,at,limit) {
+  if(!Number.isFinite(limit)||limit<=0)return true;
+  const window=24*3600000;
+  const timestamps=existing.filter(Number.isFinite);
+  // Inserting a post can also push a later reserved slot over the rolling limit.
+  const boundaries=[at,...timestamps.filter(t=>t>at&&t<at+window)];
+  return boundaries.every(end=>timestamps.filter(t=>t>end-window&&t<=end).length<limit);
+}
+function rollingTimes(state,account){
+  return Object.values(state.processed||{}).filter(e=>e.account===account&&e.bufferPostId)
+    .map(e=>Date.parse(e.sentAt||e.dueAt||e.createdAt||'')).filter(Number.isFinite);
+}
+function canUseRollingSlot(state,account,at,policy){
+  return withinRollingAllowance(rollingTimes(state,account),at,policy.rollingMax24h);
+}
+
 function canShareNow(state, account, now, policy) {
+  if(!canUseRollingSlot(state,account,now,policy))return false;
   const posts = Object.values(state.processed || {}).filter(x => x.account === account && x.bufferPostId);
   const gapMs = policy.minGapMinutes * 60000;
   if (posts.some(x => Math.abs(Date.parse(x.dueAt || 0) - now) < gapMs)) return false;
@@ -494,12 +512,14 @@ function targets(config,now) {
     .filter(x=>x.account===account && x.bufferPostId && Number.isFinite(Date.parse(x.dueAt||'')))
     .map(x=>Date.parse(x.dueAt));
   const slots=[],gap=policy.minGapMinutes*60000;
+  const rolling=rollingTimes(config._state,account);
   for(let at=ceilFiveMinutes(now+60000);at<horizon;at+=SLOT_MS){
    const hour=Math.floor(at/3600000);
    const inHour=existing.filter(t=>Math.floor(t/3600000)===hour).length
      +slots.filter(t=>Math.floor(t/3600000)===hour).length;
    if(inHour>=policy.hourlyMax)continue;
    if(existing.some(t=>Math.abs(t-at)<gap) || slots.some(t=>Math.abs(t-at)<gap))continue;
+   if(!withinRollingAllowance([...rolling,...slots],at,policy.rollingMax24h))continue;
    slots.push(at);
   }
   result[account]=slots;
@@ -668,7 +688,14 @@ async function main() {
   candidates.push({item,url,stateKey,account,score:score(item)});
  }
  // A fresh high-impact event outranks old backlog, including in F1 and Independiente.
- const freshPriority=x=>now-x.item.date<=90*60000 && (x.item.featured||isBreakingNews(x.item)) ? 1 : 0;
+ const freshPriority=x=>{
+  const age=now-x.item.date;
+  if(age<=90*60000&&(x.item.featured||isBreakingNews(x.item)))return 1;
+  // Verified highly viewed sports clips can be newsworthy for several hours.
+  // Use evidence in the published text; the headline need not say "viral".
+  if(age<=6*3600000&&/\b(?:[5-9]\d{2}(?:[.,]\d+)?\s+mil|\d+(?:[.,]\d+)?\s+mill[oó]n(?:es)?)\s+(?:de\s+)?(?:visualizaciones|reproducciones)\b/.test(normalize(x.item.summary||'')))return 1;
+  return 0;
+ };
  candidates.sort((a,b)=>a.account!=='sports' && b.account!=='sports' ? a.item.date-b.item.date : a.account!=='sports' ? -1 : b.account!=='sports' ? 1 : freshPriority(b)-freshPriority(a) || (cfg.accounts.sports.backlogFrom ? a.item.date-b.item.date : b.item.date-a.item.date) || b.score-a.score);
  const errors=await recentBufferErrors(key,state,activation);
  state.lockedUntil ||= {};
@@ -682,6 +709,7 @@ async function main() {
   // Recompute after every accepted Buffer post: a shareNow must consume its gap too.
   const slot=sendNow ? now : targets({...cfg,_state:state},now)[account]?.[0];
   if(!slot || failed.has(account) || errors.has(account) || Date.parse(state.lockedUntil[account]||0)>now)continue;
+  if(!canUseRollingSlot(state,account,slot,pol))continue;
   if(!pol.backlogFrom && slot-x.item.date>Math.min(cfg.selection.maxAgeHours,6)*3600000)continue;
   // Catch changed article routes for the same recent headline without another API call.
   const repeated=Object.values(state.processed).some(e=>e.account===account && e.bufferPostId && normalize(e.title||'')===normalize(x.item.title) && Math.abs(Date.parse(e.articleDate||e.createdAt||'')-x.item.date)<=24*3600000);
