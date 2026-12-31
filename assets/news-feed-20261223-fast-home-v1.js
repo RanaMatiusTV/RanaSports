@@ -779,6 +779,32 @@
   return tags;
  }
  function isRanaRojo(item){return item.category==='independiente';}
+ // RanaSports general: muestra una selección de la actualidad del Rojo, no el archivo completo.
+ // Las notas no se eliminan: siguen indexadas, en búsquedas, secciones y RanaRojo.
+ function balancedSportsHome(news,now=Date.now()){
+  const day=86400000, groups=new Map(), keep=new Set();
+  const score=item=>{
+   const title=normalize(item.title||'');
+   let s=item.featured?90:0;
+   if(/\b(murio|fallecio|grave|desaparecid[oa]|sin vida)\b/.test(title))s+=240;
+   if(/\b(campeon|ascendio|clasifico|gano|vencio|derroto|se consagro|clasificacion|descendio)\b/.test(title))s+=180;
+   if(/\b(oficial|oficializo|firmo|renovo|confirmo|acordo|asumio|presento|aprob[oó]|anuncio|auditoria|inhibicion)\b/.test(title))s+=110;
+   if(/\b(interes|apunta|sondeo|busca|buscan|evalua|conversaciones|negociacion|encaminad[oa]|pretende|ofrecid[oa]|prioridad|rumor)\b/.test(title))s-=30;
+   if(/\b(inferiores|reserva|futsal|senior|juveniles|entrenamiento|entrenamientos)\b/.test(title))s-=22;
+   return s;
+  };
+  for(const item of news){
+   if(item.category!=='independiente'){keep.add(item);continue;}
+   const bucket=Math.max(0,Math.floor((now-Number(item.date))/day));
+   if(!groups.has(bucket))groups.set(bucket,[]);
+   groups.get(bucket).push(item);
+  }
+  for(const items of groups.values()){
+   items.sort((a,b)=>score(b)-score(a)||b.date-a.date);
+   items.slice(0,3).forEach(item=>keep.add(item));
+  }
+  return news.filter(item=>keep.has(item));
+ }
  function render(news,appendPage=false){
   const history=!detail?archiveState():null;
   if(history?.items.length){
@@ -813,7 +839,8 @@
   else if(section.startsWith('deporte:'))filtered=filtered.filter(item=>item.sportGroup===section.slice(8));
   if(!['','ultimas','agenda','en-vivo','futbol','seleccion','seleccion-mayor','seleccion-femenina','independiente','suramericanos-2026'].includes(section)&&!section.startsWith('independiente:')&&!section.startsWith('club:')&&!section.startsWith('torneo:')&&!section.startsWith('seleccion-sub-')&&!section.startsWith('deporte:'))filtered=filtered.filter(item=>item.category===section||item.group===section);
   if(query)filtered=filtered.filter(item=>matchesSearch(item,query));
-  // La portada general muestra toda la actualidad de las últimas 24 horas.
+  if(!query&&(!section||section==='ultimas')&&location.hostname.replace(/^www\./i,'')==='ranasports.com.ar')filtered=balancedSportsHome(filtered);
+  // La portada general muestra la selección editorial de las últimas 24 horas.
   // Los portales temáticos tienen menos competencia por los primeros lugares; en el
   // portal general, un límite fijo ocultaba parte de la jornada detrás de «Ver más».
   // Las búsquedas, secciones y el historial conservan su paginación normal.
