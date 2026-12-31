@@ -5003,3 +5003,25 @@ EXPECTED_TITLE|JOAQUÍN CASTELLANO SE CONVIRTIÓ EN EL SEXTO REFUERZO DE MITRE
 K7283|https://ranasports.com.ar/assets/graphics/mitre-seis-refuerzos-2027.svg
 EXPECTED_TITLE|ULISES SARAVIA GANÓ EN SAN SEBASTIÁN CON RÉCORD ARGENTINO DE 100 METROS ESPALDA
 K7284|https://ranasports.com.ar/assets/graphics/ulises-saravia-records-dic-2026.svg
+
+2026-12-31 14:38 ART | 5 altas Independiente informadas por el editor | filas 7285–7289
+EXPECTED_TITLE|INDEPENDIENTE ABRIÓ CONVERSACIONES POR JUAN CARLOS PORTILLO
+H7285|https://www.365scores.com/es/news/wp-content/uploads/2026/12/GettyImages-2235544293-1024x683.jpg
+CHRONOLOGY_CHECK|INDEPENDIENTE ABRIÓ CONVERSACIONES POR JUAN CARLOS PORTILLO|31/12/2026|10:59
+K7285|https://x.com/GerGarciaGrova/status/2138636045604503586
+EXPECTED_TITLE|SANTIAGO SALLE TIENE ENCAMINADA SU CONTINUIDAD EN SARMIENTO
+H7286|https://media.tycsports.com/files/2026/12/10/1010838/santiago-salle_w862.webp
+CHRONOLOGY_CHECK|SANTIAGO SALLE TIENE ENCAMINADA SU CONTINUIDAD EN SARMIENTO|31/12/2026|12:04
+K7286|https://pxcdn.verte.tv/vertetv/imagenes/verte.tv/image/75567/salle-sar.jpg?cw=1200&ch=630
+EXPECTED_TITLE|INDEPENDIENTE APUNTA A UN PRÉSTAMO POR MILTON GIMÉNEZ
+H7287|https://cdn.futbolargentino.com/sdi/2026/12/29/independiente-quiere-a-milton-gimenez-1371678.jpg
+CHRONOLOGY_CHECK|INDEPENDIENTE APUNTA A UN PRÉSTAMO POR MILTON GIMÉNEZ|31/12/2026|12:19
+K7287|https://i0.wp.com/elintransigente.com/wp-content/uploads/2026/12/1230-boca-milton-gimenez-estudiantes-tomas-molina-argentinos-tiago-palacios.webp?fit=1600%2C900&quality=95&ssl=1
+EXPECTED_TITLE|JALIL ELÍAS ES LA PRIORIDAD PARA REFORZAR EL MEDIOCAMPO DE INDEPENDIENTE
+H7288|https://www.infiernorojo.com/independiente/wp-content/uploads/2026/12/Jalil-Elias-dimensiones.png
+CHRONOLOGY_CHECK|JALIL ELÍAS ES LA PRIORIDAD PARA REFORZAR EL MEDIOCAMPO DE INDEPENDIENTE|31/12/2026|14:01
+K7288|https://x.com/EdelpOficial/status/2095311472779768190
+EXPECTED_TITLE|MARCONE TIENE ENCAMINADA SU RENOVACIÓN CON UN PLAN PARA LA DEUDA
+H7289|https://media.tycsports.com/files/2026/12/16/1011839/ivan-marcone_1440x810.webp
+CHRONOLOGY_CHECK|MARCONE TIENE ENCAMINADA SU RENOVACIÓN CON UN PLAN PARA LA DEUDA|31/12/2026|14:34
+K7289|https://media.tycsports.com/files/2026/12/02/1008970/ivan-marcone-capitan-de-independiente_w862.webp
