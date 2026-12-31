@@ -3806,7 +3806,9 @@
       "dueAt": "2026-12-31T20:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b36b2a6897ea290663ffc31",
-      "createdAt": "2026-12-31T19:53:10.894Z"
+      "createdAt": "2026-12-31T19:53:10.894Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138733190726443011",
+      "sentAt": "2026-12-31T20:25:03.325Z"
     },
     "https://ranasports.com.ar/estudiantes-de-la-plata/estudiantes-oficializo-la-renovacion-de-alexis-castro-hasta-2028/": {
       "account": "sports",
@@ -3816,7 +3818,9 @@
       "dueAt": "2026-12-31T20:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b36b2a6583649d13540d4c2",
-      "createdAt": "2026-12-31T19:53:10.664Z"
+      "createdAt": "2026-12-31T19:53:10.664Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138729428632956996",
+      "sentAt": "2026-12-31T20:10:06.366Z"
     },
     "https://ranasports.com.ar/newell-s/la-abuela-de-gonzalo-rios-adelanto-su-fichaje-por-newell-s-en-plena-entrevista-de-tv/": {
       "account": "sports",
