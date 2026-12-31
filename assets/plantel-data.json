@@ -787,12 +787,11 @@
             },
             {
               "name": "Iván Marcone",
-              "status": "Renovación encaminada y plan de deuda informado · resta firma",
-              "note": "El 31/12 trascendió que firmará en las próximas horas hasta diciembre de 2027 con reducción salarial y un esquema para regularizar la deuda. Sin anuncio oficial ni montos/plazos confirmados.",
+              "status": "Renovó hasta diciembre de 2027 · confirmado",
+              "note": "El 31/12 Independiente anunció oficialmente la firma de su nuevo contrato hasta diciembre de 2027. Las condiciones económicas y el plan de deuda trascendidos no fueron detallados en el comunicado.",
               "number": "23",
-              "contract": "Propio · vence 31/12/2026. Renovación hasta diciembre 2027 encaminada, sin firma oficial.",
-              "contractSource": "https://www.tycsports.com/independiente/ivan-marcone-cerca-de-renovar-en-independiente-id775471.html",
-              "transfer": "negotiation",
+              "contract": "Propio · contrato hasta 31/12/2027, renovación oficial del 31/12/2026.",
+              "contractSource": "https://x.com/Independiente/status/2138721680897765697",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/23_marcone_ivan.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
               "photoCrop": [
@@ -815,7 +814,7 @@
                 "source": "https://www.tycsports.com/independiente/ivan-marcone-cerca-de-renovar-en-independiente-id775471.html",
                 "detailSource": "https://es.besoccer.com/jugador/i-marcone-71698"
               },
-              "statusSource": "https://elcrackdeportivo.com.ar/independiente/luciano-nakis-definio-el-futuro-de-ivan-marcone-en-independiente-20261231-0014.html",
+              "statusSource": "https://x.com/Independiente/status/2138721680897765697",
               "marketValue": {
                 "amount": 350000,
                 "currency": "EUR",
