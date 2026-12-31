@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/independiente-el-acto-de-asuncion-de-los-representantes-de-socios-en-el-bottaro/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-el-acto-de-asuncion-de-los-representantes-de-socios-en-el-bottaro/",
+      "title": "INDEPENDIENTE: EL ACTO DE ASUNCIÓN DE LOS REPRESENTANTES DE SOCIOS EN EL BOTTARO",
+      "articleDate": "2026-12-31T03:09:00.000Z",
+      "dueAt": "2026-12-31T03:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35c9a21ce30ac4b7422185",
+      "createdAt": "2026-12-31T03:18:59.064Z"
+    },
     "https://ranasports.com.ar/futbol/mauro-icardi-desmintio-los-ofrecimientos-y-descarto-jugar-en-argentina/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/mauro-icardi-desmintio-los-ofrecimientos-y-descarto-jugar-en-argentina/",
@@ -9,7 +19,9 @@
       "dueAt": "2026-12-31T03:14:50.021Z",
       "mode": "shareNow",
       "bufferPostId": "6b35c8a95871fb99d5a54693",
-      "createdAt": "2026-12-31T03:14:51.149Z"
+      "createdAt": "2026-12-31T03:14:51.149Z",
+      "externalLink": "https://x.com/768913759301754880/status/2138473928863387820",
+      "sentAt": "2026-12-31T03:14:50.365Z"
     },
     "https://ranasports.com.ar/futbol/camilo-baldini-el-elegido-para-la-gerencia-general-de-independiente/": {
       "account": "main",
@@ -3690,7 +3702,9 @@
       "dueAt": "2026-12-31T03:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35c4b4bb0f54f22da3adf9",
-      "createdAt": "2026-12-31T02:57:56.866Z"
+      "createdAt": "2026-12-31T02:57:56.866Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138474080260989105",
+      "sentAt": "2026-12-31T03:15:26.475Z"
     },
     "https://ranasports.com.ar/futbol/alvaro-montoro-dio-el-visto-bueno-para-negociar-su-llegada-a-river/": {
       "account": "sports",
