@@ -55,8 +55,8 @@
             {
               "name": "Santiago Mele",
               "number": "77",
-              "status": "A préstamo",
-              "note": "Cesión hasta junio de 2027.",
+              "status": "A préstamo · continuidad en evaluación (versión periodística)",
+              "note": "Cesión vigente hasta junio de 2027. Una versión del 31/12 señala que la dirigencia evalúa terminarla antes de tiempo. No hay rescisión ni gestión formal con Monterrey confirmadas.",
               "contract": "Préstamo de Monterrey hasta 30/06/2027. Opción: USD 3 millones por 80% del pase.",
               "contractSource": "https://www.infiernorojo.com/independiente/alla-vamos/",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/mele-web.jpg.jpeg",
@@ -94,7 +94,11 @@
                 "active": true,
                 "date": "2026-12-29",
                 "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
-              }
+              },
+              "statusSource": "https://elcrackdeportivo.com.ar/independiente/luciano-nakis-evalua-una-nueva-salida-en-independiente-20261231-0006.html",
+              "transfer": "negotiation",
+              "loanClub": "Monterrey",
+              "loanClubSource": "https://cfm2.rayados.com/es/noticias/21525/exito-santiago-mele"
             },
             {
               "name": "Juan Centurión",
