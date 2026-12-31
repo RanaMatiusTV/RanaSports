@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/independiente-confirmo-ocho-renovaciones-en-el-futsal-masculino-para-2027/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-confirmo-ocho-renovaciones-en-el-futsal-masculino-para-2027/",
+      "title": "INDEPENDIENTE CONFIRMÓ OCHO RENOVACIONES EN EL FUTSAL MASCULINO PARA 2027",
+      "articleDate": "2026-12-30T20:11:00.000Z",
+      "dueAt": "2026-12-31T03:38:54.124Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b35ce4ebb0f54f22da72080",
+      "createdAt": "2026-12-31T03:38:55.241Z"
+    },
     "https://ranasports.com.ar/futbol/independiente-el-acto-de-asuncion-de-los-representantes-de-socios-en-el-bottaro/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-el-acto-de-asuncion-de-los-representantes-de-socios-en-el-bottaro/",
@@ -9,7 +19,9 @@
       "dueAt": "2026-12-31T03:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35c9a21ce30ac4b7422185",
-      "createdAt": "2026-12-31T03:18:59.064Z"
+      "createdAt": "2026-12-31T03:18:59.064Z",
+      "externalLink": "https://x.com/768913759301754880/status/2138476492757577909",
+      "sentAt": "2026-12-31T03:25:01.697Z"
     },
     "https://ranasports.com.ar/futbol/mauro-icardi-desmintio-los-ofrecimientos-y-descarto-jugar-en-argentina/": {
       "account": "main",
@@ -3614,6 +3626,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/gimnasia-y-tiro/gimnasia-y-tiro-presento-a-ruben-dario-forestello-para-la-primera-nacional-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/gimnasia-y-tiro/gimnasia-y-tiro-presento-a-ruben-dario-forestello-para-la-primera-nacional-2027/",
+      "title": "GIMNASIA Y TIRO PRESENTÓ A RUBÉN DARÍO FORESTELLO PARA LA PRIMERA NACIONAL 2027",
+      "articleDate": "2026-12-30T18:00:00.000Z",
+      "dueAt": "2026-12-31T05:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b35ce4f066df54c82db6975",
+      "createdAt": "2026-12-31T03:38:55.574Z"
+    },
     "https://ranasports.com.ar/racing/enzo-diaz-supero-la-revision-medica-y-quedo-a-un-paso-de-firmar-con-racing/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/racing/enzo-diaz-supero-la-revision-medica-y-quedo-a-un-paso-de-firmar-con-racing/",
@@ -3692,7 +3714,9 @@
       "dueAt": "2026-12-31T03:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35c4b5066df54c82d7f0ea",
-      "createdAt": "2026-12-31T02:57:57.156Z"
+      "createdAt": "2026-12-31T02:57:57.156Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138477808414228656",
+      "sentAt": "2026-12-31T03:30:15.333Z"
     },
     "https://ranasports.com.ar/futbol/san-lorenzo-busca-cumplir-el-pago-a-ignacio-piatti-con-un-adelanto-de-la-afa/": {
       "account": "sports",
@@ -9515,14 +9539,6 @@
       "mode": "shareNow",
       "bufferPostId": "6ae796a43f7155902f72d521",
       "createdAt": "2026-11-01T19:44:40.798Z"
-    },
-    "https://ranasports.com.ar/futbol/ocampos-marco-un-golazo-de-chilena-en-el-3-3-entre-monterrey-y-tijuana/": {
-      "account": "sports",
-      "title": "OCAMPOS MARCÓ UN GOLAZO DE CHILENA EN EL 3-3 ENTRE MONTERREY Y TIJUANA",
-      "dueAt": "2026-11-01T16:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae756f2fa39ab5d4d7f79ad",
-      "createdAt": "2026-11-01T15:12:51.006Z"
     }
   },
   "nextAt": {
