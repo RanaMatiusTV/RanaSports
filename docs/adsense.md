@@ -1,8 +1,6 @@
 # Preparación de Google AdSense
 
-Estado al 6 de octubre de 2026: integración publicitaria desactivada. No se añade
-el script de AdSense, unidades publicitarias, solicitudes de anuncios ni una CMP
-activa. `adsense-config.example.js` es una plantilla documental sin referencias
+Estado actualizado al 31 de diciembre de 2026: sitio aprobado, mensaje europeo de Google publicado y anuncios automáticos desactivados. Se incorpora un único bloque manual adaptable dentro del artículo, después del segundo párrafo, condicionado a la señal TCF de Google. `adsense-config.example.js` es una plantilla documental sin referencias
 desde las páginas: cambiar sus valores no activa ni bloquea código de terceros.
 Los embeds existentes siguen funcionando y pueden tener sus propias cookies o
 publicidad; no son unidades AdSense de RanaSports.
@@ -21,7 +19,7 @@ publicidad; no son unidades AdSense de RanaSports.
 4. Revisar el contenido editorial descrito abajo y solicitar la revisión desde
    AdSense. La estructura técnica no garantiza la aprobación.
 
-## CMP de Google: integración posterior, antes de servir anuncios
+## CMP de Google: requisitos y pruebas previas a servir anuncios
 
 1. En **Privacidad y mensajes** de AdSense, configurar la CMP certificada de Google
    y el mensaje de normativas europeas para el dominio. Incluir EEE, Reino Unido y
@@ -78,7 +76,7 @@ o Consent Mode: ninguno de esos elementos por sí solo cumple esa función.
   actualiza al renderizar; los robots que no ejecutan JS pueden ver la plantilla
   genérica. Esta preparación no añade prerenderizado.
 
-## Verificación antes de activar anuncios
+## Verificación antes de activar anuncios (procedimiento histórico)
 
 Revisar portada, navegación, nota reciente e histórica, URL inexistente, compartir,
 comentarios y embeds de X, YouTube y proveedores admitidos, en escritorio y móvil.
@@ -93,4 +91,11 @@ publicado. El service worker se versionó para renovar los archivos guardados.
 - [Preparar las páginas y contenido original](https://support.google.com/adsense/answer/7299563?hl=es)
 - [Verificación y revisión del sitio](https://support.google.com/adsense/answer/12176698?hl=es)
 
-Volver a consultar las instrucciones de la cuenta al activar la integración.
+## Activación de diciembre de 2026
+
+- Unidad in-article oficial `1415572605`, editor `ca-pub-5023403337037198`; Auto Ads desactivados.
+- Prueba sin unidades manuales con `consentimiento.html?fc=alwaysshow&fctype=gdpr` en los tres dominios: mensaje certificado visible, rechazo y `useractioncomplete`, `CONSENT_DATA_READY`; en RanaRojo se verificaron además gestionar, aceptar, reabrir y revocar. Una visita al principal sin parámetros confirmó `gdprApplies=false` y señal de consentimiento lista.
+- `assets/article-ads.js` no solicita anuncios mientras la decisión esté pendiente, ante ausencia de señal, ni cuando se rechaza el consentimiento en región regulada. Pruebas simuladas: portada sin solicitud; fuera de región una solicitud; rechazo cero; aceptación una sola solicitud. No se recarga ni refresca la unidad.
+- Controles de preferencias por portal en `/consentimiento.html`, enlazados desde artículos y la política de privacidad. La política no carga la etiqueta publicitaria.
+- Para desactivar: retirar el cargador `article-ads.js` de `assets/share.js` en las tres ramas y mantener las páginas de preferencias; no habilitar anuncios automáticos.
+
