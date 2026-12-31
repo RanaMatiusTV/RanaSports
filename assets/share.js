@@ -79,3 +79,31 @@
 ;(()=>{if(window.RS_SECTION_SHARE_READY||document.querySelector('script[src*="share-sections-20261223.js"]'))return;const s=document.createElement('script');s.src='/assets/share-sections-20261223.js';s.defer=true;document.head.append(s)})();
 
 ;(()=>{if(!document.querySelector('#newsDetail,#detail')||document.querySelector('script[src*="/assets/article-ads.js"]'))return;const s=document.createElement('script');s.src='/assets/article-ads.js?v=20261231-inarticle-v1';s.defer=true;document.head.append(s)})();
+
+// CTA editorial exclusivo de notas de Independiente en RanaSports.
+;(()=>{
+ if(location.hostname.replace(/^www\./i,'')!=='ranasports.com.ar')return;
+ const detail=document.querySelector('#newsDetail,#detail');if(!detail)return;
+ const category=()=>{
+  if(window.RS_ARTICLE_DATA?.category)return String(window.RS_ARTICLE_DATA.category).toLowerCase();
+  try{const id=window.RS_ARTICLE_ID||new URL(location.href).searchParams.get('n')||'';const code=id.replace(/-/g,'+').replace(/_/g,'/');const decoded=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(code+'='.repeat((4-code.length%4)%4)),ch=>ch.charCodeAt(0))));if(Array.isArray(decoded))return String(decoded[0]).toLowerCase();}catch{}
+  return (detail.querySelector('.meta .badge')?.textContent||'').trim().toLowerCase();
+ };
+ const css=document.createElement('style');css.id='rs-rojo-article-cta-style';css.textContent=`
+ .rs-rojo-article-cta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:24px 0 18px;padding:15px 16px;border:1px solid #ba1738;border-radius:12px;background:rgba(186,23,56,.08);box-sizing:border-box}
+ .rs-rojo-article-cta strong{display:block;color:var(--text,inherit);font-size:.95rem;font-weight:800;line-height:1.35}
+ .rs-rojo-article-cta a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box;background:#b70e2f;color:#fff!important;font-weight:800;font-size:.88rem;border-radius:8px;padding:10px 14px;text-decoration:none!important;text-align:center;line-height:1.25}
+ .rs-rojo-article-cta a:hover{background:#990a26}.rs-rojo-article-cta a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+ @media(max-width:540px){.rs-rojo-article-cta a{width:100%}}
+ `;document.head.append(css);
+ function mount(){
+  const prior=detail.querySelector(':scope > .rs-rojo-article-cta');
+  if(category()!=='independiente'||!detail.querySelector('.article-body')){prior?.remove();return;}
+  if(prior)return;
+  const body=detail.querySelector('.article-body'),box=document.createElement('aside');box.className='rs-rojo-article-cta';box.setAttribute('aria-label','Más información sobre Independiente');
+  const label=document.createElement('strong');label.textContent='Toda la actualidad del Rojo';
+  const a=document.createElement('a');a.href='https://rojo.ranasports.com.ar/';a.textContent='Más noticias de Independiente en RanaRojo →';
+  box.append(label,a);body.after(box);
+ }
+ mount();document.addEventListener('ranasports:news-updated',mount);new MutationObserver(mount).observe(detail,{childList:true,subtree:true});
+})();
