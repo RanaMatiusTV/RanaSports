@@ -1,6 +1,36 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/el-futuro-de-santiago-mele-en-independiente-esta-en-evaluacion/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/el-futuro-de-santiago-mele-en-independiente-esta-en-evaluacion/",
+      "title": "EL FUTURO DE SANTIAGO MELE EN INDEPENDIENTE ESTÁ EN EVALUACIÓN",
+      "articleDate": "2026-12-31T11:02:00.000Z",
+      "dueAt": "2026-12-31T12:58:58.716Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3651922d966fc1e3300568",
+      "createdAt": "2026-12-31T12:58:59.792Z"
+    },
+    "https://ranasports.com.ar/f1/lando-norris-fue-distinguido-con-la-orden-del-imperio-britanico/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/lando-norris-fue-distinguido-con-la-orden-del-imperio-britanico/",
+      "title": "LANDO NORRIS FUE DISTINGUIDO CON LA ORDEN DEL IMPERIO BRITÁNICO",
+      "articleDate": "2026-12-30T22:30:00.000Z",
+      "dueAt": "2026-12-31T13:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3651926fcef7f14c88d78b",
+      "createdAt": "2026-12-31T12:58:58.553Z"
+    },
+    "https://ranasports.com.ar/f1/liam-lawson-respaldo-los-cambios-de-motor-para-la-formula-1-de-2027/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/liam-lawson-respaldo-los-cambios-de-motor-para-la-formula-1-de-2027/",
+      "title": "LIAM LAWSON RESPALDÓ LOS CAMBIOS DE MOTOR PARA LA FÓRMULA 1 DE 2027",
+      "articleDate": "2026-12-30T18:10:00.000Z",
+      "dueAt": "2026-12-31T12:58:57.231Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b365191bb0f54f22ddd854e",
+      "createdAt": "2026-12-31T12:58:58.363Z"
+    },
     "https://ranasports.com.ar/futbol/gimnasia-acompana-el-reclamo-por-abaldo-y-advierte-por-una-posible-inhibicion-a-independiente/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/gimnasia-acompana-el-reclamo-por-abaldo-y-advierte-por-una-posible-inhibicion-a-independiente/",
@@ -3640,6 +3670,96 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/union-de-santa-fe/union-confirmo-la-salida-de-cristian-tarragona-y-explico-por-que-no-renovo-su-contrato/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/union-de-santa-fe/union-confirmo-la-salida-de-cristian-tarragona-y-explico-por-que-no-renovo-su-contrato/",
+      "title": "UNIÓN CONFIRMÓ LA SALIDA DE CRISTIAN TARRAGONA Y EXPLICÓ POR QUÉ NO RENOVÓ SU CONTRATO",
+      "articleDate": "2026-12-30T23:30:00.000Z",
+      "dueAt": "2026-12-31T15:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3651981ce30ac4b778749a",
+      "createdAt": "2026-12-31T12:59:04.759Z"
+    },
+    "https://ranasports.com.ar/futbol/el-santos-confirmo-que-la-despedida-de-diogenes-vinicius-sera-el-1-de-enero/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/el-santos-confirmo-que-la-despedida-de-diogenes-vinicius-sera-el-1-de-enero/",
+      "title": "EL SANTOS CONFIRMÓ QUE LA DESPEDIDA DE DIÓGENES VINICIUS SERÁ EL 1 DE ENERO",
+      "articleDate": "2026-12-30T22:46:00.000Z",
+      "dueAt": "2026-12-31T14:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3651985871fb99d5dbdc66",
+      "createdAt": "2026-12-31T12:59:04.413Z"
+    },
+    "https://ranasports.com.ar/olimpo/olimpo-confirmo-a-marco-gonzalez-como-entrenador-para-el-federal-a-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/olimpo/olimpo-confirmo-a-marco-gonzalez-como-entrenador-para-el-federal-a-2027/",
+      "title": "OLIMPO CONFIRMÓ A MARCO GONZÁLEZ COMO ENTRENADOR PARA EL FEDERAL A 2027",
+      "articleDate": "2026-12-30T22:39:00.000Z",
+      "dueAt": "2026-12-31T14:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b365198897ea2906610db6d",
+      "createdAt": "2026-12-31T12:59:04.133Z"
+    },
+    "https://ranasports.com.ar/deportivo-madryn/gabriel-mercado-desmintio-su-llegada-a-deportivo-madryn/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/deportivo-madryn/gabriel-mercado-desmintio-su-llegada-a-deportivo-madryn/",
+      "title": "GABRIEL MERCADO DESMINTIÓ SU LLEGADA A DEPORTIVO MADRYN",
+      "articleDate": "2026-12-30T22:34:00.000Z",
+      "dueAt": "2026-12-31T14:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b365197bb0f54f22ddd85e7",
+      "createdAt": "2026-12-31T12:59:03.859Z"
+    },
+    "https://ranasports.com.ar/futbol/alexis-mac-allister-marco-en-la-remontada-historica-del-liverpool-ante-aston-villa/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/alexis-mac-allister-marco-en-la-remontada-historica-del-liverpool-ante-aston-villa/",
+      "title": "ALEXIS MAC ALLISTER MARCÓ EN LA REMONTADA HISTÓRICA DEL LIVERPOOL ANTE ASTON VILLA",
+      "articleDate": "2026-12-30T22:31:00.000Z",
+      "dueAt": "2026-12-31T14:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b365197897ea2906610db6b",
+      "createdAt": "2026-12-31T12:59:03.417Z"
+    },
+    "https://ranasports.com.ar/futbol/el-dibu-martinez-cerro-el-ano-con-la-valla-invicta-en-la-goleada-del-chelsea/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/el-dibu-martinez-cerro-el-ano-con-la-valla-invicta-en-la-goleada-del-chelsea/",
+      "title": "EL DIBU MARTÍNEZ CERRÓ EL AÑO CON LA VALLA INVICTA EN LA GOLEADA DEL CHELSEA",
+      "articleDate": "2026-12-30T22:25:00.000Z",
+      "dueAt": "2026-12-31T13:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b365196e2ea5b48364ab40e",
+      "createdAt": "2026-12-31T12:59:03.045Z"
+    },
+    "https://ranasports.com.ar/boca/boca-tiene-un-acuerdo-contractual-con-matias-galarza-y-sigue-negociando-su-pase/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/boca/boca-tiene-un-acuerdo-contractual-con-matias-galarza-y-sigue-negociando-su-pase/",
+      "title": "BOCA TIENE UN ACUERDO CONTRACTUAL CON MATÍAS GALARZA Y SIGUE NEGOCIANDO SU PASE",
+      "articleDate": "2026-12-30T18:47:00.000Z",
+      "dueAt": "2026-12-31T13:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b365196897ea2906610db26",
+      "createdAt": "2026-12-31T12:59:02.593Z"
+    },
+    "https://ranasports.com.ar/tenis/argentina-abre-la-united-cup-ante-belgica-con-etcheverry-y-sierra/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/tenis/argentina-abre-la-united-cup-ante-belgica-con-etcheverry-y-sierra/",
+      "title": "ARGENTINA ABRE LA UNITED CUP ANTE BÉLGICA CON ETCHEVERRY Y SIERRA",
+      "articleDate": "2026-12-30T11:33:00.000Z",
+      "dueAt": "2026-12-31T13:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b365196bb0f54f22ddd85d4",
+      "createdAt": "2026-12-31T12:59:02.287Z"
+    },
+    "https://ranasports.com.ar/futbol/racing-de-cordoba-incorporo-a-pedro-velurtas-a-prestamo-desde-boca/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/racing-de-cordoba-incorporo-a-pedro-velurtas-a-prestamo-desde-boca/",
+      "title": "RACING DE CÓRDOBA INCORPORÓ A PEDRO VELURTAS A PRÉSTAMO DESDE BOCA",
+      "articleDate": "2026-12-29T14:46:00.000Z",
+      "dueAt": "2026-12-31T13:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b365193bb0f54f22ddd85d0",
+      "createdAt": "2026-12-31T12:59:00.060Z"
+    },
     "https://ranasports.com.ar/futbol/el-manchester-united-de-pochettino-vencio-a-sunderland-y-se-alejo-del-descenso/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/el-manchester-united-de-pochettino-vencio-a-sunderland-y-se-alejo-del-descenso/",
@@ -3648,7 +3768,9 @@
       "dueAt": "2026-12-31T07:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35e1c1bb0f54f22dadf329",
-      "createdAt": "2026-12-31T05:01:53.818Z"
+      "createdAt": "2026-12-31T05:01:53.818Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138530640282706263",
+      "sentAt": "2026-12-31T07:00:11.449Z"
     },
     "https://ranasports.com.ar/futbol/arsenal-remonto-ante-fulham-y-cerro-el-ano-con-seis-puntos-de-ventaja-en-la-premier/": {
       "account": "sports",
@@ -3658,7 +3780,9 @@
       "dueAt": "2026-12-31T06:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35e1c15871fb99d5aded64",
-      "createdAt": "2026-12-31T05:01:53.526Z"
+      "createdAt": "2026-12-31T05:01:53.526Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138526871864148073",
+      "sentAt": "2026-12-31T06:45:12.995Z"
     },
     "https://ranasports.com.ar/futbol/la-esposa-de-diogenes-vinicius-desmintio-que-hayan-saltado-voluntariamente-de-la-lancha/": {
       "account": "sports",
@@ -3668,7 +3792,9 @@
       "dueAt": "2026-12-31T06:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35e1c00ddb17bb3e3d9202",
-      "createdAt": "2026-12-31T05:01:53.125Z"
+      "createdAt": "2026-12-31T05:01:53.125Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138523126736597174",
+      "sentAt": "2026-12-31T06:30:20.069Z"
     },
     "https://ranasports.com.ar/futbol/gaston-avila-esta-en-la-mira-de-river-para-reforzar-la-defensa/": {
       "account": "sports",
@@ -3678,7 +3804,9 @@
       "dueAt": "2026-12-31T06:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35d8a72d966fc1e3fc8df7",
-      "createdAt": "2026-12-31T04:23:04.074Z"
+      "createdAt": "2026-12-31T04:23:04.074Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138519282665308279",
+      "sentAt": "2026-12-31T06:15:03.619Z"
     },
     "https://ranasports.com.ar/futbol/el-santos-postergo-la-despedida-de-diogenes-y-su-familia-tras-el-accidente-de-buzios/": {
       "account": "sports",
@@ -3688,7 +3816,9 @@
       "dueAt": "2026-12-31T06:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35d47c0ddb17bb3e396f8c",
-      "createdAt": "2026-12-31T04:05:16.239Z"
+      "createdAt": "2026-12-31T04:05:16.239Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138515613043638362",
+      "sentAt": "2026-12-31T06:00:28.673Z"
     },
     "https://ranasports.com.ar/mls/el-inter-miami-confirmo-a-elias-baez-como-nuevo-companero-de-lionel-messi/": {
       "account": "sports",
@@ -3698,7 +3828,9 @@
       "dueAt": "2026-12-31T05:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35d0eabb0f54f22da80df3",
-      "createdAt": "2026-12-31T03:50:02.795Z"
+      "createdAt": "2026-12-31T03:50:02.795Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138511726534410478",
+      "sentAt": "2026-12-31T05:45:02.069Z"
     },
     "https://ranasports.com.ar/gimnasia-y-tiro/gimnasia-y-tiro-presento-a-ruben-dario-forestello-para-la-primera-nacional-2027/": {
       "account": "sports",
@@ -3708,7 +3840,9 @@
       "dueAt": "2026-12-31T05:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35ce4f066df54c82db6975",
-      "createdAt": "2026-12-31T03:38:55.574Z"
+      "createdAt": "2026-12-31T03:38:55.574Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138507991976468642",
+      "sentAt": "2026-12-31T05:30:11.649Z"
     },
     "https://ranasports.com.ar/racing/enzo-diaz-supero-la-revision-medica-y-quedo-a-un-paso-de-firmar-con-racing/": {
       "account": "sports",
@@ -3718,7 +3852,9 @@
       "dueAt": "2026-12-31T05:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b35c8ab066df54c82d99d05",
-      "createdAt": "2026-12-31T03:14:51.422Z"
+      "createdAt": "2026-12-31T03:14:51.422Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138504179165315091",
+      "sentAt": "2026-12-31T05:15:02.603Z"
     },
     "https://ranasports.com.ar/futbol/fernando-cavenaghi-renuncio-a-la-presidencia-de-racing-de-montevideo/": {
       "account": "sports",
@@ -9505,78 +9641,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae91dc125014d8f3210d4ca",
       "createdAt": "2026-11-02T23:33:21.252Z"
-    },
-    "https://ranasports.com.ar/river/river-prepara-dos-cambios-para-aldosivi/": {
-      "account": "sports",
-      "title": "RIVER PREPARA DOS CAMBIOS PARA ALDOSIVI: GONZÁLEZ Y RIVERO ASOMAN POR LOS EXPULSADOS",
-      "dueAt": "2026-11-02T17:00:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae8b31af1669be3eabf5e2e",
-      "createdAt": "2026-11-02T15:58:18.980Z"
-    },
-    "https://ranasports.com.ar/futbol/unai-simon-revelo-el-gesto-del-dibu-tras-la-final-del-mundial/": {
-      "account": "sports",
-      "title": "UNAI SIMÓN REVELÓ EL GESTO DEL DIBU TRAS LA FINAL DEL MUNDIAL: “ME SORPRENDIÓ PARA BIEN”",
-      "dueAt": "2026-11-02T16:30:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae8b31a2426d4fa35079912",
-      "createdAt": "2026-11-02T15:58:18.130Z"
-    },
-    "https://ranasports.com.ar/futbol/publicaron-los-audios-del-var-del-superclasico/": {
-      "account": "sports",
-      "title": "PUBLICARON LOS AUDIOS DEL VAR DEL SUPERCLÁSICO: ASÍ EXPLICARON LAS DOS ROJAS A RIVER",
-      "dueAt": "2026-11-02T16:00:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae8b31931e164b233f007d6",
-      "createdAt": "2026-11-02T15:58:17.636Z"
-    },
-    "https://ranasports.com.ar/natacion/cecilia-dieleke-gano-el-primer-oro-argentino-en-dakar-2026-y-batio-el-record-sudamericano/": {
-      "account": "sports",
-      "title": "CECILIA DIELEKE GANÓ EL PRIMER ORO ARGENTINO EN DAKAR 2026 Y BATIÓ EL RÉCORD SUDAMERICANO",
-      "dueAt": "2026-11-02T15:58:15.584Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae8b31731e164b233f0072d",
-      "createdAt": "2026-11-02T15:58:16.766Z"
-    },
-    "https://ranasports.com.ar/futbol/bayern-y-dortmund-empataron-2-2-en-el-clasico-aleman/": {
-      "account": "sports",
-      "title": "BAYERN Y DORTMUND EMPATARON 2-2 EN EL CLÁSICO ALEMÁN: KANE FALLÓ UN PENAL",
-      "dueAt": "2026-11-02T07:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae8290d1a965d64fbf0ef71",
-      "createdAt": "2026-11-02T06:09:18.044Z"
-    },
-    "https://ranasports.com.ar/futbol/barracas-se-lo-empato-2-2-a-belgrano-en-la-ultima-jugada-tras-ir-0-2/": {
-      "account": "sports",
-      "title": "BARRACAS SE LO EMPATÓ 2-2 A BELGRANO EN LA ÚLTIMA JUGADA TRAS IR 0-2",
-      "dueAt": "2026-11-02T06:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae8290a76279ec7eb96d265",
-      "createdAt": "2026-11-02T06:09:14.632Z"
-    },
-    "https://ranasports.com.ar/river/ponzio-cuestiono-al-arbitro-y-al-var-tras-la-derrota-de-river-en-la-bombonera/": {
-      "account": "sports",
-      "title": "PONZIO CUESTIONÓ AL ÁRBITRO Y AL VAR TRAS LA DERROTA DE RIVER EN LA BOMBONERA",
-      "dueAt": "2026-11-02T06:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae8290a64604db314436afb",
-      "createdAt": "2026-11-02T06:09:14.167Z"
-    },
-    "https://ranasports.com.ar/futbol/barcelona-goleo-6-1-al-alaves-con-dobletes-de-raphinha-y-lamine-yamal/": {
-      "account": "sports",
-      "title": "BARCELONA GOLEÓ 6-1 AL ALAVÉS CON DOBLETES DE RAPHINHA Y LAMINE YAMAL",
-      "dueAt": "2026-11-02T06:09:09.413Z",
-      "mode": "shareNow",
-      "bufferPostId": "6ae8290564604db3144368f1",
-      "createdAt": "2026-11-02T06:09:13.614Z"
-    },
-    "https://ranasports.com.ar/automovilismo/yankelevich-logro-su-primer-triunfo-en-el-tc2000-y-toyota-copo-el-podio-en-general-roca/": {
-      "account": "sports",
-      "title": "YANKELEVICH LOGRÓ SU PRIMER TRIUNFO EN EL TC2000 Y TOYOTA COPÓ EL PODIO EN GENERAL ROCA",
-      "dueAt": "2026-11-02T00:10:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae7cd432da2578c188addce",
-      "createdAt": "2026-11-01T23:37:39.796Z"
     }
   },
   "nextAt": {
