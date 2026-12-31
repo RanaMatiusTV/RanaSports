@@ -4897,3 +4897,8 @@ SECOND_EMBED|7237|30/12/2026|MAGNUS CARLSEN GANÓ SU DÉCIMO MUNDIAL DE BLITZ Y 
 
 31/12/2026 11:04 ART | Corrección de formato embed fila 7254
 EXPECTED_EMBED|7254|30/12/2026|BOCA NEGOCIA CON BARRACAS CENTRAL POR BRIASCO, SIMONI Y CEBALLOS|https://ranasports.com.ar/assets/graphics/boca-barracas-tres-jugadores-2026.svg
+
+31/12/2026 11:06 ART | Recuperación de tres embeds previos con error HTTP
+EXPECTED_EMBED|7196|29/12/2026|FAUSTO VERA ESTÁ EN EL RADAR DE INDEPENDIENTE SIN NEGOCIACIÓN FORMAL|https://media.lapaginamillonaria.com/wp-content/uploads/sites/15/2026/12/29171453/Fausto-Vera-River-Independiente-1200x740.webp
+EXPECTED_EMBED|7197|29/12/2026|HURACÁN DE SAN RAFAEL DEMANDÓ A SAN LORENZO POR LA FORMACIÓN DE GASTÓN HERNÁNDEZ|https://sanlorenzoprimero.com.ar/wp-content/uploads/2026/12/gaston-hernandez-san-lorenzo-reclamo-judicial.jpg
+EXPECTED_EMBED|7223|30/12/2026|LA MARINA DE BRASIL INVESTIGA LA MUERTE DE DIÓGENES VINICIUS Y EL PILOTO SIGUE DETENIDO|https://www.youtube.com/watch?v=lDs3PvtGR1I
