@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>Preferencias de privacidad | RanaF1</title><style>body{font-family:Arial,sans-serif;line-height:1.55;margin:0;background:#15171b;color:#f5f5f5}main{max-width:680px;margin:48px auto;padding:24px}button,a{color:#fff}button{font:inherit;font-weight:bold;padding:12px 18px;background:#b48d40;border:1px solid transparent;border-radius:8px;cursor:pointer}button[hidden]{display:none}a{underline-offset:3px}h1{line-height:1.2}</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5023403337037198" crossorigin="anonymous"></script>
+</head><body><main><a href="/">← Volver a RanaF1</a><h1>Preferencias de privacidad y cookies</h1><p>En las regiones donde se requiere consentimiento para la publicidad, podés gestionar o retirar tus preferencias con la herramienta certificada de Google.</p><p id="rs-consent-state" role="status">Consultando las opciones aplicables a tu visita…</p><button type="button" id="rs-consent-reopen" hidden>Gestionar preferencias publicitarias</button><p><a href="https://ranasports.com.ar/legal/privacidad.html">Política de privacidad de RanaSports</a></p></main>
+<script>
+(()=>{'use strict';const b=document.getElementById('rs-consent-reopen'),s=document.getElementById('rs-consent-state');
+window.googlefc=window.googlefc||{};window.googlefc.callbackQueue=window.googlefc.callbackQueue||[];
+b.addEventListener('click',()=>window.googlefc.callbackQueue.push(window.googlefc.showRevocationMessage));
+window.googlefc.callbackQueue.push({'CONSENT_API_READY':()=>{
+ if(typeof window.__tcfapi!=='function'){s.textContent='La herramienta de preferencias está disponible cuando corresponde.';return;}
+ window.__tcfapi('addEventListener',0,(data,success)=>{
+ if(!success||!data)return;
+ if(data.gdprApplies===true){b.hidden=false;s.textContent='Podés revisar o cambiar tus preferencias de publicidad.';s.dataset.gdpr='true';}
+ else if(data.gdprApplies===false){b.hidden=true;s.textContent='No se requiere este mensaje de consentimiento para tu visita.';s.dataset.gdpr='false';}
+ s.dataset.eventStatus=data.eventStatus||'';
+ });
+}});
+window.googlefc.callbackQueue.push({'CONSENT_DATA_READY':()=>{s.dataset.consentReady='true';}});
+})();
+</script></body></html>
