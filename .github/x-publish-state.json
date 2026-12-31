@@ -3676,6 +3676,36 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/racing/racing-acordo-su-primer-amistoso-de-2027-ante-gimnasia-de-mendoza/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/racing/racing-acordo-su-primer-amistoso-de-2027-ante-gimnasia-de-mendoza/",
+      "title": "RACING ACORDÓ SU PRIMER AMISTOSO DE 2027 ANTE GIMNASIA DE MENDOZA",
+      "articleDate": "2026-12-30T18:04:00.000Z",
+      "dueAt": "2026-12-31T16:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b36606ee2ea5b4836521801",
+      "createdAt": "2026-12-31T14:02:22.770Z"
+    },
+    "https://ranasports.com.ar/futbol/san-lorenzo-pide-dinero-en-efectivo-por-alexis-cuello-y-racing-ofrece-a-colombo/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/san-lorenzo-pide-dinero-en-efectivo-por-alexis-cuello-y-racing-ofrece-a-colombo/",
+      "title": "SAN LORENZO PIDE DINERO EN EFECTIVO POR ALEXIS CUELLO Y RACING OFRECE A COLOMBO",
+      "articleDate": "2026-12-30T17:46:00.000Z",
+      "dueAt": "2026-12-31T15:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b36606d2d966fc1e33764b7",
+      "createdAt": "2026-12-31T14:02:22.087Z"
+    },
+    "https://ranasports.com.ar/quilmes/quilmes-incorporo-al-arquero-lautaro-maldonado-para-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/quilmes/quilmes-incorporo-al-arquero-lautaro-maldonado-para-2027/",
+      "title": "QUILMES INCORPORÓ AL ARQUERO LAUTARO MALDONADO PARA 2027",
+      "articleDate": "2026-12-30T16:15:00.000Z",
+      "dueAt": "2026-12-31T15:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b36606d0ddb17bb3e73cdc7",
+      "createdAt": "2026-12-31T14:02:21.381Z"
+    },
     "https://ranasports.com.ar/natacion/ulises-saravia-gano-en-san-sebastian-con-record-argentino-de-100-metros-espalda/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/natacion/ulises-saravia-gano-en-san-sebastian-con-record-argentino-de-100-metros-espalda/",
@@ -3734,7 +3764,9 @@
       "dueAt": "2026-12-31T14:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b365197897ea2906610db6b",
-      "createdAt": "2026-12-31T12:59:03.417Z"
+      "createdAt": "2026-12-31T12:59:03.417Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138636347304812969",
+      "sentAt": "2026-12-31T14:00:14.016Z"
     },
     "https://ranasports.com.ar/futbol/el-dibu-martinez-cerro-el-ano-con-la-valla-invicta-en-la-goleada-del-chelsea/": {
       "account": "sports",
@@ -3744,7 +3776,9 @@
       "dueAt": "2026-12-31T13:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b365196e2ea5b48364ab40e",
-      "createdAt": "2026-12-31T12:59:03.045Z"
+      "createdAt": "2026-12-31T12:59:03.045Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138632595353088384",
+      "sentAt": "2026-12-31T13:45:19.413Z"
     },
     "https://ranasports.com.ar/boca/boca-tiene-un-acuerdo-contractual-con-matias-galarza-y-sigue-negociando-su-pase/": {
       "account": "sports",
@@ -3754,7 +3788,9 @@
       "dueAt": "2026-12-31T13:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b365196897ea2906610db26",
-      "createdAt": "2026-12-31T12:59:02.593Z"
+      "createdAt": "2026-12-31T12:59:02.593Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138628803303706981",
+      "sentAt": "2026-12-31T13:30:15.333Z"
     },
     "https://ranasports.com.ar/tenis/argentina-abre-la-united-cup-ante-belgica-con-etcheverry-y-sierra/": {
       "account": "sports",
@@ -3764,7 +3800,9 @@
       "dueAt": "2026-12-31T13:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b365196bb0f54f22ddd85d4",
-      "createdAt": "2026-12-31T12:59:02.287Z"
+      "createdAt": "2026-12-31T12:59:02.287Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138625069970526375",
+      "sentAt": "2026-12-31T13:15:25.237Z"
     },
     "https://ranasports.com.ar/futbol/racing-de-cordoba-incorporo-a-pedro-velurtas-a-prestamo-desde-boca/": {
       "account": "sports",
@@ -9627,30 +9665,6 @@
       "mode": "shareNow",
       "bufferPostId": "6ae9f97f5a8533248e6c9dcc",
       "createdAt": "2026-11-03T15:10:59.144Z"
-    },
-    "https://ranasports.com.ar/rugby/los-pumitas-7s-ganaron-el-bronce-en-dakar-2026-tras-golear-36-5-a-canada/": {
-      "account": "sports",
-      "title": "LOS PUMITAS 7S GANARON EL BRONCE EN DAKAR 2026 TRAS GOLEAR 36-5 A CANADÁ",
-      "dueAt": "2026-11-03T06:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae984453f84a453ac0b941d",
-      "createdAt": "2026-11-03T06:50:45.972Z"
-    },
-    "https://ranasports.com.ar/rugby/los-pumitas-7s-cayeron-24-12-ante-sudafrica-y-quedaron-en-la-pelea-por-el-bronce-en-dakar/": {
-      "account": "sports",
-      "title": "LOS PUMITAS 7S CAYERON 24-12 ANTE SUDÁFRICA Y QUEDARON EN LA PELEA POR EL BRONCE EN DAKAR",
-      "dueAt": "2026-11-03T00:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae91dc34e401f604e50b567",
-      "createdAt": "2026-11-02T23:33:23.452Z"
-    },
-    "https://ranasports.com.ar/voley-playa/frascaroli-y-garcia-curado-vencieron-a-dominicana-y-estan-en-cuartos-en-dakar-2026/": {
-      "account": "sports",
-      "title": "FRASCAROLI Y GARCÍA CURADO VENCIERON A DOMINICANA Y ESTÁN EN CUARTOS EN DAKAR 2026",
-      "dueAt": "2026-11-03T00:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6ae91dc2e697cf47b83f2375",
-      "createdAt": "2026-11-02T23:33:22.584Z"
     }
   },
   "nextAt": {
