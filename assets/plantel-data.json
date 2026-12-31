@@ -4701,7 +4701,7 @@
         },
         {
           "title": "Futsal masculino · Primera",
-          "description": "Nómina oficial de inicio de temporada (03/02/2026), con movimientos informados durante el año y bajas oficiales de diciembre. Los jugadores con salida confirmada se conservan identificados en rojo. No es el plantel definitivo para 2027.",
+          "description": "Nómina de 2026 con movimientos del año y ocho renovaciones oficiales del 30/12 para 2027. Las bajas confirmadas se conservan en rojo; no es todavía el plantel definitivo de 2027.",
           "people": [
             {
               "name": "Enzo Zorrilla",
@@ -4727,7 +4727,10 @@
             },
             {
               "name": "Alejandro Aunchayna",
-              "role": "Cierre"
+              "role": "Cierre",
+              "status": "Renovación confirmada · temporada 2027",
+              "statusSource": "https://x.com/futsalcai/status/2138367479642820881",
+              "note": "El club anunció la continuidad para 2027 el 30/12/2026."
             },
             {
               "name": "Facundo Bonari",
@@ -4739,11 +4742,17 @@
             },
             {
               "name": "Martín Giménez",
-              "role": "Cierre"
+              "role": "Cierre",
+              "status": "Renovación confirmada · temporada 2027",
+              "statusSource": "https://x.com/futsalcai/status/2138367479642820881",
+              "note": "El club anunció la continuidad para 2027 el 30/12/2026."
             },
             {
-              "name": "Renzo Feito",
-              "role": "Ala"
+              "name": "Renzo Feito Rothar",
+              "role": "Ala",
+              "status": "Renovación confirmada · temporada 2027",
+              "statusSource": "https://x.com/futsalcai/status/2138367479642820881",
+              "note": "El club anunció la continuidad para 2027 el 30/12/2026."
             },
             {
               "name": "Camilo García Barreto",
@@ -4759,11 +4768,17 @@
             },
             {
               "name": "Mateo Flores Iengo",
-              "role": "Ala"
+              "role": "Ala",
+              "status": "Renovación confirmada · temporada 2027",
+              "statusSource": "https://x.com/futsalcai/status/2138367479642820881",
+              "note": "El club anunció la continuidad para 2027 el 30/12/2026."
             },
             {
               "name": "Biagio Russo",
-              "role": "Ala"
+              "role": "Ala",
+              "status": "Renovación confirmada · temporada 2027",
+              "statusSource": "https://x.com/futsalcai/status/2138367479642820881",
+              "note": "El club anunció la continuidad para 2027 el 30/12/2026."
             },
             {
               "name": "Gonzalo Alarcón",
@@ -4775,7 +4790,10 @@
             },
             {
               "name": "Santino Paganini",
-              "role": "Ala"
+              "role": "Ala",
+              "status": "Renovación confirmada · temporada 2027",
+              "statusSource": "https://x.com/futsalcai/status/2138367479642820881",
+              "note": "El club anunció la continuidad para 2027 el 30/12/2026."
             },
             {
               "name": "Oscar Fernández",
@@ -4797,7 +4815,10 @@
             },
             {
               "name": "Nicolás Martínez",
-              "role": "Pívot"
+              "role": "Pívot",
+              "status": "Renovación confirmada · temporada 2027",
+              "statusSource": "https://x.com/futsalcai/status/2138367479642820881",
+              "note": "El club anunció la continuidad para 2027 el 30/12/2026."
             },
             {
               "name": "Luciano Gallardo",
@@ -4805,8 +4826,10 @@
             },
             {
               "name": "Tomás Pescio",
-              "status": "Incorporado durante 2026",
-              "note": "Participación en crónica oficial de noviembre."
+              "status": "Renovación confirmada · temporada 2027",
+              "note": "El club anunció la continuidad para 2027 el 30/12/2026.",
+              "statusSource": "https://x.com/futsalcai/status/2138367479642820881",
+              "role": "Pívot"
             }
           ],
           "staffRefs": [
@@ -4837,6 +4860,10 @@
             {
               "label": "Oscar Fernández · salida oficial 22/12/2026",
               "url": "https://x.com/futsalcai/status/2135436811950342149"
+            },
+            {
+              "label": "Ocho renovaciones oficiales · 30/12/2026",
+              "url": "https://x.com/futsalcai/status/2138367479642820881"
             }
           ]
         },
