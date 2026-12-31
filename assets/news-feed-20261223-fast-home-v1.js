@@ -788,9 +788,11 @@
    let s=item.featured?90:0;
    if(/\b(murio|fallecio|grave|desaparecid[oa]|sin vida)\b/.test(title))s+=240;
    if(/\b(campeon|ascendio|clasifico|gano|vencio|derroto|se consagro|clasificacion|descendio)\b/.test(title))s+=180;
-   if(/\b(oficial|oficializo|firmo|renovo|confirmo|acordo|asumio|presento|aprob[oó]|anuncio|auditoria|inhibicion)\b/.test(title))s+=110;
+   if(/\b(oficial|oficializo|firmo|renovo|confirmo|acordo|asumio|asuncion|presento|aprob[oó]|anuncio|auditoria|inhibicion)\b/.test(title))s+=110;
    if(/\b(interes|apunta|sondeo|busca|buscan|evalua|conversaciones|negociacion|encaminad[oa]|pretende|ofrecid[oa]|prioridad|rumor)\b/.test(title))s-=30;
-   if(/\b(inferiores|reserva|futsal|senior|juveniles|entrenamiento|entrenamientos)\b/.test(title))s-=22;
+   if(/\b(icardi|messi|seleccion argentina)\b/.test(title))s+=85;
+   if(/\b(boca|river|racing|san lorenzo)\b/.test(title))s+=35;
+   if(/\b(inferiores|reserva|futsal|senior|juveniles|entrenamiento|entrenamientos)\b/.test(title))s-=100;
    return s;
   };
   for(const item of news){
