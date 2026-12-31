@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-31T03:53:26.231Z",
+  "updatedAt": "2026-12-31T12:17:07.208Z",
   "trends": [
     {
-      "query": "new year's eve",
-      "startedAt": "2026-12-31T03:30:00.000Z",
+      "query": "río de la plata",
+      "startedAt": "2026-12-31T11:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "kevin feige",
-      "startedAt": "2026-12-31T02:30:00.000Z",
+      "query": "planeta gigante",
+      "startedAt": "2026-12-31T11:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "valentín yankelevich",
-      "startedAt": "2026-12-31T02:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "warriors - rockets",
-      "startedAt": "2026-12-31T02:10:00.000Z",
+      "query": "peter walker actor",
+      "startedAt": "2026-12-31T10:50:00.000Z",
       "volume": 1000
     },
     {
-      "query": "jazz - knicks",
-      "startedAt": "2026-12-31T02:10:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "suns - 76ers",
-      "startedAt": "2026-12-31T01:50:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "maru botana",
-      "startedAt": "2026-12-31T01:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "lotería de santa fe",
-      "startedAt": "2026-12-31T01:30:00.000Z",
-      "volume": 2000
-    },
-    {
-      "query": "loteria de cordoba",
-      "startedAt": "2026-12-31T01:30:00.000Z",
+      "query": "periodismo deportivo",
+      "startedAt": "2026-12-31T10:50:00.000Z",
       "volume": 100
     },
     {
-      "query": "mls",
-      "startedAt": "2026-12-31T01:30:00.000Z",
+      "query": "loto plus",
+      "startedAt": "2026-12-31T10:20:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "vélez",
+      "startedAt": "2026-12-31T09:30:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "unión tranviarios automotor",
+      "startedAt": "2026-12-31T09:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "icardi",
+      "startedAt": "2026-12-31T08:50:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "ruleta",
+      "startedAt": "2026-12-31T06:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "warriors",
+      "startedAt": "2026-12-31T05:30:00.000Z",
       "volume": 100
     }
   ]
