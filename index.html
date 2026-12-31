@@ -218,6 +218,14 @@
  :is(#rrPlantel,#rrMarketWatch) .rrpl-photo-viewer a{display:inline-block;margin-top:10px;color:var(--text);font-size:12px;text-decoration:underline}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-portrait:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}\n :is(#rrPlantel,#rrMarketWatch) .rrpl-person .rrpl-portrait+.rrpl-number{min-width:22px;padding:5px 3px}\n :is(#rrPlantel,#rrMarketWatch) .rrpl-ident{flex:1;min-width:0}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-name{font-size:13px;line-height:1.4;font-weight:800;overflow-wrap:anywhere}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-injury{margin:6px 0 3px;padding:8px 9px;border:1px solid #ba1738;border-radius:8px;background:rgba(186,23,56,.07);font-size:11px;line-height:1.45;overflow-wrap:anywhere}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-injury-title{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:900;letter-spacing:.025em;color:var(--text)}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-injury-cross{display:inline-grid;place-items:center;box-sizing:border-box;width:22px;height:22px;flex:none;border-radius:5px;background:#bd1435;color:#fff;font-size:17px;line-height:1;font-weight:900}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-injury-detail{display:block;margin:3px 0;color:var(--text)}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-injury-detail strong{font-weight:800}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-injury-source{font-size:10px;color:var(--muted);margin-top:4px}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-injury-source a{color:var(--muted);text-decoration:underline}
+
  #rrPlantel .rrpl-preseason{display:inline-flex;align-items:center;width:max-content;max-width:100%;margin:3px 0 2px;padding:3px 7px;border:1px solid #82b7df;border-radius:4px;background:#153d5c;color:#fff!important;font-weight:800;font-size:10px;letter-spacing:.025em;line-height:1.25;text-decoration:none;vertical-align:top}
  #rrPlantel a.rrpl-preseason:hover,#rrPlantel a.rrpl-preseason:focus-visible{text-decoration:underline;outline:2px solid #82b7df;outline-offset:2px}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-role,:is(#rrPlantel,#rrMarketWatch) .rrpl-note{display:block;color:var(--muted);font-size:11px;line-height:1.4;margin-top:2px;overflow-wrap:anywhere}
@@ -281,6 +289,7 @@
  add(intro,'span','eyebrow','RANAROJO · PRIMERA');
  const title=add(intro,'h2',null,'PLANTEL');title.id='rrpl-title';
  const update=add(intro,'p',null,'');
+ add(intro,'p','rrpl-injury-legend','La cruz indica una lesión vigente con información pública verificada. El plazo de recuperación se informa solo cuando está disponible.');
  const searchForm=add(intro,'div','rrpl-search');searchForm.setAttribute('role','search');searchForm.setAttribute('aria-label','Buscar integrantes del club');
  const searchInput=add(searchForm,'input','rrpl-search-input');searchInput.type='search';searchInput.placeholder='Buscar integrante por nombre o apellido…';searchInput.setAttribute('aria-label','Buscar integrante por nombre o apellido');searchInput.autocomplete='off';searchInput.setAttribute('enterkeyhint','search');searchInput.disabled=true;
  const searchClear=add(searchForm,'button','rrpl-search-clear','Limpiar');searchClear.type='button';searchClear.hidden=true;searchClear.setAttribute('aria-label','Limpiar búsqueda de integrantes');
@@ -368,6 +377,21 @@
    const src=sourceURL(m.source);if(src){const a=add(detail,'a',null,m.sourceLabel||'Fuente');a.href=src;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label','Fuente del valor de '+person.name);}else detail.append(document.createTextNode(m.sourceLabel||'Fuente no informada'));
   }else{const detail=add(market,'small',null,'Valor de mercado: sin estimación pública');const checked=person.marketValueChecked,src=sourceURL(checked?.source);if(src){detail.append(document.createTextNode(' · Consultado '+formatMarketDate(checked.date)+' · '));const a=add(detail,'a',null,checked.sourceLabel||'Fuente');a.href=src;a.target='_blank';a.rel='noopener noreferrer';}}
  }
+ // injury: {active:true,diagnosis,since:"YYYY-MM-DD",circumstances,estimatedRecovery,source,updated}.
+ // Registrar una lesión solo con fuente pública verificable; no inferir diagnósticos ni plazos.
+ // Cuando se confirma el alta o regreso pleno, quitar injury o poner active:false.
+ function renderInjury(ident,person){
+  const injury=person.injury,url=sourceURL(injury?.source);
+  if(person.externalTarget||injury?.active!==true||!url)return;
+  const clean=v=>typeof v==='string'&&v.trim()?v.trim():'No informado';
+  const box=add(ident,'div','rrpl-injury');box.setAttribute('aria-label','Lesión de '+(person.name||'jugador'));
+  const top=add(box,'div','rrpl-injury-title'),cross=add(top,'span','rrpl-injury-cross','✚');cross.setAttribute('aria-hidden','true');add(top,'span',null,'LESIONADO');
+  const date=typeof injury.since==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(injury.since)?injury.since.split('-').reverse().join('/'):clean(injury.since);
+  for(const [label,value] of [['Lesión',clean(injury.diagnosis)],['Desde',date],['Cómo ocurrió',clean(injury.circumstances)],['Recuperación estimada',clean(injury.estimatedRecovery)]]){
+   const line=add(box,'div','rrpl-injury-detail');add(line,'strong',null,label+': ');line.append(document.createTextNode(value));
+  }
+  const foot=add(box,'div','rrpl-injury-source');if(injury.updated)foot.append(document.createTextNode('Actualizado '+formatMarketDate(injury.updated)+' · '));const link=add(foot,'a',null,'Fuente de la información médica');link.href=url;link.target='_blank';link.rel='noopener noreferrer';
+ }
  function renderPeople(box,people){
     const ul=add(box,'ul','rrpl-people');
     for(const person of people||[]){
@@ -388,6 +412,7 @@
      }
      const ident=add(li,'div','rrpl-ident');
      add(ident,'div','rrpl-name',person.name||'Pendiente de confirmación');
+     renderInjury(ident,person);
      if(person.preseason?.active===true){const url=sourceURL(person.preseason.source);const badge=add(ident,url?'a':'span','rrpl-preseason','PRETEMPORADA');badge.title='Nómina informada el 29/12/2026; no implica incorporación definitiva a Primera.';if(url){badge.href=url;badge.target='_blank';badge.rel='noopener noreferrer';badge.setAttribute('aria-label','PRETEMPORADA: '+person.name+' — fuente de la nómina del 29/12/2026');}}
      if(person.role)add(ident,'span','rrpl-role',person.role);
      if(person.loanClub){
@@ -636,7 +661,7 @@
   const status=add(contents,'p','rrpl-loading','Cargando los listados…');
   status.setAttribute('role','status');
   try{
-   const r=await fetch('/assets/plantel-data.json?v=20261229-pretemporada',{cache:'no-store'});
+   const r=await fetch('/assets/plantel-data.json?v=20261231-lesiones-v1',{cache:'no-store'});
    if(!r.ok)throw new Error(String(r.status));
    render(await r.json());loaded=true;
   }catch{
