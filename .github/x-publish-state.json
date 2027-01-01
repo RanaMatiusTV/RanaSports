@@ -9,7 +9,9 @@
       "dueAt": "2027-01-01T16:38:07.833Z",
       "mode": "shareNow",
       "bufferPostId": "6b37d66f392b2fb2d3c92106",
-      "createdAt": "2027-01-01T16:38:08.956Z"
+      "createdAt": "2027-01-01T16:38:08.956Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139038472719524030",
+      "sentAt": "2027-01-01T16:38:08.119Z"
     },
     "https://ranasports.com.ar/futbol/independiente-cumple-122-anos-por-que-el-rojo-tiene-dos-fechas-historicas/": {
       "account": "main",
@@ -3878,6 +3880,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/el-primer-gol-de-2027-llego-en-japon-y-el-primero-masculino-en-nueva-zelanda/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/el-primer-gol-de-2027-llego-en-japon-y-el-primero-masculino-en-nueva-zelanda/",
+      "title": "EL PRIMER GOL DE 2027 LLEGÓ EN JAPÓN Y EL PRIMERO MASCULINO EN NUEVA ZELANDA",
+      "articleDate": "2027-01-01T15:45:00.000Z",
+      "dueAt": "2027-01-01T18:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37da41bb0f54f22d87c1ef",
+      "createdAt": "2027-01-01T16:54:25.926Z"
+    },
     "https://ranasports.com.ar/estudiantes-de-caseros/ian-vera-dejo-estudiantes-de-caseros-y-continuara-en-rentistas/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/estudiantes-de-caseros/ian-vera-dejo-estudiantes-de-caseros-y-continuara-en-rentistas/",
@@ -3966,7 +3978,9 @@
       "dueAt": "2027-01-01T16:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37d67185d68a419c4abe24",
-      "createdAt": "2027-01-01T16:38:09.191Z"
+      "createdAt": "2027-01-01T16:38:09.191Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139038995140968628",
+      "sentAt": "2027-01-01T16:40:12.765Z"
     },
     "https://ranasports.com.ar/rugby/facundo-isa-renovo-con-pau-hasta-2029-y-extendio-su-etapa-en-el-rugby-frances/": {
       "account": "sports",
@@ -9965,14 +9979,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6aed3b6d07f945cca936dc18",
       "createdAt": "2026-11-06T02:29:01.868Z"
-    },
-    "https://ranasports.com.ar/futbol/la-lpf-presento-el-trofeo-el-parche-y-la-logistica-para-coronar-al-campeon/": {
-      "account": "sports",
-      "title": "LA LPF PRESENTÓ EL TROFEO, EL PARCHE Y LA LOGÍSTICA PARA CORONAR AL CAMPEÓN",
-      "dueAt": "2026-11-06T03:00:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aed3b6c86fe9b837969790f",
-      "createdAt": "2026-11-06T02:29:00.513Z"
     }
   },
   "nextAt": {
