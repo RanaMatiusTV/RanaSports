@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2027-01-01T01:23:15.366Z",
+  "updatedAt": "2027-01-01T08:54:50.853Z",
   "trends": [
     {
-      "query": "thunder - heat",
-      "startedAt": "2027-01-01T01:00:00.000Z",
+      "query": "a",
+      "startedAt": "2027-01-01T06:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "neuquén",
-      "startedAt": "2027-01-01T01:00:00.000Z",
+      "query": "lewis hamilton",
+      "startedAt": "2027-01-01T06:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "pelicans - lakers",
-      "startedAt": "2027-01-01T00:10:00.000Z",
+      "query": "sebastian",
+      "startedAt": "2027-01-01T04:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "quinta presidencial de olivos",
+      "startedAt": "2027-01-01T03:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "coppola",
+      "startedAt": "2027-01-01T03:50:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "new year's day",
+      "startedAt": "2027-01-01T03:30:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "muñecos en la plata",
+      "startedAt": "2027-01-01T03:30:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "inflación",
+      "startedAt": "2027-01-01T03:20:00.000Z",
       "volume": 500
     },
     {
-      "query": "enzo fernández",
-      "startedAt": "2027-01-01T00:10:00.000Z",
+      "query": "la popu",
+      "startedAt": "2027-01-01T03:20:00.000Z",
       "volume": 100
     },
     {
-      "query": "fuego",
-      "startedAt": "2027-01-01T00:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "río paraná",
-      "startedAt": "2026-12-31T23:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "marcelo tinelli",
-      "startedAt": "2026-12-31T23:50:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "tom hanks",
-      "startedAt": "2026-12-31T23:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "thor",
-      "startedAt": "2026-12-31T23:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "balneario",
-      "startedAt": "2026-12-31T23:20:00.000Z",
-      "volume": 200
+      "query": "2027",
+      "startedAt": "2027-01-01T03:10:00.000Z",
+      "volume": 2000
     }
   ]
 }
