@@ -1,57 +1,57 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2027-01-01T08:54:50.853Z",
+  "updatedAt": "2027-01-01T17:22:05.046Z",
   "trends": [
     {
-      "query": "a",
-      "startedAt": "2027-01-01T06:40:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "lewis hamilton",
-      "startedAt": "2027-01-01T06:20:00.000Z",
+      "query": "manchester united football club",
+      "startedAt": "2027-01-01T17:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "sebastian",
-      "startedAt": "2027-01-01T04:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "quinta presidencial de olivos",
-      "startedAt": "2027-01-01T03:50:00.000Z",
+      "query": "arthur sales",
+      "startedAt": "2027-01-01T16:40:00.000Z",
       "volume": 200
     },
     {
-      "query": "coppola",
-      "startedAt": "2027-01-01T03:50:00.000Z",
+      "query": "jubilaciones",
+      "startedAt": "2027-01-01T16:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "new year's day",
-      "startedAt": "2027-01-01T03:30:00.000Z",
-      "volume": 1000
+      "query": "comisario",
+      "startedAt": "2027-01-01T16:20:00.000Z",
+      "volume": 100
     },
     {
-      "query": "muñecos en la plata",
-      "startedAt": "2027-01-01T03:30:00.000Z",
+      "query": "kiefer sutherland",
+      "startedAt": "2027-01-01T16:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "al-nassr - al hilal",
+      "startedAt": "2027-01-01T15:50:00.000Z",
+      "volume": 5000
+    },
+    {
+      "query": "benjamín vicuña",
+      "startedAt": "2027-01-01T15:20:00.000Z",
       "volume": 200
     },
     {
-      "query": "inflación",
-      "startedAt": "2027-01-01T03:20:00.000Z",
+      "query": "aerolínea",
+      "startedAt": "2027-01-01T15:20:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "salario",
+      "startedAt": "2027-01-01T15:20:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "bristol city - west ham",
+      "startedAt": "2027-01-01T15:10:00.000Z",
       "volume": 500
-    },
-    {
-      "query": "la popu",
-      "startedAt": "2027-01-01T03:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "2027",
-      "startedAt": "2027-01-01T03:10:00.000Z",
-      "volume": 2000
     }
   ]
 }
