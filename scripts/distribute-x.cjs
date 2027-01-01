@@ -316,41 +316,98 @@ async function validateImage(url) {
 
 function gqlString(value) { return JSON.stringify(String(value)); }
 
+// One read snapshot per run: verify the same three handles, delivery links and
+// recent errors without repeating a separate API request for each channel.
+let activeBufferState = null;
+let rateLimitUntil = 0;
+function parseRateLimits(header) {
+  return String(header || '').split(/,\s*(?=")/).map(value => ({
+    window: value.match(/"([^"]+)"/)?.[1],
+    remaining: Number(value.match(/\br=(\d+)/)?.[1]),
+    seconds: Number(value.match(/\bt=(\d+)/)?.[1])
+  })).filter(p => p.window && Number.isFinite(p.remaining) && Number.isFinite(p.seconds));
+}
+function rememberRateLimit(until) {
+  if (!Number.isFinite(until) || until <= Date.now()) return;
+  rateLimitUntil = Math.max(rateLimitUntil, until);
+  if (activeBufferState) {
+    activeBufferState.buffer ||= {};
+    activeBufferState.buffer.rateLimitUntil = new Date(rateLimitUntil).toISOString();
+    writeState(activeBufferState);
+  }
+}
 async function bufferRequest(apiKey, query) {
+  if (rateLimitUntil > Date.now()) throw new Error('Buffer rate limit: espera hasta ' + new Date(rateLimitUntil).toISOString());
   const response = await fetch(BUFFER_API, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${apiKey}` },
     body: JSON.stringify({ query })
   });
   const data = await response.json().catch(() => ({}));
+  const limits = parseRateLimits(response.headers.get('ratelimit'));
+  if (limits.length) console.log('BUFFER_QUOTA '+JSON.stringify(limits));
+  for (const p of limits) if (p.remaining===0) rememberRateLimit(Date.now()+Math.max(1,p.seconds)*1000);
+  if (response.status===429 || data.errors?.some(e=>e.extensions?.code==='RATE_LIMIT_EXCEEDED')) {
+    const wait=Number(response.headers.get('retry-after'));
+    if (Number.isFinite(wait)&&wait>0) rememberRateLimit(Date.now()+wait*1000);
+    if (rateLimitUntil<=Date.now()) rememberRateLimit(Date.now()+60*60000);
+    throw new Error('Buffer rate limit: espera hasta '+new Date(rateLimitUntil).toISOString());
+  }
   if (!response.ok || data.errors?.length) throw new Error(data.errors?.[0]?.message || `Buffer HTTP ${response.status}`);
   return data.data;
 }
-
-async function discoverChannels(apiKey, state) {
+function validateChannels(channels,state) {
+  if (!Array.isArray(channels)) throw new Error('Buffer no devolvió canales');
+  const twitter=channels.filter(ch=>normalize(ch.service)==='twitter');
+  const match=handle=>twitter.find(ch=>[ch.name,ch.displayName].some(v=>normalize(v).replace(/^@/,'')===normalize(handle)));
+  const main=match(MAIN_HANDLE), f1=match(F1_HANDLE), sports=match('RanaSportsAR');
+  if (!main?.id || !f1?.id || !sports?.id || new Set([main.id,f1.id,sports.id]).size!==3)
+    throw new Error('Falta un canal de X conectado a Buffer o hay IDs duplicados');
+  state.buffer.mainChannelId=main.id;
+  state.buffer.f1ChannelId=f1.id;
+  state.buffer.sportsChannelId=sports.id;
+}
+async function discoverChannels(apiKey,state) {
   state.buffer ||= {};
-  // Always rediscover X channels to validate handles.
-
-  const orgData = await bufferRequest(apiKey, `query GetOrganizations { account { organizations { id name } } }`);
-  const org = orgData?.account?.organizations?.[0];
+  const data=await bufferRequest(apiKey,'query GetOrganizations { account { organizations { id name } } }');
+  const org=data?.account?.organizations?.[0];
   if (!org?.id) throw new Error('Buffer no devolvió una organización');
-  state.buffer.organizationId = org.id;
-
-  const channelData = await bufferRequest(apiKey, `query GetChannels { channels(input:{organizationId:${gqlString(org.id)}}){ id name displayName service } }`);
-  const channels = channelData?.channels || [];
-  const twitter = channels.filter(ch => normalize(ch.service) === 'twitter');
-  const matches = (ch, handle) => {
-    const needle = normalize(handle);
-    return [ch.name, ch.displayName].some(v => normalize(v).replace(/^@/, '') === needle);
-  };
-  state.buffer.mainChannelId=null;state.buffer.f1ChannelId=null;state.buffer.sportsChannelId=null;
-  const main = twitter.find(ch => matches(ch, MAIN_HANDLE));
-  const f1 = twitter.find(ch => matches(ch, F1_HANDLE));
-  if (main) state.buffer.mainChannelId = main.id;
-  if (f1) state.buffer.f1ChannelId = f1.id;
-  const sports = twitter.find(ch => matches(ch, 'RanaSportsAR'));
-  if (sports) state.buffer.sportsChannelId = sports.id;
-  if (!main || !f1 || !sports) throw new Error('Falta un canal de X conectado a Buffer. Encontrados: '+twitter.map(ch=>ch.displayName || ch.name).join(', '));
+  state.buffer.organizationId=org.id;
+  const result=await bufferRequest(apiKey,`query GetChannels { channels(input:{organizationId:${gqlString(org.id)}}){ id name displayName service } }`);
+  validateChannels(result?.channels,state);
+}
+async function readBufferSnapshot(apiKey,state,retry=false) {
+  state.buffer ||= {};
+  const b=state.buffer;
+  if (!b.organizationId || !b.mainChannelId || !b.f1ChannelId || !b.sportsChannelId)
+    await discoverChannels(apiKey,state);
+  const org=b.organizationId;
+  const original={main:b.mainChannelId,f1:b.f1ChannelId,sports:b.sportsChannelId};
+  const fields=[];
+  for(const [account,id] of Object.entries(original)) {
+    for(const kind of ['sent','error']) {
+      const node=kind==='sent'?'id externalLink status sentAt dueAt channelId':'id status dueAt';
+      fields.push(`${kind}_${account}: posts(first:100,input:{organizationId:${gqlString(org)},filter:{status:[${kind}],channelIds:[${gqlString(id)}]},sort:[{field:dueAt,direction:desc}]}){edges{node{${node}}}}`);
+    }
+  }
+  const data=await bufferRequest(apiKey,`query BufferSnapshot {
+    account { organizations { id name } }
+    channels(input:{organizationId:${gqlString(org)}}){id name displayName service}
+    ${fields.join('\n')}
+  }`);
+  if (data?.account?.organizations?.[0]?.id!==org) {
+    if(retry) throw new Error('Buffer cambió de organización; no se publica');
+    await discoverChannels(apiKey,state);
+    return readBufferSnapshot(apiKey,state,true);
+  }
+  validateChannels(data?.channels,state);
+  if(Object.entries(original).some(([account,id])=>state.buffer[account+'ChannelId']!==id)){
+    if(retry) throw new Error('Buffer cambió de canal; no se publica');
+    return readBufferSnapshot(apiKey,state,true);
+  }
+  for(const account of Object.keys(original)) for(const kind of ['sent','error'])
+    if(!Array.isArray(data[kind+'_'+account]?.edges)) throw new Error('Snapshot de Buffer incompleto: '+kind+' '+account);
+  return data;
 }
 
 async function createBufferPost(apiKey, channelId, text, image, dueAt, sendNow = false) {
@@ -375,47 +432,24 @@ async function createBufferPost(apiKey, channelId, text, image, dueAt, sendNow =
   return result.post;
 }
 
-async function refreshPublishedLinks(apiKey, state) {
-  const organizationId = state.buffer?.organizationId;
-  const channelIds = [state.buffer?.mainChannelId, state.buffer?.f1ChannelId, state.buffer?.sportsChannelId].filter(Boolean);
-  if (!organizationId || !channelIds.length) return 0;
-
-  const byId = new Map();
-  for (const channelId of channelIds) {
-    const query = `query SentPosts {
-      posts(
-        first:100,
-        input:{
-          organizationId:${gqlString(organizationId)},
-          filter:{status:[sent],channelIds:[${gqlString(channelId)}]},
-          sort:[{field:dueAt,direction:desc}]
-        }
-      ) {
-        edges { node { id externalLink status sentAt dueAt channelId } }
-      }
-    }`;
-    try {
-      const data = await bufferRequest(apiKey, query);
-      for (const edge of data?.posts?.edges || []) {
-        const post = edge?.node;
-        if (post?.id) byId.set(post.id, post);
-      }
-    } catch (error) {
-      console.error(`ERROR Buffer al recuperar enlaces publicados (${channelId}): ${error.message}`);
+async function refreshPublishedLinks(state,snapshot) {
+  const byId=new Map();
+  for(const account of ['main','f1','sports'])
+    for(const edge of snapshot['sent_'+account].edges) {
+      const post=edge?.node;
+      if(post?.id) byId.set(post.id,post);
     }
-  }
-
-  let updated = 0;
-  for (const entry of Object.values(state.processed || {})) {
-    const post = byId.get(entry.bufferPostId);
-    if (!post?.externalLink) continue;
-    if (entry.externalLink !== post.externalLink || entry.sentAt !== post.sentAt) {
-      entry.externalLink = post.externalLink;
-      if (post.sentAt) entry.sentAt = post.sentAt;
+  let updated=0;
+  for(const entry of Object.values(state.processed||{})) {
+    const post=byId.get(entry.bufferPostId);
+    if(!post?.externalLink)continue;
+    if(entry.externalLink!==post.externalLink||entry.sentAt!==post.sentAt) {
+      entry.externalLink=post.externalLink;
+      if(post.sentAt)entry.sentAt=post.sentAt;
       updated++;
     }
   }
-  if (updated) console.log(`Enlaces públicos de X recuperados desde Buffer: ${updated}`);
+  if(updated)console.log('Enlaces públicos de X recuperados desde Buffer: '+updated);
   return updated;
 }
 
@@ -624,29 +658,19 @@ async function compactSportsQueue(apiKey,state,cfg,now,errors){
 function sameDayPublishedCount(state,account,day) {
  return Object.values(state.processed||{}).filter(e=>e.account===account && localParts(Date.parse(e.dueAt||e.createdAt||0)).day===day && e.bufferPostId).length;
 }
-async function recentBufferErrors(apiKey,state,activation){
- const org=state.buffer.organizationId;
- const result=new Set();
- // A failed Buffer post must never permanently disable X distribution.
- // Honor recent posting failures for six hours, then automatically retry once.
- const now=Date.now();
- const since=Math.max(activation,now-6*3600000);
- for(const [account,field] of [['main','mainChannelId'],['f1','f1ChannelId'],['sports','sportsChannelId']]){
-  const ch=state.buffer[field];if(!ch)continue;
-  try {
-   const query='query ErrorCheck {posts(first:100,input:{organizationId:'+gqlString(org)+',filter:{status:[error],channelIds:['+gqlString(ch)+']},sort:[{field:dueAt,direction:desc}]}){edges{node{id status dueAt}}}}';
-   const x=await bufferRequest(apiKey,query);
-   const recent=(x?.posts?.edges||[]).filter(e=>{
-     const due=Date.parse(e?.node?.dueAt||0);
-     return Number.isFinite(due) && due>=since && due<=now+3600000;
-   });
-   if(recent.length){
-     result.add(account);
-     console.warn('BUFFER_RECENT_ERROR_COOLDOWN '+account+' count='+recent.length+' until='+new Date(since+12*3600000).toISOString());
-   }
-  }catch(e){throw Error('No pude comprobar errores de Buffer para '+account+': '+e.message);}
- }
- return result;
+async function recentBufferErrors(snapshot,activation) {
+  const result=new Set(),now=Date.now(),since=Math.max(activation,now-6*3600000);
+  for(const account of ['main','f1','sports']) {
+    const recent=snapshot['error_'+account].edges.filter(e=>{
+      const due=Date.parse(e?.node?.dueAt||0);
+      return Number.isFinite(due)&&due>=since&&due<=now+3600000;
+    });
+    if(recent.length){
+      result.add(account);
+      console.warn('BUFFER_RECENT_ERROR_COOLDOWN '+account+' count='+recent.length+' until='+new Date(since+12*3600000).toISOString());
+    }
+  }
+  return result;
 }
 
 async function main() {
@@ -661,12 +685,19 @@ async function main() {
  state.processed||={};state.buffer||={};
  const now=Date.now(),activation=Date.parse(cfg.activationAt);
  const news=readNews(fs.readFileSync(NEWS_PATH,'utf8'));
- await discoverChannels(key,state);
- await refreshPublishedLinks(key,state);
+ activeBufferState=state;
+ rateLimitUntil=Date.parse(state.buffer.rateLimitUntil||'')||0;
+ if(rateLimitUntil>now){
+  console.log('BUFFER_RATE_WAIT '+new Date(rateLimitUntil).toISOString()+'; cola intacta');
+  return;
+ }
+ const snapshot=await readBufferSnapshot(key,state);
+ await refreshPublishedLinks(state,snapshot);
  writeState(state);
+ if(rateLimitUntil>Date.now()){console.log('BUFFER_RATE_WAIT '+new Date(rateLimitUntil).toISOString()+'; cola intacta');return;}
  await reformatQueuedPosts(key,state,news,now);
  await promoteQueuedBreaking(key,state,cfg,now);
- // Verify exact handles before any write. DiscoverChannels must always refresh on start.
+ // The single snapshot already verified the exact handles before any write.
  const ids={main:state.buffer.mainChannelId,f1:state.buffer.f1ChannelId,sports:state.buffer.sportsChannelId};
  if(Object.values(ids).some(x=>!x) || new Set(Object.values(ids)).size!==3)throw Error('Buffer no confirmó tres canales X diferentes');
  // Preserve all prior links and deduplication state.
@@ -697,12 +728,13 @@ async function main() {
   return 0;
  };
  candidates.sort((a,b)=>a.account!=='sports' && b.account!=='sports' ? a.item.date-b.item.date : a.account!=='sports' ? -1 : b.account!=='sports' ? 1 : freshPriority(b)-freshPriority(a) || (cfg.accounts.sports.backlogFrom ? a.item.date-b.item.date : b.item.date-a.item.date) || b.score-a.score);
- const errors=await recentBufferErrors(key,state,activation);
+ const errors=await recentBufferErrors(snapshot,activation);
  state.lockedUntil ||= {};
  await compactSportsQueue(key,state,cfg,now,errors);
  const scheduled={main:0,f1:0,sports:0};
  const failed=new Set();
  for (const x of candidates) {
+  if(rateLimitUntil>Date.now())break;
   const account=x.account,pol=cfg.accounts[account];
   // Respect the existing shareNow policy (including the existing sports exception).
   const sendNow=(pol.publishImmediately===true || (cfg.safety.shareNow===true||account==='sports') && isBreakingNews(x.item)) && canShareNow(state,account,now,pol);
@@ -743,10 +775,10 @@ async function main() {
    state.processed[x.stateKey]={account,formattedFor:portalArticleURL(x.item,account,x.url),title:x.item.title,articleDate:new Date(x.item.date).toISOString(),dueAt:post.dueAt||new Date(slot).toISOString(),mode:sendNow?'shareNow':'customScheduled',bufferPostId:post.id,createdAt:new Date().toISOString()};
    console.log((sendNow?'SHARE_NOW ':'QUEUED ')+account+' '+x.item.title);
    scheduled[account]++;writeState(state);
-  }catch(err){ console.error('HALT '+account+' '+err.message);failed.add(account);state.lockedUntil[account]=new Date(now+(pol.backlogFrom && !/rate.?limit|429|quota|daily limit/i.test(err.message)?15*60000:12*3600000)).toISOString();writeState(state); }
+  }catch(err){ if(rateLimitUntil>Date.now()){console.warn('BUFFER_RATE_WAIT '+new Date(rateLimitUntil).toISOString()+'; cola intacta');writeState(state);break;}console.error('HALT '+account+' '+err.message);failed.add(account);state.lockedUntil[account]=new Date(now+(pol.backlogFrom && !/rate.?limit|429|quota|daily limit/i.test(err.message)?15*60000:12*3600000)).toISOString();writeState(state); }
  }
  const fullPending=candidates.filter(x=>cfg.accounts[x.account]?.backlogFrom && !state.processed[x.stateKey]?.bufferPostId);
  console.log(JSON.stringify({scheduled,failed:[...failed],previousBufferErrors:[...errors],candidates:candidates.length,fullPending:fullPending.map(x=>({account:x.account,title:x.item.title,ageHours:+((now-x.item.date)/3600000).toFixed(2)})),channels:ids}));
  if(failed.size)process.exitCode=1;
 }
-main().catch(e=>{console.error(e);process.exitCode=1});
+main().catch(e=>{if(rateLimitUntil>Date.now()){console.warn('BUFFER_RATE_WAIT '+new Date(rateLimitUntil).toISOString()+'; cola intacta');return;}console.error(e);process.exitCode=1});
