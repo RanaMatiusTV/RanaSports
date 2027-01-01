@@ -10044,7 +10044,9 @@
     "mainChannelId": "6aa4297acd8b9c702c4e8145",
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
-    "sportsChannelId": "6acd4182778b240e2fec3d2b"
+    "sportsChannelId": "6acd4182778b240e2fec3d2b",
+    "lastSnapshotAt": "2027-01-01T18:48:15.024Z",
+    "lastNewsSignature": "42983faee287af2321daf73d3158b8ab3a0c971c2fc831178ddce0da993bf5c0"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
