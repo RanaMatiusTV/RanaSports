@@ -1,6 +1,26 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/colapinto-cerro-el-ano-con-una-salida-en-bicicleta-junto-a-tomas-contte/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/colapinto-cerro-el-ano-con-una-salida-en-bicicleta-junto-a-tomas-contte/",
+      "title": "COLAPINTO CERRÓ EL AÑO CON UNA SALIDA EN BICICLETA JUNTO A TOMÁS CONTTE",
+      "articleDate": "2026-12-31T16:18:00.000Z",
+      "dueAt": "2027-01-01T13:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37aaadbb0f54f22d70b1d0",
+      "createdAt": "2027-01-01T13:31:25.416Z"
+    },
+    "https://ranasports.com.ar/f1/alpine-despidio-2026-con-un-video-de-colapinto-y-gasly/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/alpine-despidio-2026-con-un-video-de-colapinto-y-gasly/",
+      "title": "ALPINE DESPIDIÓ 2026 CON UN VIDEO DE COLAPINTO Y GASLY",
+      "articleDate": "2026-12-31T12:03:00.000Z",
+      "dueAt": "2027-01-01T13:31:23.910Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b37aaab392b2fb2d3b4261a",
+      "createdAt": "2027-01-01T13:31:25.059Z"
+    },
     "https://ranasports.com.ar/futbol/ivan-marcone-firmo-su-renovacion-con-independiente-hasta-diciembre-de-2027/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/ivan-marcone-firmo-su-renovacion-con-independiente-hasta-diciembre-de-2027/",
@@ -3747,6 +3767,96 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
+    },
+    "https://ranasports.com.ar/ciudad-de-bolivar/ciudad-de-bolivar-presento-siete-refuerzos-para-la-primera-nacional/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/ciudad-de-bolivar/ciudad-de-bolivar-presento-siete-refuerzos-para-la-primera-nacional/",
+      "title": "CIUDAD DE BOLÍVAR PRESENTÓ SIETE REFUERZOS PARA LA PRIMERA NACIONAL",
+      "articleDate": "2026-12-31T23:27:00.000Z",
+      "dueAt": "2027-01-01T15:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37aaaf85d68a419c36001c",
+      "createdAt": "2027-01-01T13:31:27.683Z"
+    },
+    "https://ranasports.com.ar/futbol/river-presento-su-primera-oferta-a-botafogo-por-alvaro-montoro/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/river-presento-su-primera-oferta-a-botafogo-por-alvaro-montoro/",
+      "title": "RIVER PRESENTÓ SU PRIMERA OFERTA A BOTAFOGO POR ÁLVARO MONTORO",
+      "articleDate": "2026-12-31T19:05:00.000Z",
+      "dueAt": "2027-01-01T15:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37aaaf57624d7ef7c0f1f2",
+      "createdAt": "2027-01-01T13:31:27.478Z"
+    },
+    "https://ranasports.com.ar/deportivo-laferrere/claudio-curima-es-el-sexto-refuerzo-de-deportivo-laferrere/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/deportivo-laferrere/claudio-curima-es-el-sexto-refuerzo-de-deportivo-laferrere/",
+      "title": "CLAUDIO CURIMA ES EL SEXTO REFUERZO DE DEPORTIVO LAFERRERE",
+      "articleDate": "2026-12-31T18:43:00.000Z",
+      "dueAt": "2027-01-01T15:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37aaafbb0f54f22d70b2f9",
+      "createdAt": "2027-01-01T13:31:27.210Z"
+    },
+    "https://ranasports.com.ar/lujan/federico-gonzalez-se-sumo-a-lujan-para-la-temporada-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/lujan/federico-gonzalez-se-sumo-a-lujan-para-la-temporada-2027/",
+      "title": "FEDERICO GONZÁLEZ SE SUMÓ A LUJÁN PARA LA TEMPORADA 2027",
+      "articleDate": "2026-12-31T17:40:00.000Z",
+      "dueAt": "2027-01-01T14:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37aaaebb0f54f22d70b269",
+      "createdAt": "2027-01-01T13:31:26.935Z"
+    },
+    "https://ranasports.com.ar/deportivo-moron/moron-confirmo-la-salida-de-franco-fagundez-su-goleador-de-2026/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/deportivo-moron/moron-confirmo-la-salida-de-franco-fagundez-su-goleador-de-2026/",
+      "title": "MORÓN CONFIRMÓ LA SALIDA DE FRANCO FAGÚNDEZ, SU GOLEADOR DE 2026",
+      "articleDate": "2026-12-31T17:01:00.000Z",
+      "dueAt": "2027-01-01T14:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37aaae5491fab350273f23",
+      "createdAt": "2027-01-01T13:31:26.610Z"
+    },
+    "https://ranasports.com.ar/futbol/river-negocia-la-venta-de-david-martinez-a-defensa-y-justicia/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/river-negocia-la-venta-de-david-martinez-a-defensa-y-justicia/",
+      "title": "RIVER NEGOCIA LA VENTA DE DAVID MARTÍNEZ A DEFENSA Y JUSTICIA",
+      "articleDate": "2026-12-31T14:23:00.000Z",
+      "dueAt": "2027-01-01T14:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37aaae5871fb99d56cceef",
+      "createdAt": "2027-01-01T13:31:26.312Z"
+    },
+    "https://ranasports.com.ar/futbol/messi-entreno-con-la-camiseta-del-club-de-su-familia-en-rosario/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/messi-entreno-con-la-camiseta-del-club-de-su-familia-en-rosario/",
+      "title": "MESSI ENTRENÓ CON LA CAMISETA DEL CLUB DE SU FAMILIA EN ROSARIO",
+      "articleDate": "2026-12-31T13:24:00.000Z",
+      "dueAt": "2027-01-01T14:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37aaad85d68a419c36000f",
+      "createdAt": "2027-01-01T13:31:26.103Z"
+    },
+    "https://ranasports.com.ar/futbol/la-seleccion-despidio-2026-con-un-video-que-une-a-messi-maradona-y-las-malvinas/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/la-seleccion-despidio-2026-con-un-video-que-une-a-messi-maradona-y-las-malvinas/",
+      "title": "LA SELECCIÓN DESPIDIÓ 2026 CON UN VIDEO QUE UNE A MESSI, MARADONA Y LAS MALVINAS",
+      "articleDate": "2026-12-31T11:00:00.000Z",
+      "dueAt": "2027-01-01T13:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37aaad4ded4d9c91f44cca",
+      "createdAt": "2027-01-01T13:31:25.874Z"
+    },
+    "https://ranasports.com.ar/boca/boca-ubico-a-cuatro-futbolistas-en-el-once-ideal-de-america-2026/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/boca/boca-ubico-a-cuatro-futbolistas-en-el-once-ideal-de-america-2026/",
+      "title": "BOCA UBICÓ A CUATRO FUTBOLISTAS EN EL ONCE IDEAL DE AMÉRICA 2026",
+      "articleDate": "2026-12-31T06:55:00.000Z",
+      "dueAt": "2027-01-01T13:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37aaad5491fab350273e8a",
+      "createdAt": "2027-01-01T13:31:25.629Z"
     },
     "https://ranasports.com.ar/boca/leandro-paredes-fue-elegido-rey-de-america-2026-y-boca-corto-una-sequia-de-22-anos/": {
       "account": "sports",
@@ -9713,78 +9823,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6aebc2adbc551efdea2f35cf",
       "createdAt": "2026-11-04T23:41:33.380Z"
-    },
-    "https://ranasports.com.ar/futbol/forestello-dejara-estudiantes-de-rio-cuarto-tras-el-descenso/": {
-      "account": "sports",
-      "title": "FORESTELLO DEJARÁ ESTUDIANTES DE RÍO CUARTO TRAS EL DESCENSO",
-      "dueAt": "2026-11-05T00:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aebc2acff03f6944a11427d",
-      "createdAt": "2026-11-04T23:41:32.730Z"
-    },
-    "https://ranasports.com.ar/internacional/liverpool-cayo-ante-fenerbahce-y-mac-allister-fue-amonestado/": {
-      "account": "sports",
-      "title": "LIVERPOOL CAYÓ ANTE FENERBAHCE Y MAC ALLISTER FUE AMONESTADO",
-      "dueAt": "2026-11-04T23:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aebc2ac01b5398f87999804",
-      "createdAt": "2026-11-04T23:41:32.258Z"
-    },
-    "https://ranasports.com.ar/futbol/owono-rompio-el-silencio-tras-la-muerte-de-jesus-de-miguel/": {
-      "account": "sports",
-      "title": "OWONO ROMPIÓ EL SILENCIO TRAS LA MUERTE DE JESÚS DE MIGUEL",
-      "dueAt": "2026-11-04T23:41:29.212Z",
-      "mode": "shareNow",
-      "bufferPostId": "6aebc2a9f283c8dd45a907d2",
-      "createdAt": "2026-11-04T23:41:31.325Z"
-    },
-    "https://ranasports.com.ar/river/el-informe-arbitral-detallo-las-rojas-a-martinez-quarta-y-montiel/": {
-      "account": "sports",
-      "title": "EL INFORME ARBITRAL DETALLÓ LAS ROJAS A MARTÍNEZ QUARTA Y MONTIEL",
-      "dueAt": "2026-11-04T19:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aeb728f491f63648cee203d",
-      "createdAt": "2026-11-04T17:59:43.253Z"
-    },
-    "https://ranasports.com.ar/tenis/etcheverry-elimino-a-rublev-y-avanzo-en-el-masters-1000-de-paris/": {
-      "account": "sports",
-      "title": "ETCHEVERRY ELIMINÓ A RUBLEV Y AVANZÓ EN EL MASTERS 1000 DE PARÍS",
-      "dueAt": "2026-11-04T18:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aeb728ea6d053c9c5311d60",
-      "createdAt": "2026-11-04T17:59:42.645Z"
-    },
-    "https://ranasports.com.ar/futbol/talleres-goleo-8-1-a-argentinos-en-reserva-y-quedo-arriba-en-su-zona/": {
-      "account": "sports",
-      "title": "TALLERES GOLEÓ 8-1 A ARGENTINOS EN RESERVA Y QUEDÓ ARRIBA EN SU ZONA",
-      "dueAt": "2026-11-04T18:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aeb728dde5163115e1ca7d1",
-      "createdAt": "2026-11-04T17:59:41.768Z"
-    },
-    "https://ranasports.com.ar/futbol/soule-marco-pero-roma-perdio-un-partido-increible-ante-manchester-united/": {
-      "account": "sports",
-      "title": "SOULÉ MARCÓ, PERO ROMA PERDIÓ UN PARTIDO INCREÍBLE ANTE MANCHESTER UNITED",
-      "dueAt": "2026-11-04T17:59:39.185Z",
-      "mode": "shareNow",
-      "bufferPostId": "6aeb728bde5163115e1ca764",
-      "createdAt": "2026-11-04T17:59:41.320Z"
-    },
-    "https://ranasports.com.ar/tenis-de-mesa/agustin-asmu-vencio-a-brasil-y-avanzo-a-octavos-del-tenis-de-mesa-en-dakar-2026/": {
-      "account": "sports",
-      "title": "AGUSTÍN ASMU VENCIÓ A BRASIL Y AVANZÓ A OCTAVOS DEL TENIS DE MESA EN DAKAR 2026",
-      "dueAt": "2026-11-04T01:30:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aea894869ad1ef03b6d175d",
-      "createdAt": "2026-11-04T01:24:25.132Z"
-    },
-    "https://ranasports.com.ar/natacion/cecilia-dieleke-gano-el-bronce-en-los-100-metros-espalda-y-sumo-su-segunda-medalla-en-dakar/": {
-      "account": "sports",
-      "title": "CECILIA DIELEKE GANÓ EL BRONCE EN LOS 100 METROS ESPALDA Y SUMÓ SU SEGUNDA MEDALLA EN DAKAR 2026",
-      "dueAt": "2026-11-04T01:24:23.303Z",
-      "mode": "shareNow",
-      "bufferPostId": "6aea894787b7c6d24c82e616",
-      "createdAt": "2026-11-04T01:24:24.474Z"
     }
   },
   "nextAt": {
