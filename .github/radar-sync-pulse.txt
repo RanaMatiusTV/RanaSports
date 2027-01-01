@@ -5373,3 +5373,47 @@ EXPECTED_TITLE|REY, TARRAGONA Y CRISTALDO: LOS JUGADORES QUE QUEDARON LIBRES AL 
 K7355|https://media.lacapital.com.ar/p/fc47cc3eb6cbae946d4aebcef9d2059f/adjuntos/204/imagenes/103/596/0103596459/cristian-tarragona.jpg
 EXPECTED_TITLE|LA LIGA ESPAÑOLA ABRE EL 2027 CON EL DERBI CATALÁN Y EL ATLÉTICO DE SIMEONE
 K7356|https://www.fcbarcelona.com/photo-resources/2027/01/01/72361baf-ce2d-4773-aa4e-2965ddbb548d/WhatsApp-Image-2027-01-01-at-13.45.08-3-.jpeg?width=1200&height=525
+
+2027-01-01 | Cierre de 100% K en la ventana de trabajo
+EXPECTED_TITLE|BOCA UBICÓ A CUATRO FUTBOLISTAS EN EL ONCE IDEAL DE AMÉRICA 2026
+K7293|https://media.tycsports.com/files/2026/12/31/1014166/once-ideal-de-america_w862.webp
+EXPECTED_TITLE|CIUDAD DE BOLÍVAR PRESENTÓ SIETE REFUERZOS PARA LA PRIMERA NACIONAL
+K7303|https://canal12web.com/wp-content/uploads/2026/12/bolivar-suma-a-cheuquepal.jpg
+EXPECTED_TITLE|FEDERICO GONZÁLEZ SE SUMÓ A LUJÁN PARA LA TEMPORADA 2027
+K7305|https://i0.wp.com/www.lujanenlinea.com.ar/wp-content/uploads/2026/12/Screenshot_20261231-192731.png?resize=1080%2C720&ssl=1
+EXPECTED_TITLE|ISACK HADJAR ELIGIÓ EL PODIO DE BRASIL COMO SU GRAN MOMENTO CON RED BULL
+K7311|https://www.youtube.com/watch?v=lkb5kqDJYXk
+EXPECTED_TITLE|LANCE STROLL EXPLICÓ CÓMO AFRONTÓ UN AÑO SIN PUNTOS EN ASTON MARTIN
+K7312|https://www.f1mania.net/wp-content/uploads/2026/12/XPB_1432142_HiRes-1200x410.jpg
+EXPECTED_TITLE|TRES MENDOCINOS REPRESENTARÁN A LA PROVINCIA EN EL DAKAR 2027
+K7325|https://media.sitioandino.com.ar/p/006b8d841f119270ffe015f2dd65ae37/adjuntos/335/imagenes/000/901/0000901475/790x0/smart/dakar.jpeg
+EXPECTED_TITLE|ASÍ RECIBIERON EL 2027 LOS FUTBOLISTAS DE LA SELECCIÓN ARGENTINA
+K7343|https://www.youtube.com/watch?v=ED6rV9k9Jlc
+EXPECTED_TITLE|RIVER PRESENTÓ SU PRIMERA OFERTA A BOTAFOGO POR ÁLVARO MONTORO
+K7297|https://www.youtube.com/watch?v=NwT23qFuF1I
+EXPECTED_TITLE|ENTRÓ EN VIGENCIA EL NUEVO REGLAMENTO DE TRASPASOS DE LA FIFA
+K7308|https://ranasports.com.ar/assets/graphics/fifa-reglamento-traspasos-2027-cinco-cambios.svg
+EXPECTED_TITLE|CLAUDIO CURIMA ES EL SEXTO REFUERZO DE DEPORTIVO LAFERRERE
+K7304|https://ranasports.com.ar/assets/graphics/laferrere-refuerzos-2027.svg
+EXPECTED_TITLE|TRISTÁN SUÁREZ SUMÓ TRES SALIDAS Y REESTRUCTURA SU PLANTEL PARA 2027
+K7314|https://ranasports.com.ar/assets/graphics/tristan-suarez-bajas-2027.svg
+EXPECTED_TITLE|ALMAGRO DESPIDIÓ A EMILIANO GONZÁLEZ Y ENZO MARTÍNEZ
+K7315|https://ranasports.com.ar/assets/graphics/almagro-salidas-2027.svg
+EXPECTED_TITLE|PUERTO NUEVO SUMÓ CINCO REFUERZOS Y RENUEVA SU PLANTEL
+K7316|https://ranasports.com.ar/assets/graphics/puerto-nuevo-altas-2027.svg
+EXPECTED_TITLE|ESTRELLA DEL SUR INCORPORÓ A BRIAN ROBLES Y JUAN IGNACIO REYNOSO
+K7317|https://ranasports.com.ar/assets/graphics/estrella-del-sur-mercado-2027.svg
+EXPECTED_TITLE|DIEGO AGUIRRE REGRESÓ A ACASSUSO DESPUÉS DE DOS TEMPORADAS
+K7318|https://ranasports.com.ar/assets/graphics/acassuso-diego-aguirre-2027.svg
+EXPECTED_TITLE|IAN VERA DEJÓ ESTUDIANTES DE CASEROS Y CONTINUARÁ EN RENTISTAS
+K7320|https://ranasports.com.ar/assets/graphics/ian-vera-rentistas-2027.svg
+EXPECTED_TITLE|BRUNO GALEANO, EL MÁXIMO ASISTIDOR DE LA PRIMERA C, LLEGÓ A GENERAL LAMADRID
+K7321|https://ranasports.com.ar/assets/graphics/lamadrid-bruno-galeano-2027.svg
+EXPECTED_TITLE|CENTRAL CÓRDOBA DE ROSARIO INCORPORÓ AL DELANTERO AGUSTÍN RESSIA
+K7322|https://ranasports.com.ar/assets/graphics/central-cordoba-ressia-2027.svg
+EXPECTED_TITLE|LEANDRO N. ALEM CONFIRMÓ CUATRO BAJAS Y RETUVO A DOS JUVENILES
+K7323|https://ranasports.com.ar/assets/graphics/alem-balance-mercado-2027.svg
+EXPECTED_TITLE|ALEJANDRO GORNO FUE ANUNCIADO COMO NUEVO ENTRENADOR DE LUGANO
+K7324|https://ranasports.com.ar/assets/graphics/lugano-alejandro-gorno-2027.svg
+EXPECTED_TITLE|CARLOS SAINZ ESPERA UN SALTO DE RENDIMIENTO DE WILLIAMS EN 2027
+K7310|https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/fom-website/2026/Williams/GettyImages-2306295788.webp
