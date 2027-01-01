@@ -3902,6 +3902,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/boca/julian-messi-el-refuerzo-de-atenas-de-rio-cuarto-que-podra-enfrentar-a-boca/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/boca/julian-messi-el-refuerzo-de-atenas-de-rio-cuarto-que-podra-enfrentar-a-boca/",
+      "title": "JULIÁN MESSI, EL REFUERZO DE ATENAS DE RÍO CUARTO QUE PODRÁ ENFRENTAR A BOCA",
+      "articleDate": "2026-12-31T17:02:00.000Z",
+      "dueAt": "2027-01-01T19:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37dd1d392b2fb2d3cc9466",
+      "createdAt": "2027-01-01T17:06:37.300Z"
+    },
     "https://ranasports.com.ar/futbol/el-primer-gol-de-2027-llego-en-japon-y-el-primero-masculino-en-nueva-zelanda/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/el-primer-gol-de-2027-llego-en-japon-y-el-primero-masculino-en-nueva-zelanda/",
@@ -9995,14 +10005,6 @@
       "mode": "shareNow",
       "bufferPostId": "6aedb23ab7b345d98084b5a4",
       "createdAt": "2026-11-06T10:55:56.693Z"
-    },
-    "https://ranasports.com.ar/futbol/boca-argentinos-y-central-definen-el-campeon-de-liga-en-simultaneo/": {
-      "account": "sports",
-      "title": "BOCA, ARGENTINOS Y CENTRAL DEFINEN EL CAMPEÓN DE LIGA EN SIMULTÁNEO",
-      "dueAt": "2026-11-06T03:30:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aed3b6d07f945cca936dc18",
-      "createdAt": "2026-11-06T02:29:01.868Z"
     }
   },
   "nextAt": {
