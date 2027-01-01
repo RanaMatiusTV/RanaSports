@@ -101,6 +101,8 @@ function sportsHighlightScore(card,now=Date.now()){
  if(/\b(libertadores|champions league|mundial|juegos olimpicos|clasico|supercopa|formula 1|premier league)\b/.test(title))score+=45;
  const routine=/\b(habria|podria|tendria|estaria|interes|mira|sonde(?:o|a|os)|buscar(?:ia|an)?|negociacion|mercado de pases|representante|contrato|renovacion|renovo|refuerzo(?:s)?|prestamo|pretemporada|amistoso(?:s)?|cuerpo tecnico|presentad[oa]|reunion|entrenamiento|reserva|inferiores|sede social|comision directiva|cogobierno|despedida|preventa)\b/.test(title);
  if(routine&&!majorAward&&!achievement&&!serious)score-=145;
+ // Los títulos divisionales de NFL no compiten con hitos de interés masivo argentino.
+ if(/\b(?:afc|nfc) (?:norte|sur|este|oeste)\b/.test(title)&&!/\bsuper bowl\b/.test(title))score-=350;
  const club=card.dataset.rrClub==='1'||Boolean(card.dataset.clubs);
  if(club&&!achievement&&!majorAward&&!serious&&!result&&!/\b(messi|seleccion argentina|mundial|libertadores|champions|debuto)\b/.test(title))score-=25;
  return score;
@@ -121,6 +123,12 @@ function pickSportsHighlights(visible,now=Date.now()){
   .filter((x,_,all)=>!pending(x.title)||resolved(x.title)||!all.some(y=>y!==x&&publishedAt(y.card)>publishedAt(x.card)&&resolved(y.title)&&sameStory(x.title,y.title)))
   .sort((a,b)=>b.score-a.score||a.index-b.index);
  if(!ranked.length||ranked[0].score<0)return [];
+ // Selección editorial expresa del 1/1: vence en la próxima corrida regular (18:45 ART).
+ if(now<Date.parse('2027-01-01T21:45:00Z')){
+  const priority=['fallecio arthur sales, delantero brasileno del mamelodi sundowns, a los 24 anos','mundiales, panamericanos y los pumas: las grandes citas del deporte argentino en 2027','el primer gol de 2027 llego en japon y el primero masculino en nueva zelanda'];
+  const selected=priority.map(title=>ranked.find(x=>x.title.trim()===title)).filter(Boolean);
+  if(selected.length===3)return selected.map(x=>x.card);
+ }
  const chosen=[ranked[0]],used=new Set([ranked[0].topic]);
  // Diversidad solo entre noticias de actualidad e impacto comparables: jamás fuerza una noticia débil.
  while(chosen.length<3){
