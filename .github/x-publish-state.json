@@ -1,6 +1,26 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/marchesin-rey-y-mele-los-numeros-que-explican-la-apuesta-por-el-arco-del-rojo/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/marchesin-rey-y-mele-los-numeros-que-explican-la-apuesta-por-el-arco-del-rojo/",
+      "title": "MARCHESÍN, REY Y MELE: LOS NÚMEROS QUE EXPLICAN LA APUESTA POR EL ARCO DEL ROJO",
+      "articleDate": "2026-12-31T21:00:00.000Z",
+      "dueAt": "2027-01-01T14:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37ae554ded4d9c91f5a305",
+      "createdAt": "2027-01-01T13:47:02.161Z"
+    },
+    "https://ranasports.com.ar/futbol/vitoria-ejecutara-la-compra-de-tarzia-y-el-rojo-recibira-2-3-millones-de-dolares/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/vitoria-ejecutara-la-compra-de-tarzia-y-el-rojo-recibira-2-3-millones-de-dolares/",
+      "title": "VITÓRIA EJECUTARÁ LA COMPRA DE TARZIA Y EL ROJO RECIBIRÁ 2,3 MILLONES DE DÓLARES",
+      "articleDate": "2026-12-31T18:44:00.000Z",
+      "dueAt": "2027-01-01T14:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37ae555871fb99d56e4c83",
+      "createdAt": "2027-01-01T13:47:01.605Z"
+    },
     "https://ranasports.com.ar/f1/isack-hadjar-eligio-el-podio-de-brasil-como-su-gran-momento-con-red-bull/": {
       "account": "f1",
       "formattedFor": "https://f1.ranasports.com.ar/f1/isack-hadjar-eligio-el-podio-de-brasil-como-su-gran-momento-con-red-bull/",
@@ -29,7 +49,9 @@
       "dueAt": "2027-01-01T13:36:18.678Z",
       "mode": "shareNow",
       "bufferPostId": "6b37abd285d68a419c367678",
-      "createdAt": "2027-01-01T13:36:19.759Z"
+      "createdAt": "2027-01-01T13:36:19.759Z",
+      "externalLink": "https://x.com/768913759301754880/status/2138992716419567679",
+      "sentAt": "2027-01-01T13:36:18.962Z"
     },
     "https://ranasports.com.ar/f1/carlos-sainz-espera-un-salto-de-rendimiento-de-williams-en-2027/": {
       "account": "f1",
@@ -59,7 +81,9 @@
       "dueAt": "2027-01-01T13:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37aaadbb0f54f22d70b1d0",
-      "createdAt": "2027-01-01T13:31:25.416Z"
+      "createdAt": "2027-01-01T13:31:25.416Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2138994916961186053",
+      "sentAt": "2027-01-01T13:45:03.611Z"
     },
     "https://ranasports.com.ar/f1/alpine-despidio-2026-con-un-video-de-colapinto-y-gasly/": {
       "account": "f1",
@@ -3819,6 +3843,16 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
+    },
+    "https://ranasports.com.ar/rugby/facundo-isa-renovo-con-pau-hasta-2029-y-extendio-su-etapa-en-el-rugby-frances/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/rugby/facundo-isa-renovo-con-pau-hasta-2029-y-extendio-su-etapa-en-el-rugby-frances/",
+      "title": "FACUNDO ISA RENOVÓ CON PAU HASTA 2029 Y EXTENDIÓ SU ETAPA EN EL RUGBY FRANCÉS",
+      "articleDate": "2026-12-31T10:47:00.000Z",
+      "dueAt": "2027-01-01T15:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37ae56392b2fb2d3b5b908",
+      "createdAt": "2027-01-01T13:47:02.453Z"
     },
     "https://ranasports.com.ar/ciudad-de-bolivar/ciudad-de-bolivar-presento-siete-refuerzos-para-la-primera-nacional/": {
       "account": "sports",
@@ -9869,14 +9903,6 @@
       "mode": "shareNow",
       "bufferPostId": "6aec27273ddb81d2210d0277",
       "createdAt": "2026-11-05T06:50:16.312Z"
-    },
-    "https://ranasports.com.ar/superclasico/otamendi-le-regalo-a-un-fotografo-el-banderin-de-boca-del-superclasico/": {
-      "account": "sports",
-      "title": "OTAMENDI LE REGALÓ A UN FOTÓGRAFO EL BANDERÍN DE BOCA DEL SUPERCLÁSICO",
-      "dueAt": "2026-11-05T00:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aebc2adbc551efdea2f35cf",
-      "createdAt": "2026-11-04T23:41:33.380Z"
     }
   },
   "nextAt": {
