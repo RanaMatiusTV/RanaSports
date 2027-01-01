@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2027-01-01T17:22:05.046Z",
+  "updatedAt": "2027-01-01T22:53:03.565Z",
   "trends": [
     {
-      "query": "manchester united football club",
-      "startedAt": "2027-01-01T17:00:00.000Z",
+      "query": "estados unidos",
+      "startedAt": "2027-01-01T22:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "arthur sales",
-      "startedAt": "2027-01-01T16:40:00.000Z",
+      "query": "trabajo",
+      "startedAt": "2027-01-01T22:10:00.000Z",
       "volume": 200
     },
     {
-      "query": "jubilaciones",
-      "startedAt": "2027-01-01T16:30:00.000Z",
+      "query": "copa libertadores 2027",
+      "startedAt": "2027-01-01T21:50:00.000Z",
       "volume": 100
     },
     {
-      "query": "comisario",
-      "startedAt": "2027-01-01T16:20:00.000Z",
+      "query": "todo noticias",
+      "startedAt": "2027-01-01T21:40:00.000Z",
+      "volume": 1000
+    },
+    {
+      "query": "mamá de tini",
+      "startedAt": "2027-01-01T21:30:00.000Z",
+      "volume": 500
+    },
+    {
+      "query": "antónio damásio",
+      "startedAt": "2027-01-01T21:30:00.000Z",
       "volume": 100
     },
     {
-      "query": "kiefer sutherland",
-      "startedAt": "2027-01-01T16:10:00.000Z",
-      "volume": 100
+      "query": "wizards - spurs",
+      "startedAt": "2027-01-01T21:20:00.000Z",
+      "volume": 1000
     },
     {
-      "query": "al-nassr - al hilal",
-      "startedAt": "2027-01-01T15:50:00.000Z",
-      "volume": 5000
+      "query": "montoro",
+      "startedAt": "2027-01-01T21:10:00.000Z",
+      "volume": 500
     },
     {
-      "query": "benjamín vicuña",
-      "startedAt": "2027-01-01T15:20:00.000Z",
-      "volume": 200
+      "query": "rodrigo rey",
+      "startedAt": "2027-01-01T21:00:00.000Z",
+      "volume": 1000
     },
     {
-      "query": "aerolínea",
-      "startedAt": "2027-01-01T15:20:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "salario",
-      "startedAt": "2027-01-01T15:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "bristol city - west ham",
-      "startedAt": "2027-01-01T15:10:00.000Z",
+      "query": "martín palermo",
+      "startedAt": "2027-01-01T21:00:00.000Z",
       "volume": 500
     }
   ]
