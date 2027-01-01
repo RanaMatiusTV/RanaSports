@@ -1,6 +1,56 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/isack-hadjar-eligio-el-podio-de-brasil-como-su-gran-momento-con-red-bull/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/isack-hadjar-eligio-el-podio-de-brasil-como-su-gran-momento-con-red-bull/",
+      "title": "ISACK HADJAR ELIGIÓ EL PODIO DE BRASIL COMO SU GRAN MOMENTO CON RED BULL",
+      "articleDate": "2027-01-01T10:00:00.000Z",
+      "dueAt": "2027-01-01T14:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37abd45491fab35027b8ae",
+      "createdAt": "2027-01-01T13:36:20.141Z"
+    },
+    "https://ranasports.com.ar/futbol/nakis-expuso-las-deudas-de-independiente-y-confirmo-el-acuerdo-con-la-uba-para-la-auditoria/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/nakis-expuso-las-deudas-de-independiente-y-confirmo-el-acuerdo-con-la-uba-para-la-auditoria/",
+      "title": "NAKIS EXPUSO LAS DEUDAS DE INDEPENDIENTE Y CONFIRMÓ EL ACUERDO CON LA UBA PARA LA AUDITORÍA",
+      "articleDate": "2026-12-31T23:05:00.000Z",
+      "dueAt": "2027-01-01T13:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37abd35491fab35027b8ad",
+      "createdAt": "2027-01-01T13:36:19.975Z"
+    },
+    "https://ranasports.com.ar/futbol/federico-mancuello-se-despidio-del-futbol-profesional-con-un-emotivo-video/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/federico-mancuello-se-despidio-del-futbol-profesional-con-un-emotivo-video/",
+      "title": "FEDERICO MANCUELLO SE DESPIDIÓ DEL FÚTBOL PROFESIONAL CON UN EMOTIVO VIDEO",
+      "articleDate": "2026-12-31T22:53:00.000Z",
+      "dueAt": "2027-01-01T13:36:18.678Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b37abd285d68a419c367678",
+      "createdAt": "2027-01-01T13:36:19.759Z"
+    },
+    "https://ranasports.com.ar/f1/carlos-sainz-espera-un-salto-de-rendimiento-de-williams-en-2027/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/carlos-sainz-espera-un-salto-de-rendimiento-de-williams-en-2027/",
+      "title": "CARLOS SAINZ ESPERA UN SALTO DE RENDIMIENTO DE WILLIAMS EN 2027",
+      "articleDate": "2026-12-31T19:00:00.000Z",
+      "dueAt": "2027-01-01T14:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37abd2bb0f54f22d712410",
+      "createdAt": "2027-01-01T13:36:18.558Z"
+    },
+    "https://ranasports.com.ar/f1/lance-stroll-explico-como-afronto-un-ano-sin-puntos-en-aston-martin/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/lance-stroll-explico-como-afronto-un-ano-sin-puntos-en-aston-martin/",
+      "title": "LANCE STROLL EXPLICÓ CÓMO AFRONTÓ UN AÑO SIN PUNTOS EN ASTON MARTIN",
+      "articleDate": "2026-12-31T16:20:00.000Z",
+      "dueAt": "2027-01-01T13:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37abd257624d7ef7c16f00",
+      "createdAt": "2027-01-01T13:36:18.398Z"
+    },
     "https://ranasports.com.ar/f1/colapinto-cerro-el-ano-con-una-salida-en-bicicleta-junto-a-tomas-contte/": {
       "account": "f1",
       "formattedFor": "https://f1.ranasports.com.ar/f1/colapinto-cerro-el-ano-con-una-salida-en-bicicleta-junto-a-tomas-contte/",
@@ -19,7 +69,9 @@
       "dueAt": "2027-01-01T13:31:23.910Z",
       "mode": "shareNow",
       "bufferPostId": "6b37aaab392b2fb2d3b4261a",
-      "createdAt": "2027-01-01T13:31:25.059Z"
+      "createdAt": "2027-01-01T13:31:25.059Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2138991480161067250",
+      "sentAt": "2027-01-01T13:31:24.218Z"
     },
     "https://ranasports.com.ar/futbol/ivan-marcone-firmo-su-renovacion-con-independiente-hasta-diciembre-de-2027/": {
       "account": "main",
@@ -3856,7 +3908,9 @@
       "dueAt": "2027-01-01T13:35:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37aaad5491fab350273e8a",
-      "createdAt": "2027-01-01T13:31:25.629Z"
+      "createdAt": "2027-01-01T13:31:25.629Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138992411506327841",
+      "sentAt": "2027-01-01T13:35:06.278Z"
     },
     "https://ranasports.com.ar/boca/leandro-paredes-fue-elegido-rey-de-america-2026-y-boca-corto-una-sequia-de-22-anos/": {
       "account": "sports",
