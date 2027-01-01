@@ -9,7 +9,9 @@
       "dueAt": "2027-01-01T17:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37db2c7dc5efb273537801",
-      "createdAt": "2027-01-01T16:58:20.441Z"
+      "createdAt": "2027-01-01T16:58:20.441Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139047537445151114",
+      "sentAt": "2027-01-01T17:14:09.306Z"
     },
     "https://ranasports.com.ar/f1/verstappen-conto-que-hablaron-los-pilotos-de-f1-en-el-grupo-que-integra-colapinto/": {
       "account": "f1",
@@ -3902,6 +3904,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/alexis-sanchez-dejo-montreal-y-quedo-libre-para-regresar-a-sudamerica/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/alexis-sanchez-dejo-montreal-y-quedo-libre-para-regresar-a-sudamerica/",
+      "title": "ALEXIS SÁNCHEZ DEJÓ MONTREAL Y QUEDÓ LIBRE PARA REGRESAR A SUDAMÉRICA",
+      "articleDate": "2026-12-31T17:08:00.000Z",
+      "dueAt": "2027-01-01T19:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37e224392b2fb2d3cf71ff",
+      "createdAt": "2027-01-01T17:28:04.159Z"
+    },
     "https://ranasports.com.ar/boca/julian-messi-el-refuerzo-de-atenas-de-rio-cuarto-que-podra-enfrentar-a-boca/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/boca/julian-messi-el-refuerzo-de-atenas-de-rio-cuarto-que-podra-enfrentar-a-boca/",
@@ -3980,7 +3992,9 @@
       "dueAt": "2027-01-01T17:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37d671392b2fb2d3c9212c",
-      "createdAt": "2027-01-01T16:38:09.950Z"
+      "createdAt": "2027-01-01T16:38:09.950Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139050295694905733",
+      "sentAt": "2027-01-01T17:25:06.995Z"
     },
     "https://ranasports.com.ar/lugano/alejandro-gorno-fue-anunciado-como-nuevo-entrenador-de-lugano/": {
       "account": "sports",
@@ -3990,7 +4004,9 @@
       "dueAt": "2027-01-01T17:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37d6717dc5efb273518495",
-      "createdAt": "2027-01-01T16:38:09.754Z"
+      "createdAt": "2027-01-01T16:38:09.754Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139047538216808706",
+      "sentAt": "2027-01-01T17:14:09.512Z"
     },
     "https://ranasports.com.ar/patronato/marcelo-fuentes-termino-su-ciclo-en-patronato-y-el-club-busca-dt/": {
       "account": "sports",
@@ -9997,14 +10013,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6aedb23c75db0573c8d29610",
       "createdAt": "2026-11-06T10:55:57.080Z"
-    },
-    "https://ranasports.com.ar/futbol/la-autopsia-preliminar-atribuyo-la-muerte-de-jesus-de-miguel-a-un-traumatismo-toracico/": {
-      "account": "sports",
-      "title": "LA AUTOPSIA PRELIMINAR ATRIBUYÓ LA MUERTE DE JESÚS DE MIGUEL A UN TRAUMATISMO TORÁCICO",
-      "dueAt": "2026-11-06T10:55:54.606Z",
-      "mode": "shareNow",
-      "bufferPostId": "6aedb23ab7b345d98084b5a4",
-      "createdAt": "2026-11-06T10:55:56.693Z"
     }
   },
   "nextAt": {
