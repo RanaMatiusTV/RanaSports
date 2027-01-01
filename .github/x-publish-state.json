@@ -9,7 +9,9 @@
       "dueAt": "2027-01-01T19:08:35.628Z",
       "mode": "shareNow",
       "bufferPostId": "6b37f9b385d68a419c5d03c6",
-      "createdAt": "2027-01-01T19:08:36.734Z"
+      "createdAt": "2027-01-01T19:08:36.734Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139076338027753714",
+      "sentAt": "2027-01-01T19:08:35.908Z"
     },
     "https://ranasports.com.ar/f1/ferrari-debate-el-reemplazo-de-vasseur-y-la-posible-llegada-de-horner/": {
       "account": "f1",
@@ -3914,6 +3916,96 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/el-futbol-argentino-arranco-2027-con-33-refuerzos-y-12-cambios-de-entrenador/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/el-futbol-argentino-arranco-2027-con-33-refuerzos-y-12-cambios-de-entrenador/",
+      "title": "EL FÚTBOL ARGENTINO ARRANCÓ 2027 CON 33 REFUERZOS Y 12 CAMBIOS DE ENTRENADOR",
+      "articleDate": "2027-01-01T04:50:00.000Z",
+      "dueAt": "2027-01-02T00:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b382c827dc5efb2737b520f",
+      "createdAt": "2027-01-01T22:45:22.352Z"
+    },
+    "https://ranasports.com.ar/nfl/cincinnati-gano-en-tiempo-extra-y-se-corono-campeon-de-la-afc-norte/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/nfl/cincinnati-gano-en-tiempo-extra-y-se-corono-campeon-de-la-afc-norte/",
+      "title": "CINCINNATI GANÓ EN TIEMPO EXTRA Y SE CORONÓ CAMPEÓN DE LA AFC NORTE",
+      "articleDate": "2027-01-01T04:39:00.000Z",
+      "dueAt": "2027-01-02T00:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b382c817dc5efb2737b50a0",
+      "createdAt": "2027-01-01T22:45:21.983Z"
+    },
+    "https://ranasports.com.ar/estrella-del-sur/estrella-del-sur-incorporo-a-brian-robles-y-juan-ignacio-reynoso/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/estrella-del-sur/estrella-del-sur-incorporo-a-brian-robles-y-juan-ignacio-reynoso/",
+      "title": "ESTRELLA DEL SUR INCORPORÓ A BRIAN ROBLES Y JUAN IGNACIO REYNOSO",
+      "articleDate": "2027-01-01T03:46:00.000Z",
+      "dueAt": "2027-01-02T00:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b382c814ded4d9c9131f6fe",
+      "createdAt": "2027-01-01T22:45:21.702Z"
+    },
+    "https://ranasports.com.ar/futbol/entro-en-vigencia-el-nuevo-reglamento-de-traspasos-de-la-fifa/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/entro-en-vigencia-el-nuevo-reglamento-de-traspasos-de-la-fifa/",
+      "title": "ENTRÓ EN VIGENCIA EL NUEVO REGLAMENTO DE TRASPASOS DE LA FIFA",
+      "articleDate": "2027-01-01T03:00:00.000Z",
+      "dueAt": "2027-01-02T00:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b382c8185d68a419c748eb7",
+      "createdAt": "2027-01-01T22:45:21.536Z"
+    },
+    "https://ranasports.com.ar/acassuso/diego-aguirre-regreso-a-acassuso-despues-de-dos-temporadas/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/acassuso/diego-aguirre-regreso-a-acassuso-despues-de-dos-temporadas/",
+      "title": "DIEGO AGUIRRE REGRESÓ A ACASSUSO DESPUÉS DE DOS TEMPORADAS",
+      "articleDate": "2027-01-01T02:58:00.000Z",
+      "dueAt": "2027-01-01T23:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b382c8185d68a419c748eb6",
+      "createdAt": "2027-01-01T22:45:21.274Z"
+    },
+    "https://ranasports.com.ar/almagro/almagro-despidio-a-emiliano-gonzalez-y-enzo-martinez/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/almagro/almagro-despidio-a-emiliano-gonzalez-y-enzo-martinez/",
+      "title": "ALMAGRO DESPIDIÓ A EMILIANO GONZÁLEZ Y ENZO MARTÍNEZ",
+      "articleDate": "2027-01-01T02:56:00.000Z",
+      "dueAt": "2027-01-01T23:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b382c805491fab35064ff6a",
+      "createdAt": "2027-01-01T22:45:21.013Z"
+    },
+    "https://ranasports.com.ar/puerto-nuevo/puerto-nuevo-sumo-cinco-refuerzos-y-renueva-su-plantel/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/puerto-nuevo/puerto-nuevo-sumo-cinco-refuerzos-y-renueva-su-plantel/",
+      "title": "PUERTO NUEVO SUMÓ CINCO REFUERZOS Y RENUEVA SU PLANTEL",
+      "articleDate": "2027-01-01T02:53:00.000Z",
+      "dueAt": "2027-01-01T23:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b382c80392b2fb2d3f2e4a4",
+      "createdAt": "2027-01-01T22:45:20.845Z"
+    },
+    "https://ranasports.com.ar/general-lamadrid/bruno-galeano-el-maximo-asistidor-de-la-primera-c-llego-a-general-lamadrid/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/general-lamadrid/bruno-galeano-el-maximo-asistidor-de-la-primera-c-llego-a-general-lamadrid/",
+      "title": "BRUNO GALEANO, EL MÁXIMO ASISTIDOR DE LA PRIMERA C, LLEGÓ A GENERAL LAMADRID",
+      "articleDate": "2027-01-01T02:50:00.000Z",
+      "dueAt": "2027-01-01T23:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b382c804ded4d9c9131f6f5",
+      "createdAt": "2027-01-01T22:45:20.349Z"
+    },
+    "https://ranasports.com.ar/central-cordoba-de-rosario/central-cordoba-de-rosario-incorporo-al-delantero-agustin-ressia/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/central-cordoba-de-rosario/central-cordoba-de-rosario-incorporo-al-delantero-agustin-ressia/",
+      "title": "CENTRAL CÓRDOBA DE ROSARIO INCORPORÓ AL DELANTERO AGUSTÍN RESSIA",
+      "articleDate": "2027-01-01T02:47:00.000Z",
+      "dueAt": "2027-01-01T22:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b382c807dc5efb2737b505c",
+      "createdAt": "2027-01-01T22:45:20.120Z"
+    },
     "https://ranasports.com.ar/argentino-de-quilmes/argentino-de-quilmes-sumo-a-matias-ledesma-y-marcelo-benitez/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/argentino-de-quilmes/argentino-de-quilmes-sumo-a-matias-ledesma-y-marcelo-benitez/",
@@ -3922,7 +4014,9 @@
       "dueAt": "2027-01-01T21:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37f9b55491fab3504e3855",
-      "createdAt": "2027-01-01T19:08:37.271Z"
+      "createdAt": "2027-01-01T19:08:37.271Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139106923450384395",
+      "sentAt": "2027-01-01T21:10:08.066Z"
     },
     "https://ranasports.com.ar/futbol/la-lesion-de-endrick-abrio-la-posibilidad-de-que-mastantuono-regrese-al-real-madrid/": {
       "account": "sports",
@@ -3932,7 +4026,9 @@
       "dueAt": "2027-01-01T20:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37f9b457624d7ef7e938fd",
-      "createdAt": "2027-01-01T19:08:37.032Z"
+      "createdAt": "2027-01-01T19:08:37.032Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139103125126418486",
+      "sentAt": "2027-01-01T20:55:02.487Z"
     },
     "https://ranasports.com.ar/boca/el-arquero-de-palmeiras-cuestiono-el-premio-a-paredes-y-calento-la-recopa/": {
       "account": "sports",
@@ -3942,7 +4038,9 @@
       "dueAt": "2027-01-01T20:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37f49f7dc5efb27361bb15",
-      "createdAt": "2027-01-01T18:46:55.580Z"
+      "createdAt": "2027-01-01T18:46:55.580Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139099347644031313",
+      "sentAt": "2027-01-01T20:40:01.880Z"
     },
     "https://ranasports.com.ar/futbol/river-recupera-a-nasif-y-dadin-pero-los-dos-delanteros-buscan-nuevos-destinos/": {
       "account": "sports",
@@ -3952,7 +4050,9 @@
       "dueAt": "2027-01-01T20:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37f49f85d68a419c5a5ebf",
-      "createdAt": "2027-01-01T18:46:55.247Z"
+      "createdAt": "2027-01-01T18:46:55.247Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139095575945454014",
+      "sentAt": "2027-01-01T20:25:02.646Z"
     },
     "https://ranasports.com.ar/futbol/real-madrid-confirmo-la-llegada-de-jj-gabriel-la-joya-inglesa-de-16-anos/": {
       "account": "sports",
@@ -3962,7 +4062,9 @@
       "dueAt": "2027-01-01T20:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37f49e4ded4d9c9118d2d2",
-      "createdAt": "2027-01-01T18:46:55.043Z"
+      "createdAt": "2027-01-01T18:46:55.043Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139091839709852004",
+      "sentAt": "2027-01-01T20:10:11.997Z"
     },
     "https://ranasports.com.ar/futsal/kishi-nunez-dejo-boca-y-continuara-su-carrera-en-el-futsal-de-barracas-central/": {
       "account": "sports",
@@ -3972,7 +4074,9 @@
       "dueAt": "2027-01-01T19:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37f49e5871fb99d5916965",
-      "createdAt": "2027-01-01T18:46:54.738Z"
+      "createdAt": "2027-01-01T18:46:54.738Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139088019432853645",
+      "sentAt": "2027-01-01T19:55:00.954Z"
     },
     "https://ranasports.com.ar/futbol/byanca-brasil-fue-elegida-reina-de-america-y-ocho-argentinas-recibieron-votos/": {
       "account": "sports",
@@ -3982,7 +4086,9 @@
       "dueAt": "2027-01-01T19:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37f49ebb0f54f22d96a1ef",
-      "createdAt": "2027-01-01T18:46:54.533Z"
+      "createdAt": "2027-01-01T18:46:54.533Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139084264582812003",
+      "sentAt": "2027-01-01T19:40:05.737Z"
     },
     "https://ranasports.com.ar/futbol/alexis-sanchez-dejo-montreal-y-quedo-libre-para-regresar-a-sudamerica/": {
       "account": "sports",
@@ -3992,7 +4098,9 @@
       "dueAt": "2027-01-01T19:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37e224392b2fb2d3cf71ff",
-      "createdAt": "2027-01-01T17:28:04.159Z"
+      "createdAt": "2027-01-01T17:28:04.159Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139080488748728605",
+      "sentAt": "2027-01-01T19:25:05.551Z"
     },
     "https://ranasports.com.ar/boca/julian-messi-el-refuerzo-de-atenas-de-rio-cuarto-que-podra-enfrentar-a-boca/": {
       "account": "sports",
@@ -4002,7 +4110,9 @@
       "dueAt": "2027-01-01T19:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37dd1d392b2fb2d3cc9466",
-      "createdAt": "2027-01-01T17:06:37.300Z"
+      "createdAt": "2027-01-01T17:06:37.300Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139076726806258143",
+      "sentAt": "2027-01-01T19:10:08.685Z"
     },
     "https://ranasports.com.ar/futbol/el-primer-gol-de-2027-llego-en-japon-y-el-primero-masculino-en-nueva-zelanda/": {
       "account": "sports",
@@ -9977,78 +10087,6 @@
       "mode": "shareNow",
       "bufferPostId": "6aefc4a6004e4879a78aefc4",
       "createdAt": "2026-11-08T00:39:04.575Z"
-    },
-    "https://ranasports.com.ar/futbol/chirola-romero-volvera-a-la-reserva-de-racing-tras-el-interinato/": {
-      "account": "sports",
-      "title": "CHIROLA ROMERO VOLVERÁ A LA RESERVA DE RACING TRAS EL INTERINATO",
-      "dueAt": "2026-11-07T11:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aeefa069214322f68e4062a",
-      "createdAt": "2026-11-07T10:14:30.822Z"
-    },
-    "https://ranasports.com.ar/futbol/banfield-recibio-una-reduccion-de-aforo-por-los-incidentes-ante-lanus/": {
-      "account": "sports",
-      "title": "BANFIELD RECIBIÓ UNA REDUCCIÓN DE AFORO POR LOS INCIDENTES ANTE LANÚS",
-      "dueAt": "2026-11-07T10:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aeefa06d6bbae6fa17c6572",
-      "createdAt": "2026-11-07T10:14:30.501Z"
-    },
-    "https://ranasports.com.ar/rugby/los-pumas-cayeron-42-12-ante-irlanda-en-dublin/": {
-      "account": "sports",
-      "title": "LOS PUMAS CAYERON 42-12 ANTE IRLANDA EN DUBLÍN",
-      "dueAt": "2026-11-07T10:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aeefa05a7751de7c9ddc340",
-      "createdAt": "2026-11-07T10:14:29.974Z"
-    },
-    "https://ranasports.com.ar/river/exequiel-palacios-abrio-la-puerta-a-un-futuro-regreso-a-river/": {
-      "account": "sports",
-      "title": "EXEQUIEL PALACIOS ABRIÓ LA PUERTA A UN FUTURO REGRESO A RIVER",
-      "dueAt": "2026-11-07T04:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aee9229a7751de7c9c0141e",
-      "createdAt": "2026-11-07T02:51:21.443Z"
-    },
-    "https://ranasports.com.ar/river/river-espera-que-le-reduzcan-a-montiel-la-sancion-de-tres-partidos/": {
-      "account": "sports",
-      "title": "RIVER ESPERA QUE LE REDUZCAN A MONTIEL LA SANCIÓN DE TRES PARTIDOS",
-      "dueAt": "2026-11-07T03:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aee9228d6bbae6fa15f3471",
-      "createdAt": "2026-11-07T02:51:20.600Z"
-    },
-    "https://ranasports.com.ar/boca/boca-tiene-cinco-posibles-rivales-para-los-octavos-del-clausura/": {
-      "account": "sports",
-      "title": "BOCA TIENE CINCO POSIBLES RIVALES PARA LOS OCTAVOS DEL CLAUSURA",
-      "dueAt": "2026-11-07T02:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aee921ba7751de7c9c0130c",
-      "createdAt": "2026-11-07T02:51:08.007Z"
-    },
-    "https://ranasports.com.ar/racing/cambeses-cerro-el-ano-de-racing-con-una-dura-autocritica/": {
-      "account": "sports",
-      "title": "CAMBESES CERRÓ EL AÑO DE RACING CON UNA DURA AUTOCRÍTICA",
-      "dueAt": "2026-11-07T00:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aee5e9a004e4879a71f0089",
-      "createdAt": "2026-11-06T23:11:22.806Z"
-    },
-    "https://ranasports.com.ar/futbol/maidana-visito-a-messi-y-de-paul-en-el-entrenamiento-de-inter-miami/": {
-      "account": "sports",
-      "title": "MAIDANA VISITÓ A MESSI Y DE PAUL EN EL ENTRENAMIENTO DE INTER MIAMI",
-      "dueAt": "2026-11-06T23:45:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aee5e99a7751de7c9b289c1",
-      "createdAt": "2026-11-06T23:11:21.798Z"
-    },
-    "https://ranasports.com.ar/polideportivo/oscar-moreno-bicampeon-con-los-murcielagos-vende-lapiceras-en-el-tren/": {
-      "account": "sports",
-      "title": "OSCAR MORENO, BICAMPEÓN CON LOS MURCIÉLAGOS, VENDE LAPICERAS EN EL TREN",
-      "dueAt": "2026-11-06T23:15:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aee5e97af7e526d43e9687f",
-      "createdAt": "2026-11-06T23:11:19.867Z"
     }
   },
   "nextAt": {
@@ -10061,7 +10099,7 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-01T19:08:35.081Z",
+    "lastSnapshotAt": "2027-01-01T22:45:19.867Z",
     "lastNewsSignature": "06022c265f0965076beada6dbb8c5bb2fb8278c39783ae3ad644615b2b329b5a"
   },
   "lockedUntil": {
