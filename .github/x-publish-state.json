@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/arranca-la-temporada-de-piletas-de-independiente-fecha-precios-y-requisitos/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/arranca-la-temporada-de-piletas-de-independiente-fecha-precios-y-requisitos/",
+      "title": "ARRANCA LA TEMPORADA DE PILETAS DE INDEPENDIENTE: FECHA, PRECIOS Y REQUISITOS",
+      "articleDate": "2027-01-01T16:18:00.000Z",
+      "dueAt": "2027-01-01T16:38:07.833Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b37d66f392b2fb2d3c92106",
+      "createdAt": "2027-01-01T16:38:08.956Z"
+    },
     "https://ranasports.com.ar/futbol/independiente-cumple-122-anos-por-que-el-rojo-tiene-dos-fechas-historicas/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-cumple-122-anos-por-que-el-rojo-tiene-dos-fechas-historicas/",
@@ -9,7 +19,9 @@
       "dueAt": "2027-01-01T14:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37b01bbb0f54f22d733a9a",
-      "createdAt": "2027-01-01T13:54:35.737Z"
+      "createdAt": "2027-01-01T13:54:35.737Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139003729948844371",
+      "sentAt": "2027-01-01T14:20:04.796Z"
     },
     "https://ranasports.com.ar/futbol/marchesin-rey-y-mele-los-numeros-que-explican-la-apuesta-por-el-arco-del-rojo/": {
       "account": "main",
@@ -19,7 +31,9 @@
       "dueAt": "2027-01-01T14:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37ae554ded4d9c91f5a305",
-      "createdAt": "2027-01-01T13:47:02.161Z"
+      "createdAt": "2027-01-01T13:47:02.161Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139001227790712986",
+      "sentAt": "2027-01-01T14:10:08.233Z"
     },
     "https://ranasports.com.ar/futbol/vitoria-ejecutara-la-compra-de-tarzia-y-el-rojo-recibira-2-3-millones-de-dolares/": {
       "account": "main",
@@ -29,7 +43,9 @@
       "dueAt": "2027-01-01T14:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37ae555871fb99d56e4c83",
-      "createdAt": "2027-01-01T13:47:01.605Z"
+      "createdAt": "2027-01-01T13:47:01.605Z",
+      "externalLink": "https://x.com/768913759301754880/status/2138998713179656419",
+      "sentAt": "2027-01-01T14:00:08.833Z"
     },
     "https://ranasports.com.ar/f1/isack-hadjar-eligio-el-podio-de-brasil-como-su-gran-momento-con-red-bull/": {
       "account": "f1",
@@ -39,7 +55,9 @@
       "dueAt": "2027-01-01T14:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37abd45491fab35027b8ae",
-      "createdAt": "2027-01-01T13:36:20.141Z"
+      "createdAt": "2027-01-01T13:36:20.141Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139002527517467022",
+      "sentAt": "2027-01-01T14:15:18.145Z"
     },
     "https://ranasports.com.ar/futbol/nakis-expuso-las-deudas-de-independiente-y-confirmo-el-acuerdo-con-la-uba-para-la-auditoria/": {
       "account": "main",
@@ -73,7 +91,9 @@
       "dueAt": "2027-01-01T14:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37abd2bb0f54f22d712410",
-      "createdAt": "2027-01-01T13:36:18.558Z"
+      "createdAt": "2027-01-01T13:36:18.558Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139000973666222339",
+      "sentAt": "2027-01-01T14:09:07.664Z"
     },
     "https://ranasports.com.ar/f1/lance-stroll-explico-como-afronto-un-ano-sin-puntos-en-aston-martin/": {
       "account": "f1",
@@ -83,7 +103,9 @@
       "dueAt": "2027-01-01T13:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37abd257624d7ef7c16f00",
-      "createdAt": "2027-01-01T13:36:18.398Z"
+      "createdAt": "2027-01-01T13:36:18.398Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2138997428351111186",
+      "sentAt": "2027-01-01T13:55:02.377Z"
     },
     "https://ranasports.com.ar/f1/colapinto-cerro-el-ano-con-una-salida-en-bicicleta-junto-a-tomas-contte/": {
       "account": "f1",
@@ -3856,6 +3878,96 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/estudiantes-de-caseros/ian-vera-dejo-estudiantes-de-caseros-y-continuara-en-rentistas/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/estudiantes-de-caseros/ian-vera-dejo-estudiantes-de-caseros-y-continuara-en-rentistas/",
+      "title": "IAN VERA DEJÓ ESTUDIANTES DE CASEROS Y CONTINUARÁ EN RENTISTAS",
+      "articleDate": "2027-01-01T02:40:00.000Z",
+      "dueAt": "2027-01-01T18:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37d6735491fab3503c15eb",
+      "createdAt": "2027-01-01T16:38:11.160Z"
+    },
+    "https://ranasports.com.ar/leandro-n-alem/leandro-n-alem-confirmo-cuatro-bajas-y-retuvo-a-dos-juveniles/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/leandro-n-alem/leandro-n-alem-confirmo-cuatro-bajas-y-retuvo-a-dos-juveniles/",
+      "title": "LEANDRO N. ALEM CONFIRMÓ CUATRO BAJAS Y RETUVO A DOS JUVENILES",
+      "articleDate": "2027-01-01T02:26:00.000Z",
+      "dueAt": "2027-01-01T18:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37d67285d68a419c4abe4d",
+      "createdAt": "2027-01-01T16:38:10.944Z"
+    },
+    "https://ranasports.com.ar/handball/los-gladiadores-recibieron-2027-en-espana-cuando-juegan-el-mundial-de-handball/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/handball/los-gladiadores-recibieron-2027-en-espana-cuando-juegan-el-mundial-de-handball/",
+      "title": "LOS GLADIADORES RECIBIERON 2027 EN ESPAÑA: CUÁNDO JUEGAN EL MUNDIAL DE HANDBALL",
+      "articleDate": "2026-12-31T23:48:00.000Z",
+      "dueAt": "2027-01-01T18:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37d6724ded4d9c91098a8d",
+      "createdAt": "2027-01-01T16:38:10.752Z"
+    },
+    "https://ranasports.com.ar/nba/anthony-davis-llego-a-golden-state-y-draymond-green-se-fue-a-washington/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/nba/anthony-davis-llego-a-golden-state-y-draymond-green-se-fue-a-washington/",
+      "title": "ANTHONY DAVIS LLEGÓ A GOLDEN STATE Y DRAYMOND GREEN SE FUE A WASHINGTON",
+      "articleDate": "2026-12-31T23:02:00.000Z",
+      "dueAt": "2027-01-01T17:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37d6724ded4d9c91098a8c",
+      "createdAt": "2027-01-01T16:38:10.567Z"
+    },
+    "https://ranasports.com.ar/nba/wembanyama-supero-un-record-historico-de-san-antonio-en-el-cierre-de-2026/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/nba/wembanyama-supero-un-record-historico-de-san-antonio-en-el-cierre-de-2026/",
+      "title": "WEMBANYAMA SUPERÓ UN RÉCORD HISTÓRICO DE SAN ANTONIO EN EL CIERRE DE 2026",
+      "articleDate": "2026-12-31T21:43:00.000Z",
+      "dueAt": "2027-01-01T17:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37d6725491fab3503c15e7",
+      "createdAt": "2027-01-01T16:38:10.254Z"
+    },
+    "https://ranasports.com.ar/rally/tres-mendocinos-representaran-a-la-provincia-en-el-dakar-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/rally/tres-mendocinos-representaran-a-la-provincia-en-el-dakar-2027/",
+      "title": "TRES MENDOCINOS REPRESENTARÁN A LA PROVINCIA EN EL DAKAR 2027",
+      "articleDate": "2026-12-31T21:00:00.000Z",
+      "dueAt": "2027-01-01T17:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37d671392b2fb2d3c9212c",
+      "createdAt": "2027-01-01T16:38:09.950Z"
+    },
+    "https://ranasports.com.ar/lugano/alejandro-gorno-fue-anunciado-como-nuevo-entrenador-de-lugano/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/lugano/alejandro-gorno-fue-anunciado-como-nuevo-entrenador-de-lugano/",
+      "title": "ALEJANDRO GORNO FUE ANUNCIADO COMO NUEVO ENTRENADOR DE LUGANO",
+      "articleDate": "2026-12-31T18:29:00.000Z",
+      "dueAt": "2027-01-01T17:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37d6717dc5efb273518495",
+      "createdAt": "2027-01-01T16:38:09.754Z"
+    },
+    "https://ranasports.com.ar/patronato/marcelo-fuentes-termino-su-ciclo-en-patronato-y-el-club-busca-dt/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/patronato/marcelo-fuentes-termino-su-ciclo-en-patronato-y-el-club-busca-dt/",
+      "title": "MARCELO FUENTES TERMINÓ SU CICLO EN PATRONATO Y EL CLUB BUSCA DT",
+      "articleDate": "2026-12-31T17:16:00.000Z",
+      "dueAt": "2027-01-01T16:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37d671bb0f54f22d8604f6",
+      "createdAt": "2027-01-01T16:38:09.512Z"
+    },
+    "https://ranasports.com.ar/atletismo/joaquin-arbe-y-zoe-gorski-de-16-anos-ganaron-la-san-silvestre-portena/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/atletismo/joaquin-arbe-y-zoe-gorski-de-16-anos-ganaron-la-san-silvestre-portena/",
+      "title": "JOAQUÍN ARBE Y ZOE GORSKI, DE 16 AÑOS, GANARON LA SAN SILVESTRE PORTEÑA",
+      "articleDate": "2026-12-31T17:03:00.000Z",
+      "dueAt": "2027-01-01T16:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37d67185d68a419c4abe24",
+      "createdAt": "2027-01-01T16:38:09.191Z"
+    },
     "https://ranasports.com.ar/rugby/facundo-isa-renovo-con-pau-hasta-2029-y-extendio-su-etapa-en-el-rugby-frances/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/rugby/facundo-isa-renovo-con-pau-hasta-2029-y-extendio-su-etapa-en-el-rugby-frances/",
@@ -3864,7 +3976,9 @@
       "dueAt": "2027-01-01T15:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37ae56392b2fb2d3b5b908",
-      "createdAt": "2027-01-01T13:47:02.453Z"
+      "createdAt": "2027-01-01T13:47:02.453Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139026365844169210",
+      "sentAt": "2027-01-01T15:50:01.604Z"
     },
     "https://ranasports.com.ar/ciudad-de-bolivar/ciudad-de-bolivar-presento-siete-refuerzos-para-la-primera-nacional/": {
       "account": "sports",
@@ -3874,7 +3988,9 @@
       "dueAt": "2027-01-01T15:35:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37aaaf85d68a419c36001c",
-      "createdAt": "2027-01-01T13:31:27.683Z"
+      "createdAt": "2027-01-01T13:31:27.683Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139022610830651546",
+      "sentAt": "2027-01-01T15:35:06.344Z"
     },
     "https://ranasports.com.ar/futbol/river-presento-su-primera-oferta-a-botafogo-por-alvaro-montoro/": {
       "account": "sports",
@@ -3884,7 +4000,9 @@
       "dueAt": "2027-01-01T15:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37aaaf57624d7ef7c0f1f2",
-      "createdAt": "2027-01-01T13:31:27.478Z"
+      "createdAt": "2027-01-01T13:31:27.478Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139018862611890595",
+      "sentAt": "2027-01-01T15:20:12.736Z"
     },
     "https://ranasports.com.ar/deportivo-laferrere/claudio-curima-es-el-sexto-refuerzo-de-deportivo-laferrere/": {
       "account": "sports",
@@ -3894,7 +4012,9 @@
       "dueAt": "2027-01-01T15:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37aaafbb0f54f22d70b2f9",
-      "createdAt": "2027-01-01T13:31:27.210Z"
+      "createdAt": "2027-01-01T13:31:27.210Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139016744463183983",
+      "sentAt": "2027-01-01T15:11:47.747Z"
     },
     "https://ranasports.com.ar/lujan/federico-gonzalez-se-sumo-a-lujan-para-la-temporada-2027/": {
       "account": "sports",
@@ -3904,7 +4024,9 @@
       "dueAt": "2027-01-01T14:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37aaaebb0f54f22d70b269",
-      "createdAt": "2027-01-01T13:31:26.935Z"
+      "createdAt": "2027-01-01T13:31:26.935Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139011307894390888",
+      "sentAt": "2027-01-01T14:50:11.518Z"
     },
     "https://ranasports.com.ar/deportivo-moron/moron-confirmo-la-salida-de-franco-fagundez-su-goleador-de-2026/": {
       "account": "sports",
@@ -3914,7 +4036,9 @@
       "dueAt": "2027-01-01T14:35:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37aaae5491fab350273f23",
-      "createdAt": "2027-01-01T13:31:26.610Z"
+      "createdAt": "2027-01-01T13:31:26.610Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139007489928511659",
+      "sentAt": "2027-01-01T14:35:01.239Z"
     },
     "https://ranasports.com.ar/futbol/river-negocia-la-venta-de-david-martinez-a-defensa-y-justicia/": {
       "account": "sports",
@@ -3924,7 +4048,9 @@
       "dueAt": "2027-01-01T14:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37aaae5871fb99d56cceef",
-      "createdAt": "2027-01-01T13:31:26.312Z"
+      "createdAt": "2027-01-01T13:31:26.312Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139003730246668342",
+      "sentAt": "2027-01-01T14:20:04.875Z"
     },
     "https://ranasports.com.ar/futbol/messi-entreno-con-la-camiseta-del-club-de-su-familia-en-rosario/": {
       "account": "sports",
@@ -3934,7 +4060,9 @@
       "dueAt": "2027-01-01T14:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37aaad85d68a419c36000f",
-      "createdAt": "2027-01-01T13:31:26.103Z"
+      "createdAt": "2027-01-01T13:31:26.103Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139000974484128196",
+      "sentAt": "2027-01-01T14:09:08.192Z"
     },
     "https://ranasports.com.ar/futbol/la-seleccion-despidio-2026-con-un-video-que-une-a-messi-maradona-y-las-malvinas/": {
       "account": "sports",
@@ -9845,78 +9973,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6aed3b6c86fe9b837969790f",
       "createdAt": "2026-11-06T02:29:00.513Z"
-    },
-    "https://ranasports.com.ar/futbol/los-hinchas-del-tenerife-armaron-un-santuario-para-despedir-a-jesus-de-miguel/": {
-      "account": "sports",
-      "title": "LOS HINCHAS DEL TENERIFE ARMARON UN SANTUARIO PARA DESPEDIR A JESÚS DE MIGUEL",
-      "dueAt": "2026-11-06T02:30:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aed3b6bdbada656beea56a4",
-      "createdAt": "2026-11-06T02:28:59.572Z"
-    },
-    "https://ranasports.com.ar/futbol/owono-permanece-aislado-y-recibe-apoyo-tras-la-muerte-de-jesus-de-miguel/": {
-      "account": "sports",
-      "title": "OWONO PERMANECE AISLADO Y RECIBE APOYO TRAS LA MUERTE DE JESÚS DE MIGUEL",
-      "dueAt": "2026-11-06T02:28:56.838Z",
-      "mode": "shareNow",
-      "bufferPostId": "6aed3b68c1e74b84e5bfac38",
-      "createdAt": "2026-11-06T02:28:58.962Z"
-    },
-    "https://ranasports.com.ar/futbol/river-define-ante-aldosivi-la-localia-y-su-rival-en-los-octavos-del-clausura/": {
-      "account": "sports",
-      "title": "RIVER DEFINE ANTE ALDOSIVI LA LOCALÍA Y SU RIVAL EN LOS OCTAVOS DEL CLAUSURA",
-      "dueAt": "2026-11-05T16:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aeca0e30fcbe7315a2ba416",
-      "createdAt": "2026-11-05T15:29:39.660Z"
-    },
-    "https://ranasports.com.ar/natacion/cecilia-dieleke-sumo-su-segunda-medalla-en-dakar-2026/": {
-      "account": "sports",
-      "title": "CECILIA DIELEKE SUMÓ SU SEGUNDA MEDALLA EN DAKAR 2026: BRONCE EN 100 METROS ESPALDA",
-      "dueAt": "2026-11-05T16:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aeca0e2a7861b50b12f071f",
-      "createdAt": "2026-11-05T15:29:38.748Z"
-    },
-    "https://ranasports.com.ar/futbol/soule-rechazo-a-italia-y-busca-consolidarse-en-la-seleccion-argentina/": {
-      "account": "sports",
-      "title": "SOULÉ RECHAZÓ A ITALIA Y BUSCA CONSOLIDARSE EN LA SELECCIÓN ARGENTINA",
-      "dueAt": "2026-11-05T15:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aeca0e12eedef58a9d492fd",
-      "createdAt": "2026-11-05T15:29:37.937Z"
-    },
-    "https://ranasports.com.ar/futbol/un-informe-explico-las-cinco-transformaciones-tacticas-que-prolongaron-la-carrera-de-messi/": {
-      "account": "sports",
-      "title": "UN INFORME EXPLICÓ LAS CINCO TRANSFORMACIONES TÁCTICAS QUE PROLONGARON LA CARRERA DE MESSI",
-      "dueAt": "2026-11-05T07:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aec2729660b2991f1586c00",
-      "createdAt": "2026-11-05T06:50:17.997Z"
-    },
-    "https://ranasports.com.ar/futbol/materazzi-conto-que-su-hijo-cambio-fiesta-y-auto-por-un-viaje-a-la-bombonera/": {
-      "account": "sports",
-      "title": "MATERAZZI CONTÓ QUE SU HIJO CAMBIÓ FIESTA Y AUTO POR UN VIAJE A LA BOMBONERA",
-      "dueAt": "2026-11-05T07:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aec27297877e0eab27cdb77",
-      "createdAt": "2026-11-05T06:50:17.567Z"
-    },
-    "https://ranasports.com.ar/tenis/tirante-cayo-en-tres-sets-ante-struff-y-se-despidio-de-paris/": {
-      "account": "sports",
-      "title": "TIRANTE CAYÓ EN TRES SETS ANTE STRUFF Y SE DESPIDIÓ DE PARÍS",
-      "dueAt": "2026-11-05T06:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aec2728e22643a987962ad2",
-      "createdAt": "2026-11-05T06:50:16.987Z"
-    },
-    "https://ranasports.com.ar/futbol/la-volpe-reconocio-el-error-de-vestuario-que-le-costo-el-titulo-con-boca-en-2006/": {
-      "account": "sports",
-      "title": "LA VOLPE RECONOCIÓ EL ERROR DE VESTUARIO QUE LE COSTÓ EL TÍTULO CON BOCA EN 2006",
-      "dueAt": "2026-11-05T06:50:15.168Z",
-      "mode": "shareNow",
-      "bufferPostId": "6aec27273ddb81d2210d0277",
-      "createdAt": "2026-11-05T06:50:16.312Z"
     }
   },
   "nextAt": {
