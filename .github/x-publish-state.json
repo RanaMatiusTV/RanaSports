@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/independiente-cumple-122-anos-por-que-el-rojo-tiene-dos-fechas-historicas/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-cumple-122-anos-por-que-el-rojo-tiene-dos-fechas-historicas/",
+      "title": "INDEPENDIENTE CUMPLE 122 AÑOS: POR QUÉ EL ROJO TIENE DOS FECHAS HISTÓRICAS",
+      "articleDate": "2027-01-01T03:05:00.000Z",
+      "dueAt": "2027-01-01T14:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37b01bbb0f54f22d733a9a",
+      "createdAt": "2027-01-01T13:54:35.737Z"
+    },
     "https://ranasports.com.ar/futbol/marchesin-rey-y-mele-los-numeros-que-explican-la-apuesta-por-el-arco-del-rojo/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/marchesin-rey-y-mele-los-numeros-que-explican-la-apuesta-por-el-arco-del-rojo/",
@@ -39,7 +49,9 @@
       "dueAt": "2027-01-01T13:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37abd35491fab35027b8ad",
-      "createdAt": "2027-01-01T13:36:19.975Z"
+      "createdAt": "2027-01-01T13:36:19.975Z",
+      "externalLink": "https://x.com/768913759301754880/status/2138996166104580364",
+      "sentAt": "2027-01-01T13:50:01.462Z"
     },
     "https://ranasports.com.ar/futbol/federico-mancuello-se-despidio-del-futbol-profesional-con-un-emotivo-video/": {
       "account": "main",
@@ -3932,7 +3944,9 @@
       "dueAt": "2027-01-01T13:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37aaad4ded4d9c91f44cca",
-      "createdAt": "2027-01-01T13:31:25.874Z"
+      "createdAt": "2027-01-01T13:31:25.874Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2138996166113063113",
+      "sentAt": "2027-01-01T13:50:01.438Z"
     },
     "https://ranasports.com.ar/boca/boca-ubico-a-cuatro-futbolistas-en-el-once-ideal-de-america-2026/": {
       "account": "sports",
