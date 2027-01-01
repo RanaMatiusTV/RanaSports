@@ -1,4 +1,5 @@
 const fs = require('node:fs');
+const { createHash } = require('node:crypto');
 
 const NEWS_PATH = 'assets/news-live.csv';
 const SITE_BASE = 'https://ranasports.com.ar/';
@@ -673,6 +674,25 @@ async function recentBufferErrors(snapshot,activation) {
   return result;
 }
 
+// Editorial syncs and the cron may fire repeatedly for the same articles (for
+// example, embed-only changes). Keep the queue's posting intervals unchanged;
+// a new/changed article or policy always bypasses this read-side throttle.
+function distributionSignature(news,cfg) {
+ const entries=news.filter(item=>{
+  const account=accountFor(item);
+  const start=Date.parse(cfg.accounts[account]?.backlogFrom||cfg.activationAt);
+  return item.date>=start;
+ }).map(item=>{
+  const account=accountFor(item),url=articleURL(item);
+  return [account,item.date,item.title,url,portalArticleURL(item,account,url),item.featured];
+ }).map(entry=>JSON.stringify(entry)).sort();
+ return createHash('sha256').update(JSON.stringify([cfg,entries])).digest('hex');
+}
+function shouldSkipUnchangedSnapshot(state,signature,now) {
+ const last=Date.parse(state.buffer?.lastSnapshotAt||'');
+ return state.buffer?.lastNewsSignature===signature&&Number.isFinite(last)&&now>=last&&now-last<60*60000;
+}
+
 async function main() {
  const cfg=JSON.parse(fs.readFileSync(CONFIG_PATH,'utf8'));
  if(cfg.enabled!==true || cfg.dryRun!==false){
@@ -691,8 +711,15 @@ async function main() {
   console.log('BUFFER_RATE_WAIT '+new Date(rateLimitUntil).toISOString()+'; cola intacta');
   return;
  }
+ const signature=distributionSignature(news,cfg);
+ if(shouldSkipUnchangedSnapshot(state,signature,now)){
+  console.log('BUFFER_SNAPSHOT_REUSED; mismas noticias y configuración; turnos ya programados intactos');
+  return;
+ }
  const snapshot=await readBufferSnapshot(key,state);
  await refreshPublishedLinks(state,snapshot);
+ state.buffer.lastSnapshotAt=new Date().toISOString();
+ state.buffer.lastNewsSignature=signature;
  writeState(state);
  if(rateLimitUntil>Date.now()){console.log('BUFFER_RATE_WAIT '+new Date(rateLimitUntil).toISOString()+'; cola intacta');return;}
  await reformatQueuedPosts(key,state,news,now);
