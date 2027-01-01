@@ -3904,6 +3904,56 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/boca/el-arquero-de-palmeiras-cuestiono-el-premio-a-paredes-y-calento-la-recopa/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/boca/el-arquero-de-palmeiras-cuestiono-el-premio-a-paredes-y-calento-la-recopa/",
+      "title": "EL ARQUERO DE PALMEIRAS CUESTIONÓ EL PREMIO A PAREDES Y CALENTÓ LA RECOPA",
+      "articleDate": "2026-12-31T19:56:00.000Z",
+      "dueAt": "2027-01-01T20:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37f49f7dc5efb27361bb15",
+      "createdAt": "2027-01-01T18:46:55.580Z"
+    },
+    "https://ranasports.com.ar/futbol/river-recupera-a-nasif-y-dadin-pero-los-dos-delanteros-buscan-nuevos-destinos/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/river-recupera-a-nasif-y-dadin-pero-los-dos-delanteros-buscan-nuevos-destinos/",
+      "title": "RIVER RECUPERA A NASIF Y DADÍN, PERO LOS DOS DELANTEROS BUSCAN NUEVOS DESTINOS",
+      "articleDate": "2026-12-31T19:53:00.000Z",
+      "dueAt": "2027-01-01T20:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37f49f85d68a419c5a5ebf",
+      "createdAt": "2027-01-01T18:46:55.247Z"
+    },
+    "https://ranasports.com.ar/futbol/real-madrid-confirmo-la-llegada-de-jj-gabriel-la-joya-inglesa-de-16-anos/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/real-madrid-confirmo-la-llegada-de-jj-gabriel-la-joya-inglesa-de-16-anos/",
+      "title": "REAL MADRID CONFIRMÓ LA LLEGADA DE JJ GABRIEL, LA JOYA INGLESA DE 16 AÑOS",
+      "articleDate": "2026-12-31T19:29:00.000Z",
+      "dueAt": "2027-01-01T20:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37f49e4ded4d9c9118d2d2",
+      "createdAt": "2027-01-01T18:46:55.043Z"
+    },
+    "https://ranasports.com.ar/futsal/kishi-nunez-dejo-boca-y-continuara-su-carrera-en-el-futsal-de-barracas-central/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futsal/kishi-nunez-dejo-boca-y-continuara-su-carrera-en-el-futsal-de-barracas-central/",
+      "title": "KISHI NÚÑEZ DEJÓ BOCA Y CONTINUARÁ SU CARRERA EN EL FUTSAL DE BARRACAS CENTRAL",
+      "articleDate": "2026-12-31T19:07:00.000Z",
+      "dueAt": "2027-01-01T19:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37f49e5871fb99d5916965",
+      "createdAt": "2027-01-01T18:46:54.738Z"
+    },
+    "https://ranasports.com.ar/futbol/byanca-brasil-fue-elegida-reina-de-america-y-ocho-argentinas-recibieron-votos/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/byanca-brasil-fue-elegida-reina-de-america-y-ocho-argentinas-recibieron-votos/",
+      "title": "BYANCA BRASIL FUE ELEGIDA REINA DE AMÉRICA Y OCHO ARGENTINAS RECIBIERON VOTOS",
+      "articleDate": "2026-12-31T18:04:00.000Z",
+      "dueAt": "2027-01-01T19:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37f49ebb0f54f22d96a1ef",
+      "createdAt": "2027-01-01T18:46:54.533Z"
+    },
     "https://ranasports.com.ar/futbol/alexis-sanchez-dejo-montreal-y-quedo-libre-para-regresar-a-sudamerica/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/alexis-sanchez-dejo-montreal-y-quedo-libre-para-regresar-a-sudamerica/",
@@ -3942,7 +3992,9 @@
       "dueAt": "2027-01-01T18:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37d6735491fab3503c15eb",
-      "createdAt": "2027-01-01T16:38:11.160Z"
+      "createdAt": "2027-01-01T16:38:11.160Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139069167772844312",
+      "sentAt": "2027-01-01T18:40:06.412Z"
     },
     "https://ranasports.com.ar/leandro-n-alem/leandro-n-alem-confirmo-cuatro-bajas-y-retuvo-a-dos-juveniles/": {
       "account": "sports",
@@ -3952,7 +4004,9 @@
       "dueAt": "2027-01-01T18:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37d67285d68a419c4abe4d",
-      "createdAt": "2027-01-01T16:38:10.944Z"
+      "createdAt": "2027-01-01T16:38:10.944Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139065383508185393",
+      "sentAt": "2027-01-01T18:25:04.139Z"
     },
     "https://ranasports.com.ar/handball/los-gladiadores-recibieron-2027-en-espana-cuando-juegan-el-mundial-de-handball/": {
       "account": "sports",
@@ -3962,7 +4016,9 @@
       "dueAt": "2027-01-01T18:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37d6724ded4d9c91098a8d",
-      "createdAt": "2027-01-01T16:38:10.752Z"
+      "createdAt": "2027-01-01T16:38:10.752Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139061999925346615",
+      "sentAt": "2027-01-01T18:11:37.472Z"
     },
     "https://ranasports.com.ar/nba/anthony-davis-llego-a-golden-state-y-draymond-green-se-fue-a-washington/": {
       "account": "sports",
@@ -3972,7 +4028,9 @@
       "dueAt": "2027-01-01T17:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37d6724ded4d9c91098a8c",
-      "createdAt": "2027-01-01T16:38:10.567Z"
+      "createdAt": "2027-01-01T16:38:10.567Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139057826546729141",
+      "sentAt": "2027-01-01T17:55:02.430Z"
     },
     "https://ranasports.com.ar/nba/wembanyama-supero-un-record-historico-de-san-antonio-en-el-cierre-de-2026/": {
       "account": "sports",
@@ -3982,7 +4040,9 @@
       "dueAt": "2027-01-01T17:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37d6725491fab3503c15e7",
-      "createdAt": "2027-01-01T16:38:10.254Z"
+      "createdAt": "2027-01-01T16:38:10.254Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139054102579458381",
+      "sentAt": "2027-01-01T17:40:14.600Z"
     },
     "https://ranasports.com.ar/rally/tres-mendocinos-representaran-a-la-provincia-en-el-dakar-2027/": {
       "account": "sports",
@@ -9973,46 +10033,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6aee15749214322f68a11627",
       "createdAt": "2026-11-06T17:59:16.290Z"
-    },
-    "https://ranasports.com.ar/futbol/el-entorno-de-owono-revelo-que-el-arquero-evalua-dejar-el-futbol/": {
-      "account": "sports",
-      "title": "EL ENTORNO DE OWONO REVELÓ QUE EL ARQUERO EVALÚA DEJAR EL FÚTBOL",
-      "dueAt": "2026-11-06T18:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aee15739214322f68a115ae",
-      "createdAt": "2026-11-06T17:59:15.200Z"
-    },
-    "https://ranasports.com.ar/polideportivo/argentina-vencio-a-italia-y-se-clasifico-a-la-final-del-mundial-de-padel/": {
-      "account": "sports",
-      "title": "ARGENTINA VENCIÓ A ITALIA Y SE CLASIFICÓ A LA FINAL DEL MUNDIAL DE PÁDEL",
-      "dueAt": "2026-11-06T17:59:11.640Z",
-      "mode": "shareNow",
-      "bufferPostId": "6aee156f004e4879a706a158",
-      "createdAt": "2026-11-06T17:59:14.785Z"
-    },
-    "https://ranasports.com.ar/river/angel-correa-explico-por-que-ahora-disfruta-en-river-como-no-lo-hacia-en-atletico/": {
-      "account": "sports",
-      "title": "ÁNGEL CORREA EXPLICÓ POR QUÉ AHORA DISFRUTA EN RIVER COMO NO LO HACÍA EN ATLÉTICO",
-      "dueAt": "2026-11-06T12:00:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aedb23ebd8bdbf0d0d9dcbf",
-      "createdAt": "2026-11-06T10:55:58.484Z"
-    },
-    "https://ranasports.com.ar/futbol/nico-paz-aparece-como-principal-candidato-a-heredar-la-10-de-messi/": {
-      "account": "sports",
-      "title": "NICO PAZ APARECE COMO PRINCIPAL CANDIDATO A HEREDAR LA 10 DE MESSI",
-      "dueAt": "2026-11-06T11:30:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aedb23d3996b95e1872df57",
-      "createdAt": "2026-11-06T10:55:57.820Z"
-    },
-    "https://ranasports.com.ar/tenis/julia-riera-elimino-a-una-top-100-y-avanzo-a-semifinales-en-cali/": {
-      "account": "sports",
-      "title": "JULIA RIERA ELIMINÓ A UNA TOP 100 Y AVANZÓ A SEMIFINALES EN CALI",
-      "dueAt": "2026-11-06T11:00:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aedb23c75db0573c8d29610",
-      "createdAt": "2026-11-06T10:55:57.080Z"
     }
   },
   "nextAt": {
