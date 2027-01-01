@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/rodrigo-rey-cerca-de-belgrano-tras-su-salida-de-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/rodrigo-rey-cerca-de-belgrano-tras-su-salida-de-independiente/",
+      "title": "RODRIGO REY, CERCA DE BELGRANO TRAS SU SALIDA DE INDEPENDIENTE",
+      "articleDate": "2027-01-01T05:34:00.000Z",
+      "dueAt": "2027-01-01T19:08:35.628Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b37f9b385d68a419c5d03c6",
+      "createdAt": "2027-01-01T19:08:36.734Z"
+    },
     "https://ranasports.com.ar/f1/ferrari-debate-el-reemplazo-de-vasseur-y-la-posible-llegada-de-horner/": {
       "account": "f1",
       "formattedFor": "https://f1.ranasports.com.ar/f1/ferrari-debate-el-reemplazo-de-vasseur-y-la-posible-llegada-de-horner/",
@@ -3904,6 +3914,26 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/argentino-de-quilmes/argentino-de-quilmes-sumo-a-matias-ledesma-y-marcelo-benitez/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/argentino-de-quilmes/argentino-de-quilmes-sumo-a-matias-ledesma-y-marcelo-benitez/",
+      "title": "ARGENTINO DE QUILMES SUMÓ A MATÍAS LEDESMA Y MARCELO BENÍTEZ",
+      "articleDate": "2027-01-01T02:43:00.000Z",
+      "dueAt": "2027-01-01T21:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37f9b55491fab3504e3855",
+      "createdAt": "2027-01-01T19:08:37.271Z"
+    },
+    "https://ranasports.com.ar/futbol/la-lesion-de-endrick-abrio-la-posibilidad-de-que-mastantuono-regrese-al-real-madrid/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/la-lesion-de-endrick-abrio-la-posibilidad-de-que-mastantuono-regrese-al-real-madrid/",
+      "title": "LA LESIÓN DE ENDRICK ABRIÓ LA POSIBILIDAD DE QUE MASTANTUONO REGRESE AL REAL MADRID",
+      "articleDate": "2026-12-31T21:58:00.000Z",
+      "dueAt": "2027-01-01T20:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37f9b457624d7ef7e938fd",
+      "createdAt": "2027-01-01T19:08:37.032Z"
+    },
     "https://ranasports.com.ar/boca/el-arquero-de-palmeiras-cuestiono-el-premio-a-paredes-y-calento-la-recopa/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/boca/el-arquero-de-palmeiras-cuestiono-el-premio-a-paredes-y-calento-la-recopa/",
@@ -3982,7 +4012,9 @@
       "dueAt": "2027-01-01T18:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37da41bb0f54f22d87c1ef",
-      "createdAt": "2027-01-01T16:54:25.926Z"
+      "createdAt": "2027-01-01T16:54:25.926Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139072932714336458",
+      "sentAt": "2027-01-01T18:55:04.026Z"
     },
     "https://ranasports.com.ar/estudiantes-de-caseros/ian-vera-dejo-estudiantes-de-caseros-y-continuara-en-rentistas/": {
       "account": "sports",
@@ -10017,22 +10049,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6aee5e97af7e526d43e9687f",
       "createdAt": "2026-11-06T23:11:19.867Z"
-    },
-    "https://ranasports.com.ar/tenis/andrei-medvedev-paso-de-finalista-de-roland-garros-a-defender-kiev/": {
-      "account": "sports",
-      "title": "ANDREI MEDVEDEV PASÓ DE FINALISTA DE ROLAND GARROS A DEFENDER KIEV",
-      "dueAt": "2026-11-06T19:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aee15749214322f68a1164f",
-      "createdAt": "2026-11-06T17:59:16.908Z"
-    },
-    "https://ranasports.com.ar/union/union-llega-a-la-definicion-entre-la-pelea-por-los-playoff-y-la-tension-institucional/": {
-      "account": "sports",
-      "title": "UNIÓN LLEGA A LA DEFINICIÓN ENTRE LA PELEA POR LOS PLAYOFF Y LA TENSIÓN INSTITUCIONAL",
-      "dueAt": "2026-11-06T18:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6aee15749214322f68a11627",
-      "createdAt": "2026-11-06T17:59:16.290Z"
     }
   },
   "nextAt": {
@@ -10045,8 +10061,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-01T18:48:15.024Z",
-    "lastNewsSignature": "42983faee287af2321daf73d3158b8ab3a0c971c2fc831178ddce0da993bf5c0"
+    "lastSnapshotAt": "2027-01-01T19:08:35.081Z",
+    "lastNewsSignature": "06022c265f0965076beada6dbb8c5bb2fb8278c39783ae3ad644615b2b329b5a"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
