@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2026-12-31T19:56:26.382Z",
+  "updatedAt": "2027-01-01T01:23:15.366Z",
   "trends": [
     {
-      "query": "lionel messi",
-      "startedAt": "2026-12-31T19:30:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "matías biscay",
-      "startedAt": "2026-12-31T19:30:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "inter de miami",
-      "startedAt": "2026-12-31T19:20:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "domingo cavallo",
-      "startedAt": "2026-12-31T19:10:00.000Z",
+      "query": "thunder - heat",
+      "startedAt": "2027-01-01T01:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "alejandro garnacho",
-      "startedAt": "2026-12-31T19:10:00.000Z",
+      "query": "neuquén",
+      "startedAt": "2027-01-01T01:00:00.000Z",
       "volume": 100
     },
     {
-      "query": "javier milei",
-      "startedAt": "2026-12-31T18:30:00.000Z",
-      "volume": 1000
+      "query": "pelicans - lakers",
+      "startedAt": "2027-01-01T00:10:00.000Z",
+      "volume": 500
     },
     {
-      "query": "decreto",
-      "startedAt": "2026-12-31T18:20:00.000Z",
+      "query": "enzo fernández",
+      "startedAt": "2027-01-01T00:10:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "fuego",
+      "startedAt": "2027-01-01T00:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "giuliano simeone",
-      "startedAt": "2026-12-31T17:50:00.000Z",
-      "volume": 500
+      "query": "río paraná",
+      "startedAt": "2026-12-31T23:50:00.000Z",
+      "volume": 200
     },
     {
-      "query": "andrea bocelli",
-      "startedAt": "2026-12-31T17:30:00.000Z",
-      "volume": 500
+      "query": "marcelo tinelli",
+      "startedAt": "2026-12-31T23:50:00.000Z",
+      "volume": 200
     },
     {
-      "query": "al ittihad",
-      "startedAt": "2026-12-31T17:30:00.000Z",
+      "query": "tom hanks",
+      "startedAt": "2026-12-31T23:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "thor",
+      "startedAt": "2026-12-31T23:40:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "balneario",
+      "startedAt": "2026-12-31T23:20:00.000Z",
       "volume": 200
     }
   ]
