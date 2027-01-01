@@ -1,6 +1,26 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/ferrari-debate-el-reemplazo-de-vasseur-y-la-posible-llegada-de-horner/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/ferrari-debate-el-reemplazo-de-vasseur-y-la-posible-llegada-de-horner/",
+      "title": "FERRARI DEBATE EL REEMPLAZO DE VASSEUR Y LA POSIBLE LLEGADA DE HORNER",
+      "articleDate": "2027-01-01T15:17:00.000Z",
+      "dueAt": "2027-01-01T17:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b37db2c7dc5efb273537801",
+      "createdAt": "2027-01-01T16:58:20.441Z"
+    },
+    "https://ranasports.com.ar/f1/verstappen-conto-que-hablaron-los-pilotos-de-f1-en-el-grupo-que-integra-colapinto/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/verstappen-conto-que-hablaron-los-pilotos-de-f1-en-el-grupo-que-integra-colapinto/",
+      "title": "VERSTAPPEN CONTÓ QUÉ HABLARON LOS PILOTOS DE F1 EN EL GRUPO QUE INTEGRA COLAPINTO",
+      "articleDate": "2026-12-31T17:00:00.000Z",
+      "dueAt": "2027-01-01T16:58:19.106Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b37db2b7dc5efb2735377ff",
+      "createdAt": "2027-01-01T16:58:20.228Z"
+    },
     "https://ranasports.com.ar/futbol/arranca-la-temporada-de-piletas-de-independiente-fecha-precios-y-requisitos/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/arranca-la-temporada-de-piletas-de-independiente-fecha-precios-y-requisitos/",
@@ -3968,7 +3988,9 @@
       "dueAt": "2027-01-01T16:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b37d671bb0f54f22d8604f6",
-      "createdAt": "2027-01-01T16:38:09.512Z"
+      "createdAt": "2027-01-01T16:38:09.512Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139042730303017049",
+      "sentAt": "2027-01-01T16:55:03.194Z"
     },
     "https://ranasports.com.ar/atletismo/joaquin-arbe-y-zoe-gorski-de-16-anos-ganaron-la-san-silvestre-portena/": {
       "account": "sports",
