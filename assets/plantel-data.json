@@ -4303,7 +4303,11 @@
             },
             {
               "name": "Andrea Utz",
-              "role": "Arquera"
+              "role": "Arquera",
+              "transfer": "outgoing",
+              "status": "Baja informada · no continúa en 2027",
+              "note": "Salida informada el 01/01/2027; pendiente de comunicado institucional o destino confirmado.",
+              "statusSource": "https://www.delacunaalinfierno.com.ar/2027/01/cinco-jugadoras-no-continuaran-en.html"
             },
             {
               "name": "Morena Albornoz",
@@ -4311,7 +4315,11 @@
             },
             {
               "name": "Nuria Martínez",
-              "role": "Defensora"
+              "role": "Defensora",
+              "transfer": "outgoing",
+              "status": "Baja informada · no continúa en 2027",
+              "note": "Salida informada el 01/01/2027; pendiente de comunicado institucional o destino confirmado.",
+              "statusSource": "https://www.delacunaalinfierno.com.ar/2027/01/cinco-jugadoras-no-continuaran-en.html"
             },
             {
               "name": "Rocío Arrieta",
@@ -4327,7 +4335,11 @@
             },
             {
               "name": "Martina Bornia",
-              "role": "Defensora"
+              "role": "Defensora",
+              "transfer": "outgoing",
+              "status": "Baja informada · no continúa en 2027",
+              "note": "Salida informada el 01/01/2027; pendiente de comunicado institucional o destino confirmado.",
+              "statusSource": "https://www.delacunaalinfierno.com.ar/2027/01/cinco-jugadoras-no-continuaran-en.html"
             },
             {
               "name": "Selene Marzetti",
@@ -4339,11 +4351,19 @@
             },
             {
               "name": "Oriana Buscalia",
-              "role": "Mediocampista"
+              "role": "Mediocampista",
+              "transfer": "outgoing",
+              "status": "Baja informada · no continúa en 2027",
+              "note": "Salida informada el 01/01/2027; pendiente de comunicado institucional o destino confirmado.",
+              "statusSource": "https://www.delacunaalinfierno.com.ar/2027/01/cinco-jugadoras-no-continuaran-en.html"
             },
             {
               "name": "Ailén Sosa",
-              "role": "Mediocampista"
+              "role": "Mediocampista",
+              "transfer": "outgoing",
+              "status": "Baja informada · no continúa en 2027",
+              "note": "Salida informada el 01/01/2027; pendiente de comunicado institucional o destino confirmado.",
+              "statusSource": "https://www.delacunaalinfierno.com.ar/2027/01/cinco-jugadoras-no-continuaran-en.html"
             },
             {
               "name": "Camila Ochoa",
@@ -4355,7 +4375,11 @@
             },
             {
               "name": "Fermina Franco",
-              "role": "Mediocampista"
+              "role": "Mediocampista",
+              "transfer": "outgoing",
+              "status": "Baja informada · no continúa en 2027",
+              "note": "Salida informada el 01/01/2027; pendiente de comunicado institucional o destino confirmado.",
+              "statusSource": "https://www.delacunaalinfierno.com.ar/2027/01/cinco-jugadoras-no-continuaran-en.html"
             },
             {
               "name": "Analía Leguizamón",
@@ -4376,6 +4400,18 @@
             {
               "name": "Taína Fernández",
               "role": "Delantera"
+            },
+            {
+              "name": "Juliana Franco",
+              "role": "Delantera",
+              "bio": {
+                "birth": "2005-04-11",
+                "source": "https://www.afa.com.ar/11272/posts/todos-los-planteles-de-la-primera-division-femenina"
+              },
+              "transfer": "outgoing",
+              "status": "Baja informada · no continúa en 2027",
+              "note": "Salida informada el 01/01/2027; pendiente de comunicado institucional o destino confirmado.",
+              "statusSource": "https://www.delacunaalinfierno.com.ar/2027/01/cinco-jugadoras-no-continuaran-en.html"
             }
           ],
           "staffRefs": [
