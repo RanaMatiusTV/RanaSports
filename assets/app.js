@@ -77,7 +77,9 @@ function sportsHighlightScore(card,now=Date.now()){
  const editorial=card.dataset.featured==='1'?100:0;
  let score=fresh+editorial;
  const disappearance=/\b(desaparicion|desaparecid[oa]s?)\b/.test(title)||(/\bbuscan\b/.test(title)&&/\b(accidente|choque|naufragio)\b/.test(title));
- const fatal=/\b(murio|murieron|fallecio|fallecieron|fallecimiento|sin vida|muerte de|hallad[oa] muert[oa]|encontrad[oa] muert[oa])\b/.test(title);
+ // Los homicidios confirmados también son hechos fatales: no dependen de que el título diga «murió» o «sin vida».
+ const remembrance=/\b(aniversario (?:de|del)|a \d+ anos (?:de|del)|recordo (?:el |la )?(?:asesinato|muerte)|homenajeo a)\b/.test(title);
+ const fatal=/\b(murio|murieron|fallecio|fallecieron|fallecimiento|sin vida|muerte de|hallad[oa] muert[oa]|encontrad[oa] muert[oa]|asesinaron|asesinad[oa]s?|asesinato de|mataron a)\b/.test(title)&&!remembrance&&!/\b(intento de asesinato|intento de homicidio|tentativa de homicidio|falsa noticia|desmintio (?:la |su )?muerte)\b/.test(title);
  const grave=fatal||/\b(cancer|grave accidente|conmocion cerebral|estado critico|internado de urgencia)\b/.test(title);
  const injuryCrash=/\b(accidente|choque|siniestro|naufragio)\b/.test(title)&&/\b(herid[oa]s?|imputad[oa]|hospitalizad[oa]s?|rescate)\b/.test(title);
  const serious=disappearance||grave||injuryCrash;
