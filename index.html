@@ -411,6 +411,7 @@
    if(!entry)return;
    person.sportIdentity=entry;
    if(entry.bio){person.bio={...entry.bio,...(person.bio||{})};}
+   if(entry.stats&&!person.stats)person.stats=entry.stats;
   }
   for(const group of data.groups||[]){if(!['Plantel de Primera','Equipos por disciplina'].includes(group.title))continue;
    for(const section of group.sections||[]){const scope=athleteScope(group,section);for(const person of section.people||[])merge(person,scope);for(const sub of section.subsections||[])for(const person of sub.people||[])merge(person,scope);}

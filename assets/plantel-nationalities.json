@@ -925,6 +925,14 @@
         "place": "Santa Fe, Argentina",
         "height": 1.76,
         "source": "https://www.transfermarkt.com.ar/cristian-tarragona/profil/spieler/422698"
+      },
+      "stats": {
+        "label": "Clausura 2026 · Unión",
+        "played": 15,
+        "goals": 9,
+        "minutes": null,
+        "assists": null,
+        "source": "https://www.ligaprofesional.ar/torneo-clausura-mercado-libre-2026/"
       }
     },
     "Fútbol masculino|alan cantero": {
@@ -968,6 +976,14 @@
         "place": "Villanova d'Albenga, Italia",
         "height": 1.87,
         "source": "https://www.transfermarkt.com.ar/agustin-modica/profil/spieler/1184570"
+      },
+      "stats": {
+        "label": "Clausura 2026 · Gimnasia de Mendoza",
+        "played": 16,
+        "goals": 10,
+        "minutes": null,
+        "assists": null,
+        "source": "https://www.ligaprofesional.ar/torneo-clausura-mercado-libre-2026/"
       }
     },
     "Fútbol masculino|alex arce": {
@@ -981,6 +997,14 @@
         "birth": "1995-06-16",
         "place": "Carapeguá, Paraguay",
         "height": 1.88,
+        "source": "https://csir.com.ar/plantel/alex-arce"
+      },
+      "stats": {
+        "label": "Temporada 2026 · Independiente Rivadavia",
+        "played": 36,
+        "goals": 20,
+        "minutes": 2609,
+        "assists": 1,
         "source": "https://csir.com.ar/plantel/alex-arce"
       }
     },
