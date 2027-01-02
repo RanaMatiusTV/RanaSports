@@ -9,7 +9,9 @@
       "dueAt": "2027-01-02T18:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3937b0392b2fb2d369f39e",
-      "createdAt": "2027-01-02T17:45:20.968Z"
+      "createdAt": "2027-01-02T17:45:20.968Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139421581164077159",
+      "sentAt": "2027-01-02T18:00:28.411Z"
     },
     "https://ranasports.com.ar/futbol/sergio-ortiz-tiene-acordada-su-salida-de-independiente-a-chacarita/": {
       "account": "main",
@@ -19,7 +21,9 @@
       "dueAt": "2027-01-02T17:45:19.586Z",
       "mode": "shareNow",
       "bufferPostId": "6b3937af392b2fb2d369f390",
-      "createdAt": "2027-01-02T17:45:20.701Z"
+      "createdAt": "2027-01-02T17:45:20.701Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139417771007967566",
+      "sentAt": "2027-01-02T17:45:19.882Z"
     },
     "https://ranasports.com.ar/futbol/independiente-oficializo-la-llegada-de-agustin-marchesin-como-refuerzo/": {
       "account": "main",
@@ -4236,6 +4240,76 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/el-futbol-comenzo-el-2027-de-luto-seis-futbolistas-fallecidos/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/el-futbol-comenzo-el-2027-de-luto-seis-futbolistas-fallecidos/",
+      "title": "EL FÚTBOL COMENZÓ EL 2027 DE LUTO: SEIS FUTBOLISTAS FALLECIDOS",
+      "articleDate": "2027-01-02T02:49:00.000Z",
+      "dueAt": "2027-01-02T21:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b39519f392b2fb2d3772612",
+      "createdAt": "2027-01-02T19:35:59.299Z"
+    },
+    "https://ranasports.com.ar/tenis/argentina-debuta-ante-belgica-en-la-united-cup-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/tenis/argentina-debuta-ante-belgica-en-la-united-cup-2027/",
+      "title": "ARGENTINA DEBUTA ANTE BÉLGICA EN LA UNITED CUP 2027",
+      "articleDate": "2027-01-02T01:15:00.000Z",
+      "dueAt": "2027-01-02T21:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b39519f5491fab350e987e7",
+      "createdAt": "2027-01-02T19:35:59.104Z"
+    },
+    "https://ranasports.com.ar/futbol/river-acordo-con-osasuna-el-prestamo-de-mauro-arambarri/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/river-acordo-con-osasuna-el-prestamo-de-mauro-arambarri/",
+      "title": "RIVER ACORDÓ CON OSASUNA EL PRÉSTAMO DE MAURO ARAMBARRI",
+      "articleDate": "2027-01-01T23:04:00.000Z",
+      "dueAt": "2027-01-02T21:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b39519e8cfcedbdef50de7f",
+      "createdAt": "2027-01-02T19:35:58.922Z"
+    },
+    "https://ranasports.com.ar/futbol/el-representante-de-julian-quinones-aclaro-la-causa-de-la-muerte-de-su-esposa/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/el-representante-de-julian-quinones-aclaro-la-causa-de-la-muerte-de-su-esposa/",
+      "title": "EL REPRESENTANTE DE JULIÁN QUIÑONES ACLARÓ LA CAUSA DE LA MUERTE DE SU ESPOSA",
+      "articleDate": "2027-01-01T22:28:00.000Z",
+      "dueAt": "2027-01-02T20:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b39519e5871fb99d52e6229",
+      "createdAt": "2027-01-02T19:35:58.743Z"
+    },
+    "https://ranasports.com.ar/futbol/matias-pellegrini-acordo-su-llegada-al-atlas-de-mexico/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/matias-pellegrini-acordo-su-llegada-al-atlas-de-mexico/",
+      "title": "MATÍAS PELLEGRINI ACORDÓ SU LLEGADA AL ATLAS DE MÉXICO",
+      "articleDate": "2027-01-01T22:12:00.000Z",
+      "dueAt": "2027-01-02T20:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b39519e8cfcedbdef50de7e",
+      "createdAt": "2027-01-02T19:35:58.547Z"
+    },
+    "https://ranasports.com.ar/futbol/charly-alcaraz-marco-un-golazo-en-la-derrota-de-everton-ante-leeds/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/charly-alcaraz-marco-un-golazo-en-la-derrota-de-everton-ante-leeds/",
+      "title": "CHARLY ALCARAZ MARCÓ UN GOLAZO EN LA DERROTA DE EVERTON ANTE LEEDS",
+      "articleDate": "2027-01-01T21:51:00.000Z",
+      "dueAt": "2027-01-02T20:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b39519e8cfcedbdef50de7d",
+      "createdAt": "2027-01-02T19:35:58.352Z"
+    },
+    "https://ranasports.com.ar/futbol/san-lorenzo-reunio-los-250-mil-dolares-para-cumplir-el-acuerdo-con-piatti/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/san-lorenzo-reunio-los-250-mil-dolares-para-cumplir-el-acuerdo-con-piatti/",
+      "title": "SAN LORENZO REUNIÓ LOS 250 MIL DÓLARES PARA CUMPLIR EL ACUERDO CON PIATTI",
+      "articleDate": "2027-01-01T19:03:00.000Z",
+      "dueAt": "2027-01-02T20:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b39519d5491fab350e987c0",
+      "createdAt": "2027-01-02T19:35:57.879Z"
+    },
     "https://ranasports.com.ar/futbol/al-hilal-le-gano-el-clasico-al-al-nassr-de-cristiano-ronaldo-y-saco-seis-puntos/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/al-hilal-le-gano-el-clasico-al-al-nassr-de-cristiano-ronaldo-y-saco-seis-puntos/",
@@ -4254,7 +4328,9 @@
       "dueAt": "2027-01-02T19:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3937b16f411e80c7311248",
-      "createdAt": "2027-01-02T17:45:21.205Z"
+      "createdAt": "2027-01-02T17:45:21.205Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139444183836365033",
+      "sentAt": "2027-01-02T19:30:17.207Z"
     },
     "https://ranasports.com.ar/futbol/neymar-y-el-plantel-de-santos-despidieron-a-diogenes/": {
       "account": "sports",
@@ -4264,7 +4340,9 @@
       "dueAt": "2027-01-02T19:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3931ac392b2fb2d36700b1",
-      "createdAt": "2027-01-02T17:19:40.601Z"
+      "createdAt": "2027-01-02T17:19:40.601Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139440397210341541",
+      "sentAt": "2027-01-02T19:15:14.499Z"
     },
     "https://ranasports.com.ar/futbol/mateo-pellegrino-marco-dos-goles-y-fiorentina-le-quito-el-invicto-a-la-lazio/": {
       "account": "sports",
@@ -4274,7 +4352,9 @@
       "dueAt": "2027-01-02T19:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b392d0685d68a419ce4ab5e",
-      "createdAt": "2027-01-02T16:59:50.270Z"
+      "createdAt": "2027-01-02T16:59:50.270Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139436676992688452",
+      "sentAt": "2027-01-02T19:00:27.580Z"
     },
     "https://ranasports.com.ar/futbol/taty-castellanos-marco-el-primer-gol-argentino-de-2027-en-inglaterra/": {
       "account": "sports",
@@ -4284,7 +4364,9 @@
       "dueAt": "2027-01-02T18:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3928788cfcedbdef3addf2",
-      "createdAt": "2027-01-02T16:40:24.183Z"
+      "createdAt": "2027-01-02T16:40:24.183Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139432875812368751",
+      "sentAt": "2027-01-02T18:45:21.166Z"
     },
     "https://ranasports.com.ar/futbol/el-conductor-de-la-lancha-de-diogenes-declaro-y-dio-una-version-distinta-a-los-sobrevivientes/": {
       "account": "sports",
@@ -4294,7 +4376,9 @@
       "dueAt": "2027-01-02T18:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3928775871fb99d5183679",
-      "createdAt": "2027-01-02T16:40:23.875Z"
+      "createdAt": "2027-01-02T16:40:23.875Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139429116864569658",
+      "sentAt": "2027-01-02T18:30:25.033Z"
     },
     "https://ranasports.com.ar/futbol/la-camiseta-de-los-125-anos-de-river-lidero-el-ranking-2026-de-classic-football-shirts/": {
       "account": "sports",
@@ -4304,7 +4388,9 @@
       "dueAt": "2027-01-02T18:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3928774ded4d9c919fc0f8",
-      "createdAt": "2027-01-02T16:40:23.592Z"
+      "createdAt": "2027-01-02T16:40:23.592Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139425262102007832",
+      "sentAt": "2027-01-02T18:15:05.914Z"
     },
     "https://ranasports.com.ar/futbol/fallecio-arthur-sales-delantero-brasileno-del-mamelodi-sundowns-a-los-24-anos/": {
       "account": "sports",
@@ -4314,7 +4400,9 @@
       "dueAt": "2027-01-02T18:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3928778cfcedbdef3addbf",
-      "createdAt": "2027-01-02T16:40:23.365Z"
+      "createdAt": "2027-01-02T16:40:23.365Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139421686394982628",
+      "sentAt": "2027-01-02T18:00:53.368Z"
     },
     "https://ranasports.com.ar/futbol/raphael-veiga-regreso-a-palmeiras-antes-de-la-recopa-contra-boca/": {
       "account": "sports",
@@ -10469,62 +10557,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6af6c3a4c1a0010a5b094795",
       "createdAt": "2026-11-13T08:00:36.741Z"
-    },
-    "https://ranasports.com.ar/futbol/scaloni-puede-ser-el-primer-dt-de-argentina-en-dirigir-tres-mundiales/": {
-      "account": "sports",
-      "title": "SCALONI PUEDE SER EL PRIMER DT DE ARGENTINA EN DIRIGIR TRES MUNDIALES",
-      "dueAt": "2026-11-13T08:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af6c3a3c1a0010a5b094699",
-      "createdAt": "2026-11-13T08:00:35.751Z"
-    },
-    "https://ranasports.com.ar/tenis/pegula-salvo-un-match-point-avanzo-en-las-wta-finals-y-elimino-a-gauff/": {
-      "account": "sports",
-      "title": "PEGULA SALVÓ UN MATCH POINT, AVANZÓ EN LAS WTA FINALS Y ELIMINÓ A GAUFF",
-      "dueAt": "2026-11-13T08:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af6c3a3c1a0010a5b094626",
-      "createdAt": "2026-11-13T08:00:35.293Z"
-    },
-    "https://ranasports.com.ar/supercopa-argentina/estudiantes-vencio-3-2-a-independiente-rivadavia-y-gano-la-supercopa-argentina/": {
-      "account": "sports",
-      "title": "ESTUDIANTES VENCIÓ 3-2 A INDEPENDIENTE RIVADAVIA Y GANÓ LA SUPERCOPA ARGENTINA",
-      "dueAt": "2026-11-13T08:00:32.459Z",
-      "mode": "shareNow",
-      "bufferPostId": "6af6c3a05ec1c9d5be6b06f2",
-      "createdAt": "2026-11-13T08:00:34.576Z"
-    },
-    "https://ranasports.com.ar/futbol/italia-vencio-3-1-a-francia-y-le-quito-la-cima-de-su-grupo-en-la-nations-league/": {
-      "account": "sports",
-      "title": "ITALIA VENCIÓ 3-1 A FRANCIA Y LE QUITÓ LA CIMA DE SU GRUPO EN LA NATIONS LEAGUE",
-      "dueAt": "2026-11-13T02:10:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af6627efb90ccefdd0e7e19",
-      "createdAt": "2026-11-13T01:06:06.236Z"
-    },
-    "https://ranasports.com.ar/futbol/scaloni-explico-por-que-de-paul-quedo-fuera-de-la-convocatoria/": {
-      "account": "sports",
-      "title": "SCALONI EXPLICÓ POR QUÉ DE PAUL QUEDÓ FUERA DE LA CONVOCATORIA",
-      "dueAt": "2026-11-13T01:40:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af6627d5ec1c9d5be4f8b01",
-      "createdAt": "2026-11-13T01:06:05.470Z"
-    },
-    "https://ranasports.com.ar/futbol/boca-volvera-al-malvinas-argentinas-un-estadio-de-recuerdos-dispares/": {
-      "account": "sports",
-      "title": "BOCA VOLVERÁ AL MALVINAS ARGENTINAS, UN ESTADIO DE RECUERDOS DISPARES",
-      "dueAt": "2026-11-13T01:10:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af6627cba218f32636d886a",
-      "createdAt": "2026-11-13T01:06:04.486Z"
-    },
-    "https://ranasports.com.ar/futsal/argentina-gano-el-oro-en-futsal-sub-18-en-los-juegos-olimpicos-de-dakar/": {
-      "account": "sports",
-      "title": "ARGENTINA GANÓ EL ORO EN FUTSAL SUB-18 EN LOS JUEGOS OLÍMPICOS DE DAKAR",
-      "dueAt": "2026-11-13T01:06:00.762Z",
-      "mode": "shareNow",
-      "bufferPostId": "6af66278fb90ccefdd0e7cb0",
-      "createdAt": "2026-11-13T01:06:03.861Z"
     }
   },
   "nextAt": {
@@ -10537,7 +10569,7 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T17:45:19.390Z",
+    "lastSnapshotAt": "2027-01-02T19:35:57.564Z",
     "lastNewsSignature": "3274fed6598c524f3499d7ba65565e8f7c7ace10050e25ff06e04b9418d8e2ce"
   },
   "lockedUntil": {
