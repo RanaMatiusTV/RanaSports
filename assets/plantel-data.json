@@ -290,8 +290,8 @@
               },
               "transfer": "negotiation",
               "status": "No se presentó · reclamo salarial",
-              "note": "Ausente con permiso el 26/12. El 28/12 Damián Albil confirmó que Arias decidió no presentarse hasta resolver la deuda salarial. Hay interés de clubes colombianos, especialmente Independiente Medellín; no se confirmó rescisión ni salida. Contrato hasta 31/12/2027.",
-              "statusSource": "https://www.tycsports.com/independiente/un-jugador-de-independiente-no-se-presento-a-entrenar-por-una-deuda-y-podria-irse-id776556.html",
+              "note": "Ausente con permiso el 26/12. El 28/12 Damián Albil confirmó que Arias decidió no presentarse hasta resolver la deuda salarial. Hay interés de clubes colombianos, especialmente Independiente Medellín; no se confirmó rescisión ni salida. Contrato hasta 31/12/2027. El 01/01 trascendió que su continuidad no está en los planes y que busca seguir en Colombia; no se informó desvinculación formal.",
+              "statusSource": "https://x.com/LSrago/status/2139110785595150607",
               "marketValue": {
                 "amount": 1000000,
                 "currency": "EUR",
@@ -340,7 +340,11 @@
                 "active": true,
                 "date": "2026-12-29",
                 "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
-              }
+              },
+              "transfer": "negotiation",
+              "status": "Talleres interesado · salida en evaluación",
+              "note": "El 01/01 se informó que Independiente busca avanzar en una eventual salida hacia Talleres. No hay oferta, acuerdo ni transferencia oficial confirmada. Continúa con contrato vigente y en pretemporada.",
+              "statusSource": "https://x.com/LSrago/status/2139110785595150607"
             },
             {
               "name": "Facundo Zabala",
@@ -1773,8 +1777,8 @@
                 "source": "https://es.besoccer.com/jugador/f-vera-857297",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "note": "Se sumó al plantel de Gustavo Álvarez el 26/12 tras su cesión a Huracán. Su inclusión definitiva para la temporada 2027 sigue en evaluación.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2136889561007460378",
+              "note": "Se sumó al plantel de Gustavo Álvarez el 26/12 tras su cesión a Huracán. Su inclusión definitiva para la temporada 2027 sigue en evaluación. El 01/01 trascendió que es considerado como posible recambio por el lateral derecho; no hay confirmación de su rol definitivo.",
+              "statusSource": "https://x.com/LSrago/status/2139110785595150607",
               "contractExtraSource": "https://www.transfermarkt.com.ar/federico-vera/profil/spieler/829967",
               "marketValue": {
                 "amount": 500000,
@@ -1875,15 +1879,15 @@
               },
               "loanClub": "Sarmiento de Junín",
               "loanClubSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "loanClubStatus": "Entrenó con Independiente el 26/12; nueva cesión a Sarmiento informada el 31/12, pendiente de oficialización",
-              "loanClubStatusSource": "https://x.com/MuyCAI",
+              "loanClubStatus": "Entrenó con Independiente el 26/12; nueva cesión a Sarmiento en negociación, todavía no cerrada",
+              "loanClubStatusSource": "https://x.com/LSrago/status/2139110785595150607",
               "preseason": {
                 "active": true,
                 "date": "2026-12-29",
                 "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               },
-              "note": "El 31/12 se informó que el futbolista seguirá en Sarmiento por otro año. No se difundieron contrato ni condiciones de la nueva cesión.",
-              "statusSource": "https://x.com/MuyCAI"
+              "note": "La continuidad a préstamo en Sarmiento fue informada el 31/12. El 01/01 se aclaró que todavía no está cerrado el préstamo. No hay contrato ni condiciones oficializadas.",
+              "statusSource": "https://x.com/LSrago/status/2139110785595150607"
             },
             {
               "name": "Jhonny Quiñónez",
