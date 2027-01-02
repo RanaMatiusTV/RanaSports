@@ -1,6 +1,56 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/yuki-tsunoda-cerca-de-cadillac-como-piloto-de-reserva/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/yuki-tsunoda-cerca-de-cadillac-como-piloto-de-reserva/",
+      "title": "YUKI TSUNODA, CERCA DE CADILLAC COMO PILOTO DE RESERVA",
+      "articleDate": "2027-01-02T15:56:00.000Z",
+      "dueAt": "2027-01-02T17:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b392aeb5491fab350d39760",
+      "createdAt": "2027-01-02T16:50:51.186Z"
+    },
+    "https://ranasports.com.ar/f1/los-hinchas-de-ferrari-reclamaron-cambios-en-las-redes-de-benedetto-vigna/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/los-hinchas-de-ferrari-reclamaron-cambios-en-las-redes-de-benedetto-vigna/",
+      "title": "LOS HINCHAS DE FERRARI RECLAMARON CAMBIOS EN LAS REDES DE BENEDETTO VIGNA",
+      "articleDate": "2027-01-02T15:40:00.000Z",
+      "dueAt": "2027-01-02T17:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b392aea392b2fb2d362d62f",
+      "createdAt": "2027-01-02T16:50:50.999Z"
+    },
+    "https://ranasports.com.ar/f1/oliver-bearman-conto-como-afronto-la-caida-de-rendimiento-de-haas/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/oliver-bearman-conto-como-afronto-la-caida-de-rendimiento-de-haas/",
+      "title": "OLIVER BEARMAN CONTÓ CÓMO AFRONTÓ LA CAÍDA DE RENDIMIENTO DE HAAS",
+      "articleDate": "2027-01-02T14:45:00.000Z",
+      "dueAt": "2027-01-02T17:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b392aea392b2fb2d362d62c",
+      "createdAt": "2027-01-02T16:50:50.477Z"
+    },
+    "https://ranasports.com.ar/f1/lando-norris-quiere-que-uno-de-los-pilotos-que-apoya-ocupe-su-butaca-en-formula-1/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/lando-norris-quiere-que-uno-de-los-pilotos-que-apoya-ocupe-su-butaca-en-formula-1/",
+      "title": "LANDO NORRIS QUIERE QUE UNO DE LOS PILOTOS QUE APOYA OCUPE SU BUTACA EN FÓRMULA 1",
+      "articleDate": "2027-01-02T09:15:00.000Z",
+      "dueAt": "2027-01-02T16:50:49.140Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b392ae88cfcedbdef3c2972",
+      "createdAt": "2027-01-02T16:50:50.269Z"
+    },
+    "https://ranasports.com.ar/futbol/leonel-buter-pidio-ayuda-para-recuperar-sus-camisetas-tras-un-robo/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/leonel-buter-pidio-ayuda-para-recuperar-sus-camisetas-tras-un-robo/",
+      "title": "LEONEL BUTER PIDIÓ AYUDA PARA RECUPERAR SUS CAMISETAS TRAS UN ROBO",
+      "articleDate": "2027-01-01T19:11:00.000Z",
+      "dueAt": "2027-01-02T17:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b392ae87dc5efb273e99fe9",
+      "createdAt": "2027-01-02T16:50:48.841Z"
+    },
     "https://ranasports.com.ar/futbol/ignacio-maestro-puch-regreso-a-independiente-y-se-sumo-a-la-pretemporada/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/ignacio-maestro-puch-regreso-a-independiente-y-se-sumo-a-la-pretemporada/",
@@ -19,7 +69,9 @@
       "dueAt": "2027-01-02T16:40:19.851Z",
       "mode": "shareNow",
       "bufferPostId": "6b3928738cfcedbdef3ad504",
-      "createdAt": "2027-01-02T16:40:21.079Z"
+      "createdAt": "2027-01-02T16:40:21.079Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139401414606528896",
+      "sentAt": "2027-01-02T16:40:20.197Z"
     },
     "https://ranasports.com.ar/f1/arvid-lindblad-recordo-el-accidente-que-le-costo-su-mejor-resultado-en-las-vegas/": {
       "account": "f1",
@@ -4228,7 +4280,9 @@
       "dueAt": "2027-01-02T16:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3928758cfcedbdef3adaf6",
-      "createdAt": "2027-01-02T16:40:21.679Z"
+      "createdAt": "2027-01-02T16:40:21.679Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139402621429465578",
+      "sentAt": "2027-01-02T16:45:07.926Z"
     },
     "https://ranasports.com.ar/futbol/gonzalo-montiel-recibio-el-ano-nuevo-y-soplo-las-velitas-sobre-un-pan-dulce/": {
       "account": "sports",
@@ -10423,8 +10477,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T16:40:19.373Z",
-    "lastNewsSignature": "69191b9640b3abe787643f81efdc821f51a073f30b93719250196c1e7903c63e"
+    "lastSnapshotAt": "2027-01-02T16:50:48.635Z",
+    "lastNewsSignature": "8c6407e1bdae1c349cbf7f0eeafbb595d49e5ea1cf02f3d87becc74479f93286"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
