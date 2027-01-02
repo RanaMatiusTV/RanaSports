@@ -1,56 +1,56 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2027-01-01T22:53:03.565Z",
+  "updatedAt": "2027-01-02T03:28:02.529Z",
   "trends": [
     {
-      "query": "estados unidos",
-      "startedAt": "2027-01-01T22:30:00.000Z",
-      "volume": 100
+      "query": "jazz - celtics",
+      "startedAt": "2027-01-02T02:10:00.000Z",
+      "volume": 500
     },
     {
-      "query": "trabajo",
-      "startedAt": "2027-01-01T22:10:00.000Z",
+      "query": "eeuu ataque iran",
+      "startedAt": "2027-01-02T02:00:00.000Z",
       "volume": 200
     },
     {
-      "query": "copa libertadores 2027",
-      "startedAt": "2027-01-01T21:50:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "todo noticias",
-      "startedAt": "2027-01-01T21:40:00.000Z",
+      "query": "rincón de los sauces",
+      "startedAt": "2027-01-02T01:50:00.000Z",
       "volume": 1000
     },
     {
-      "query": "mamá de tini",
-      "startedAt": "2027-01-01T21:30:00.000Z",
+      "query": "rockets - mavericks",
+      "startedAt": "2027-01-02T01:20:00.000Z",
       "volume": 500
     },
     {
-      "query": "antónio damásio",
-      "startedAt": "2027-01-01T21:30:00.000Z",
-      "volume": 100
+      "query": "aeropuerto internacional de fort lauderdale-hollywood",
+      "startedAt": "2027-01-02T01:20:00.000Z",
+      "volume": 200
     },
     {
-      "query": "wizards - spurs",
-      "startedAt": "2027-01-01T21:20:00.000Z",
-      "volume": 1000
+      "query": "artemis ii",
+      "startedAt": "2027-01-02T01:20:00.000Z",
+      "volume": 200
     },
     {
-      "query": "montoro",
-      "startedAt": "2027-01-01T21:10:00.000Z",
+      "query": "artemis 2",
+      "startedAt": "2027-01-02T01:00:00.000Z",
       "volume": 500
     },
     {
-      "query": "rodrigo rey",
-      "startedAt": "2027-01-01T21:00:00.000Z",
-      "volume": 1000
+      "query": "pistons - magic",
+      "startedAt": "2027-01-02T01:00:00.000Z",
+      "volume": 200
     },
     {
-      "query": "martín palermo",
-      "startedAt": "2027-01-01T21:00:00.000Z",
+      "query": "playstation",
+      "startedAt": "2027-01-02T01:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "bucks - 76ers",
+      "startedAt": "2027-01-02T00:50:00.000Z",
       "volume": 500
     }
   ]
