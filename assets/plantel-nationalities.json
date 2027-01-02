@@ -820,7 +820,20 @@
         "place": "San Cayetano, Argentina",
         "height": 1.88,
         "source": "https://www.transfermarkt.com.ar/agustin-marchesin/profil/spieler/54534"
-      }
+      },
+      "stats": {
+        "played": 53,
+        "minutes": null,
+        "goals": null,
+        "assists": null,
+        "label": "Boca · ciclo 2025–2026",
+        "source": "https://www.tycsports.com/boca-juniors/boca-renovacion-contrato-agustin-marchesin-libre-id774782.html",
+        "goalkeeper": true,
+        "goalsAgainst": 40,
+        "cleanSheets": 23
+      },
+      "contract": "Venció su vínculo con Boca el 31/12/2026; sin renovación informada.",
+      "contractSource": "https://www.tycsports.com/boca-juniors/boca-renovacion-contrato-agustin-marchesin-libre-id774782.html"
     },
     "Fútbol masculino|nicolas tripichio": {
       "name": "Nicolás Tripichio",
@@ -834,7 +847,17 @@
         "place": "Buenos Aires, Argentina",
         "height": 1.76,
         "source": "https://www.transfermarkt.com.ar/nicolas-tripichio/profil/spieler/275614"
-      }
+      },
+      "stats": {
+        "played": 40,
+        "minutes": null,
+        "goals": 1,
+        "assists": null,
+        "label": "San Lorenzo · 2026 (partidos oficiales)",
+        "source": "https://www.historiaazulgrana.com.ar/jugadores/nicolas-martin-tripichio/"
+      },
+      "contract": "Contrato con San Lorenzo hasta 31/12/2027 según registro de mercado.",
+      "contractSource": "https://www.transfermarkt.com.ar/nicolas-tripichio/profil/spieler/275614"
     },
     "Fútbol masculino|alexis cuello": {
       "name": "Alexis Cuello",
@@ -847,7 +870,17 @@
         "place": "Dock Sud, Argentina",
         "height": 1.86,
         "source": "https://www.transfermarkt.com.ar/alexis-cuello/profil/spieler/636783"
-      }
+      },
+      "stats": {
+        "played": 39,
+        "minutes": null,
+        "goals": 8,
+        "assists": null,
+        "label": "San Lorenzo · 2026 (partidos oficiales)",
+        "source": "https://www.historiaazulgrana.com.ar/jugadores/alexis-ricardo-cuello/"
+      },
+      "contract": "Contrato con San Lorenzo hasta 31/12/2027 según registro de mercado.",
+      "contractSource": "https://www.transfermarkt.com/alexis-cuello/profil/spieler/636783"
     },
     "Fútbol masculino|nicolas tagliafico": {
       "name": "Nicolás Tagliafico",
@@ -864,7 +897,17 @@
         "extraSource": "https://www.afa.com.ar/upload/boletines/SquadLists-Spanish.pdf?_t=1668519674"
       },
       "nickname": "Taglia",
-      "nicknameSource": "https://brownonline.com.ar/101123-brown/deportes-tagliafico-el-chico-de-calzada-que-se-subio-a-la-cima-del-futbol-mundial-2022-12/"
+      "nicknameSource": "https://brownonline.com.ar/101123-brown/deportes-tagliafico-el-chico-de-calzada-que-se-subio-a-la-cima-del-futbol-mundial-2022-12/",
+      "stats": {
+        "played": 7,
+        "minutes": 247,
+        "goals": 0,
+        "assists": 0,
+        "label": "Lyon · Ligue 1 2026/27 al 02/01",
+        "source": "https://fbref.com/en/players/f0661424/Nicolas-Tagliafico"
+      },
+      "contract": "Contrato con Lyon hasta 30/06/2027.",
+      "contractSource": "https://www.actusnews.com/en/ol-groupe/pr/2025/08/01/nicolas-tagliafico-extends-his-contract-with-ol-until-2027-acquisition-and-loan-for-matt-turner"
     },
     "Fútbol masculino|sergio barreto": {
       "name": "Sergio Barreto",
@@ -880,7 +923,17 @@
         "place": "Clorinda, Formosa, Argentina",
         "height": 1.83,
         "source": "https://tuzos.com.mx/jugadores/sergio-barreto/"
-      }
+      },
+      "stats": {
+        "played": 18,
+        "minutes": 1620,
+        "goals": null,
+        "assists": null,
+        "label": "Pachuca · Liga MX 2026/27",
+        "source": "https://theanalyst.com/players/11655/sergio-barreto"
+      },
+      "contract": "Contrato con Pachuca hasta 30/06/2027.",
+      "contractSource": "https://www.dobleamarilla.com.ar/liga-/no-es-tagliafico--el-defensor-que-intentara-repatriar-independiente-en-2027_a6b26f82c2c26f03a7c62cc8f"
     },
     "Fútbol masculino|alan franco argentina": {
       "name": "Alan Franco (Argentina)",
@@ -894,7 +947,17 @@
         "place": "Buenos Aires, Argentina",
         "height": 1.76,
         "source": "https://www.tigres.com.mx/es/plantel/alan-franco/"
-      }
+      },
+      "stats": {
+        "played": 14,
+        "minutes": 1133,
+        "goals": 0,
+        "assists": 0,
+        "label": "Tigres · Liga MX 2026/27",
+        "source": "https://fbref.com/en/squads/d9e1bd51/2026-2027/roster/Tigres-UANL-Roster-Details"
+      },
+      "contract": "Préstamo a Tigres desde julio de 2026 por un año, con posibilidad de extensión por seis meses; contrato con São Paulo hasta 31/12/2028.",
+      "contractSource": "https://www.saopaulofc.net/sao-paulo-empresta-alan-franco-ao-tigres-mex/"
     },
     "Fútbol masculino|alan franco ecuador": {
       "name": "Alan Franco (Ecuador)",
@@ -908,7 +971,17 @@
         "place": "Alfredo Baquerizo Moreno, Ecuador",
         "height": 1.7,
         "source": "https://fe-en.clt-prd.deltatre.digital/news/charlotte-fc-ficha-al-mediocampista-alan-franco-del-atletico-mineiro"
-      }
+      },
+      "stats": {
+        "played": 25,
+        "minutes": 2050,
+        "goals": null,
+        "assists": null,
+        "label": "Atlético Mineiro · Brasileirão 2026",
+        "source": "https://theanalyst.com/players/10557/alan-franco"
+      },
+      "contract": "Contrato con Atlético Mineiro hasta 31/12/2027.",
+      "contractSource": "https://atletico.com.br/galo-renova-contrato-com-alan-franco/"
     },
     "Fútbol masculino|lucas blondel": {
       "name": "Lucas Blondel",
@@ -922,7 +995,17 @@
         "place": "Buenos Aires, Argentina",
         "height": 1.78,
         "source": "https://www.transfermarkt.com.ar/lucas-blondel/profil/spieler/503348/"
-      }
+      },
+      "stats": {
+        "played": 24,
+        "minutes": 2069,
+        "goals": null,
+        "assists": null,
+        "label": "Huracán · Liga Profesional 2026",
+        "source": "https://fbref.com/en/players/4b97076c/Lucas-Blondel"
+      },
+      "contract": "Préstamo a Huracán registrado hasta 31/12/2026; vínculo con Boca hasta 31/12/2027.",
+      "contractSource": "https://www.transfermarkt.com.ar/lucas-blondel/profil/spieler/503348/"
     },
     "Fútbol masculino|cristian tarragona": {
       "name": "Cristian Tarragona",
@@ -943,7 +1026,9 @@
         "minutes": null,
         "assists": null,
         "source": "https://www.ligaprofesional.ar/torneo-clausura-mercado-libre-2026/"
-      }
+      },
+      "contract": "Último vínculo registrado con Unión hasta 31/12/2026; situación posterior por confirmar.",
+      "contractSource": "https://www.transfermarkt.com.ar/cristian-tarragona/profil/spieler/422698"
     },
     "Fútbol masculino|alan cantero": {
       "name": "Alan Cantero",
@@ -956,7 +1041,17 @@
         "place": "San Juan, Argentina",
         "height": 1.81,
         "source": "https://www.transfermarkt.com.ar/alan-cantero/profil/spieler/836494"
-      }
+      },
+      "stats": {
+        "played": 31,
+        "minutes": null,
+        "goals": null,
+        "assists": null,
+        "label": "Alianza Lima · 2026 (todas las competencias)",
+        "source": "https://www.infobae.com/peru/2026/12/29/alan-cantero-no-seguira-en-alianza-lima-y-es-tentado-por-2-clubes-de-sudamerica-sporting-cristal-y-san-martin-tambien-lo-llamaron/"
+      },
+      "contract": "Contrato registrado con Alianza Lima hasta 31/12/2028; se informó posible salida, sin cierre confirmado.",
+      "contractSource": "https://www.transfermarkt.com.ar/alan-cantero/profil/spieler/836494"
     },
     "Fútbol masculino|felipe loyola": {
       "name": "Felipe Loyola",
@@ -972,7 +1067,17 @@
         "source": "https://www.transfermarkt.es/felipe-loyola/profil/spieler/843286"
       },
       "nickname": "Pipe / Vikingo",
-      "nicknameSource": "https://www.encancha.cl/chilenos-por-el-mundo/2024/08/20/la-rompe-en-el-rojo-felipe-loyola-conto-como-nacio-su-particular-apodo-y-que-es-lo-que-va-a-estudiar/"
+      "nicknameSource": "https://www.encancha.cl/chilenos-por-el-mundo/2024/08/20/la-rompe-en-el-rojo-felipe-loyola-conto-como-nacio-su-particular-apodo-y-que-es-lo-que-va-a-estudiar/",
+      "stats": {
+        "played": null,
+        "minutes": 450,
+        "goals": 0,
+        "assists": 0,
+        "label": "Pisa · Serie B 2026/27 al 02/01",
+        "source": "https://www.fotmob.com/players/1343374/felipe-loyola"
+      },
+      "contract": "Contrato registrado con Pisa hasta 30/06/2030.",
+      "contractSource": "https://www.transfermarkt.es/felipe-loyola/profil/spieler/843286"
     },
     "Fútbol masculino|agustin modica": {
       "name": "Agustín Módica",
@@ -994,7 +1099,9 @@
         "minutes": null,
         "assists": null,
         "source": "https://www.ligaprofesional.ar/torneo-clausura-mercado-libre-2026/"
-      }
+      },
+      "contract": "Contrato registrado con Gimnasia de Mendoza hasta 31/12/2029.",
+      "contractSource": "https://www.transfermarkt.com/agustin-modica/profil/spieler/1184570"
     },
     "Fútbol masculino|alex arce": {
       "name": "Álex Arce",
@@ -1016,7 +1123,9 @@
         "minutes": 2609,
         "assists": 1,
         "source": "https://csir.com.ar/plantel/alex-arce"
-      }
+      },
+      "contract": "Contrato registrado con Independiente Rivadavia hasta 31/12/2028.",
+      "contractSource": "https://www.transfermarkt.es/alex-arce/profil/spieler/970518"
     },
     "Fútbol masculino|lucas ferreira": {
       "name": "Lucas Ferreira",
@@ -1029,6 +1138,14 @@
         "place": "Montevideo, Uruguay",
         "height": 1.89,
         "source": "https://www.transfermarkt.com.ar/lucas-ferreira/profil/spieler/750733"
+      },
+      "stats": {
+        "played": 33,
+        "minutes": null,
+        "goals": 2,
+        "assists": null,
+        "label": "Peñarol · Liga AUF 2026",
+        "source": "https://www.flashscore.com.ar/jugador/ferreira-lucas/2NeX8N4m/"
       }
     },
     "Fútbol masculino|felipe faundez": {
@@ -1037,7 +1154,15 @@
       "countryCode": "CL",
       "country": "Chile",
       "source": "https://laroja.cl/new/la-nomina-de-la-roja-sub20-para-la-copa-mundial-sub20-de-la-fifa-chile-2025",
-      "representation": "Selección chilena Sub-20; convocado a la mayor"
+      "representation": "Selección chilena Sub-20; convocado a la mayor",
+      "stats": {
+        "played": 25,
+        "minutes": 2067,
+        "goals": 0,
+        "assists": 2,
+        "label": "O’Higgins · Primera División 2026",
+        "source": "https://theanalyst.com/players/10611/felipe-faundez/career"
+      }
     },
     "Fútbol masculino|milton gimenez": {
       "name": "Milton Giménez",
@@ -1053,7 +1178,17 @@
         "source": "https://www.transfermarkt.com.ar/milton-gimenez/profil/spieler/730779"
       },
       "nickname": "Cabo",
-      "nicknameSource": "https://www.tycsports.com/boca-juniors/boca-milton-gimenez-apodo-cabo-id603041.html"
+      "nicknameSource": "https://www.tycsports.com/boca-juniors/boca-milton-gimenez-apodo-cabo-id603041.html",
+      "stats": {
+        "played": 14,
+        "minutes": 604,
+        "goals": 4,
+        "assists": 0,
+        "label": "Boca · 2026 (registro de partidos)",
+        "source": "https://mundoxeneize.com/jugador/milton-gimenez/estadisticas/"
+      },
+      "contract": "Contrato registrado con Boca hasta 31/12/2027.",
+      "contractSource": "https://www.transfermarkt.com.ar/milton-gimenez/profil/spieler/730779"
     },
     "Fútbol masculino|fausto vera": {
       "name": "Fausto Vera",
@@ -1061,7 +1196,15 @@
       "countryCode": "AR",
       "country": "Argentina",
       "source": "https://www.transfermarkt.com.ar/fausto-vera/profil/spieler/491701",
-      "representation": "Selecciones juveniles argentinas"
+      "representation": "Selecciones juveniles argentinas",
+      "stats": {
+        "played": 27,
+        "minutes": 2076,
+        "goals": 0,
+        "assists": 0,
+        "label": "River · Liga Profesional 2026",
+        "source": "https://theanalyst.com/players/11014/fausto-vera/career"
+      }
     },
     "Fútbol masculino|rafael santos borre": {
       "name": "Rafael Santos Borré",
@@ -1071,7 +1214,15 @@
       "source": "https://fcf.com.co/wp-content/uploads/2024/07/COL-GUIA-DE-MEDIOS-14-jul-1-comprimido-1.pdf",
       "representation": "Selección colombiana mayor",
       "nickname": "Máquina",
-      "nicknameSource": "https://www.elfutbolero.com.co/porelmundo/El-apodo-de-Santos-Borre-en-la-Seleccion-Colombia-tras-anotarle-a-Venezuela-20230908-0003.html"
+      "nicknameSource": "https://www.elfutbolero.com.co/porelmundo/El-apodo-de-Santos-Borre-en-la-Seleccion-Colombia-tras-anotarle-a-Venezuela-20230908-0003.html",
+      "stats": {
+        "played": 14,
+        "minutes": 343,
+        "goals": 0,
+        "assists": 0,
+        "label": "River · Liga Profesional 2026",
+        "source": "https://fbref.com/en/players/c68da769/matchlogs/2026/c21/summary/Rafael-Borre-Match-Logs"
+      }
     },
     "Fútbol masculino|fabricio bustos": {
       "name": "Fabricio Bustos",
@@ -1081,7 +1232,15 @@
       "source": "https://www.transfermarkt.com.ar/fabricio-bustos/profil/spieler/275381",
       "representation": "Selección argentina mayor",
       "nickname": "Tractor",
-      "nicknameSource": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/coritiba-anuncia-fabricio-bustos-ex-river-plate-e-selecao-argentina"
+      "nicknameSource": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/coritiba-anuncia-fabricio-bustos-ex-river-plate-e-selecao-argentina",
+      "stats": {
+        "played": 16,
+        "minutes": 979,
+        "goals": 0,
+        "assists": 1,
+        "label": "River/Coritiba · 2026 (torneos registrados)",
+        "source": "https://theanalyst.com/players/11004/fabricio-bustos/stats"
+      }
     },
     "Fútbol masculino|juan carlos portillo": {
       "name": "Juan Carlos Portillo",
@@ -1090,17 +1249,392 @@
       "country": "Argentina",
       "source": "https://www.transfermarkt.es/juan-carlos-portillo/profil/spieler/830842",
       "nickname": "Sicario",
-      "nicknameSource": "https://www.deportesmisiones.com.ar/destacados/2026/12/13/juan-carlos-portillo-tambien-es-campeon-con-river/"
+      "nicknameSource": "https://www.deportesmisiones.com.ar/destacados/2026/12/13/juan-carlos-portillo-tambien-es-campeon-con-river/",
+      "stats": {
+        "played": 1,
+        "minutes": null,
+        "goals": 0,
+        "assists": 0,
+        "label": "River · partidos oficiales 2026",
+        "source": "https://bolavip.com/ar/futbolargentino/independiente-a-la-carga-para-sacar-a-juan-carlos-portillo-de-river"
+      }
     },
     "Fútbol masculino|jalil elias": {
       "name": "Jalil Elías",
       "scope": "Fútbol masculino",
       "countryCode": "SY",
       "country": "Siria",
-      "source": "https://fbref.com/en/players/ffab97dd/matchlogs/nat_tm/summary/Jalil-Elias-Match-Logs",
+      "source": "https://estudiantesdelaplata.com/jalil-elias-el-cuarto-refuerzo/",
       "representation": "Selección siria mayor; nacido en Argentina",
       "nickname": "Turco",
-      "nicknameSource": "https://catigre.com.ar/noticias/bienvenido-jalil-elias/"
+      "nicknameSource": "https://catigre.com.ar/noticias/bienvenido-jalil-elias/",
+      "stats": {
+        "played": 21,
+        "minutes": 1607,
+        "goals": 1,
+        "assists": 0,
+        "label": "Tigre/Estudiantes · Liga Profesional 2026",
+        "source": "https://lachiquileague.pages.dev/jugadores/jalil-elias/"
+      }
+    },
+    "Fútbol masculino|mirko ivan diaz": {
+      "name": "Mirko Iván Díaz",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.365scores.com/es/football/player/mirko-diaz-246156"
+    },
+    "Fútbol masculino|nicolas wabeke": {
+      "name": "Nicolás Wabeke",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.sofascore.com/es/football/player/nicolas-wabeke/2466106"
+    },
+    "Fútbol femenino|rocio arrieta": {
+      "name": "Rocío Arrieta",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://futbolfemeninoargentino.com.ar/jugadoras/rocio-arrieta/"
+    },
+    "Fútbol femenino|oriana villa": {
+      "name": "Oriana Villa",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.infiernorojo.com/independiente/tres-diablas-a-la-seleccion/",
+      "representation": "Selección argentina Sub-20"
+    },
+    "Fútbol femenino|andrea utz": {
+      "name": "Andrea Utz",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://reuschargentina.com/arqueros",
+      "representation": "Antecedente de selección argentina",
+      "nickname": "Andi",
+      "nicknameSource": "https://www.paralelo32.com.ar/andrea-utz-fue-reconocida-como-deportista-del-ano-en-libertador-san-martin"
+    },
+    "Ajedrez|luis ramos de la cruz": {
+      "name": "Luis Ramos de la Cruz",
+      "scope": "Ajedrez",
+      "countryCode": "PE",
+      "country": "Perú",
+      "source": "https://clubaindependiente.com.ar/deportes/ajedrez/noticias/1777908113_super-semana-del-ajedrez-en-el-rojo"
+    },
+    "Tenis|maiten garay": {
+      "name": "Maitén Garay",
+      "scope": "Tenis",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://canaltenis.com/jugadores-y-jugadoras-en-el-interclubes-de-argentina-en-2026/"
+    },
+    "Tenis|betina buris": {
+      "name": "Betina Buris",
+      "scope": "Tenis",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://canaltenis.com/jugadores-y-jugadoras-en-el-interclubes-de-argentina-en-2026/"
+    },
+    "Tenis|paula corbalan": {
+      "name": "Paula Corbalán",
+      "scope": "Tenis",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://canaltenis.com/jugadores-y-jugadoras-en-el-interclubes-de-argentina-en-2026/"
+    },
+    "Tenis|katherine ziyi gao": {
+      "name": "Katherine Ziyi Gao",
+      "scope": "Tenis",
+      "countryCode": "CN",
+      "country": "China",
+      "source": "https://canaltenis.com/jugadores-y-jugadoras-en-el-interclubes-de-argentina-en-2026/"
+    },
+    "Tenis|maria del rosario paso diaz": {
+      "name": "María del Rosario Paso Díaz",
+      "scope": "Tenis",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://canaltenis.com/jugadores-y-jugadoras-en-el-interclubes-de-argentina-en-2026/"
+    },
+    "Tenis|maria florencia rivolta": {
+      "name": "María Florencia Rivolta",
+      "scope": "Tenis",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://canaltenis.com/jugadores-y-jugadoras-en-el-interclubes-de-argentina-en-2026/"
+    },
+    "Tenis|analia lopez": {
+      "name": "Analía López",
+      "scope": "Tenis",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://canaltenis.com/jugadores-y-jugadoras-en-el-interclubes-de-argentina-en-2026/"
+    },
+    "Tenis|elizabeth jimena caamano": {
+      "name": "Elizabeth Jimena Caamaño",
+      "scope": "Tenis",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://canaltenis.com/jugadores-y-jugadoras-en-el-interclubes-de-argentina-en-2026/"
+    },
+    "Tenis|daniela veronica menendez": {
+      "name": "Daniela Verónica Menéndez",
+      "scope": "Tenis",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://canaltenis.com/jugadores-y-jugadoras-en-el-interclubes-de-argentina-en-2026/"
+    },
+    "Tenis|jesica liliana michelini": {
+      "name": "Jesica Liliana Michelini",
+      "scope": "Tenis",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://canaltenis.com/jugadores-y-jugadoras-en-el-interclubes-de-argentina-en-2026/"
+    },
+    "Tenis|agustin visokolskis": {
+      "name": "Agustín Visokolskis",
+      "scope": "Tenis",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.itftennis.com/en/players/agustin-visokolskis/800334006/arg/vt/s/",
+      "representation": "Federación registrada ITF: Argentina"
+    },
+    "Waterpolo|santiago ventoso": {
+      "name": "Santiago Ventoso",
+      "scope": "Waterpolo",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://cadda.org.ar/las-tiburoncitas-obtuvieron-la-plata-panamericana-en-el-salvador/",
+      "representation": "Selección argentina juvenil"
+    },
+    "Waterpolo|gonzalo mecozzi": {
+      "name": "Gonzalo Mecozzi",
+      "scope": "Waterpolo",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://cadda.org.ar/las-tiburoncitas-obtuvieron-la-plata-panamericana-en-el-salvador/",
+      "representation": "Selección argentina juvenil"
+    },
+    "Waterpolo|matias carballo": {
+      "name": "Matías Carballo",
+      "scope": "Waterpolo",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://cadda.org.ar/delegacion-argentina-competira-en-el-panamericano-de-polo-acuatico-de-bauru/",
+      "representation": "Selección argentina juvenil"
+    },
+    "Waterpolo|valentin parrone": {
+      "name": "Valentín Parrone",
+      "scope": "Waterpolo",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://cadda.org.ar/delegacion-argentina-competira-en-el-panamericano-de-polo-acuatico-de-bauru/",
+      "representation": "Selección argentina juvenil"
+    },
+    "Futsal femenino|martina brey": {
+      "name": "Martina Brey",
+      "scope": "Futsal femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/femenino/posts/la-seleccion-sub-20-femenina-de-futsal-entreno-con-jugadoras-de-primera-b-y-primera-c",
+      "representation": "Convocatoria argentina Sub-20"
+    },
+    "Futsal femenino|daniela richter": {
+      "name": "Daniela Richter",
+      "scope": "Futsal femenino",
+      "countryCode": "BR",
+      "country": "Brasil",
+      "source": "https://deportv.gob.ar/polideportivo/independiente-freno-all-boys-supero-boedo-nid%3A17874"
+    },
+    "Básquet|tomas celli": {
+      "name": "Tomás Celli",
+      "scope": "Básquet",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.obrasbasket.com/player/tomas-celli/"
+    },
+    "Básquet|cesar sebastian chaine": {
+      "name": "César Sebastián Chaine",
+      "scope": "Básquet",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://globalsportsarchive.com/people/basketball/cesar-sebastian-chaine/580979/"
+    },
+    "Fútbol|sebastian carrizo": {
+      "name": "Sebastián Carrizo",
+      "scope": "Fútbol",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.gimnasia.org.ar/lucas-bochi-licht-convocado-a-la-seleccion-argentina-senior-45/",
+      "representation": "Convocatoria Selección Senior +45 (2026)"
+    },
+    "Fútbol|jorge martinez": {
+      "name": "Jorge Martínez",
+      "scope": "Fútbol",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.gimnasia.org.ar/lucas-bochi-licht-convocado-a-la-seleccion-argentina-senior-45/",
+      "representation": "Convocatoria Selección Senior +45 (2026)"
+    },
+    "Fútbol|livio prieto": {
+      "name": "Livio Prieto",
+      "scope": "Fútbol",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.gimnasia.org.ar/lucas-bochi-licht-convocado-a-la-seleccion-argentina-senior-45/",
+      "representation": "Convocatoria Selección Senior +45 (2026)"
+    },
+    "Fútbol|juan serrizuela": {
+      "name": "Juan Serrizuela",
+      "scope": "Fútbol",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.gimnasia.org.ar/lucas-bochi-licht-convocado-a-la-seleccion-argentina-senior-45/",
+      "representation": "Convocatoria Selección Senior +45 (2026)"
+    },
+    "Fútbol|claudio graf": {
+      "name": "Claudio Graf",
+      "scope": "Fútbol",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://estadisticas.clublanus.com/jugadores/claudio-fernando-graf"
+    },
+    "Fútbol|leonel rios": {
+      "name": "Leonel Ríos",
+      "scope": "Fútbol",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.bdfa.com.ar/jugadores-LEONEL-RIOS-350.html"
+    },
+    "Fútbol|rodrigo diaz": {
+      "name": "Rodrigo Díaz",
+      "scope": "Fútbol",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.campeonatochileno.cl/noticias/recuerdosdecampeonato-la-era-dorada-de-rodrigo-rengo-diaz-en-deportes-iquique/",
+      "nickname": "Rengo",
+      "nicknameSource": "https://www.campeonatochileno.cl/noticias/recuerdosdecampeonato-la-era-dorada-de-rodrigo-rengo-diaz-en-deportes-iquique/"
+    },
+    "Fútbol|juan sanchez mino": {
+      "name": "Juan Sánchez Miño",
+      "scope": "Fútbol",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://fbref.com/en/country/players/ARG/Argentina-Football-Players"
+    },
+    "Fútbol|fabian bordagaray": {
+      "name": "Fabián Bordagaray",
+      "scope": "Fútbol",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://fbref.com/en/country/players/ARG/Argentina-Football-Players"
+    },
+    "Fútbol|josue ayala": {
+      "name": "Josué Ayala",
+      "scope": "Fútbol",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.foxsports.com/soccer/josue-ayala-player-bio"
+    },
+    "Fútbol|sergio aguero": {
+      "scope": "Fútbol",
+      "name": "Sergio Agüero",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/Futbol/posts/sergio-aguero-llego-a-los-cien-partidos-con-la-celeste-y-blanca",
+      "representation": "Selección argentina mayor",
+      "nickname": "Kun",
+      "nicknameSource": "https://www.afa.com.ar/Futbol/posts/sergio-aguero-llego-a-los-cien-partidos-con-la-celeste-y-blanca"
+    },
+    "Fútbol|tomas de vicenti": {
+      "scope": "Fútbol",
+      "name": "Tomás De Vicenti",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.bdfa.com.ar/cronologico-TOMAS-SEBASTIAN-DE-VICENTI-63052.html"
+    },
+    "Fútbol|gabriel mendez": {
+      "scope": "Fútbol",
+      "name": "Gabriel Méndez",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://metropolitanfootball.com/noticias.php?idx=85"
+    },
+    "Fútbol femenino|selene marzetti": {
+      "scope": "Fútbol femenino",
+      "name": "Selene Marzetti",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/11272/posts/todos-los-planteles-de-la-primera-division-femenina"
+    },
+    "Fútbol femenino|analia leguizamon": {
+      "scope": "Fútbol femenino",
+      "name": "Analía Leguizamón",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.zerozero.pt/jogadores/argentina/avancado?current_team_id=2211"
+    },
+    "Fútbol masculino|lucas tobias alfonso": {
+      "scope": "Fútbol masculino",
+      "name": "Lucas Tobías Alfonso",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://es.besoccer.com/jugador/tobias-alfonso-3894026"
+    },
+    "Fútbol masculino|elias ferreyra": {
+      "scope": "Fútbol masculino",
+      "name": "Elías Ferreyra",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.sofascore.com/es-la/football/player/elias-ferreyra/2811835"
+    },
+    "Fútbol masculino|leonel alejandro galvan": {
+      "scope": "Fútbol masculino",
+      "name": "Leonel Alejandro Galván",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.sofascore.com/es/football/team/independiente-u20/305323"
+    },
+    "Fútbol masculino|julian folini palacios": {
+      "scope": "Fútbol masculino",
+      "name": "Julián Folini Palacios",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1671059510_dos-diablos-consagrados-con-el-sub-17",
+      "representation": "Selección argentina Sub-17 (2022)"
+    },
+    "Fútbol masculino|german ignacio diaz": {
+      "scope": "Fútbol masculino",
+      "name": "Germán Ignacio Díaz",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://es.besoccer.com/jugador/g-diaz-3810502"
+    },
+    "Fútbol masculino|alejandro garay": {
+      "scope": "Fútbol masculino",
+      "name": "Alejandro Garay",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.besoccer.com/player/alejandro-garay-3667973"
+    },
+    "Fútbol masculino|facundo samuel valdez": {
+      "scope": "Fútbol masculino",
+      "name": "Facundo Samuel Valdéz",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.transfermarkt.com.ar/facundo-valdez/profil/spieler/1298533",
+      "nickname": "Tucu",
+      "nicknameSource": "https://www.diabolicos.ar/2026/03/orgullo-tucumano-debut-de-facundo-valdez.html"
+    },
+    "Fútbol masculino|santiago varela": {
+      "scope": "Fútbol masculino",
+      "name": "Santiago Varela",
+      "countryCode": null,
+      "country": "Argentina / Italia",
+      "source": "https://www.transfermarkt.com.ar/santiago-varela/profil/spieler/1516093",
+      "representation": "Doble nacionalidad; selección no confirmada"
     }
   }
 }
