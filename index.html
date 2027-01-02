@@ -168,6 +168,11 @@
  .rr-plantel-open #rrFixtureShortcut{display:none!important}
  :is(#rrPlantel,#rrMarketWatch){min-width:0;margin:0 0 24px;color:var(--text)}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-intro,:is(#rrPlantel,#rrMarketWatch) .rrpl-group{box-sizing:border-box;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0}
+ #rrMarketWatch .rrpl-market-category{border-top:1px solid var(--line);padding:13px 0 0;margin:17px 0 0;scroll-margin-top:110px}
+ #rrMarketWatch .rrpl-market-summary p{font-weight:800;color:var(--text);margin:0 0 8px}
+ #rrMarketWatch .rrpl-market-jump{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:7px}
+ #rrMarketWatch .rrpl-market-jump button{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:7px;padding:9px 6px;font:700 12px/1.3 Arial,sans-serif;cursor:pointer}
+ #rrMarketWatch .rrpl-market-jump button:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-intro{padding:18px 16px;margin-bottom:14px;border-left:4px solid var(--red,#d50027)}
  :is(#rrPlantel,#rrMarketWatch) h2{font-size:clamp(1.25rem,3.5vw,1.65rem);margin:6px 0 8px;line-height:1.3}
  :is(#rrPlantel,#rrMarketWatch) h3{font-size:18px;margin:0;line-height:1.3}
@@ -328,7 +333,7 @@
  const marketIntro=add(marketPanel,'div','rrpl-intro');
  add(marketIntro,'span','eyebrow','RANAROJO · MERCADO DE PASES');
  const marketTitle=add(marketIntro,'h2',null,'MERCADO DE PASES');marketTitle.id='rrmarket-title';
- add(marketIntro,'p',null,'Posibles refuerzos: sondeos, intereses y negociaciones sin incorporación confirmada. No forman parte del Plantel.');
+ add(marketIntro,'p',null,'Altas, bajas y movimientos del mercado. La situación contractual y los entrenamientos se muestran por separado: entrenar no equivale a quedarse.');
  const marketList=add(marketPanel,'div','rrpl-group');marketList.style.padding='12px';
  feed.insertBefore(marketPanel,anchor);
 
@@ -451,7 +456,7 @@
      const nameLine=add(ident,'div','rrpl-name',person.name||'Pendiente de confirmación');
      renderSportIdentity(ident,nameLine,person);
      renderInjury(ident,person);
-     if(person.preseason?.active===true){const url=sourceURL(person.preseason.source);const badge=add(ident,url?'a':'span','rrpl-preseason','PRETEMPORADA');badge.title='Nómina informada el 29/12/2026; no implica incorporación definitiva a Primera.';if(url){badge.href=url;badge.target='_blank';badge.rel='noopener noreferrer';badge.setAttribute('aria-label','PRETEMPORADA: '+person.name+' — fuente de la nómina del 29/12/2026');}}
+     if(person.marketTraining){const url=sourceURL(person.marketTraining.source);const badge=add(ident,url?'a':'span','rrpl-preseason',person.marketTraining.label);badge.title='Situación de entrenamiento informada; no confirma continuidad contractual';if(url){badge.href=url;badge.target='_blank';badge.rel='noopener noreferrer';}}else if(person.preseason?.active===true){const url=sourceURL(person.preseason.source);const badge=add(ident,url?'a':'span','rrpl-preseason','PRETEMPORADA');badge.title='Nómina informada el 29/12/2026; no implica incorporación definitiva a Primera.';if(url){badge.href=url;badge.target='_blank';badge.rel='noopener noreferrer';badge.setAttribute('aria-label','PRETEMPORADA: '+person.name+' — fuente de la nómina del 29/12/2026');}}
      if(person.role)add(ident,'span','rrpl-role',person.role);
      if(person.loanClub){
       const loan=add(ident,'div','rrpl-loan-club');
@@ -605,13 +610,73 @@
    return people.length===s.people.length?s:{...s,people,...(typeof s.count==='number'?{count:people.length}:{})};
   })}))};
   marketList.replaceChildren();
-  add(marketList,'h3',null,'Posibles incorporaciones');
+  const first=data.groups.find(g=>g.title==='Plantel de Primera');
+  const sections=first?.sections||[];
+  const marketCategories=[
+   {key:'in',title:'Llegan · altas confirmadas',description:'Incorporaciones oficializadas. La habilitación y el comienzo de los entrenamientos son datos aparte.',people:[]},
+   {key:'out',title:'Se van · salidas confirmadas',description:'Desvinculaciones oficializadas o vencimientos contractuales confirmados. El destino puede estar pendiente.',people:[]},
+   {key:'possibleOut',title:'Posibles salidas',description:'Futbolistas cuyo futuro o continuidad está en evaluación; entrenar con el plantel no significa que se queden.',people:[]},
+   {key:'returns',title:'Regresos de préstamos en evaluación',description:'Futbolistas que regresan o deben volver de una cesión; no implica que integren definitivamente Primera.',people:[]},
+   {key:'possibleIn',title:'Posibles incorporaciones',description:'Sondeos, intereses y negociaciones sin incorporación confirmada. No forman parte del Plantel.',people:[]},
+   {key:'loans',title:'Cedidos a otros clubes',description:'Futbolistas que continúan a préstamo, con sus situaciones contractuales indicadas.',people:[]}
+  ];
+  const categories=new Map(marketCategories.map(c=>[c.key,c.people]));
+  const seen=new Set(),aliases=new Map();
+  for(const h of data.firstTeamHistory||[])for(const name of [h.name,...(h.aliases||[])])aliases.set(normalizeFootballName(name),normalizeFootballName(h.name));
+  const playerKey=p=>aliases.get(normalizeFootballName(p.name))||normalizeFootballName(p.name);
+  function marketPerson(p){
+   const copy={...p,playerInfo:true};
+   const trainingText=[p.status,p.loanClubStatus].filter(Boolean).join(' · ');
+   if(/\bentren(?:[oó]|amientos)(?:\s|$|[.;·])/i.test(trainingText)&&p.loanClubStatusSource){
+    copy.marketTraining={label:p.loanClubStatus,source:p.loanClubStatusSource};
+   }else if(p.preseason?.active===true){
+    copy.marketTraining={label:'Pretemporada · nómina informada '+(formatMarketDate(p.preseason.date)||'sin fecha'),source:p.preseason.source};
+   }
+   return copy;
+  }
+  const put=(key,p)=>{
+   if(!p?.name||seen.has(playerKey(p)))return;
+   seen.add(playerKey(p));categories.get(key).push(key==='possibleIn'?p:marketPerson(p));
+  };
+  for(const s of sections){
+   const isReturn=/^Regresos de pr[eé]stamos/i.test(s.title||'');
+   const isLoan=/^Futbolistas cedidos/i.test(s.title||'');
+   for(const p of s.people||[]){
+    if(!p?.name)continue;
+    const status=String(p.status||'');
+    const confirmedOut=p.transfer==='outgoing'&&/^Salida confirmada\b/i.test(status);
+    const confirmedIn=p.transfer==='incoming'&&/^Alta confirmada\b/i.test(status);
+    if(confirmedIn)put('in',p);
+    else if(confirmedOut)put('out',p);
+    else if(isLoan)put('loans',p);
+    else if(isReturn){
+     if(/acuerdo entre clubes|continuidad a pr[eé]stamo|eval[uú]a un pr[eé]stamo|gestiones avanzadas|sin lugar en el primer equipo/i.test(status))put('possibleOut',p);
+     else put('returns',p);
+    }else if(p.transfer==='outgoing'||(p.transfer==='negotiation'&&!/^Continuidad informada por ahora\b/i.test(status)))put('possibleOut',p);
+   }
+  }
+  const rosterKeys=new Set(sections.flatMap(s=>s.people||[]).filter(p=>p?.name).map(playerKey));
+  for(const p of targets.values())if(!rosterKeys.has(playerKey(p)))put('possibleIn',p);
+  const summary=add(marketList,'div','rrpl-market-summary');
+  add(summary,'p',null,'Balance: '+categories.get('in').length+' altas confirmadas · '+categories.get('out').length+' salidas confirmadas');
+  const quick=add(summary,'nav','rrpl-market-jump');quick.setAttribute('aria-label','Ir a una categoría del mercado');
+  for(const c of marketCategories){
+   const button=add(quick,'button',null,c.title+' ('+c.people.length+')');button.type='button';
+   button.addEventListener('click',()=>document.getElementById('rrmarket-'+c.key)?.scrollIntoView({block:'start',behavior:'smooth'}));
+  }
   if(Number.isFinite(marketExchange?.eurToUsd)&&marketExchange.eurToUsd>0){
    const note=add(marketList,'p','rrpl-sub-note','Valores de mercado estimados del pase completo, no precios de transferencia ni salarios. Conversión orientativa a dólares: 1 EUR = '+marketExchange.eurToUsd.toLocaleString('es-AR',{maximumFractionDigits:4})+' USD al '+formatMarketDate(marketExchange.date)+' · ');
    const url=sourceURL(marketExchange.source);if(url){const a=add(note,'a',null,'BCE');a.href=url;a.target='_blank';a.rel='noopener noreferrer';}
   }
-  const targetList=[...targets.values()];
-  if(targetList.length){renderPeople(marketList,targetList);renderSources(marketList,targetList.map(p=>({label:p.name,url:p.statusSource})));}else add(marketList,'p',null,'No hay posibles incorporaciones registradas por el momento.');
+  for(const c of marketCategories){
+   const section=add(marketList,'section','rrpl-market-category');section.id='rrmarket-'+c.key;
+   const title=add(section,'h3',null,c.title+' ('+c.people.length+')');title.id=section.id+'-title';section.setAttribute('aria-labelledby',title.id);
+   add(section,'p',null,c.description);
+   if(c.people.length){
+    renderPeople(section,c.people);
+    renderSources(section,c.people.flatMap(p=>[{label:p.name+' · situación',url:p.statusSource},{label:p.name+' · vínculo',url:p.contractSource}]));
+   }else add(section,'p',null,'Sin movimientos registrados en esta categoría.');
+  }
   exchangeNote.replaceChildren();
   if(Number.isFinite(marketExchange?.eurToUsd)&&marketExchange.eurToUsd>0){
    exchangeNote.append(document.createTextNode('Los valores de mercado son estimaciones del jugador completo, no salarios, cláusulas ni precios efectivos de transferencia. Conversión referencial a dólares, redondeada, con 1 EUR = '+marketExchange.eurToUsd.toLocaleString('es-AR',{maximumFractionDigits:4})+' USD al '+formatMarketDate(marketExchange.date)+' ('));
