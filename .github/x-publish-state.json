@@ -39,7 +39,9 @@
       "dueAt": "2027-01-02T16:50:49.140Z",
       "mode": "shareNow",
       "bufferPostId": "6b392ae88cfcedbdef3c2972",
-      "createdAt": "2027-01-02T16:50:50.269Z"
+      "createdAt": "2027-01-02T16:50:50.269Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139404053851336879",
+      "sentAt": "2027-01-02T16:50:49.479Z"
     },
     "https://ranasports.com.ar/futbol/leonel-buter-pidio-ayuda-para-recuperar-sus-camisetas-tras-un-robo/": {
       "account": "main",
@@ -59,7 +61,9 @@
       "dueAt": "2027-01-02T16:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3928756f411e80c728da41",
-      "createdAt": "2027-01-02T16:40:21.330Z"
+      "createdAt": "2027-01-02T16:40:21.330Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139405134262083872",
+      "sentAt": "2027-01-02T16:55:07.057Z"
     },
     "https://ranasports.com.ar/futbol/agustin-marchesin-tuvo-su-primer-entrenamiento-con-independiente/": {
       "account": "main",
@@ -4191,6 +4195,16 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
+    },
+    "https://ranasports.com.ar/futbol/mateo-pellegrino-marco-dos-goles-y-fiorentina-le-quito-el-invicto-a-la-lazio/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/mateo-pellegrino-marco-dos-goles-y-fiorentina-le-quito-el-invicto-a-la-lazio/",
+      "title": "MATEO PELLEGRINO MARCÓ DOS GOLES Y FIORENTINA LE QUITÓ EL INVICTO A LA LAZIO",
+      "articleDate": "2027-01-02T16:25:00.000Z",
+      "dueAt": "2027-01-02T19:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b392d0685d68a419ce4ab5e",
+      "createdAt": "2027-01-02T16:59:50.270Z"
     },
     "https://ranasports.com.ar/futbol/taty-castellanos-marco-el-primer-gol-argentino-de-2027-en-inglaterra/": {
       "account": "sports",
@@ -10457,14 +10471,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6af619efa8bebaf3942b29e6",
       "createdAt": "2026-11-12T19:56:31.265Z"
-    },
-    "https://ranasports.com.ar/futbol/murio-el-futbolista-wanis-honsor-tras-sufrir-un-paro-cardiaco-en-un-entrenamiento/": {
-      "account": "sports",
-      "title": "MURIÓ EL FUTBOLISTA WANIS HONSOR TRAS SUFRIR UN PARO CARDÍACO EN UN ENTRENAMIENTO",
-      "dueAt": "2026-11-12T19:56:20.518Z",
-      "mode": "shareNow",
-      "bufferPostId": "6af619e4a8bebaf3942b2772",
-      "createdAt": "2026-11-12T19:56:30.756Z"
     }
   },
   "nextAt": {
@@ -10477,8 +10483,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T16:50:48.635Z",
-    "lastNewsSignature": "8c6407e1bdae1c349cbf7f0eeafbb595d49e5ea1cf02f3d87becc74479f93286"
+    "lastSnapshotAt": "2027-01-02T16:59:49.980Z",
+    "lastNewsSignature": "b27e5fe4482ffd74a9d84dfc74dac6097608d5c0689b318437de70e3bd2f7d9a"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
