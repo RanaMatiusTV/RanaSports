@@ -4,7 +4,7 @@
   "groups": [
     {
       "title": "Plantel de Primera",
-      "description": "Nómina oficial del club: 36 futbolistas registrados al cierre de 2026. Dorsales del último registro publicado, contrastados con las planillas del Clausura 2026 cuando hubo diferencias. Bajas y retornos en transición; la pretemporada comenzó el 26/12 y la lista definitiva 2027 aún no fue confirmada. Situación contractual individual, fechas y porcentajes únicamente cuando hay respaldo público. Los colores distinguen novedades del mercado; una versión informada no constituye una transferencia confirmada. Estadísticas acumuladas en Primera de Independiente, todas las competiciones oficiales hasta el cierre de la actividad de 2026. Excluyen amistosos, Reserva y partidos en otros clubes. Minutos reconstruidos de planillas de partido (tiempo reglamentario y alargue, sin descuento); en trayectorias con cobertura histórica incompleta se usa el registro publicado en la ficha individual. Las asistencias y los minutos pueden variar según la fuente. Los datos no conciliados se aclaran en la ficha; los no corroborados no se muestran como cero. Los jugadores registrados en Primera no se repiten en Reserva o inferiores; si cambian de categoría, llevan sus estadísticas históricas del primer equipo.",
+      "description": "Nómina oficial del club: 36 futbolistas registrados al cierre de 2026. Dorsales del último registro publicado, contrastados con las planillas del Clausura 2026 cuando hubo diferencias. Incluye altas oficialmente anunciadas en 2027, como Agustín Marchesín. Bajas y retornos en transición; la pretemporada comenzó el 26/12 y la lista definitiva 2027 aún no fue confirmada. Situación contractual individual, fechas y porcentajes únicamente cuando hay respaldo público. Los colores distinguen novedades del mercado; una versión informada no constituye una transferencia confirmada. Estadísticas acumuladas en Primera de Independiente, todas las competiciones oficiales hasta el cierre de la actividad de 2026. Excluyen amistosos, Reserva y partidos en otros clubes. Minutos reconstruidos de planillas de partido (tiempo reglamentario y alargue, sin descuento); en trayectorias con cobertura histórica incompleta se usa el registro publicado en la ficha individual. Las asistencias y los minutos pueden variar según la fuente. Los datos no conciliados se aclaran en la ficha; los no corroborados no se muestran como cero. Los jugadores registrados en Primera no se repiten en Reserva o inferiores; si cambian de categoría, llevan sus estadísticas históricas del primer equipo.",
       "sections": [
         {
           "title": "Arqueros",
@@ -176,6 +176,54 @@
                 "source": "https://www.transfermarkt.com.ar/joaquin-blazquez/profil/spieler/668996",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 668996
+              }
+            },
+            {
+              "name": "Agustín Marchesín",
+              "role": "Arquero",
+              "status": "Alta confirmada · libre por un año",
+              "transfer": "incoming",
+              "contract": "Llegó libre desde Boca Juniors · vínculo por un año (temporada 2027).",
+              "contractSource": "https://x.com/Independiente/status/2139408549885198835",
+              "statusSource": "https://x.com/Independiente/status/2139408549885198835",
+              "note": "El club anunció oficialmente la incorporación el 02/01/2027. Entrenó ese día en Villa Domínico. Dorsal, alta médica y habilitación federativa no confirmados.",
+              "photo": "https://ranasports.com.ar/assets/graphics/marchesin-presentacion-oficial-20270102.svg",
+              "photoSource": "https://x.com/Independiente/status/2139408549885198835",
+              "photoCrop": [
+                26,
+                19,
+                55
+              ],
+              "bio": {
+                "birth": "1988-03-16",
+                "place": "San Cayetano, Buenos Aires, Argentina",
+                "height": 1.88,
+                "source": "https://www.transfermarkt.com.ar/agustin-marchesin/profil/spieler/54534",
+                "extraSource": "https://fdp.fifa.org/assetspublic/ce233/pdf/SquadLists-English.pdf#page=8",
+                "country": "Argentina"
+              },
+              "stats": {
+                "label": "Primera de Independiente · total oficial",
+                "played": 0,
+                "minutes": 0,
+                "goalkeeper": true,
+                "goalsAgainst": 0,
+                "cleanSheets": 0,
+                "source": "https://x.com/Independiente/status/2139408549885198835",
+                "note": "Alta confirmada el 02/01/2027; todavía sin debut oficial en el club."
+              },
+              "marketValue": {
+                "amount": 350000,
+                "currency": "EUR",
+                "date": "2026-12-14",
+                "source": "https://www.transfermarkt.com.ar/agustin-marchesin/profil/spieler/54534",
+                "sourceLabel": "Transfermarkt",
+                "playerId": 54534
+              },
+              "preseason": {
+                "active": true,
+                "date": "2027-01-02",
+                "source": "https://x.com/Mati_Martinez/status/2139398979490066665"
               }
             }
           ]
@@ -2419,6 +2467,10 @@
         {
           "label": "Nómina de pretemporada informada el 29/12",
           "url": "https://x.com/JuanchiEgido/status/2137960108575412399"
+        },
+        {
+          "label": "Incorporación oficial de Agustín Marchesín (02/01)",
+          "url": "https://x.com/Independiente/status/2139408549885198835"
         }
       ],
       "legend": [
@@ -11525,25 +11577,6 @@
     "source": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
   },
   "marketTargets": [
-    {
-      "name": "Agustín Marchesín",
-      "role": "Arquero · posible refuerzo",
-      "transfer": "negotiation",
-      "status": "Primer entrenamiento el 02/01 · firma no anunciada",
-      "note": "El 2/1 tuvo su primer entrenamiento en Villa Domínico tras el acuerdo verbal informado el 30/12. No hay firma ni oficialización anunciada; permanece en Mercado de Pases, en negociación. No se presume alta médica.",
-      "statusSource": "https://x.com/Mati_Martinez/status/2139398979490066665",
-      "photo": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b31c6f3030377e86abd0f14/facebook?v=f59cc1444cf1ac138d9ec9ad708b77a6&s=74c10fc1c9fd18090ff75a2931e7373f",
-      "photoSource": "https://noticiasargentinas.com/deportes/independiente-se-metio-en-la-disputa-por-agustin-marchesin_a6b31c6f3030377e86abd0f14",
-      "externalTarget": true,
-      "marketValue": {
-        "amount": 350000,
-        "currency": "EUR",
-        "date": "2026-12-14",
-        "source": "https://www.transfermarkt.com.ar/agustin-marchesin/profil/spieler/54534",
-        "sourceLabel": "Transfermarkt",
-        "playerId": 54534
-      }
-    },
     {
       "name": "Nicolás Tripichio",
       "role": "Lateral derecho / mediocampista · San Lorenzo",
