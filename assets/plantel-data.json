@@ -139,10 +139,10 @@
             },
             {
               "name": "Joaquín Blázquez",
-              "status": "Salida informada",
-              "note": "Finaliza préstamo el 31/12; debe regresar a Talleres.",
+              "status": "Salida confirmada · fin de préstamo; Universidad Católica de Ecuador en acuerdo verbal",
+              "note": "Su préstamo en Independiente terminó el 31/12/2026 sin ejecución de la opción de compra y volvió a Talleres. El 02/01 se informó un acuerdo verbal para jugar dos temporadas en Universidad Católica de Ecuador; la firma y presentación del nuevo destino están pendientes de confirmación.",
               "number": "1",
-              "contract": "Préstamo de Talleres hasta 31/12/2026. Opción de 50% por USD 650.000 no ejecutada; regresa a Talleres.",
+              "contract": "Préstamo de Talleres finalizado el 31/12/2026. Opción de 50% por USD 650.000 no ejecutada; regreso a Talleres.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1767808130_renovaciones-y-mejoras",
               "transfer": "outgoing",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/01_blazquez_joaquin.jpg",
@@ -176,7 +176,9 @@
                 "source": "https://www.transfermarkt.com.ar/joaquin-blazquez/profil/spieler/668996",
                 "sourceLabel": "Transfermarkt",
                 "playerId": 668996
-              }
+              },
+              "statusSource": "https://x.com/GerGarciaGrova/status/2139427273920880699",
+              "contractExtraSource": "https://www.dobleamarilla.com.ar/liga-/llego-como-apuesta-a-independiente-y-se-confirmo-que-se-ira-en-2027-a-otro-equipo-del-futbol-argentino_a6b2936f4cf4e82f013852b2c"
             },
             {
               "name": "Agustín Marchesín",
@@ -1890,8 +1892,8 @@
             },
             {
               "name": "Santiago Salle",
-              "status": "Continuidad a préstamo en Sarmiento informada · no oficial",
-              "contract": "Propio · contrato hasta diciembre de 2027. Último préstamo en Sarmiento, regreso previsto al cierre de 2026.",
+              "status": "Continuidad a préstamo en Sarmiento · acuerdo verbal informado, firma pendiente",
+              "contract": "Propio · contrato CAI hasta diciembre de 2027. Cesión anterior a Sarmiento hasta diciembre de 2026; nuevo préstamo por una temporada acordado de palabra, pendiente firma.",
               "contractSource": "https://www.infoeme.com/nota/2024-7-16-19-51-0-santiago-salle-en-el-rojo-por-varios-anos-mas",
               "transfer": "negotiation",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/salle.jpg",
@@ -1927,15 +1929,15 @@
               },
               "loanClub": "Sarmiento de Junín",
               "loanClubSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "loanClubStatus": "Entrenó con Independiente el 26/12; nueva cesión a Sarmiento en negociación, todavía no cerrada",
-              "loanClubStatusSource": "https://x.com/LSrago/status/2139110785595150607",
+              "loanClubStatus": "Ausente de la práctica de Villa Domínico el 02/01; nuevo préstamo a Sarmiento acordado verbalmente, aún sin firma",
+              "loanClubStatusSource": "https://x.com/Mati_Martinez/status/2139437050197938246",
               "preseason": {
-                "active": true,
-                "date": "2026-12-29",
-                "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
+                "active": false,
+                "date": "2027-01-02",
+                "source": "https://x.com/Mati_Martinez/status/2139437050197938246"
               },
-              "note": "La continuidad a préstamo en Sarmiento fue informada el 31/12. El 01/01 se aclaró que todavía no está cerrado el préstamo. No hay contrato ni condiciones oficializadas.",
-              "statusSource": "https://x.com/LSrago/status/2139110785595150607"
+              "note": "Entrenó con Independiente el 26/12, pero el 02/01 no estuvo en Villa Domínico. Le comunicaron que volverá a salir a préstamo por la cantidad de jugadores en su puesto. Se informó un acuerdo verbal para continuar un año más con Sarmiento; no hay firma oficial ni nueva integración al plantel activo de Primera confirmadas.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2139437050197938246"
             },
             {
               "name": "Jhonny Quiñónez",
