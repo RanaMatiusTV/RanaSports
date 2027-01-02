@@ -49,7 +49,9 @@
       "dueAt": "2027-01-02T04:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3872dc57624d7ef71d1584",
-      "createdAt": "2027-01-02T03:45:32.256Z"
+      "createdAt": "2027-01-02T03:45:32.256Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139210167640035475",
+      "sentAt": "2027-01-02T04:00:23.434Z"
     },
     "https://ranasports.com.ar/futbol/mathias-de-las-carreras-supero-otro-corte-de-uruguay-sub-20-rumbo-al-sudamericano/": {
       "account": "main",
@@ -4062,7 +4064,9 @@
       "dueAt": "2027-01-02T04:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38616a4ded4d9c914844f4",
-      "createdAt": "2027-01-02T02:31:06.962Z"
+      "createdAt": "2027-01-02T02:31:06.962Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139211331542651163",
+      "sentAt": "2027-01-02T04:05:00.866Z"
     },
     "https://ranasports.com.ar/futbol/la-liga-espanola-abre-el-2027-con-el-derbi-catalan-y-el-atletico-de-simeone/": {
       "account": "sports",
@@ -10249,8 +10253,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T03:56:01.190Z",
-    "lastNewsSignature": "0dfc99477eec7818eba695df2e9e49c2f4d53ca0fe6a037b4ae8e804c92112ed"
+    "lastSnapshotAt": "2027-01-02T04:05:32.993Z",
+    "lastNewsSignature": "d1414f44faf98ed1bd131fb39aa754c9fbe5ecfabca1cd2e17e6b2e5a8c01e14"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
