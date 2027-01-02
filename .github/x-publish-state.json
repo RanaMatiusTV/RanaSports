@@ -1,6 +1,26 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/independiente-retomo-las-conversaciones-con-estudiantes-por-jalil-elias/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-retomo-las-conversaciones-con-estudiantes-por-jalil-elias/",
+      "title": "INDEPENDIENTE RETOMÓ LAS CONVERSACIONES CON ESTUDIANTES POR JALIL ELÍAS",
+      "articleDate": "2027-01-01T14:49:00.000Z",
+      "dueAt": "2027-01-02T03:19:19.314Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b386cb76f411e80c7d4b24b",
+      "createdAt": "2027-01-02T03:19:20.447Z"
+    },
+    "https://ranasports.com.ar/f1/pedro-de-la-rosa-espera-un-salto-de-aston-martin-y-honda-en-2027/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/pedro-de-la-rosa-espera-un-salto-de-aston-martin-y-honda-en-2027/",
+      "title": "PEDRO DE LA ROSA ESPERA UN SALTO DE ASTON MARTIN Y HONDA EN 2027",
+      "articleDate": "2027-01-01T14:00:00.000Z",
+      "dueAt": "2027-01-02T03:19:17.902Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b386cb5392b2fb2d30d9a5a",
+      "createdAt": "2027-01-02T03:19:19.105Z"
+    },
     "https://ranasports.com.ar/futbol/de-racing-al-olympique-de-marsella-los-saludos-a-independiente-por-sus-122-anos/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/de-racing-al-olympique-de-marsella-los-saludos-a-independiente-por-sus-122-anos/",
@@ -9,7 +29,9 @@
       "dueAt": "2027-01-02T02:31:03.768Z",
       "mode": "shareNow",
       "bufferPostId": "6b3861675871fb99d5c0d84b",
-      "createdAt": "2027-01-02T02:31:04.913Z"
+      "createdAt": "2027-01-02T02:31:04.913Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139187688984953083",
+      "sentAt": "2027-01-02T02:31:04.079Z"
     },
     "https://ranasports.com.ar/futbol/rodrigo-rey-cerca-de-belgrano-tras-su-salida-de-independiente/": {
       "account": "main",
@@ -3926,6 +3948,26 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/rally/luciano-benavides-va-por-otro-titulo-en-motos-en-el-dakar-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/rally/luciano-benavides-va-por-otro-titulo-en-motos-en-el-dakar-2027/",
+      "title": "LUCIANO BENAVIDES VA POR OTRO TÍTULO EN MOTOS EN EL DAKAR 2027",
+      "articleDate": "2026-12-31T18:00:00.000Z",
+      "dueAt": "2027-01-02T05:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b386cb97dc5efb27395cb19",
+      "createdAt": "2027-01-02T03:19:21.102Z"
+    },
+    "https://ranasports.com.ar/futbol/abel-ferreira-fue-elegido-el-mejor-entrenador-de-america-por-segunda-vez/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/abel-ferreira-fue-elegido-el-mejor-entrenador-de-america-por-segunda-vez/",
+      "title": "ABEL FERREIRA FUE ELEGIDO EL MEJOR ENTRENADOR DE AMÉRICA POR SEGUNDA VEZ",
+      "articleDate": "2026-12-31T07:00:00.000Z",
+      "dueAt": "2027-01-02T04:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b386cb8392b2fb2d30d9a62",
+      "createdAt": "2027-01-02T03:19:20.701Z"
+    },
     "https://ranasports.com.ar/futbol/daniel-garnero-volvio-a-libertad-y-tendra-su-tercer-ciclo-en-paraguay/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/daniel-garnero-volvio-a-libertad-y-tendra-su-tercer-ciclo-en-paraguay/",
@@ -3994,7 +4036,9 @@
       "dueAt": "2027-01-02T03:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3861696f411e80c7d06765",
-      "createdAt": "2027-01-02T02:31:05.782Z"
+      "createdAt": "2027-01-02T02:31:05.782Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139196254890369326",
+      "sentAt": "2027-01-02T03:05:06.320Z"
     },
     "https://ranasports.com.ar/polideportivo/mundiales-panamericanos-y-los-pumas-las-grandes-citas-del-deporte-argentino-en-2027/": {
       "account": "sports",
@@ -4004,7 +4048,9 @@
       "dueAt": "2027-01-02T02:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3861694ded4d9c914843bd",
-      "createdAt": "2027-01-02T02:31:05.523Z"
+      "createdAt": "2027-01-02T02:31:05.523Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139192458533609586",
+      "sentAt": "2027-01-02T02:50:01.210Z"
     },
     "https://ranasports.com.ar/tristan-suarez/tristan-suarez-sumo-tres-salidas-y-reestructura-su-plantel-para-2027/": {
       "account": "sports",
@@ -4014,7 +4060,9 @@
       "dueAt": "2027-01-02T02:35:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b386169392b2fb2d3093a7b",
-      "createdAt": "2027-01-02T02:31:05.246Z"
+      "createdAt": "2027-01-02T02:31:05.246Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139188690005995700",
+      "sentAt": "2027-01-02T02:35:02.724Z"
     },
     "https://ranasports.com.ar/futbol/el-futbol-argentino-arranco-2027-con-33-refuerzos-y-12-cambios-de-entrenador/": {
       "account": "sports",
@@ -10117,22 +10165,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6af486763b4d19e0b8108cab",
       "createdAt": "2026-11-11T15:15:02.473Z"
-    },
-    "https://ranasports.com.ar/futbol/abaldo-quedo-relegado-y-su-futuro-en-independiente-es-una-incognita/": {
-      "account": "sports",
-      "title": "ABALDO QUEDÓ RELEGADO Y SU FUTURO EN INDEPENDIENTE ES UNA INCÓGNITA",
-      "dueAt": "2026-11-11T15:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af486755e84a1f10e5dcd46",
-      "createdAt": "2026-11-11T15:15:01.344Z"
-    },
-    "https://ranasports.com.ar/futbol/jugadores-del-barcelona-se-acercaron-a-saludar-a-julian-alvarez-tras-ganarle-al-atletico/": {
-      "account": "sports",
-      "title": "JUGADORES DEL BARCELONA SE ACERCARON A SALUDAR A JULIÁN ÁLVAREZ TRAS GANARLE AL ATLÉTICO",
-      "dueAt": "2026-11-10T09:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af2e9af27db27ce062aa5d3",
-      "createdAt": "2026-11-10T09:53:52.084Z"
     }
   },
   "nextAt": {
@@ -10145,8 +10177,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T02:31:02.850Z",
-    "lastNewsSignature": "c6aa251aeae5bb309166b04e33e0547d08d9419ad1148767ef678e2e3373b8b6"
+    "lastSnapshotAt": "2027-01-02T03:19:17.538Z",
+    "lastNewsSignature": "eba6c160a6deee3cefde0abc4e702d4f0901517d508514ff604a46e700cd9f40"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
