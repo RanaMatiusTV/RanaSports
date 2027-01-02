@@ -275,6 +275,18 @@
       "sport": "INDEPENDIENTE",
       "date": "2027-01-01T02:34:00-03:00",
       "image": "https://clubaindependiente.com.ar/img/noticias/2026/img_1782.jpeg"
+    },
+    {
+      "from": "/futbol/independiente-cumple-122-anos-por-que-el-rojo-tiene-dos-fechas-historicas/",
+      "to": "/futbol/de-racing-al-olympique-de-marsella-los-saludos-a-independiente-por-sus-122-anos/",
+      "portals": [
+        "sports",
+        "rojo"
+      ],
+      "title": "DE RACING AL OLYMPIQUE DE MARSELLA: LOS SALUDOS A INDEPENDIENTE POR SUS 122 AÑOS",
+      "sport": "INDEPENDIENTE",
+      "date": "2027-01-01T17:24:00-03:00",
+      "image": "https://pbs.twimg.com/media/Ha-X9ZgX0AACVn5.jpg?name=orig"
     }
   ]
 }
