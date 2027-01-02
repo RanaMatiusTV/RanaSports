@@ -1,12 +1,22 @@
 {
   "region": "AR",
   "source": "https://trends.google.com/trending/rss?geo=AR",
-  "updatedAt": "2027-01-02T03:28:02.529Z",
+  "updatedAt": "2027-01-02T10:50:35.623Z",
   "trends": [
+    {
+      "query": "bill gates",
+      "startedAt": "2027-01-02T09:00:00.000Z",
+      "volume": 100
+    },
+    {
+      "query": "robot",
+      "startedAt": "2027-01-02T02:30:00.000Z",
+      "volume": 100
+    },
     {
       "query": "jazz - celtics",
       "startedAt": "2027-01-02T02:10:00.000Z",
-      "volume": 500
+      "volume": 1000
     },
     {
       "query": "eeuu ataque iran",
@@ -16,12 +26,22 @@
     {
       "query": "rincón de los sauces",
       "startedAt": "2027-01-02T01:50:00.000Z",
-      "volume": 1000
+      "volume": 2000
+    },
+    {
+      "query": "colapinto",
+      "startedAt": "2027-01-02T01:50:00.000Z",
+      "volume": 200
+    },
+    {
+      "query": "alcalde",
+      "startedAt": "2027-01-02T01:40:00.000Z",
+      "volume": 5000
     },
     {
       "query": "rockets - mavericks",
       "startedAt": "2027-01-02T01:20:00.000Z",
-      "volume": 500
+      "volume": 1000
     },
     {
       "query": "aeropuerto internacional de fort lauderdale-hollywood",
@@ -32,26 +52,6 @@
       "query": "artemis ii",
       "startedAt": "2027-01-02T01:20:00.000Z",
       "volume": 200
-    },
-    {
-      "query": "artemis 2",
-      "startedAt": "2027-01-02T01:00:00.000Z",
-      "volume": 500
-    },
-    {
-      "query": "pistons - magic",
-      "startedAt": "2027-01-02T01:00:00.000Z",
-      "volume": 200
-    },
-    {
-      "query": "playstation",
-      "startedAt": "2027-01-02T01:00:00.000Z",
-      "volume": 100
-    },
-    {
-      "query": "bucks - 76ers",
-      "startedAt": "2027-01-02T00:50:00.000Z",
-      "volume": 500
     }
   ]
 }
