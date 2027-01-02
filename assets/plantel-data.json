@@ -1510,7 +1510,7 @@
               "role": "Extremo",
               "photo": "https://pbs.twimg.com/media/HHLguIMWQAAIHEA.jpg",
               "photoSource": "https://x.com/Independiente/status/2049947866777485779",
-              "status": "Convocado a la pretemporada · con la Sub-20 de Uruguay",
+              "status": "Convocado a pretemporada · entre los 30 de Uruguay Sub-20",
               "bio": {
                 "height": null,
                 "source": "https://www.clubaindependiente.com.ar/futbol/reserva/plantel",
@@ -1518,8 +1518,8 @@
                 "birthYear": 2007,
                 "birth": "2007-08-03"
               },
-              "note": "Citado a los trabajos del plantel profesional por Gustavo Álvarez. El 26/12 no participó porque está con la Selección Sub-20 de Uruguay; su disponibilidad y categoría definitiva siguen pendientes de confirmación. Integra el grupo de cuatro juveniles convocados.",
-              "statusSource": "https://x.com/Mati_Martinez/status/2136880574820462813",
+              "note": "Citado por Gustavo Álvarez para la pretemporada profesional. Forlán lo mantuvo entre los 30 futbolistas para el microciclo del 2 al 6 de enero; lista definitiva de 23 aún pendiente. Disponibilidad para el Rojo y categoría definitiva pendientes.",
+              "statusSource": "https://x.com/Uruguay/status/2139012636435955720",
               "contract": "Propio · primer contrato hasta 31/12/2028.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1797525852_de-las-carreras-es-charrua",
               "marketValueChecked": {
@@ -1929,7 +1929,7 @@
             },
             {
               "name": "Alan Laprida",
-              "status": "Situación por definir",
+              "status": "Gimnasia LP: gestiones avanzadas, sin firma oficial",
               "contract": "Propio · primer contrato hasta diciembre de 2027. Cesión a Central Córdoba hasta 31/12/2026.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1731166448_laprida-con-contrato",
               "transfer": "negotiation",
@@ -1966,7 +1966,11 @@
                 "sourceLabel": "Transfermarkt"
               },
               "loanClub": "Central Córdoba de Santiago del Estero",
-              "loanClubSource": "https://www.cacentralcordoba.com/alan-laprida-se-sumo-a-central-cordoba/"
+              "loanClubSource": "https://www.cacentralcordoba.com/alan-laprida-se-sumo-a-central-cordoba/",
+              "note": "Finalizó la cesión a Central Córdoba el 31/12/2026. Gimnasia avanzó por su incorporación; modalidad, condiciones y firma aún no oficializadas.",
+              "statusSource": "https://x.com/Nicobozza/status/2139023978584813643",
+              "loanClubStatus": "Cesión finalizada 31/12/2026; nuevo destino en negociación",
+              "loanClubStatusSource": "https://www.eldia.com/deportes/gimnasia-avanzo-por-la-llegada-de-alan-laprida-deportes_1798822826"
             },
             {
               "name": "Walter Mazzantti",
