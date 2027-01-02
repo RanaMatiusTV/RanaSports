@@ -19,7 +19,9 @@
       "dueAt": "2027-01-02T04:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3874505871fb99d5c79426",
-      "createdAt": "2027-01-02T03:51:44.534Z"
+      "createdAt": "2027-01-02T03:51:44.534Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139217638198849752",
+      "sentAt": "2027-01-02T04:30:04.522Z"
     },
     "https://ranasports.com.ar/futbol/bochini-recibio-el-2027-haciendo-jueguito-en-mar-del-plata/": {
       "account": "main",
@@ -29,7 +31,9 @@
       "dueAt": "2027-01-02T04:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3873c085d68a419c91e9de",
-      "createdAt": "2027-01-02T03:49:20.585Z"
+      "createdAt": "2027-01-02T03:49:20.585Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139215106546237948",
+      "sentAt": "2027-01-02T04:20:00.944Z"
     },
     "https://ranasports.com.ar/futbol/independiente-busca-avanzar-en-la-salida-de-leonardo-godoy-a-talleres/": {
       "account": "main",
@@ -39,7 +43,9 @@
       "dueAt": "2027-01-02T04:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3873c05871fb99d5c772f7",
-      "createdAt": "2027-01-02T03:49:20.362Z"
+      "createdAt": "2027-01-02T03:49:20.362Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139212602081268047",
+      "sentAt": "2027-01-02T04:10:03.810Z"
     },
     "https://ranasports.com.ar/futbol/alan-laprida-a-un-paso-de-gimnasia-tras-su-cesion-en-central-cordoba/": {
       "account": "main",
@@ -4054,7 +4060,9 @@
       "dueAt": "2027-01-02T04:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38616b85d68a419c8ae5ff",
-      "createdAt": "2027-01-02T02:31:07.236Z"
+      "createdAt": "2027-01-02T02:31:07.236Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139215108186292578",
+      "sentAt": "2027-01-02T04:20:01.339Z"
     },
     "https://ranasports.com.ar/boca/manchester-united-tiene-en-la-mira-a-leonel-flores-una-joya-de-boca/": {
       "account": "sports",
@@ -10253,8 +10261,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T04:05:32.993Z",
-    "lastNewsSignature": "d1414f44faf98ed1bd131fb39aa754c9fbe5ecfabca1cd2e17e6b2e5a8c01e14"
+    "lastSnapshotAt": "2027-01-02T04:32:09.420Z",
+    "lastNewsSignature": "ede47a214d04a2a9ab4b521cf1e642fd2b321dbb0fb9a67c0ca8d29c90a82375"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
