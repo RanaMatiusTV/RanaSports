@@ -1,6 +1,76 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/f1/arvid-lindblad-recordo-el-accidente-que-le-costo-su-mejor-resultado-en-las-vegas/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/arvid-lindblad-recordo-el-accidente-que-le-costo-su-mejor-resultado-en-las-vegas/",
+      "title": "ARVID LINDBLAD RECORDÓ EL ACCIDENTE QUE LE COSTÓ SU MEJOR RESULTADO EN LAS VEGAS",
+      "articleDate": "2027-01-02T11:55:00.000Z",
+      "dueAt": "2027-01-02T13:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38e999392b2fb2d342521f",
+      "createdAt": "2027-01-02T12:12:09.992Z"
+    },
+    "https://ranasports.com.ar/f1/guenther-steiner-cuestiono-la-gestion-de-james-vowles-en-williams/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/guenther-steiner-cuestiono-la-gestion-de-james-vowles-en-williams/",
+      "title": "GUENTHER STEINER CUESTIONÓ LA GESTIÓN DE JAMES VOWLES EN WILLIAMS",
+      "articleDate": "2027-01-02T10:05:00.000Z",
+      "dueAt": "2027-01-02T13:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38e99985d68a419cc41f7b",
+      "createdAt": "2027-01-02T12:12:09.782Z"
+    },
+    "https://ranasports.com.ar/f1/el-representante-de-verstappen-conto-que-red-bull-adelanto-la-negociacion-de-su-renovacion/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/el-representante-de-verstappen-conto-que-red-bull-adelanto-la-negociacion-de-su-renovacion/",
+      "title": "EL REPRESENTANTE DE VERSTAPPEN CONTÓ QUE RED BULL ADELANTÓ LA NEGOCIACIÓN DE SU RENOVACIÓN",
+      "articleDate": "2027-01-02T09:10:00.000Z",
+      "dueAt": "2027-01-02T12:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38e9995871fb99d5f9959d",
+      "createdAt": "2027-01-02T12:12:09.455Z"
+    },
+    "https://ranasports.com.ar/f1/max-verstappen-quiere-acercar-al-publico-de-la-formula-1-a-las-carreras-de-resistencia/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/max-verstappen-quiere-acercar-al-publico-de-la-formula-1-a-las-carreras-de-resistencia/",
+      "title": "MAX VERSTAPPEN QUIERE ACERCAR AL PÚBLICO DE LA FÓRMULA 1 A LAS CARRERAS DE RESISTENCIA",
+      "articleDate": "2027-01-02T05:30:00.000Z",
+      "dueAt": "2027-01-02T12:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38e9996f411e80c7099fc3",
+      "createdAt": "2027-01-02T12:12:09.184Z"
+    },
+    "https://ranasports.com.ar/f1/charles-leclerc-reconocio-que-lewis-hamilton-fue-una-de-sus-inspiraciones/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/charles-leclerc-reconocio-que-lewis-hamilton-fue-una-de-sus-inspiraciones/",
+      "title": "CHARLES LECLERC RECONOCIÓ QUE LEWIS HAMILTON FUE UNA DE SUS INSPIRACIONES",
+      "articleDate": "2027-01-02T01:16:00.000Z",
+      "dueAt": "2027-01-02T12:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38e99885d68a419cc41f77",
+      "createdAt": "2027-01-02T12:12:08.998Z"
+    },
+    "https://ranasports.com.ar/f1/alpine-dejo-atras-el-rosa-y-anticipo-su-nueva-imagen-para-2027/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/alpine-dejo-atras-el-rosa-y-anticipo-su-nueva-imagen-para-2027/",
+      "title": "ALPINE DEJÓ ATRÁS EL ROSA Y ANTICIPÓ SU NUEVA IMAGEN PARA 2027",
+      "articleDate": "2027-01-01T17:49:00.000Z",
+      "dueAt": "2027-01-02T12:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38e9986f411e80c7099fc2",
+      "createdAt": "2027-01-02T12:12:08.809Z"
+    },
+    "https://ranasports.com.ar/f1/liam-lawson-apunta-a-pelear-por-victorias-mas-alla-de-racing-bulls/": {
+      "account": "f1",
+      "formattedFor": "https://f1.ranasports.com.ar/f1/liam-lawson-apunta-a-pelear-por-victorias-mas-alla-de-racing-bulls/",
+      "title": "LIAM LAWSON APUNTA A PELEAR POR VICTORIAS MÁS ALLÁ DE RACING BULLS",
+      "articleDate": "2027-01-01T17:00:00.000Z",
+      "dueAt": "2027-01-02T12:12:07.284Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b38e9974ded4d9c91808499",
+      "createdAt": "2027-01-02T12:12:08.445Z"
+    },
     "https://ranasports.com.ar/futbol/norberto-outes-fue-critico-con-las-gestiones-que-llevaron-a-independiente-a-su-crisis/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/norberto-outes-fue-critico-con-las-gestiones-que-llevaron-a-independiente-a-su-crisis/",
@@ -4035,6 +4105,36 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
+    },
+    "https://ranasports.com.ar/ajedrez/faustino-oro-subio-a-2595-de-elo-clasico-en-el-ranking-de-enero/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/ajedrez/faustino-oro-subio-a-2595-de-elo-clasico-en-el-ranking-de-enero/",
+      "title": "FAUSTINO ORO SUBIÓ A 2595 DE ELO CLÁSICO EN EL RANKING DE ENERO",
+      "articleDate": "2027-01-01T03:00:00.000Z",
+      "dueAt": "2027-01-02T14:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38e99a6f411e80c709a1b3",
+      "createdAt": "2027-01-02T12:12:11.067Z"
+    },
+    "https://ranasports.com.ar/boca/murio-ramon-ignacio-pena-tres-veces-campeon-con-boca/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/boca/murio-ramon-ignacio-pena-tres-veces-campeon-con-boca/",
+      "title": "MURIÓ RAMÓN IGNACIO PEÑA, TRES VECES CAMPEÓN CON BOCA",
+      "articleDate": "2027-01-01T01:00:00.000Z",
+      "dueAt": "2027-01-02T13:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38e99a4ded4d9c91808613",
+      "createdAt": "2027-01-02T12:12:10.785Z"
+    },
+    "https://ranasports.com.ar/futbol/marco-ruben-anuncio-su-retiro-definitivo-del-futbol/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/marco-ruben-anuncio-su-retiro-definitivo-del-futbol/",
+      "title": "MARCO RUBEN ANUNCIÓ SU RETIRO DEFINITIVO DEL FÚTBOL",
+      "articleDate": "2027-01-01T00:02:00.000Z",
+      "dueAt": "2027-01-02T13:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38e99a4ded4d9c91808612",
+      "createdAt": "2027-01-02T12:12:10.398Z"
     },
     "https://ranasports.com.ar/rally/luciano-benavides-va-por-otro-titulo-en-motos-en-el-dakar-2027/": {
       "account": "sports",
@@ -10245,30 +10345,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6af4e5f677f44b6536fb8eff",
       "createdAt": "2026-11-11T22:02:30.587Z"
-    },
-    "https://ranasports.com.ar/futbol/murio-carlos-babington-idolo-historico-de-huracan/": {
-      "account": "sports",
-      "title": "MURIÓ CARLOS BABINGTON, ÍDOLO HISTÓRICO DE HURACÁN, A LOS 77 AÑOS",
-      "dueAt": "2026-11-11T22:02:27.985Z",
-      "mode": "shareNow",
-      "bufferPostId": "6af4e5f3304f8985c469e4d9",
-      "createdAt": "2026-11-11T22:02:29.102Z"
-    },
-    "https://ranasports.com.ar/river/river-apunta-a-guido-rodriguez-santiago-longo-y-exequiel-palacios-para-2027/": {
-      "account": "sports",
-      "title": "RIVER APUNTA A GUIDO RODRÍGUEZ, SANTIAGO LONGO Y EXEQUIEL PALACIOS PARA 2027",
-      "dueAt": "2026-11-11T16:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af48676ea046cbab6061ce2",
-      "createdAt": "2026-11-11T15:15:03.037Z"
-    },
-    "https://ranasports.com.ar/futbol/bruno-galassi-el-europibe-de-la-lazio-que-tendra-su-primera-vez-en-la-sub-20/": {
-      "account": "sports",
-      "title": "BRUNO GALASSI, EL EUROPIBE DE LA LAZIO QUE TENDRÁ SU PRIMERA VEZ EN LA SUB 20",
-      "dueAt": "2026-11-11T15:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af486763b4d19e0b8108cab",
-      "createdAt": "2026-11-11T15:15:02.473Z"
     }
   },
   "nextAt": {
@@ -10281,8 +10357,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T10:21:38.184Z",
-    "lastNewsSignature": "ca60e6133e39608e2bf9daf02bd0e1ce4af95378f34c1e4b74c054fe8d47fa09"
+    "lastSnapshotAt": "2027-01-02T12:12:07.095Z",
+    "lastNewsSignature": "a167046337ea770ba2d3edf9d14c45ad65684def6aca42076bf2b01214e4636e"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
