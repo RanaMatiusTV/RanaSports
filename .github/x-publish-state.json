@@ -1,6 +1,26 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/bochini-recibio-el-2027-haciendo-jueguito-en-mar-del-plata/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/bochini-recibio-el-2027-haciendo-jueguito-en-mar-del-plata/",
+      "title": "BOCHINI RECIBIÓ EL 2027 HACIENDO JUEGUITO EN MAR DEL PLATA",
+      "articleDate": "2027-01-02T02:11:00.000Z",
+      "dueAt": "2027-01-02T04:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3873c085d68a419c91e9de",
+      "createdAt": "2027-01-02T03:49:20.585Z"
+    },
+    "https://ranasports.com.ar/futbol/independiente-busca-avanzar-en-la-salida-de-leonardo-godoy-a-talleres/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-busca-avanzar-en-la-salida-de-leonardo-godoy-a-talleres/",
+      "title": "INDEPENDIENTE BUSCA AVANZAR EN LA SALIDA DE LEONARDO GODOY A TALLERES",
+      "articleDate": "2027-01-01T21:25:00.000Z",
+      "dueAt": "2027-01-02T04:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3873c05871fb99d5c772f7",
+      "createdAt": "2027-01-02T03:49:20.362Z"
+    },
     "https://ranasports.com.ar/futbol/alan-laprida-a-un-paso-de-gimnasia-tras-su-cesion-en-central-cordoba/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/alan-laprida-a-un-paso-de-gimnasia-tras-su-cesion-en-central-cordoba/",
@@ -19,7 +39,9 @@
       "dueAt": "2027-01-02T03:45:30.727Z",
       "mode": "shareNow",
       "bufferPostId": "6b3872da85d68a419c91b0d2",
-      "createdAt": "2027-01-02T03:45:31.893Z"
+      "createdAt": "2027-01-02T03:45:31.893Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139206424861311362",
+      "sentAt": "2027-01-02T03:45:31.019Z"
     },
     "https://ranasports.com.ar/futbol/independiente-retomo-las-conversaciones-con-estudiantes-por-jalil-elias/": {
       "account": "main",
@@ -10205,8 +10227,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T03:45:29.984Z",
-    "lastNewsSignature": "3b60ea4570fddd52f0dfc5cac6e9e9ef5eefa3ccae4125f5591026c5ce50e8b2"
+    "lastSnapshotAt": "2027-01-02T03:49:20.100Z",
+    "lastNewsSignature": "c2f6931572688704b6047ad0147b4458c1b086cf2b630b59b1cb2bcabab9f51c"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
