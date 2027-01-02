@@ -11,11 +11,11 @@
           "people": [
             {
               "name": "Rodrigo Rey",
-              "status": "Salida confirmada",
-              "note": "Finaliza contrato el 31/12/2026. Se despidió públicamente el 23/12.",
+              "status": "Salida confirmada · libre; Belgrano avanzado",
+              "note": "Venció su contrato el 31/12/2026 sin renovación. Desde el 01/01 es agente libre. Se informó que avanzó por tres temporadas con Belgrano; aún no hay firma o presentación oficial confirmadas.",
               "number": "33",
-              "contract": "Propio · contrato hasta 31/12/2026. No renueva.",
-              "contractSource": "https://www.tycsports.com/independiente/rodrigo-rey-se-va-de-independiente-que-dijo-nakis-del-mercado-de-pases-id776140.html",
+              "contract": "Libre desde el 01/01/2027 · contrato con Independiente finalizado.",
+              "contractSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1798536981_muchas-gracias-rodrigo-rey",
               "transfer": "outgoing",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/33_rey_rodrigo.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
@@ -37,12 +37,12 @@
                 "minutes": null,
                 "goalkeeper": true,
                 "goalsAgainst": 144,
-                "cleanSheets": 69,
-                "source": "https://www.tycsports.com/independiente/rodrigo-rey-se-va-de-independiente-que-dijo-nakis-del-mercado-de-pases-id776140.html",
+                "cleanSheets": 71,
+                "source": "https://www.clubaindependiente.com.ar/futbol/noticias/1798536981_muchas-gracias-rodrigo-rey",
                 "detailSource": "https://es.besoccer.com/jugador/r-rey-111561",
-                "note": "14.850 minutos en 165 planillas disponibles; el total publicado es de 166 partidos, queda uno por conciliar."
+                "note": "14.850 minutos en 165 planillas disponibles; el total publicado es de 166 partidos, queda uno por conciliar. El club informó 71 vallas invictas en su despedida oficial del 29/12/2026; el recuento previo de otra fuente indicaba 69."
               },
-              "statusSource": "https://ranasports.com.ar/assets/img/rey-despedida-carta.webp",
+              "statusSource": "https://www.0221.com.ar/gimnasia/sin-gimnasia-el-horizonte-rodrigo-rey-avanzo-su-llegada-un-nuevo-club-del-futbol-argentino-n139844",
               "marketValue": {
                 "amount": 750000,
                 "currency": "EUR",
@@ -4661,7 +4661,7 @@
         },
         {
           "title": "Futsal femenino · Primera",
-          "description": "Nómina oficial del 12/11/2026. El plantel 2027 aún no fue confirmado.",
+          "description": "Nómina oficial del 12/11/2026, actualizada con la salida de Daniela Panguinao anunciada el 18/12. El plantel 2027 aún no fue confirmado.",
           "people": [
             {
               "name": "María Belén Alonso",
@@ -4681,7 +4681,11 @@
             {
               "name": "Daniela Panguinao",
               "number": "7",
-              "role": "Cierre"
+              "role": "Cierre",
+              "transfer": "outgoing",
+              "status": "Salida confirmada por el club · 18/12/2026",
+              "note": "La cuenta oficial de futsal femenino anunció que no continuará en Primera para 2027.",
+              "statusSource": "https://x.com/futsalcaifem"
             },
             {
               "name": "Mariel Rodríguez",
@@ -4746,7 +4750,17 @@
             }
           ],
           "discipline": "Futsal",
-          "category": "Femenino · Primera"
+          "category": "Femenino · Primera",
+          "sources": [
+            {
+              "label": "Daniela Panguinao · comunicado de salida del 18/12/2026",
+              "url": "https://x.com/futsalcaifem"
+            },
+            {
+              "label": "Registro público del comunicado oficial",
+              "url": "https://www.teapawt.net/futsalcaifem"
+            }
+          ]
         },
         {
           "title": "Futsal masculino · Primera",
@@ -4854,7 +4868,11 @@
             },
             {
               "name": "Tomás Fernández",
-              "role": "Pívot"
+              "role": "Pívot",
+              "transfer": "outgoing",
+              "status": "Salida confirmada por el club · continuará en el exterior",
+              "note": "La cuenta oficial anunció que seguirá su carrera en el exterior. El destino no fue anunciado.",
+              "statusSource": "https://x.com/futsalcai/status/2138648759156527528"
             },
             {
               "name": "Gabriel Martínez",
@@ -4913,6 +4931,10 @@
             {
               "label": "Ocho renovaciones oficiales · 30/12/2026",
               "url": "https://x.com/futsalcai/status/2138367479642820881"
+            },
+            {
+              "label": "Tomás Fernández · salida oficial",
+              "url": "https://x.com/futsalcai/status/2138648759156527528"
             }
           ]
         },
