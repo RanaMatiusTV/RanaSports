@@ -1,6 +1,26 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/ignacio-maestro-puch-regreso-a-independiente-y-se-sumo-a-la-pretemporada/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/ignacio-maestro-puch-regreso-a-independiente-y-se-sumo-a-la-pretemporada/",
+      "title": "IGNACIO MAESTRO PUCH REGRESÓ A INDEPENDIENTE Y SE SUMÓ A LA PRETEMPORADA",
+      "articleDate": "2027-01-02T16:32:00.000Z",
+      "dueAt": "2027-01-02T16:55:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3928756f411e80c728da41",
+      "createdAt": "2027-01-02T16:40:21.330Z"
+    },
+    "https://ranasports.com.ar/futbol/agustin-marchesin-tuvo-su-primer-entrenamiento-con-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/agustin-marchesin-tuvo-su-primer-entrenamiento-con-independiente/",
+      "title": "AGUSTÍN MARCHESÍN TUVO SU PRIMER ENTRENAMIENTO CON INDEPENDIENTE",
+      "articleDate": "2027-01-02T16:30:00.000Z",
+      "dueAt": "2027-01-02T16:40:19.851Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3928738cfcedbdef3ad504",
+      "createdAt": "2027-01-02T16:40:21.079Z"
+    },
     "https://ranasports.com.ar/f1/arvid-lindblad-recordo-el-accidente-que-le-costo-su-mejor-resultado-en-las-vegas/": {
       "account": "f1",
       "formattedFor": "https://f1.ranasports.com.ar/f1/arvid-lindblad-recordo-el-accidente-que-le-costo-su-mejor-resultado-en-las-vegas/",
@@ -9,7 +29,9 @@
       "dueAt": "2027-01-02T13:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38e999392b2fb2d342521f",
-      "createdAt": "2027-01-02T12:12:09.992Z"
+      "createdAt": "2027-01-02T12:12:09.992Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139349757784895738",
+      "sentAt": "2027-01-02T13:15:04.257Z"
     },
     "https://ranasports.com.ar/f1/guenther-steiner-cuestiono-la-gestion-de-james-vowles-en-williams/": {
       "account": "f1",
@@ -19,7 +41,9 @@
       "dueAt": "2027-01-02T13:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38e99985d68a419cc41f7b",
-      "createdAt": "2027-01-02T12:12:09.782Z"
+      "createdAt": "2027-01-02T12:12:09.782Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139348029421261099",
+      "sentAt": "2027-01-02T13:08:12.278Z"
     },
     "https://ranasports.com.ar/f1/el-representante-de-verstappen-conto-que-red-bull-adelanto-la-negociacion-de-su-renovacion/": {
       "account": "f1",
@@ -29,7 +53,9 @@
       "dueAt": "2027-01-02T12:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38e9995871fb99d5f9959d",
-      "createdAt": "2027-01-02T12:12:09.455Z"
+      "createdAt": "2027-01-02T12:12:09.455Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139344723923857608",
+      "sentAt": "2027-01-02T12:55:04.129Z"
     },
     "https://ranasports.com.ar/f1/max-verstappen-quiere-acercar-al-publico-de-la-formula-1-a-las-carreras-de-resistencia/": {
       "account": "f1",
@@ -39,7 +65,9 @@
       "dueAt": "2027-01-02T12:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38e9996f411e80c7099fc3",
-      "createdAt": "2027-01-02T12:12:09.184Z"
+      "createdAt": "2027-01-02T12:12:09.184Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139342237683122270",
+      "sentAt": "2027-01-02T12:45:11.327Z"
     },
     "https://ranasports.com.ar/f1/charles-leclerc-reconocio-que-lewis-hamilton-fue-una-de-sus-inspiraciones/": {
       "account": "f1",
@@ -4112,6 +4140,96 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/taty-castellanos-marco-el-primer-gol-argentino-de-2027-en-inglaterra/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/taty-castellanos-marco-el-primer-gol-argentino-de-2027-en-inglaterra/",
+      "title": "TATY CASTELLANOS MARCÓ EL PRIMER GOL ARGENTINO DE 2027 EN INGLATERRA",
+      "articleDate": "2027-01-01T17:26:00.000Z",
+      "dueAt": "2027-01-02T18:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3928788cfcedbdef3addf2",
+      "createdAt": "2027-01-02T16:40:24.183Z"
+    },
+    "https://ranasports.com.ar/futbol/el-conductor-de-la-lancha-de-diogenes-declaro-y-dio-una-version-distinta-a-los-sobrevivientes/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/el-conductor-de-la-lancha-de-diogenes-declaro-y-dio-una-version-distinta-a-los-sobrevivientes/",
+      "title": "EL CONDUCTOR DE LA LANCHA DE DIÓGENES DECLARÓ Y DIO UNA VERSIÓN DISTINTA A LOS SOBREVIVIENTES",
+      "articleDate": "2027-01-01T15:59:00.000Z",
+      "dueAt": "2027-01-02T18:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3928775871fb99d5183679",
+      "createdAt": "2027-01-02T16:40:23.875Z"
+    },
+    "https://ranasports.com.ar/futbol/la-camiseta-de-los-125-anos-de-river-lidero-el-ranking-2026-de-classic-football-shirts/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/la-camiseta-de-los-125-anos-de-river-lidero-el-ranking-2026-de-classic-football-shirts/",
+      "title": "LA CAMISETA DE LOS 125 AÑOS DE RIVER LIDERÓ EL RANKING 2026 DE CLASSIC FOOTBALL SHIRTS",
+      "articleDate": "2027-01-01T15:31:00.000Z",
+      "dueAt": "2027-01-02T18:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3928774ded4d9c919fc0f8",
+      "createdAt": "2027-01-02T16:40:23.592Z"
+    },
+    "https://ranasports.com.ar/futbol/fallecio-arthur-sales-delantero-brasileno-del-mamelodi-sundowns-a-los-24-anos/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/fallecio-arthur-sales-delantero-brasileno-del-mamelodi-sundowns-a-los-24-anos/",
+      "title": "FALLECIÓ ARTHUR SALES, DELANTERO BRASILEÑO DEL MAMELODI SUNDOWNS, A LOS 24 AÑOS",
+      "articleDate": "2027-01-01T15:23:00.000Z",
+      "dueAt": "2027-01-02T18:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3928778cfcedbdef3addbf",
+      "createdAt": "2027-01-02T16:40:23.365Z"
+    },
+    "https://ranasports.com.ar/futbol/raphael-veiga-regreso-a-palmeiras-antes-de-la-recopa-contra-boca/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/raphael-veiga-regreso-a-palmeiras-antes-de-la-recopa-contra-boca/",
+      "title": "RAPHAEL VEIGA REGRESÓ A PALMEIRAS ANTES DE LA RECOPA CONTRA BOCA",
+      "articleDate": "2027-01-01T15:00:00.000Z",
+      "dueAt": "2027-01-02T17:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3928767dc5efb273e89ed9",
+      "createdAt": "2027-01-02T16:40:22.899Z"
+    },
+    "https://ranasports.com.ar/futbol/santos-confirmo-que-respetara-el-contrato-de-diogenes-y-proyecta-ayudar-a-su-familia-de-por-vida/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/santos-confirmo-que-respetara-el-contrato-de-diogenes-y-proyecta-ayudar-a-su-familia-de-por-vida/",
+      "title": "SANTOS CONFIRMÓ QUE RESPETARÁ EL CONTRATO DE DIÓGENES Y PROYECTA AYUDAR A SU FAMILIA DE POR VIDA",
+      "articleDate": "2027-01-01T14:49:00.000Z",
+      "dueAt": "2027-01-02T17:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3928766f411e80c728da4c",
+      "createdAt": "2027-01-02T16:40:22.655Z"
+    },
+    "https://ranasports.com.ar/futbol/asi-recibieron-el-2027-los-futbolistas-de-la-seleccion-argentina/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/asi-recibieron-el-2027-los-futbolistas-de-la-seleccion-argentina/",
+      "title": "ASÍ RECIBIERON EL 2027 LOS FUTBOLISTAS DE LA SELECCIÓN ARGENTINA",
+      "articleDate": "2027-01-01T14:48:00.000Z",
+      "dueAt": "2027-01-02T17:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3928766f411e80c728da4a",
+      "createdAt": "2027-01-02T16:40:22.391Z"
+    },
+    "https://ranasports.com.ar/racing/baltasar-rodriguez-se-disculpo-con-los-hinchas-de-racing-tras-su-salida/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/racing/baltasar-rodriguez-se-disculpo-con-los-hinchas-de-racing-tras-su-salida/",
+      "title": "BALTASAR RODRÍGUEZ SE DISCULPÓ CON LOS HINCHAS DE RACING TRAS SU SALIDA",
+      "articleDate": "2027-01-01T14:37:00.000Z",
+      "dueAt": "2027-01-02T17:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3928757dc5efb273e89b00",
+      "createdAt": "2027-01-02T16:40:22.091Z"
+    },
+    "https://ranasports.com.ar/futbol/river-agoto-las-entradas-para-recibir-al-inter-miami-de-lionel-messi/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/river-agoto-las-entradas-para-recibir-al-inter-miami-de-lionel-messi/",
+      "title": "RIVER AGOTÓ LAS ENTRADAS PARA RECIBIR AL INTER MIAMI DE LIONEL MESSI",
+      "articleDate": "2027-01-01T14:09:00.000Z",
+      "dueAt": "2027-01-02T16:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3928758cfcedbdef3adaf6",
+      "createdAt": "2027-01-02T16:40:21.679Z"
+    },
     "https://ranasports.com.ar/futbol/gonzalo-montiel-recibio-el-ano-nuevo-y-soplo-las-velitas-sobre-un-pan-dulce/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/gonzalo-montiel-recibio-el-ano-nuevo-y-soplo-las-velitas-sobre-un-pan-dulce/",
@@ -4120,7 +4238,9 @@
       "dueAt": "2027-01-02T14:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38f0575871fb99d5fcab67",
-      "createdAt": "2027-01-02T12:40:56.052Z"
+      "createdAt": "2027-01-02T12:40:56.052Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139371179450237056",
+      "sentAt": "2027-01-02T14:40:11.634Z"
     },
     "https://ranasports.com.ar/futbol/benja-el-hijo-de-enzo-fernandez-recibio-el-2027-a-puro-baile/": {
       "account": "sports",
@@ -4130,7 +4250,9 @@
       "dueAt": "2027-01-02T14:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38f057392b2fb2d3457673",
-      "createdAt": "2027-01-02T12:40:55.739Z"
+      "createdAt": "2027-01-02T12:40:55.739Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139367360788054491",
+      "sentAt": "2027-01-02T14:25:01.148Z"
     },
     "https://ranasports.com.ar/ajedrez/faustino-oro-subio-a-2595-de-elo-clasico-en-el-ranking-de-enero/": {
       "account": "sports",
@@ -4140,7 +4262,9 @@
       "dueAt": "2027-01-02T14:10:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38e99a6f411e80c709a1b3",
-      "createdAt": "2027-01-02T12:12:11.067Z"
+      "createdAt": "2027-01-02T12:12:11.067Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139363637525430443",
+      "sentAt": "2027-01-02T14:10:13.446Z"
     },
     "https://ranasports.com.ar/boca/murio-ramon-ignacio-pena-tres-veces-campeon-con-boca/": {
       "account": "sports",
@@ -4150,7 +4274,9 @@
       "dueAt": "2027-01-02T13:55:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38e99a4ded4d9c91808613",
-      "createdAt": "2027-01-02T12:12:10.785Z"
+      "createdAt": "2027-01-02T12:12:10.785Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139359815621128634",
+      "sentAt": "2027-01-02T13:55:02.224Z"
     },
     "https://ranasports.com.ar/futbol/marco-ruben-anuncio-su-retiro-definitivo-del-futbol/": {
       "account": "sports",
@@ -4160,7 +4286,9 @@
       "dueAt": "2027-01-02T13:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38e99a4ded4d9c91808612",
-      "createdAt": "2027-01-02T12:12:10.398Z"
+      "createdAt": "2027-01-02T12:12:10.398Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139356072376668566",
+      "sentAt": "2027-01-02T13:40:10.011Z"
     },
     "https://ranasports.com.ar/rally/luciano-benavides-va-por-otro-titulo-en-motos-en-el-dakar-2027/": {
       "account": "sports",
@@ -10283,78 +10411,6 @@
       "mode": "shareNow",
       "bufferPostId": "6af619e4a8bebaf3942b2772",
       "createdAt": "2026-11-12T19:56:30.756Z"
-    },
-    "https://ranasports.com.ar/supercopa-argentina/la-supercopa-tendra-alargue-y-penales-si-estudiantes-e-independiente-rivadavia-empatan/": {
-      "account": "sports",
-      "title": "LA SUPERCOPA TENDRÁ ALARGUE Y PENALES SI ESTUDIANTES E INDEPENDIENTE RIVADAVIA EMPATAN",
-      "dueAt": "2026-11-12T12:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af59fff538905322225ea62",
-      "createdAt": "2026-11-12T11:16:15.829Z"
-    },
-    "https://ranasports.com.ar/futbol/guardiola-aparece-como-principal-candidato-si-pochettino-deja-estados-unidos/": {
-      "account": "sports",
-      "title": "GUARDIOLA APARECE COMO PRINCIPAL CANDIDATO SI POCHETTINO DEJA ESTADOS UNIDOS",
-      "dueAt": "2026-11-12T11:50:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af59fff538905322225ea33",
-      "createdAt": "2026-11-12T11:16:15.507Z"
-    },
-    "https://ranasports.com.ar/torneo-clausura/la-liga-profesional-confirmo-el-cronograma-de-los-octavos-del-clausura/": {
-      "account": "sports",
-      "title": "LA LIGA PROFESIONAL CONFIRMÓ EL CRONOGRAMA DE LOS OCTAVOS DEL CLAUSURA",
-      "dueAt": "2026-11-12T11:20:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af59ffe0219d925487ee60b",
-      "createdAt": "2026-11-12T11:16:14.765Z"
-    },
-    "https://ranasports.com.ar/futbol/murio-ricardo-el-negro-rodriguez-historico-entrenador-de-all-boys/": {
-      "account": "sports",
-      "title": "MURIÓ RICARDO “EL NEGRO” RODRÍGUEZ, HISTÓRICO ENTRENADOR DE ALL BOYS",
-      "dueAt": "2026-11-12T11:16:11.620Z",
-      "mode": "shareNow",
-      "bufferPostId": "6af59ffb3167448767016fe9",
-      "createdAt": "2026-11-12T11:16:13.718Z"
-    },
-    "https://ranasports.com.ar/futbol/lautaro-martinez-mostro-avances-en-su-recuperacion-y-acelera-su-regreso/": {
-      "account": "sports",
-      "title": "LAUTARO MARTÍNEZ MOSTRÓ AVANCES EN SU RECUPERACIÓN Y ACELERA SU REGRESO",
-      "dueAt": "2026-11-12T04:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af52c2e3d8c751bfd0e9150",
-      "createdAt": "2026-11-12T03:02:06.481Z"
-    },
-    "https://ranasports.com.ar/futbol/el-medico-de-la-seleccion-confirmo-la-buena-evolucion-del-dibu-pero-scaloni-define-si-ataja/": {
-      "account": "sports",
-      "title": "EL MÉDICO DE LA SELECCIÓN CONFIRMÓ LA BUENA EVOLUCIÓN DEL DIBU, PERO SCALONI DEFINE SI ATAJA",
-      "dueAt": "2026-11-12T03:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af52c2c2f7f0a6952e86895",
-      "createdAt": "2026-11-12T03:02:05.229Z"
-    },
-    "https://ranasports.com.ar/futbol/troglio-prometio-sortear-un-auto-si-banfield-elimina-a-boca/": {
-      "account": "sports",
-      "title": "TROGLIO PROMETIÓ SORTEAR UN AUTO SI BANFIELD ELIMINA A BOCA",
-      "dueAt": "2026-11-12T03:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af52c2cbfa789f621046ba9",
-      "createdAt": "2026-11-12T03:02:04.442Z"
-    },
-    "https://ranasports.com.ar/supercopa-argentina/independiente-rivadavia-va-por-su-segundo-titulo-y-un-lugar-en-la-recopa-2027/": {
-      "account": "sports",
-      "title": "INDEPENDIENTE RIVADAVIA VA POR SU SEGUNDO TÍTULO Y UN LUGAR EN LA RECOPA 2027",
-      "dueAt": "2026-11-12T03:02:01.262Z",
-      "mode": "shareNow",
-      "bufferPostId": "6af52c28bc9f3773a1b83121",
-      "createdAt": "2026-11-12T03:02:03.815Z"
-    },
-    "https://ranasports.com.ar/river/enzo-fernandez-volvio-al-monumental-y-recibio-la-camiseta-13-de-river/": {
-      "account": "sports",
-      "title": "ENZO FERNÁNDEZ VOLVIÓ AL MONUMENTAL Y RECIBIÓ LA CAMISETA 13 DE RIVER",
-      "dueAt": "2026-11-11T23:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af4e5f88a1a2f52b5064e48",
-      "createdAt": "2026-11-11T22:02:32.598Z"
     }
   },
   "nextAt": {
@@ -10367,8 +10423,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T12:43:45.170Z",
-    "lastNewsSignature": "989fa9270909ea223bef927aaacca20e14299ac191fc9aa6a1c03d714159a126"
+    "lastSnapshotAt": "2027-01-02T16:40:19.373Z",
+    "lastNewsSignature": "69191b9640b3abe787643f81efdc821f51a073f30b93719250196c1e7903c63e"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
