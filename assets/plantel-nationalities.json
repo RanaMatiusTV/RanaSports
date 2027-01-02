@@ -140,7 +140,9 @@
       "scope": "Fútbol masculino",
       "countryCode": "AR",
       "country": "Argentina",
-      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ivanmarcone"
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ivanmarcone",
+      "nickname": "Capo",
+      "nicknameSource": "https://www.record.com.mx/historia/el-objetivo-es-el-doblete-ivan-marcone-2025102721515788060"
     },
     "Fútbol masculino|mateo perez curci": {
       "name": "Mateo Pérez Curci",
@@ -225,7 +227,9 @@
       "scope": "Fútbol masculino",
       "countryCode": "AR",
       "country": "Argentina",
-      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santiagomontiel"
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santiagomontiel",
+      "nickname": "Monty",
+      "nicknameSource": "https://www.orgullorojo.com/nota-full-monty-241724"
     },
     "Fútbol masculino|felipe tempone": {
       "name": "Felipe Tempone",
@@ -253,7 +257,9 @@
       "scope": "Fútbol masculino",
       "countryCode": "UY",
       "country": "Uruguay",
-      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/matiasabaldo"
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/matiasabaldo",
+      "nickname": "Trompeta",
+      "nicknameSource": "https://www.chilevision.cl/chv-deportes/futbol-internacional/le-dicen-trompeta-el-inesperado-refuerzo-de-independiente-que-enfrentara-a-la-u-en-sudamericana/"
     },
     "Fútbol masculino|santino viollaz": {
       "name": "Santino Viollaz",
@@ -348,7 +354,9 @@
       "scope": "Fútbol masculino",
       "countryCode": "AR",
       "country": "Argentina",
-      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ignaciomaestropuch"
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ignaciomaestropuch",
+      "nickname": "Pucho",
+      "nicknameSource": "https://www.lagaceta.com.ar/nota/amp/889784/deportes/atletico-maestro-acrobacias.html"
     },
     "Fútbol masculino|enzo taborda": {
       "name": "Enzo Taborda",
@@ -416,7 +424,9 @@
       "scope": "Fútbol masculino",
       "countryCode": "AR",
       "country": "Argentina",
-      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ignaciopussetto"
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ignaciopussetto",
+      "nickname": "Nacho",
+      "nicknameSource": "https://clubaindependiente.com.ar/futbol/noticias/1752786447_nacho-rojo"
     },
     "Fútbol masculino|matias gabriel molina": {
       "name": "Matías Gabriel Molina",
