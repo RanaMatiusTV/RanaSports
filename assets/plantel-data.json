@@ -2161,9 +2161,9 @@
             {
               "name": "Enzo Taborda",
               "role": "Delantero · extremo",
-              "status": "Regreso previsto el 02/01 · interés de Barracas Central",
-              "note": "Barracas Central está interesado en conservarlo, como mínimo, durante otro semestre. Se incorporaría a la pretemporada el 2 de enero. Sin acuerdo informado.",
-              "contract": "Propio · contrato hasta diciembre de 2027; fue prestado a Barracas Central por un año. Continuidad por definir.",
+              "status": "Continuidad a préstamo en Barracas Central · acuerdo informado, pendiente de oficialización",
+              "note": "El 02/01 se informó que no estuvo en Villa Domínico porque está acordada su continuidad en Barracas Central por una temporada más, sin cargo ni opción de compra. No hay firma o anuncio institucional confirmado para la nueva cesión; sigue vinculado contractualmente a Independiente y no integra su nómina activa.",
+              "contract": "Propio · contrato CAI hasta diciembre de 2027. Cesión anterior a Barracas Central hasta diciembre de 2026; nuevo préstamo por una temporada, sin cargo ni opción, según acuerdo informado.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1715026274_enzo-taborda-2027",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/1._taborda.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel/perfil/enzotaborda",
@@ -2173,7 +2173,7 @@
                 "height": 1.67,
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/enzotaborda"
               },
-              "statusSource": "https://x.com/Lucho_Picholis/status/2136893373092933900",
+              "statusSource": "https://x.com/Mati_Martinez/status/2139441010208043125",
               "transfer": "negotiation",
               "marketValue": {
                 "amount": 500000,
@@ -2185,8 +2185,13 @@
               },
               "loanClub": "Barracas Central",
               "loanClubSource": "https://www.delacunaalinfierno.com.ar/2026/11/que-jugadores-vuelven-independiente-en.html",
-              "loanClubStatus": "Regreso previsto para el 02/01",
-              "loanClubStatusSource": "https://x.com/Lucho_Picholis/status/2136893373092933900"
+              "loanClubStatus": "Ausente de la práctica de Villa Domínico el 02/01 · nueva cesión a Barracas Central acordada según reportes, aún sin anuncio institucional",
+              "loanClubStatusSource": "https://x.com/Mati_Martinez/status/2139441010208043125",
+              "preseason": {
+                "active": false,
+                "date": "2027-01-02",
+                "source": "https://x.com/Mati_Martinez/status/2139441010208043125"
+              }
             },
             {
               "name": "Sergio Ortiz",
