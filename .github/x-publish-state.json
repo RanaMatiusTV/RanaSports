@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/de-racing-al-olympique-de-marsella-los-saludos-a-independiente-por-sus-122-anos/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/de-racing-al-olympique-de-marsella-los-saludos-a-independiente-por-sus-122-anos/",
+      "title": "DE RACING AL OLYMPIQUE DE MARSELLA: LOS SALUDOS A INDEPENDIENTE POR SUS 122 AÑOS",
+      "articleDate": "2027-01-01T20:24:00.000Z",
+      "dueAt": "2027-01-02T02:31:03.768Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3861675871fb99d5c0d84b",
+      "createdAt": "2027-01-02T02:31:04.913Z"
+    },
     "https://ranasports.com.ar/futbol/rodrigo-rey-cerca-de-belgrano-tras-su-salida-de-independiente/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/rodrigo-rey-cerca-de-belgrano-tras-su-salida-de-independiente/",
@@ -3916,6 +3926,96 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/daniel-garnero-volvio-a-libertad-y-tendra-su-tercer-ciclo-en-paraguay/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/daniel-garnero-volvio-a-libertad-y-tendra-su-tercer-ciclo-en-paraguay/",
+      "title": "DANIEL GARNERO VOLVIÓ A LIBERTAD Y TENDRÁ SU TERCER CICLO EN PARAGUAY",
+      "articleDate": "2027-01-01T14:16:00.000Z",
+      "dueAt": "2027-01-02T04:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38616b392b2fb2d3093ac4",
+      "createdAt": "2027-01-02T02:31:07.523Z"
+    },
+    "https://ranasports.com.ar/futbol/rey-tarragona-y-cristaldo-los-jugadores-que-quedaron-libres-al-arrancar-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/rey-tarragona-y-cristaldo-los-jugadores-que-quedaron-libres-al-arrancar-2027/",
+      "title": "REY, TARRAGONA Y CRISTALDO: LOS JUGADORES QUE QUEDARON LIBRES AL ARRANCAR 2027",
+      "articleDate": "2027-01-01T14:11:00.000Z",
+      "dueAt": "2027-01-02T04:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38616b85d68a419c8ae5ff",
+      "createdAt": "2027-01-02T02:31:07.236Z"
+    },
+    "https://ranasports.com.ar/boca/manchester-united-tiene-en-la-mira-a-leonel-flores-una-joya-de-boca/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/boca/manchester-united-tiene-en-la-mira-a-leonel-flores-una-joya-de-boca/",
+      "title": "MANCHESTER UNITED TIENE EN LA MIRA A LEONEL FLORES, UNA JOYA DE BOCA",
+      "articleDate": "2027-01-01T13:27:00.000Z",
+      "dueAt": "2027-01-02T04:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38616a4ded4d9c914844f4",
+      "createdAt": "2027-01-02T02:31:06.962Z"
+    },
+    "https://ranasports.com.ar/futbol/la-liga-espanola-abre-el-2027-con-el-derbi-catalan-y-el-atletico-de-simeone/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/la-liga-espanola-abre-el-2027-con-el-derbi-catalan-y-el-atletico-de-simeone/",
+      "title": "LA LIGA ESPAÑOLA ABRE EL 2027 CON EL DERBI CATALÁN Y EL ATLÉTICO DE SIMEONE",
+      "articleDate": "2027-01-01T13:10:00.000Z",
+      "dueAt": "2027-01-02T03:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38616a392b2fb2d3093a7e",
+      "createdAt": "2027-01-02T02:31:06.722Z"
+    },
+    "https://ranasports.com.ar/boca/boca-inicia-la-pretemporada-con-tres-jugadores-fuera-de-las-practicas-de-futbol/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/boca/boca-inicia-la-pretemporada-con-tres-jugadores-fuera-de-las-practicas-de-futbol/",
+      "title": "BOCA INICIA LA PRETEMPORADA CON TRES JUGADORES FUERA DE LAS PRÁCTICAS DE FÚTBOL",
+      "articleDate": "2027-01-01T12:11:00.000Z",
+      "dueAt": "2027-01-02T03:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38616a392b2fb2d3093a7c",
+      "createdAt": "2027-01-02T02:31:06.358Z"
+    },
+    "https://ranasports.com.ar/independiente-rivadavia/la-libertadores-de-independiente-rivadavia-empieza-con-un-desafio-en-la-altura-de-la-paz/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/independiente-rivadavia/la-libertadores-de-independiente-rivadavia-empieza-con-un-desafio-en-la-altura-de-la-paz/",
+      "title": "LA LIBERTADORES DE INDEPENDIENTE RIVADAVIA EMPIEZA CON UN DESAFÍO EN LA ALTURA DE LA PAZ",
+      "articleDate": "2027-01-01T12:10:00.000Z",
+      "dueAt": "2027-01-02T03:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38616957624d7ef715df0c",
+      "createdAt": "2027-01-02T02:31:06.067Z"
+    },
+    "https://ranasports.com.ar/tenis/croacia-gano-el-primer-cruce-de-la-united-cup-en-el-dobles-mixto/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/tenis/croacia-gano-el-primer-cruce-de-la-united-cup-en-el-dobles-mixto/",
+      "title": "CROACIA GANÓ EL PRIMER CRUCE DE LA UNITED CUP EN EL DOBLES MIXTO",
+      "articleDate": "2027-01-01T10:22:00.000Z",
+      "dueAt": "2027-01-02T03:05:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3861696f411e80c7d06765",
+      "createdAt": "2027-01-02T02:31:05.782Z"
+    },
+    "https://ranasports.com.ar/polideportivo/mundiales-panamericanos-y-los-pumas-las-grandes-citas-del-deporte-argentino-en-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/polideportivo/mundiales-panamericanos-y-los-pumas-las-grandes-citas-del-deporte-argentino-en-2027/",
+      "title": "MUNDIALES, PANAMERICANOS Y LOS PUMAS: LAS GRANDES CITAS DEL DEPORTE ARGENTINO EN 2027",
+      "articleDate": "2027-01-01T08:51:00.000Z",
+      "dueAt": "2027-01-02T02:50:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3861694ded4d9c914843bd",
+      "createdAt": "2027-01-02T02:31:05.523Z"
+    },
+    "https://ranasports.com.ar/tristan-suarez/tristan-suarez-sumo-tres-salidas-y-reestructura-su-plantel-para-2027/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/tristan-suarez/tristan-suarez-sumo-tres-salidas-y-reestructura-su-plantel-para-2027/",
+      "title": "TRISTÁN SUÁREZ SUMÓ TRES SALIDAS Y REESTRUCTURA SU PLANTEL PARA 2027",
+      "articleDate": "2027-01-01T05:25:00.000Z",
+      "dueAt": "2027-01-02T02:35:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b386169392b2fb2d3093a7b",
+      "createdAt": "2027-01-02T02:31:05.246Z"
+    },
     "https://ranasports.com.ar/futbol/el-futbol-argentino-arranco-2027-con-33-refuerzos-y-12-cambios-de-entrenador/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/el-futbol-argentino-arranco-2027-con-33-refuerzos-y-12-cambios-de-entrenador/",
@@ -3924,7 +4024,9 @@
       "dueAt": "2027-01-02T00:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b382c827dc5efb2737b520f",
-      "createdAt": "2027-01-01T22:45:22.352Z"
+      "createdAt": "2027-01-01T22:45:22.352Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139162259989430284",
+      "sentAt": "2027-01-02T00:50:01.294Z"
     },
     "https://ranasports.com.ar/nfl/cincinnati-gano-en-tiempo-extra-y-se-corono-campeon-de-la-afc-norte/": {
       "account": "sports",
@@ -3934,7 +4036,9 @@
       "dueAt": "2027-01-02T00:35:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b382c817dc5efb2737b50a0",
-      "createdAt": "2027-01-01T22:45:21.983Z"
+      "createdAt": "2027-01-01T22:45:21.983Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139158485459751375",
+      "sentAt": "2027-01-02T00:35:01.372Z"
     },
     "https://ranasports.com.ar/estrella-del-sur/estrella-del-sur-incorporo-a-brian-robles-y-juan-ignacio-reynoso/": {
       "account": "sports",
@@ -3944,7 +4048,9 @@
       "dueAt": "2027-01-02T00:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b382c814ded4d9c9131f6fe",
-      "createdAt": "2027-01-01T22:45:21.702Z"
+      "createdAt": "2027-01-01T22:45:21.702Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139154719796854854",
+      "sentAt": "2027-01-02T00:20:03.588Z"
     },
     "https://ranasports.com.ar/futbol/entro-en-vigencia-el-nuevo-reglamento-de-traspasos-de-la-fifa/": {
       "account": "sports",
@@ -3954,7 +4060,9 @@
       "dueAt": "2027-01-02T00:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b382c8185d68a419c748eb7",
-      "createdAt": "2027-01-01T22:45:21.536Z"
+      "createdAt": "2027-01-01T22:45:21.536Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139151165979824443",
+      "sentAt": "2027-01-02T00:05:56.333Z"
     },
     "https://ranasports.com.ar/acassuso/diego-aguirre-regreso-a-acassuso-despues-de-dos-temporadas/": {
       "account": "sports",
@@ -3964,7 +4072,9 @@
       "dueAt": "2027-01-01T23:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b382c8185d68a419c748eb6",
-      "createdAt": "2027-01-01T22:45:21.274Z"
+      "createdAt": "2027-01-01T22:45:21.274Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139147158712471582",
+      "sentAt": "2027-01-01T23:50:00.872Z"
     },
     "https://ranasports.com.ar/almagro/almagro-despidio-a-emiliano-gonzalez-y-enzo-martinez/": {
       "account": "sports",
@@ -3974,7 +4084,9 @@
       "dueAt": "2027-01-01T23:35:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b382c805491fab35064ff6a",
-      "createdAt": "2027-01-01T22:45:21.013Z"
+      "createdAt": "2027-01-01T22:45:21.013Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139143386745507968",
+      "sentAt": "2027-01-01T23:35:01.556Z"
     },
     "https://ranasports.com.ar/puerto-nuevo/puerto-nuevo-sumo-cinco-refuerzos-y-renueva-su-plantel/": {
       "account": "sports",
@@ -3984,7 +4096,9 @@
       "dueAt": "2027-01-01T23:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b382c80392b2fb2d3f2e4a4",
-      "createdAt": "2027-01-01T22:45:20.845Z"
+      "createdAt": "2027-01-01T22:45:20.845Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139139611477557466",
+      "sentAt": "2027-01-01T23:20:01.474Z"
     },
     "https://ranasports.com.ar/general-lamadrid/bruno-galeano-el-maximo-asistidor-de-la-primera-c-llego-a-general-lamadrid/": {
       "account": "sports",
@@ -3994,7 +4108,9 @@
       "dueAt": "2027-01-01T23:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b382c804ded4d9c9131f6f5",
-      "createdAt": "2027-01-01T22:45:20.349Z"
+      "createdAt": "2027-01-01T22:45:20.349Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139135873383813529",
+      "sentAt": "2027-01-01T23:05:10.332Z"
     },
     "https://ranasports.com.ar/central-cordoba-de-rosario/central-cordoba-de-rosario-incorporo-al-delantero-agustin-ressia/": {
       "account": "sports",
@@ -4004,7 +4120,9 @@
       "dueAt": "2027-01-01T22:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b382c807dc5efb2737b505c",
-      "createdAt": "2027-01-01T22:45:20.120Z"
+      "createdAt": "2027-01-01T22:45:20.120Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139132060719513941",
+      "sentAt": "2027-01-01T22:50:01.225Z"
     },
     "https://ranasports.com.ar/argentino-de-quilmes/argentino-de-quilmes-sumo-a-matias-ledesma-y-marcelo-benitez/": {
       "account": "sports",
@@ -10015,78 +10133,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6af2e9af27db27ce062aa5d3",
       "createdAt": "2026-11-10T09:53:52.084Z"
-    },
-    "https://ranasports.com.ar/tenis/etcheverry-debuto-con-triunfo-en-estocolmo-y-se-medira-con-tirante/": {
-      "account": "sports",
-      "title": "ETCHEVERRY DEBUTÓ CON TRIUNFO EN ESTOCOLMO Y SE MEDIRÁ CON TIRANTE",
-      "dueAt": "2026-11-10T02:40:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af27493d35dff5701cfdfc1",
-      "createdAt": "2026-11-10T01:34:12.028Z"
-    },
-    "https://ranasports.com.ar/futbol/mac-allister-hablo-del-futuro-de-la-seleccion-sin-messi-y-destaco-a-nico-paz/": {
-      "account": "sports",
-      "title": "MAC ALLISTER HABLÓ DEL FUTURO DE LA SELECCIÓN SIN MESSI Y DESTACÓ A NICO PAZ",
-      "dueAt": "2026-11-10T02:10:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af2749205af22d726fb7571",
-      "createdAt": "2026-11-10T01:34:10.287Z"
-    },
-    "https://ranasports.com.ar/futsal/argentina-vencio-4-2-a-marruecos-y-jugara-la-final-olimpica-de-futsal-ante-portugal/": {
-      "account": "sports",
-      "title": "ARGENTINA VENCIÓ 4-2 A MARRUECOS Y JUGARÁ LA FINAL OLÍMPICA DE FUTSAL ANTE PORTUGAL",
-      "dueAt": "2026-11-10T01:40:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af27491b59b34913a4afd4d",
-      "createdAt": "2026-11-10T01:34:09.857Z"
-    },
-    "https://ranasports.com.ar/tenis/ugo-carabelli-gano-el-challenger-de-costa-do-sauipe-y-su-festejo-genero-polemica/": {
-      "account": "sports",
-      "title": "UGO CARABELLI GANÓ EL CHALLENGER DE COSTA DO SAUÍPE Y SU FESTEJO GENERÓ POLÉMICA",
-      "dueAt": "2026-11-10T01:34:06.536Z",
-      "mode": "shareNow",
-      "bufferPostId": "6af2748eb59b34913a4afcdf",
-      "createdAt": "2026-11-10T01:34:08.663Z"
-    },
-    "https://ranasports.com.ar/boca/boca-publico-su-video-de-campeon-con-una-frase-picante-y-recordo-los-superclasicos/": {
-      "account": "sports",
-      "title": "BOCA PUBLICÓ SU VIDEO DE CAMPEÓN CON UNA FRASE PICANTE Y RECORDÓ LOS SUPERCLÁSICOS",
-      "dueAt": "2026-11-08T08:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af0238cd6bbae6fa1d39420",
-      "createdAt": "2026-11-08T07:23:56.816Z"
-    },
-    "https://ranasports.com.ar/boca/paredes-se-emociono-con-el-titulo-de-boca/": {
-      "account": "sports",
-      "title": "PAREDES SE EMOCIONÓ CON EL TÍTULO DE BOCA: VOLVER Y SER CAMPEÓN ERA SU SUEÑO",
-      "dueAt": "2026-11-08T07:55:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af0238c229bf05daf9899e3",
-      "createdAt": "2026-11-08T07:23:56.414Z"
-    },
-    "https://ranasports.com.ar/futbol/estallaron-los-memes-por-el-festejo-anticipado-de-rosario-central-y-el-titulo-de-boca/": {
-      "account": "sports",
-      "title": "ESTALLARON LOS MEMES POR EL FESTEJO ANTICIPADO DE ROSARIO CENTRAL Y EL TÍTULO DE BOCA",
-      "dueAt": "2026-11-08T07:25:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af0238b004e4879a7a0ed7f",
-      "createdAt": "2026-11-08T07:23:55.940Z"
-    },
-    "https://ranasports.com.ar/futbol/inter-miami-de-messi-dejo-escapar-un-3-0-y-empato-3-3-con-charlotte/": {
-      "account": "sports",
-      "title": "INTER MIAMI DE MESSI DEJÓ ESCAPAR UN 3-0 Y EMPATÓ 3-3 CON CHARLOTTE",
-      "dueAt": "2026-11-08T07:23:53.204Z",
-      "mode": "shareNow",
-      "bufferPostId": "6af02389229bf05daf989969",
-      "createdAt": "2026-11-08T07:23:55.281Z"
-    },
-    "https://ranasports.com.ar/futsal/argentina-goleo-9-1-a-panama-en-dakar-2026-y-jugara-la-semifinal-ante-marruecos/": {
-      "account": "sports",
-      "title": "ARGENTINA GOLEÓ 9-1 A PANAMÁ EN DAKAR 2026 Y JUGARÁ LA SEMIFINAL ANTE MARRUECOS",
-      "dueAt": "2026-11-08T00:39:02.423Z",
-      "mode": "shareNow",
-      "bufferPostId": "6aefc4a6004e4879a78aefc4",
-      "createdAt": "2026-11-08T00:39:04.575Z"
     }
   },
   "nextAt": {
@@ -10099,8 +10145,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-01T22:45:19.867Z",
-    "lastNewsSignature": "06022c265f0965076beada6dbb8c5bb2fb8278c39783ae3ad644615b2b329b5a"
+    "lastSnapshotAt": "2027-01-02T02:31:02.850Z",
+    "lastNewsSignature": "c6aa251aeae5bb309166b04e33e0547d08d9419ad1148767ef678e2e3373b8b6"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
