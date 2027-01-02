@@ -1,6 +1,26 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/alan-laprida-tiene-encaminada-su-salida-definitiva-a-gimnasia/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/alan-laprida-tiene-encaminada-su-salida-definitiva-a-gimnasia/",
+      "title": "ALAN LAPRIDA TIENE ENCAMINADA SU SALIDA DEFINITIVA A GIMNASIA",
+      "articleDate": "2027-01-02T17:26:00.000Z",
+      "dueAt": "2027-01-02T18:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3937b0392b2fb2d369f39e",
+      "createdAt": "2027-01-02T17:45:20.968Z"
+    },
+    "https://ranasports.com.ar/futbol/sergio-ortiz-tiene-acordada-su-salida-de-independiente-a-chacarita/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/sergio-ortiz-tiene-acordada-su-salida-de-independiente-a-chacarita/",
+      "title": "SERGIO ORTIZ TIENE ACORDADA SU SALIDA DE INDEPENDIENTE A CHACARITA",
+      "articleDate": "2027-01-02T17:24:00.000Z",
+      "dueAt": "2027-01-02T17:45:19.586Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3937af392b2fb2d369f390",
+      "createdAt": "2027-01-02T17:45:20.701Z"
+    },
     "https://ranasports.com.ar/futbol/independiente-oficializo-la-llegada-de-agustin-marchesin-como-refuerzo/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-oficializo-la-llegada-de-agustin-marchesin-como-refuerzo/",
@@ -9,7 +29,9 @@
       "dueAt": "2027-01-02T17:19:39.090Z",
       "mode": "shareNow",
       "bufferPostId": "6b3931ab8cfcedbdef402ffb",
-      "createdAt": "2027-01-02T17:19:40.267Z"
+      "createdAt": "2027-01-02T17:19:40.267Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139411309661728793",
+      "sentAt": "2027-01-02T17:19:39.358Z"
     },
     "https://ranasports.com.ar/f1/yuki-tsunoda-cerca-de-cadillac-como-piloto-de-reserva/": {
       "account": "f1",
@@ -19,7 +41,9 @@
       "dueAt": "2027-01-02T17:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b392aeb5491fab350d39760",
-      "createdAt": "2027-01-02T16:50:51.186Z"
+      "createdAt": "2027-01-02T16:50:51.186Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139412665688588389",
+      "sentAt": "2027-01-02T17:25:02.663Z"
     },
     "https://ranasports.com.ar/f1/los-hinchas-de-ferrari-reclamaron-cambios-en-las-redes-de-benedetto-vigna/": {
       "account": "f1",
@@ -4212,6 +4236,26 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/al-hilal-le-gano-el-clasico-al-al-nassr-de-cristiano-ronaldo-y-saco-seis-puntos/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/al-hilal-le-gano-el-clasico-al-al-nassr-de-cristiano-ronaldo-y-saco-seis-puntos/",
+      "title": "AL HILAL LE GANÓ EL CLÁSICO AL AL NASSR DE CRISTIANO RONALDO Y SACÓ SEIS PUNTOS",
+      "articleDate": "2027-01-01T18:34:00.000Z",
+      "dueAt": "2027-01-02T19:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3937b17dc5efb273f0d198",
+      "createdAt": "2027-01-02T17:45:21.433Z"
+    },
+    "https://ranasports.com.ar/futbol/julian-alvarez-volvio-a-la-convocatoria-del-atletico-de-madrid/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/julian-alvarez-volvio-a-la-convocatoria-del-atletico-de-madrid/",
+      "title": "JULIÁN ÁLVAREZ VOLVIÓ A LA CONVOCATORIA DEL ATLÉTICO DE MADRID",
+      "articleDate": "2027-01-01T18:33:00.000Z",
+      "dueAt": "2027-01-02T19:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3937b16f411e80c7311248",
+      "createdAt": "2027-01-02T17:45:21.205Z"
+    },
     "https://ranasports.com.ar/futbol/neymar-y-el-plantel-de-santos-despidieron-a-diogenes/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/neymar-y-el-plantel-de-santos-despidieron-a-diogenes/",
@@ -4280,7 +4324,9 @@
       "dueAt": "2027-01-02T17:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3928767dc5efb273e89ed9",
-      "createdAt": "2027-01-02T16:40:22.899Z"
+      "createdAt": "2027-01-02T16:40:22.899Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139417705341976809",
+      "sentAt": "2027-01-02T17:45:04.216Z"
     },
     "https://ranasports.com.ar/futbol/santos-confirmo-que-respetara-el-contrato-de-diogenes-y-proyecta-ayudar-a-su-familia-de-por-vida/": {
       "account": "sports",
@@ -4290,7 +4336,9 @@
       "dueAt": "2027-01-02T17:30:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3928766f411e80c728da4c",
-      "createdAt": "2027-01-02T16:40:22.655Z"
+      "createdAt": "2027-01-02T16:40:22.655Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139413997128474683",
+      "sentAt": "2027-01-02T17:30:20.252Z"
     },
     "https://ranasports.com.ar/futbol/asi-recibieron-el-2027-los-futbolistas-de-la-seleccion-argentina/": {
       "account": "sports",
@@ -10477,22 +10525,6 @@
       "mode": "shareNow",
       "bufferPostId": "6af66278fb90ccefdd0e7cb0",
       "createdAt": "2026-11-13T01:06:03.861Z"
-    },
-    "https://ranasports.com.ar/river/seis-jugadores-cedidos-deben-definir-su-futuro-en-river-a-fin-de-ano/": {
-      "account": "sports",
-      "title": "SEIS JUGADORES CEDIDOS DEBEN DEFINIR SU FUTURO EN RIVER A FIN DE AÑO",
-      "dueAt": "2026-11-12T21:00:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af619f06f87535976fd8338",
-      "createdAt": "2026-11-12T19:56:32.835Z"
-    },
-    "https://ranasports.com.ar/futbol/boca-buscara-cortar-una-racha-de-tres-semifinales-perdidas-en-copa-argentina/": {
-      "account": "sports",
-      "title": "BOCA BUSCARÁ CORTAR UNA RACHA DE TRES SEMIFINALES PERDIDAS EN COPA ARGENTINA",
-      "dueAt": "2026-11-12T20:30:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af619f0b3f03c1403eac854",
-      "createdAt": "2026-11-12T19:56:32.415Z"
     }
   },
   "nextAt": {
@@ -10505,8 +10537,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T17:19:38.555Z",
-    "lastNewsSignature": "904de5b6a839b320a8fe30d208e107d5a57feeddc7dcbb244a5fbd09d5b9f71e"
+    "lastSnapshotAt": "2027-01-02T17:45:19.390Z",
+    "lastNewsSignature": "3274fed6598c524f3499d7ba65565e8f7c7ace10050e25ff06e04b9418d8e2ce"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
