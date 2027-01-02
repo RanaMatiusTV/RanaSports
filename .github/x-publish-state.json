@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/santiago-arias-negocia-su-salida-de-independiente-y-medellin-toma-fuerza/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/santiago-arias-negocia-su-salida-de-independiente-y-medellin-toma-fuerza/",
+      "title": "SANTIAGO ARIAS NEGOCIA SU SALIDA DE INDEPENDIENTE Y MEDELLÍN TOMA FUERZA",
+      "articleDate": "2027-01-01T23:51:00.000Z",
+      "dueAt": "2027-01-02T04:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3874505871fb99d5c79426",
+      "createdAt": "2027-01-02T03:51:44.534Z"
+    },
     "https://ranasports.com.ar/futbol/bochini-recibio-el-2027-haciendo-jueguito-en-mar-del-plata/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/bochini-recibio-el-2027-haciendo-jueguito-en-mar-del-plata/",
@@ -4052,7 +4062,9 @@
       "dueAt": "2027-01-02T03:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38616a392b2fb2d3093a7e",
-      "createdAt": "2027-01-02T02:31:06.722Z"
+      "createdAt": "2027-01-02T02:31:06.722Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139207569147154789",
+      "sentAt": "2027-01-02T03:50:03.866Z"
     },
     "https://ranasports.com.ar/boca/boca-inicia-la-pretemporada-con-tres-jugadores-fuera-de-las-practicas-de-futbol/": {
       "account": "sports",
@@ -10227,8 +10239,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T03:49:20.100Z",
-    "lastNewsSignature": "c2f6931572688704b6047ad0147b4458c1b086cf2b630b59b1cb2bcabab9f51c"
+    "lastSnapshotAt": "2027-01-02T03:51:44.241Z",
+    "lastNewsSignature": "da887e89da35306478f129a5e11ff394fb8a9488f88b81490af7328dade7cad9"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
