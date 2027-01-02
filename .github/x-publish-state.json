@@ -9,7 +9,9 @@
       "dueAt": "2027-01-02T03:19:19.314Z",
       "mode": "shareNow",
       "bufferPostId": "6b386cb76f411e80c7d4b24b",
-      "createdAt": "2027-01-02T03:19:20.447Z"
+      "createdAt": "2027-01-02T03:19:20.447Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139199833810329916",
+      "sentAt": "2027-01-02T03:19:19.587Z"
     },
     "https://ranasports.com.ar/f1/pedro-de-la-rosa-espera-un-salto-de-aston-martin-y-honda-en-2027/": {
       "account": "f1",
@@ -19,7 +21,9 @@
       "dueAt": "2027-01-02T03:19:17.902Z",
       "mode": "shareNow",
       "bufferPostId": "6b386cb5392b2fb2d30d9a5a",
-      "createdAt": "2027-01-02T03:19:19.105Z"
+      "createdAt": "2027-01-02T03:19:19.105Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139199828001222788",
+      "sentAt": "2027-01-02T03:19:18.215Z"
     },
     "https://ranasports.com.ar/futbol/de-racing-al-olympique-de-marsella-los-saludos-a-independiente-por-sus-122-anos/": {
       "account": "main",
@@ -4016,7 +4020,9 @@
       "dueAt": "2027-01-02T03:35:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38616a392b2fb2d3093a7c",
-      "createdAt": "2027-01-02T02:31:06.358Z"
+      "createdAt": "2027-01-02T02:31:06.358Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139203782839857222",
+      "sentAt": "2027-01-02T03:35:01.109Z"
     },
     "https://ranasports.com.ar/independiente-rivadavia/la-libertadores-de-independiente-rivadavia-empieza-con-un-desafio-en-la-altura-de-la-paz/": {
       "account": "sports",
@@ -4026,7 +4032,9 @@
       "dueAt": "2027-01-02T03:20:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38616957624d7ef715df0c",
-      "createdAt": "2027-01-02T02:31:06.067Z"
+      "createdAt": "2027-01-02T02:31:06.067Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139200040522448950",
+      "sentAt": "2027-01-02T03:20:08.930Z"
     },
     "https://ranasports.com.ar/tenis/croacia-gano-el-primer-cruce-de-la-united-cup-en-el-dobles-mixto/": {
       "account": "sports",
@@ -10177,8 +10185,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T03:19:17.538Z",
-    "lastNewsSignature": "eba6c160a6deee3cefde0abc4e702d4f0901517d508514ff604a46e700cd9f40"
+    "lastSnapshotAt": "2027-01-02T03:41:31.817Z",
+    "lastNewsSignature": "720ef2d975a7f3b5a2fd9b713e6cc8a33a6da2ca6a43aa31ccfee462b0bc3243"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
