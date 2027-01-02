@@ -1,6 +1,26 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/alan-laprida-a-un-paso-de-gimnasia-tras-su-cesion-en-central-cordoba/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/alan-laprida-a-un-paso-de-gimnasia-tras-su-cesion-en-central-cordoba/",
+      "title": "ALAN LAPRIDA, A UN PASO DE GIMNASIA TRAS SU CESIÓN EN CENTRAL CÓRDOBA",
+      "articleDate": "2027-01-01T15:40:00.000Z",
+      "dueAt": "2027-01-02T04:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3872dc57624d7ef71d1584",
+      "createdAt": "2027-01-02T03:45:32.256Z"
+    },
+    "https://ranasports.com.ar/futbol/mathias-de-las-carreras-supero-otro-corte-de-uruguay-sub-20-rumbo-al-sudamericano/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/mathias-de-las-carreras-supero-otro-corte-de-uruguay-sub-20-rumbo-al-sudamericano/",
+      "title": "MATHÍAS DE LAS CARRERAS SUPERÓ OTRO CORTE DE URUGUAY SUB-20 RUMBO AL SUDAMERICANO",
+      "articleDate": "2027-01-01T14:55:00.000Z",
+      "dueAt": "2027-01-02T03:45:30.727Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3872da85d68a419c91b0d2",
+      "createdAt": "2027-01-02T03:45:31.893Z"
+    },
     "https://ranasports.com.ar/futbol/independiente-retomo-las-conversaciones-con-estudiantes-por-jalil-elias/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-retomo-las-conversaciones-con-estudiantes-por-jalil-elias/",
@@ -10185,8 +10205,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T03:41:31.817Z",
-    "lastNewsSignature": "720ef2d975a7f3b5a2fd9b713e6cc8a33a6da2ca6a43aa31ccfee462b0bc3243"
+    "lastSnapshotAt": "2027-01-02T03:45:29.984Z",
+    "lastNewsSignature": "3b60ea4570fddd52f0dfc5cac6e9e9ef5eefa3ccae4125f5591026c5ce50e8b2"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
