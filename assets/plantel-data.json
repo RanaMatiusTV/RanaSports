@@ -2066,7 +2066,7 @@
             },
             {
               "name": "Ignacio Maestro Puch",
-              "status": "Regreso previsto el 02/01 · interés desde México",
+              "status": "Regresó y entrenó el 02/01 · en evaluación",
               "contract": "Propio · vencimiento del contrato CAI pendiente de corroboración: se informó diciembre de 2028 y también 31/12/2027. Cesión a Puebla hasta 31/12/2026; opción no ejecutada. Sin venta acordada.",
               "contractSource": "https://www.tycsports.com/independiente/independiente-maestro-puch-prestamo-san-martin-san-juan-id672825.html",
               "transfer": "negotiation",
@@ -2092,8 +2092,8 @@
                 "source": "https://es.besoccer.com/jugador/m-puch-i-1023216",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "statusSource": "https://x.com/Lucho_Picholis/status/2136893373092933900",
-              "note": "Se informó que se incorporará a la pretemporada el 2 de enero, una vez terminada la cesión en Puebla. Hay clubes interesados en México; el Rojo evaluaría una venta. No se anunció acuerdo ni salida definitiva.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2139399335641305331",
+              "note": "El 2/1 regresó de Puebla y se sumó a la pretemporada con el resto del plantel en Villa Domínico. La continuidad en la nómina definitiva está en evaluación; sin venta acordada.",
               "contractExtraSource": "https://www.locoxelrojo.com/independiente/2025/12/24/maestro-puch-se-va-al-puebla/",
               "marketValue": {
                 "amount": 600000,
@@ -2105,8 +2105,8 @@
               },
               "loanClub": "Puebla (México)",
               "loanClubSource": "https://www.delacunaalinfierno.com.ar/2026/11/que-jugadores-vuelven-independiente-en.html",
-              "loanClubStatus": "Regreso previsto para el 02/01",
-              "loanClubStatusSource": "https://x.com/Lucho_Picholis/status/2136893373092933900"
+              "loanClubStatus": "Cesión finalizada · regresó y entrenó el 02/01",
+              "loanClubStatusSource": "https://x.com/Mati_Martinez/status/2139399335641305331"
             },
             {
               "name": "Enzo Taborda",
@@ -11529,9 +11529,9 @@
       "name": "Agustín Marchesín",
       "role": "Arquero · posible refuerzo",
       "transfer": "negotiation",
-      "status": "Acuerdo verbal informado · sin firma",
-      "note": "El 30/12 trascendió un acuerdo de palabra entre Independiente y Marchesín. Restan detalles contractuales y firma; no hay oficialización. No integra aún el plantel.",
-      "statusSource": "https://www.dobleamarilla.com.ar/liga-/bomba-en-el-mercado--marchesin-acordo-de-palabra-su-llegada-a-independiente_a6b352ce4e57c178b1048d4a1",
+      "status": "Primer entrenamiento el 02/01 · firma no anunciada",
+      "note": "El 2/1 tuvo su primer entrenamiento en Villa Domínico tras el acuerdo verbal informado el 30/12. No hay firma ni oficialización anunciada; permanece en Mercado de Pases, en negociación. No se presume alta médica.",
+      "statusSource": "https://x.com/Mati_Martinez/status/2139398979490066665",
       "photo": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b31c6f3030377e86abd0f14/facebook?v=f59cc1444cf1ac138d9ec9ad708b77a6&s=74c10fc1c9fd18090ff75a2931e7373f",
       "photoSource": "https://noticiasargentinas.com/deportes/independiente-se-metio-en-la-disputa-por-agustin-marchesin_a6b31c6f3030377e86abd0f14",
       "externalTarget": true,
