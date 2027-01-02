@@ -5638,3 +5638,8 @@ CHRONOLOGY_CHECK|ARVID LINDBLAD RECORDÓ EL ACCIDENTE QUE LE COSTÓ SU MEJOR RES
 EXPECTED_TITLE|MURIÓ RAMÓN IGNACIO PEÑA, TRES VECES CAMPEÓN CON BOCA
 H7381|https://media.c5n.com/p/46f11640d8f76ea89ae9170ff78efdc7/adjuntos/326/imagenes/000/420/0000420565/790x0/smart/arriba-roberto-rogel-julio-melendez-ruben-sanchez-ruben-sune-muneco-madurga-silvio-marzolini-abajo-mane-ponce-raul-armando-savoy-angel-clemente-rojas-orlando-medina-y-el-chango-pena-el-campeonato-nacional-1969.jpg
 CHRONOLOGY_CHECK|MURIÓ RAMÓN IGNACIO PEÑA, TRES VECES CAMPEÓN CON BOCA|31/12/2026|22:00
+
+2027-01-02 09:19 ART | Reparación de embed restringido, fila 7379
+EXPECTED_TITLE|CHARLY ALCARAZ MARCÓ UN GOLAZO EN LA DERROTA DE EVERTON ANTE LEEDS
+K7379|https://x.com/SC_ESPN/status/2139115289061077485
+CHRONOLOGY_CHECK|CHARLY ALCARAZ MARCÓ UN GOLAZO EN LA DERROTA DE EVERTON ANTE LEEDS|01/01/2027|18:51
