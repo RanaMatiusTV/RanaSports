@@ -1,0 +1,1013 @@
+{
+  "updated": "2027-01-02",
+  "players": {
+    "Fútbol masculino|rodrigo rey": {
+      "name": "Rodrigo Rey",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/rodrigorey"
+    },
+    "Fútbol masculino|santiago mele": {
+      "name": "Santiago Mele",
+      "scope": "Fútbol masculino",
+      "countryCode": "UY",
+      "country": "Uruguay",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santiagomele"
+    },
+    "Fútbol masculino|juan centurion": {
+      "name": "Juan Centurión",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juancenturion"
+    },
+    "Fútbol masculino|joaquin blazquez": {
+      "name": "Joaquín Blázquez",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joaquinblazquez"
+    },
+    "Fútbol masculino|juan arrayago": {
+      "name": "Juan Arrayago",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juanarrayago"
+    },
+    "Fútbol masculino|fernando closter": {
+      "name": "Fernando Closter",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/fernandocloster"
+    },
+    "Fútbol masculino|santiago arias": {
+      "name": "Santiago Arias",
+      "scope": "Fútbol masculino",
+      "countryCode": "CO",
+      "country": "Colombia",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santiagoarias"
+    },
+    "Fútbol masculino|leonardo godoy": {
+      "name": "Leonardo Godoy",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/leonardogodoy"
+    },
+    "Fútbol masculino|facundo zabala": {
+      "name": "Facundo Zabala",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/facundozabala"
+    },
+    "Fútbol masculino|gonzalo bordon": {
+      "name": "Gonzalo Bordón",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/gonzalobordon"
+    },
+    "Fútbol masculino|sebastian valdez": {
+      "name": "Sebastián Valdéz",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/sebastianvaldez"
+    },
+    "Fútbol masculino|franco calderon": {
+      "name": "Franco Calderón",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/francocalderon"
+    },
+    "Fútbol masculino|jonathan de irastorza": {
+      "name": "Jonathan De Irastorza",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/jonathandeirastorza"
+    },
+    "Fútbol masculino|ramiro martino": {
+      "name": "Ramiro Martino",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ramiromartino"
+    },
+    "Fútbol masculino|juan fedorco": {
+      "name": "Juan Fedorco",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/juanfedorco"
+    },
+    "Fútbol masculino|joshua velardez": {
+      "name": "Joshua Velardez",
+      "scope": "Fútbol masculino",
+      "countryCode": "PY",
+      "country": "Paraguay",
+      "source": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1724214296_dos-a-la-sub-20-guarani",
+      "representation": "Paraguay Sub-20 · convocado"
+    },
+    "Fútbol masculino|nahuel banegas": {
+      "name": "Nahuel Banegas",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/nahuelbanegas"
+    },
+    "Fútbol masculino|facundo cruz": {
+      "name": "Facundo Cruz",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/facundocruz"
+    },
+    "Fútbol masculino|matheo benitez machuca": {
+      "name": "Matheo Benítez Machuca",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/matheobenitezmachuca"
+    },
+    "Fútbol masculino|ivan marcone": {
+      "name": "Iván Marcone",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ivanmarcone"
+    },
+    "Fútbol masculino|mateo perez curci": {
+      "name": "Mateo Pérez Curci",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateoperezcurci"
+    },
+    "Fútbol masculino|david martinez": {
+      "name": "David Martínez",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/davidmartinez"
+    },
+    "Fútbol masculino|maximiliano meza": {
+      "name": "Maximiliano Meza",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/maximilianomeza"
+    },
+    "Fútbol masculino|tomas parmo": {
+      "name": "Tomás Parmo",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasparmo"
+    },
+    "Fútbol masculino|lautaro millan": {
+      "name": "Lautaro Millán",
+      "scope": "Fútbol masculino",
+      "countryCode": "CL",
+      "country": "Chile",
+      "source": "https://laroja.cl/new/mision-2030-13-jugadores-han-debutado-con-nicols-crdova-al-mando-de-la-roja-adulta",
+      "representation": "Selección de Chile (Mayor)"
+    },
+    "Fútbol masculino|joel medina": {
+      "name": "Joel Medina",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/joelmedina"
+    },
+    "Fútbol masculino|luciano cabral": {
+      "name": "Luciano Cabral",
+      "scope": "Fútbol masculino",
+      "countryCode": "CL",
+      "country": "Chile",
+      "source": "https://laroja.cl/new/luciano-cabral-y-fabin-hormazbal-as-fue-el-partido-de-los-debutantes-en-la-roja",
+      "representation": "Selección de Chile (Mayor)",
+      "nickname": "El Sargento",
+      "nicknameSource": "https://www.latercera.com/el-deportivo/noticia/independiente-de-avellaneda-bautiza-a-luciano-cabral-con-nuevo-apodo-tras-goleada-sobre-velez-sarsfield/LULNXIZESRGIFGRI6X4NYXJOPA/"
+    },
+    "Fútbol masculino|imanol machuca": {
+      "name": "Imanol Machuca",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/imanolmachuca"
+    },
+    "Fútbol masculino|ivan morales": {
+      "name": "Iván Morales",
+      "scope": "Fútbol masculino",
+      "countryCode": "CL",
+      "country": "Chile",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ivanmorales",
+      "nickname": "Toro",
+      "nicknameSource": "https://www.clubaindependiente.com.ar/futbol/noticias/1788983182_bienvenido-toro"
+    },
+    "Fútbol masculino|ezequiel avila": {
+      "name": "Ezequiel Ávila",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ezequielavila",
+      "nickname": "Chimy",
+      "nicknameSource": "https://clubaindependiente.com.ar/futbol/noticias/1788517194_a-ponerle-chimy-avila"
+    },
+    "Fútbol masculino|santiago montiel": {
+      "name": "Santiago Montiel",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santiagomontiel"
+    },
+    "Fútbol masculino|felipe tempone": {
+      "name": "Felipe Tempone",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/felipetempone"
+    },
+    "Fútbol masculino|nahuel junco": {
+      "name": "Nahuel Junco",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/nahueljunco"
+    },
+    "Fútbol masculino|josias palais": {
+      "name": "Josías Palais",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/josiaspalais"
+    },
+    "Fútbol masculino|matias abaldo": {
+      "name": "Matías Abaldo",
+      "scope": "Fútbol masculino",
+      "countryCode": "UY",
+      "country": "Uruguay",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/matiasabaldo"
+    },
+    "Fútbol masculino|santino viollaz": {
+      "name": "Santino Viollaz",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santinoviollaz"
+    },
+    "Fútbol masculino|mateo morro": {
+      "name": "Mateo Morro",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/mateomorro"
+    },
+    "Fútbol masculino|diego segovia": {
+      "name": "Diego Segovia",
+      "scope": "Fútbol masculino",
+      "countryCode": "UY",
+      "country": "Uruguay",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/diegosegovia"
+    },
+    "Fútbol masculino|agustin quiroga": {
+      "name": "Agustín Quiroga",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/agustinquiroga"
+    },
+    "Fútbol masculino|patricio ostachuk": {
+      "name": "Patricio Ostachuk",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/patricioostachuk"
+    },
+    "Fútbol masculino|franco paredes": {
+      "name": "Franco Paredes",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/francoparedes"
+    },
+    "Fútbol masculino|federico vera": {
+      "name": "Federico Vera",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/federicovera"
+    },
+    "Fútbol masculino|diego tarzia": {
+      "name": "Diego Tarzia",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/diegotarzia"
+    },
+    "Fútbol masculino|santiago salle": {
+      "name": "Santiago Salle",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/santiagosalle"
+    },
+    "Fútbol masculino|jhonny quinonez": {
+      "name": "Jhonny Quiñónez",
+      "scope": "Fútbol masculino",
+      "countryCode": "EC",
+      "country": "Ecuador",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/jhonnyquinonez"
+    },
+    "Fútbol masculino|walter mazzantti": {
+      "name": "Walter Mazzantti",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/waltermazzantti",
+      "nickname": "Pipa",
+      "nicknameSource": "https://www.soloascenso.com.ar/perfil/walter-mazzantti/19677"
+    },
+    "Fútbol masculino|braian martinez": {
+      "name": "Braian Martínez",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/braianmartinez",
+      "nickname": "Chaco",
+      "nicknameSource": "https://clubaindependiente.com.ar/futbol/noticias/1685825244_renovo-el-chaco-martinez-"
+    },
+    "Fútbol masculino|ignacio maestro puch": {
+      "name": "Ignacio Maestro Puch",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ignaciomaestropuch"
+    },
+    "Fútbol masculino|enzo taborda": {
+      "name": "Enzo Taborda",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/enzotaborda"
+    },
+    "Fútbol masculino|sergio ortiz": {
+      "name": "Sergio Ortiz",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/sergioortiz",
+      "nickname": "Melli",
+      "nicknameSource": "https://clubaindependiente.com.ar/futbol/noticias/1688096522_renovo-el-melli-ortiz"
+    },
+    "Fútbol masculino|rodrigo marquez": {
+      "name": "Rodrigo Márquez",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/rodrigomarquez",
+      "nickname": "Chila",
+      "nicknameSource": "https://www.deportesmisiones.com.ar/destacados/2021/07/20/estoy-muy-emocionado-por-haber-debutado/"
+    },
+    "Fútbol masculino|tomas rambert": {
+      "name": "Tomás Rambert",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasrambert"
+    },
+    "Fútbol masculino|kevin lopez": {
+      "name": "Kevin López",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/kevinlopez"
+    },
+    "Fútbol masculino|mathias de las carreras": {
+      "name": "Mathias De Las Carreras",
+      "scope": "Fútbol masculino",
+      "countryCode": "UY",
+      "country": "Uruguay",
+      "source": "https://www.auf.org.uy/mathias-de-las-carreras-se-suma-a-la-seleccion-sub-20/",
+      "representation": "Uruguay Sub-20 · convocado"
+    },
+    "Fútbol masculino|alan laprida": {
+      "name": "Alan Laprida",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.transfermarkt.es/alan-daian-laprida/profil/spieler/1322290"
+    },
+    "Fútbol masculino|joel gonzalez": {
+      "name": "Joel González",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.transfermarkt.com.ar/joel-gonzalez/profil/spieler/1141729"
+    },
+    "Fútbol masculino|ignacio pussetto": {
+      "name": "Ignacio Pussetto",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/ignaciopussetto"
+    },
+    "Fútbol masculino|matias gabriel molina": {
+      "name": "Matías Gabriel Molina",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.promiedos.com.ar/team/independiente-res./ghjfh"
+    },
+    "Fútbol masculino|tiago franco": {
+      "name": "Tiago Franco",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.promiedos.com.ar/team/independiente-res./ghjfh"
+    },
+    "Fútbol masculino|thiago roman mastrolorenzo": {
+      "name": "Thiago Román Mastrolorenzo",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.promiedos.com.ar/team/independiente-res./ghjfh"
+    },
+    "Fútbol masculino|ezequiel duarte": {
+      "name": "Ezequiel Duarte",
+      "scope": "Fútbol masculino",
+      "countryCode": "PY",
+      "country": "Paraguay",
+      "source": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1724214296_dos-a-la-sub-20-guarani",
+      "representation": "Paraguay Sub-20 · convocado"
+    },
+    "Fútbol masculino|maximiliano ezequiel duarte": {
+      "name": "Maximiliano Ezequiel Duarte",
+      "scope": "Fútbol masculino",
+      "countryCode": "PY",
+      "country": "Paraguay",
+      "source": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1724214296_dos-a-la-sub-20-guarani",
+      "representation": "Paraguay Sub-20 · convocado"
+    },
+    "Fútbol masculino|bautista ezequiel gonzalez": {
+      "name": "Bautista Ezequiel González",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/en/posts/jugador-por-jugador-el-plantel-sub17-que-viajo-al-sudamericano-de-colombia",
+      "representation": "Argentina Sub-17 (2025); antes Paraguay juvenil",
+      "extraSource": "https://clubaindependiente.com.ar/futbol/noticias/1719154826_firmo-el-chiqui",
+      "nickname": "Chiqui",
+      "nicknameSource": "https://clubaindependiente.com.ar/futbol/noticias/1719154826_firmo-el-chiqui"
+    },
+    "Fútbol masculino|jose miguel buralli torales": {
+      "name": "José Miguel Buralli Torales",
+      "scope": "Fútbol masculino",
+      "countryCode": "PY",
+      "country": "Paraguay",
+      "source": "https://www.zerozero.pt/jogador/jose-miguel-buralli/2811464",
+      "representation": "Paraguay juvenil",
+      "extraSource": "https://locoxelrojo.com/independiente/2026/02/20/un-refuerzo-para-las-inferiores-de-independiente/"
+    },
+    "Fútbol masculino|simon bodnar": {
+      "name": "Simón Bodnar",
+      "scope": "Fútbol masculino",
+      "countryCode": "HU",
+      "country": "Hungría",
+      "source": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1764422225_un-diablo-hungaro",
+      "representation": "Hungría Sub-19",
+      "nickname": "Simi",
+      "nicknameSource": "https://clubaindependiente.com.ar/futbol/noticias/1748388983_bodnar-con-primer-contrato"
+    },
+    "Fútbol masculino|jonathan guerrero": {
+      "name": "Jonathan Guerrero",
+      "scope": "Fútbol masculino",
+      "countryCode": "CL",
+      "country": "Chile",
+      "source": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1771505656_tres-diablitos-convocados",
+      "representation": "Chile Sub-17"
+    },
+    "Fútbol masculino|santino ciciliani": {
+      "name": "Santino Ciciliani",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1771505656_tres-diablitos-convocados",
+      "representation": "Argentina Sub-16 · convocado"
+    },
+    "Fútbol masculino|santino cirocco": {
+      "name": "Santino Cirocco",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/noticias/1791833776_cirocco-con-contrato",
+      "representation": "Argentina Sub-17"
+    },
+    "Fútbol masculino|diego ezequiel fleitas vega": {
+      "name": "Diego Ezequiel Fleitas Vega",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.clubaindependiente.com.ar/futbol/noticias/1789595977_extension-para-diego-fleitas",
+      "representation": "Argentina selecciones juveniles"
+    },
+    "Fútbol masculino|facundo nair paredes rodriguez": {
+      "name": "Facundo Nair Paredes Rodríguez",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://es.besoccer.com/jugador/paredes-3868981",
+      "representation": "Argentina Sub-15 · convocado",
+      "extraSource": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1689377249_cuatro-del-rojo-a-la-sub-15"
+    },
+    "Fútbol masculino|renzo pereira": {
+      "name": "Renzo Pereira",
+      "scope": "Fútbol masculino",
+      "countryCode": "PY",
+      "country": "Paraguay",
+      "source": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1689377249_cuatro-del-rojo-a-la-sub-15",
+      "representation": "Paraguay juvenil · citado; sin confirmación de selección definitiva"
+    },
+    "Fútbol masculino|francisco martinez": {
+      "name": "Francisco Martínez",
+      "scope": "Fútbol masculino",
+      "countryCode": "PY",
+      "country": "Paraguay",
+      "source": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1689377249_cuatro-del-rojo-a-la-sub-15",
+      "representation": "Paraguay juvenil · citado; sin confirmación de selección definitiva"
+    },
+    "Fútbol masculino|lucas ignacio lavagnino": {
+      "name": "Lucas Ignacio Lavagnino",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.realvalladolid.es/noticias/lucas-lavagnino-nuevo-portero-del-real-valladolid"
+    },
+    "Fútbol masculino|luciano barros ayala": {
+      "name": "Luciano Barros Ayala",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.eluniverso.com/tablaposiciones/equipo/independiente/10/"
+    },
+    "Fútbol femenino|morena ochonga": {
+      "name": "Morena Ochonga",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/11272/posts/todos-los-planteles-de-la-primera-division-femenina"
+    },
+    "Fútbol femenino|pia alvarez": {
+      "name": "Pía Álvarez",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.clubaindependiente.com.ar/futbol/femenino/noticias/1791834224_diablas-de-seleccion",
+      "representation": "Argentina Sub-20"
+    },
+    "Fútbol femenino|gisela alves": {
+      "name": "Gisela Alves",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/11272/posts/todos-los-planteles-de-la-primera-division-femenina"
+    },
+    "Fútbol femenino|martina bornia": {
+      "name": "Martina Bornia",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/11272/posts/todos-los-planteles-de-la-primera-division-femenina"
+    },
+    "Fútbol femenino|oriana buscalia": {
+      "name": "Oriana Buscalia",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/11272/posts/todos-los-planteles-de-la-primera-division-femenina"
+    },
+    "Fútbol femenino|iris cardozo": {
+      "name": "Iris Cardozo",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/11272/posts/todos-los-planteles-de-la-primera-division-femenina"
+    },
+    "Fútbol femenino|fermina franco": {
+      "name": "Fermina Franco",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/11272/posts/todos-los-planteles-de-la-primera-division-femenina"
+    },
+    "Fútbol femenino|juliana franco": {
+      "name": "Juliana Franco",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/11272/posts/todos-los-planteles-de-la-primera-division-femenina"
+    },
+    "Fútbol femenino|nayla gallo": {
+      "name": "Nayla Gallo",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/11272/posts/todos-los-planteles-de-la-primera-division-femenina"
+    },
+    "Fútbol femenino|nuria martinez": {
+      "name": "Nuria Martínez",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/11272/posts/todos-los-planteles-de-la-primera-division-femenina"
+    },
+    "Fútbol femenino|abigail romero": {
+      "name": "Abigail Romero",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/11272/posts/todos-los-planteles-de-la-primera-division-femenina"
+    },
+    "Fútbol femenino|ailen sosa": {
+      "name": "Ailén Sosa",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/11272/posts/todos-los-planteles-de-la-primera-division-femenina"
+    },
+    "Fútbol femenino|camila ochoa": {
+      "name": "Camila Ochoa",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.clubaindependiente.com.ar/futbol/femenino/noticias/1791834224_diablas-de-seleccion",
+      "representation": "Selección Argentina Mayor"
+    },
+    "Fútbol femenino|mia gamarra": {
+      "name": "Mía Gamarra",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.clubaindependiente.com.ar/futbol/femenino/noticias/1791834224_diablas-de-seleccion",
+      "representation": "Argentina Sub-17"
+    },
+    "Fútbol femenino|mainara olivari": {
+      "name": "Mainara Olivari",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.clubaindependiente.com.ar/futbol/femenino/noticias/1791834224_diablas-de-seleccion",
+      "representation": "Argentina Sub-15"
+    },
+    "Fútbol femenino|morena albornoz": {
+      "name": "Morena Albornoz",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.zerozero.pt/jogador/morena-albornoz/3558387?edicao_id=222011"
+    },
+    "Fútbol femenino|taina fernandez": {
+      "name": "Taína Fernández",
+      "scope": "Fútbol femenino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.zerozero.pt/jogador/taina-fernandez/3558391?epoca_id=155"
+    },
+    "Futsal masculino|alejandro aunchayna": {
+      "name": "Alejandro Aunchayna",
+      "scope": "Futsal masculino",
+      "countryCode": "UY",
+      "country": "Uruguay",
+      "source": "https://clubaindependiente.com.ar/futbol/futsal/noticias/1770131215_se-renovaron-los-objetivos",
+      "representation": "Selección Uruguay de futsal"
+    },
+    "Futsal masculino|camilo garcia barreto": {
+      "name": "Camilo García Barreto",
+      "scope": "Futsal masculino",
+      "countryCode": "UY",
+      "country": "Uruguay",
+      "source": "https://clubaindependiente.com.ar/futbol/futsal/noticias/1770131215_se-renovaron-los-objetivos",
+      "representation": "Selección Uruguay de futsal"
+    },
+    "Futsal masculino|nicolas martinez": {
+      "name": "Nicolás Martínez",
+      "scope": "Futsal masculino",
+      "countryCode": "UY",
+      "country": "Uruguay",
+      "source": "https://clubaindependiente.com.ar/futbol/futsal/noticias/1770131215_se-renovaron-los-objetivos",
+      "representation": "Selección Uruguay de futsal"
+    },
+    "Futsal masculino|oscar fernandez": {
+      "name": "Oscar Fernández",
+      "scope": "Futsal masculino",
+      "countryCode": "VE",
+      "country": "Venezuela",
+      "source": "https://clubaindependiente.com.ar/futbol/futsal/noticias/1770131215_se-renovaron-los-objetivos",
+      "representation": "Selección Venezuela de futsal"
+    },
+    "Futsal masculino|mateo flores iengo": {
+      "name": "Mateo Flores Iengo",
+      "scope": "Futsal masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.infiernorojo.com/independiente/los-cuatro-jugadores-de-futsal-de-independiente-que-jugaran-una-final-en-brasil/",
+      "representation": "Selección Argentina de futsal"
+    },
+    "Futsal masculino|tomas fernandez": {
+      "name": "Tomás Fernández",
+      "scope": "Futsal masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.infiernorojo.com/independiente/los-cuatro-jugadores-de-futsal-de-independiente-que-jugaran-una-final-en-brasil/",
+      "representation": "Selección Argentina de futsal"
+    },
+    "Futsal masculino|renzo feito rothar": {
+      "name": "Renzo Feito Rothar",
+      "scope": "Futsal masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.infiernorojo.com/independiente/los-cuatro-jugadores-de-futsal-de-independiente-que-jugaran-una-final-en-brasil/",
+      "representation": "Selección Argentina de futsal"
+    },
+    "Futsal masculino|santino paganini": {
+      "name": "Santino Paganini",
+      "scope": "Futsal masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.infiernorojo.com/independiente/los-cuatro-jugadores-de-futsal-de-independiente-que-jugaran-una-final-en-brasil/",
+      "representation": "Selección Argentina de futsal"
+    },
+    "Futsal femenino|anny lemes porto": {
+      "name": "Anny Lemes Porto",
+      "scope": "Futsal femenino",
+      "countryCode": "BR",
+      "country": "Brasil",
+      "source": "https://www.infiernorojo.com/independiente/fin-de-semana-a-pura-actividad-para-el-futsal-del-rojo/"
+    },
+    "Futsal femenino|daniela panguinao": {
+      "name": "Daniela Panguinao",
+      "scope": "Futsal femenino",
+      "countryCode": "CL",
+      "country": "Chile",
+      "source": "https://www.laroja.cl/new/nomina-de-las-selecciones-chilenas-de-futsal-para-los-amistosos-ante-argentina",
+      "representation": "Selección Chile de futsal"
+    },
+    "Natación|analuz pellitero": {
+      "name": "Analuz Pellitero",
+      "scope": "Natación",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "source": "https://www.clubaindependiente.com.ar/socios/rojoinclusivo/noticias/1785007808_presencia-y-medallas",
+      "representation": "Selección argentina paralímpica"
+    },
+    "Natación|leandro ferreiro": {
+      "name": "Leandro Ferreiro",
+      "scope": "Natación",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "source": "https://www.clubaindependiente.com.ar/socios/rojoinclusivo/noticias/1785007808_presencia-y-medallas",
+      "representation": "Selección argentina paralímpica"
+    },
+    "Patín artístico|delfina veljanovich": {
+      "name": "Delfina Veljanovich",
+      "scope": "Patín artístico",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "source": "https://clubaindependiente.com.ar/deportes/patin/noticias/1790029755_una-diablita-en-el-podio",
+      "representation": "Selección argentina"
+    },
+    "Waterpolo|guido poggi": {
+      "name": "Guido Poggi",
+      "scope": "Waterpolo",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "source": "https://www.argentina.gob.ar/noticias/los-seleccionados-de-waterpolo-trabajaron-en-el-cenard",
+      "representation": "Antecedente en selección argentina"
+    },
+    "Waterpolo|tomas poggi": {
+      "name": "Tomás Poggi",
+      "scope": "Waterpolo",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "source": "https://www.argentina.gob.ar/noticias/los-seleccionados-de-waterpolo-trabajaron-en-el-cenard",
+      "representation": "Antecedente en selección argentina"
+    },
+    "Fútbol masculino|agustin marchesin": {
+      "name": "Agustín Marchesín",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/referees/posts/perfil-de-cada-uno-de-nuestros-protagonistas",
+      "representation": "Selección argentina mayor",
+      "bio": {
+        "birth": "1988-03-16",
+        "place": "San Cayetano, Argentina",
+        "height": 1.88,
+        "source": "https://www.transfermarkt.com.ar/agustin-marchesin/profil/spieler/54534"
+      }
+    },
+    "Fútbol masculino|nicolas tripichio": {
+      "name": "Nicolás Tripichio",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.transfermarkt.com.ar/nicolas-tripichio/profil/spieler/275614",
+      "representation": "Selección argentina Sub-20",
+      "bio": {
+        "birth": "1996-01-05",
+        "place": "Buenos Aires, Argentina",
+        "height": 1.76,
+        "source": "https://www.transfermarkt.com.ar/nicolas-tripichio/profil/spieler/275614"
+      }
+    },
+    "Fútbol masculino|alexis cuello": {
+      "name": "Alexis Cuello",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.transfermarkt.com/alexis-cuello/profil/spieler/636783",
+      "bio": {
+        "birth": "2000-02-18",
+        "place": "Dock Sud, Argentina",
+        "height": 1.86,
+        "source": "https://www.transfermarkt.com.ar/alexis-cuello/profil/spieler/636783"
+      }
+    },
+    "Fútbol masculino|nicolas tagliafico": {
+      "name": "Nicolás Tagliafico",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/referees/posts/perfil-de-cada-uno-de-nuestros-protagonistas",
+      "representation": "Selección argentina mayor"
+    },
+    "Fútbol masculino|sergio barreto": {
+      "name": "Sergio Barreto",
+      "scope": "Fútbol masculino",
+      "countryCode": null,
+      "country": "Argentina / Paraguay",
+      "source": "https://tuzos.com.mx/jugadores/sergio-barreto/",
+      "representation": "Doble nacionalidad; selección no confirmada",
+      "nickname": "Checho",
+      "nicknameSource": "https://soydelrojo.com/sergio-barreto-y-una-bomba-sobre-la-seleccion/"
+    },
+    "Fútbol masculino|alan franco argentina": {
+      "name": "Alan Franco (Argentina)",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.transfermarkt.com.ar/alan-franco/profil/spieler/503343",
+      "representation": "Selección argentina mayor"
+    },
+    "Fútbol masculino|alan franco ecuador": {
+      "name": "Alan Franco (Ecuador)",
+      "scope": "Fútbol masculino",
+      "countryCode": "EC",
+      "country": "Ecuador",
+      "source": "https://www.national-football-teams.com/player/72022/Alan_Franco_1.html",
+      "representation": "Selección ecuatoriana mayor"
+    },
+    "Fútbol masculino|lucas blondel": {
+      "name": "Lucas Blondel",
+      "scope": "Fútbol masculino",
+      "countryCode": "CH",
+      "country": "Suiza",
+      "source": "https://www.tycsports.com/mundial/lucas-blondel-mundial-2026-suiza-id731626.html",
+      "representation": "Selección suiza mayor; nacido en Argentina"
+    },
+    "Fútbol masculino|cristian tarragona": {
+      "name": "Cristian Tarragona",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.transfermarkt.com.ar/cristian-tarragona/profil/spieler/422698",
+      "bio": {
+        "birth": "1991-04-09",
+        "place": "Santa Fe, Argentina",
+        "height": 1.76,
+        "source": "https://www.transfermarkt.com.ar/cristian-tarragona/profil/spieler/422698"
+      }
+    },
+    "Fútbol masculino|alan cantero": {
+      "name": "Alan Cantero",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubalianzalima.com.pe/futbol-masculino/alan-cantero/",
+      "bio": {
+        "birth": "1998-06-28",
+        "place": "San Juan, Argentina",
+        "height": 1.81,
+        "source": "https://www.transfermarkt.com.ar/alan-cantero/profil/spieler/836494"
+      }
+    },
+    "Fútbol masculino|felipe loyola": {
+      "name": "Felipe Loyola",
+      "scope": "Fútbol masculino",
+      "countryCode": "CL",
+      "country": "Chile",
+      "source": "https://www.transfermarkt.com.ar/felipe-loyola/profil/spieler/843286",
+      "representation": "Selección chilena mayor"
+    },
+    "Fútbol masculino|agustin modica": {
+      "name": "Agustín Módica",
+      "scope": "Fútbol masculino",
+      "countryCode": null,
+      "country": "Italia / Argentina",
+      "source": "https://www.tycsports.com/liga-profesional-de-futbol/gimnasia-mendoza-agustin-modica-revelo-seguimientos-seleccion-de-italia-id766875.html",
+      "representation": "Doble nacionalidad; aún sin convocatoria confirmada",
+      "bio": {
+        "birth": "2003-01-12",
+        "place": "Villanova d'Albenga, Italia",
+        "height": 1.87,
+        "source": "https://www.transfermarkt.com.ar/agustin-modica/profil/spieler/1184570"
+      }
+    },
+    "Fútbol masculino|alex arce": {
+      "name": "Álex Arce",
+      "scope": "Fútbol masculino",
+      "countryCode": "PY",
+      "country": "Paraguay",
+      "source": "https://www.apf.org.py/jugadores-seleccion-absoluta-masculina",
+      "representation": "Selección paraguaya mayor"
+    },
+    "Fútbol masculino|lucas ferreira": {
+      "name": "Lucas Ferreira",
+      "scope": "Fútbol masculino",
+      "countryCode": "UY",
+      "country": "Uruguay",
+      "source": "https://www.transfermarkt.com.ar/lucas-ferreira/profil/spieler/750733",
+      "bio": {
+        "birth": "2000-06-16",
+        "place": "Montevideo, Uruguay",
+        "height": 1.89,
+        "source": "https://www.transfermarkt.com.ar/lucas-ferreira/profil/spieler/750733"
+      }
+    },
+    "Fútbol masculino|felipe faundez": {
+      "name": "Felipe Faúndez",
+      "scope": "Fútbol masculino",
+      "countryCode": "CL",
+      "country": "Chile",
+      "source": "https://laroja.cl/new/la-nomina-de-la-roja-sub20-para-la-copa-mundial-sub20-de-la-fifa-chile-2025",
+      "representation": "Selección chilena Sub-20; convocado a la mayor"
+    },
+    "Fútbol masculino|milton gimenez": {
+      "name": "Milton Giménez",
+      "scope": "Fútbol masculino",
+      "countryCode": null,
+      "country": "Argentina / Paraguay",
+      "source": "https://www.abc.com.py/deportes/futbol/seleccion-paraguaya/2026/01/08/milton-gimenez-obtiene-la-ciudadania-paraguaya-y-es-opcion-para-alfaro/",
+      "representation": "Doble nacionalidad; habilitado para Paraguay, sin debut confirmado"
+    },
+    "Fútbol masculino|fausto vera": {
+      "name": "Fausto Vera",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.transfermarkt.com.ar/fausto-vera/profil/spieler/491701",
+      "representation": "Selecciones juveniles argentinas"
+    },
+    "Fútbol masculino|rafael santos borre": {
+      "name": "Rafael Santos Borré",
+      "scope": "Fútbol masculino",
+      "countryCode": "CO",
+      "country": "Colombia",
+      "source": "https://fcf.com.co/wp-content/uploads/2024/07/COL-GUIA-DE-MEDIOS-14-jul-1-comprimido-1.pdf",
+      "representation": "Selección colombiana mayor",
+      "nickname": "Máquina",
+      "nicknameSource": "https://www.elfutbolero.com.co/porelmundo/El-apodo-de-Santos-Borre-en-la-Seleccion-Colombia-tras-anotarle-a-Venezuela-20230908-0003.html"
+    },
+    "Fútbol masculino|fabricio bustos": {
+      "name": "Fabricio Bustos",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.transfermarkt.com.ar/fabricio-bustos/profil/spieler/275381",
+      "representation": "Selección argentina mayor"
+    },
+    "Fútbol masculino|juan carlos portillo": {
+      "name": "Juan Carlos Portillo",
+      "scope": "Fútbol masculino",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.transfermarkt.es/juan-carlos-portillo/profil/spieler/830842",
+      "nickname": "Sicario",
+      "nicknameSource": "https://www.deportesmisiones.com.ar/destacados/2026/12/13/juan-carlos-portillo-tambien-es-campeon-con-river/"
+    },
+    "Fútbol masculino|jalil elias": {
+      "name": "Jalil Elías",
+      "scope": "Fútbol masculino",
+      "countryCode": "SY",
+      "country": "Siria",
+      "source": "https://fbref.com/en/players/ffab97dd/matchlogs/nat_tm/summary/Jalil-Elias-Match-Logs",
+      "representation": "Selección siria mayor; nacido en Argentina"
+    }
+  }
+}

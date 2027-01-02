@@ -218,6 +218,12 @@
  :is(#rrPlantel,#rrMarketWatch) .rrpl-photo-viewer a{display:inline-block;margin-top:10px;color:var(--text);font-size:12px;text-decoration:underline}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-portrait:focus-visible{outline:2px solid var(--red,#d50027);outline-offset:2px}\n :is(#rrPlantel,#rrMarketWatch) .rrpl-person .rrpl-portrait+.rrpl-number{min-width:22px;padding:5px 3px}\n :is(#rrPlantel,#rrMarketWatch) .rrpl-ident{flex:1;min-width:0}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-name{font-size:13px;line-height:1.4;font-weight:800;overflow-wrap:anywhere}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-nickname{font-size:12px;font-weight:650;color:var(--muted);margin-left:5px}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-country{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:11px;line-height:1.4;margin:2px 0;color:var(--text)}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-flag{font-size:17px;line-height:1.1;flex:none}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-country-detail{font-size:10px;color:var(--muted);overflow-wrap:anywhere}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-country a,:is(#rrPlantel,#rrMarketWatch) .rrpl-nickname a{color:inherit;text-decoration:underline}
+ :is(#rrPlantel,#rrMarketWatch) .rrpl-country-pending{font-size:10px;color:var(--muted);margin:2px 0}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-injury{margin:6px 0 3px;padding:8px 9px;border:1px solid #ba1738;border-radius:8px;background:rgba(186,23,56,.07);font-size:11px;line-height:1.45;overflow-wrap:anywhere}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-injury-title{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:900;letter-spacing:.025em;color:var(--text)}
  :is(#rrPlantel,#rrMarketWatch) .rrpl-injury-cross{display:inline-grid;place-items:center;box-sizing:border-box;width:22px;height:22px;flex:none;border-radius:5px;background:#bd1435;color:#fff;font-size:17px;line-height:1;font-weight:900}
@@ -331,7 +337,8 @@
   try{const u=new URL(value);return /^(https?):$/.test(u.protocol)?u.href:null}catch{return null}
  };
  function renderBioStats(ident,person){
-  const bio=person.bio,allStats=[person.stats,person.firstTeamStats].filter(Boolean);
+  const bio=person.bio||(person.externalTarget?{}:null),allStats=[person.stats,person.firstTeamStats].filter(Boolean);
+  if(person.externalTarget&&!allStats.length)allStats.push({pending:true,label:'Estadísticas',note:'Sin registro individual verificado.'});
   if(!bio&&!allStats.length)return;
   if(bio){
    const row=add(ident,'div','rrpl-bio');
@@ -392,6 +399,34 @@
   }
   const foot=add(box,'div','rrpl-injury-source');if(injury.updated)foot.append(document.createTextNode('Actualizado '+formatMarketDate(injury.updated)+' · '));const link=add(foot,'a',null,'Fuente de la información médica');link.href=url;link.target='_blank';link.rel='noopener noreferrer';
  }
+ function sportIdentityKey(scope,name){return scope+'|'+String(name||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
+ function athleteScope(group,section){
+  if(group.title==='Plantel de Primera')return 'Fútbol masculino';
+  const prefix=String(section.title||'').match(/^(Fútbol masculino|Fútbol femenino|Futsal masculino|Futsal femenino)\b/i);
+  return prefix?prefix[1]:section.discipline||'';
+ }
+ function enrichAthletes(data,registry){
+  if(!registry?.players)return;
+  function merge(person,scope){const entry=registry.players[sportIdentityKey(scope,person.name)];
+   if(!entry)return;
+   person.sportIdentity=entry;
+   if(entry.bio){person.bio={...entry.bio,...(person.bio||{})};}
+  }
+  for(const group of data.groups||[]){if(!['Plantel de Primera','Equipos por disciplina'].includes(group.title))continue;
+   for(const section of group.sections||[]){const scope=athleteScope(group,section);for(const person of section.people||[])merge(person,scope);for(const sub of section.subsections||[])for(const person of sub.people||[])merge(person,scope);}
+  }
+  for(const person of data.marketTargets||[])merge(person,'Fútbol masculino');
+ }
+ function renderSportIdentity(ident,nameLine,person){
+  const info=person.sportIdentity,src=sourceURL(info?.source);
+  if(info?.nickname){const nick=add(nameLine,'span','rrpl-nickname',' · «'+info.nickname+'»');const ns=sourceURL(info.nicknameSource);if(ns){nick.textContent=' · ';const link=add(nick,'a',null,'«'+info.nickname+'»');link.href=ns;link.target='_blank';link.rel='noopener noreferrer';link.title='Fuente del apodo';}}
+  if(info?.country&&src){
+   const row=add(ident,'div','rrpl-country');
+   if(/^[A-Z]{2}$/.test(info.countryCode||'')){const flag=add(row,'span','rrpl-flag',String.fromCodePoint(...info.countryCode.split('').map(c=>127397+c.charCodeAt(0))));flag.setAttribute('aria-hidden','true');}
+   const link=add(row,'a',null,info.country);link.href=src;link.target='_blank';link.rel='noopener noreferrer';link.title='Fuente del país deportivo / nacionalidad';
+   if(info.representation)add(row,'span','rrpl-country-detail','· '+info.representation);
+  }else if(person.playerInfo||person.externalTarget)add(ident,'div','rrpl-country-pending','País deportivo sin confirmar');
+ }
  function renderPeople(box,people){
     const ul=add(box,'ul','rrpl-people');
     for(const person of people||[]){
@@ -411,7 +446,8 @@
       number.setAttribute('aria-label','Dorsal '+person.number);
      }
      const ident=add(li,'div','rrpl-ident');
-     add(ident,'div','rrpl-name',person.name||'Pendiente de confirmación');
+     const nameLine=add(ident,'div','rrpl-name',person.name||'Pendiente de confirmación');
+     renderSportIdentity(ident,nameLine,person);
      renderInjury(ident,person);
      if(person.preseason?.active===true){const url=sourceURL(person.preseason.source);const badge=add(ident,url?'a':'span','rrpl-preseason','PRETEMPORADA');badge.title='Nómina informada el 29/12/2026; no implica incorporación definitiva a Primera.';if(url){badge.href=url;badge.target='_blank';badge.rel='noopener noreferrer';badge.setAttribute('aria-label','PRETEMPORADA: '+person.name+' — fuente de la nómina del 29/12/2026');}}
      if(person.role)add(ident,'span','rrpl-role',person.role);
@@ -425,7 +461,7 @@
      }
      renderBioStats(ident,person);
      if(person.playerInfo||person.marketValue||person.marketValueChecked||person.externalTarget)renderMarket(ident,person);
-     if(person.contract||person.playerInfo){
+     if(person.contract||person.playerInfo||person.externalTarget){
       const contract=add(ident,'span','rrpl-contract');
       const label=add(contract,'strong',null,'Vínculo: ');
       contract.append(document.createTextNode(person.contract||(person.youthInfo?'Categoría juvenil · vínculo profesional/vencimiento no informado.':'Vínculo/vencimiento no informado.')));
@@ -512,7 +548,7 @@
    const key=name+'|'+context;
    if(seen.has(key))return;seen.add(key);
    if(staff)staffSeen.add(name);
-   entries.push({person,context,name,search:normalizedSearch([person.name,person.role,context].filter(Boolean).join(' '))});
+   entries.push({person,context,name,search:normalizedSearch([person.name,person.role,person.sportIdentity?.nickname,person.sportIdentity?.country,context].filter(Boolean).join(' '))});
   }
   for(const group of groups){
    for(const sub of group.sections||[]){
@@ -583,7 +619,7 @@
    for(const sub of group.sections||[]){for(const p of sub.people||[]){p.playerInfo=true;p.youthInfo=/fútbol masculino · (reserva|cuarta|quinta|sexta|séptima|octava|novena)/i.test(sub.title||'');}}
   }
   data=reconcileFootballLists(data);
-  description.textContent=data.intro||'';generalNote.hidden=!data.intro;
+  description.textContent=(data.intro||'')+' La bandera indica el país de representación deportiva cuando consta; si no hay selección registrada, se informa la nacionalidad documentada. El lugar de nacimiento se mantiene independiente.';generalNote.hidden=false;
   update.textContent=data.updated?'Actualizado: '+data.updated:'';
   jumps.replaceChildren();contents.replaceChildren();
   const select=add(jumps,'select','rrpl-discipline-select');select.setAttribute('aria-label','Ir a un deporte o disciplina');const choose=add(select,'option',null,'Ir a un deporte o disciplina');choose.value='';
@@ -661,9 +697,9 @@
   const status=add(contents,'p','rrpl-loading','Cargando los listados…');
   status.setAttribute('role','status');
   try{
-   const r=await fetch('/assets/plantel-data.json?v=20261231-lesiones-v1',{cache:'no-store'});
+   const [r,registry]=await Promise.all([fetch('/assets/plantel-data.json?v=20261231-lesiones-v1',{cache:'no-store'}),fetch('/assets/plantel-nationalities.json?v=20270102-v1',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]);
    if(!r.ok)throw new Error(String(r.status));
-   render(await r.json());loaded=true;
+   const data=await r.json();enrichAthletes(data,registry);render(data);loaded=true;
   }catch{
    contents.replaceChildren();
    add(contents,'p','rrpl-loading','No se pudieron cargar los listados.');
