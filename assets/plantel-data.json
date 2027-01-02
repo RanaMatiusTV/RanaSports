@@ -659,9 +659,9 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "transfer": "negotiation",
-              "status": "Préstamo en negociación · visto bueno del jugador",
-              "note": "El 28/12 se informó que Fedorco aceptó la posibilidad de jugar en Alianza Lima, pedido de Pablo Guede. Se negocia una cesión por un año, con cifra trascendida cercana a US$100.000; falta acuerdo entre clubes. Sin firma ni salida confirmadas.",
-              "statusSource": "https://depor.com/futbol-peruano/descentralizado/alianza-lima-juan-manuel-fedorco-ultima-detalles-para-llevarselo-que-falta-para-que-concrete-el-prestamo-fichajes-liga-1-2027-noticia/",
+              "status": "Préstamo a Alianza Lima en negociación · optimismo, sin acuerdo entre clubes",
+              "note": "El 28/12 se informó el visto bueno del jugador por pedido de Pablo Guede, y una posible cesión por un año. El 02/01 trascendió que Independiente y Alianza Lima siguen negociando y hay optimismo para cerrar durante la semana. No hay acuerdo entre clubes, firma ni salida confirmadas.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2139444962424979928",
               "marketValue": {
                 "amount": 700000,
                 "currency": "EUR",
@@ -1178,6 +1178,34 @@
                 "date": "2026-12-29",
                 "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
               }
+            },
+            {
+              "name": "Thiago Román Mastrolorenzo",
+              "role": "Mediocampista ofensivo · Reserva",
+              "photo": "https://clubaindependiente.com.ar/img/plantel/2023/__26_mastrolorenzo.jpg",
+              "photoSource": "https://clubaindependiente.com.ar/futbol/reserva/plantel",
+              "photoCrop": [
+                50,
+                25,
+                50
+              ],
+              "status": "Salida confirmada · vencimiento contractual",
+              "bio": {
+                "birth": "2005-01-27",
+                "height": 1.72,
+                "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
+              },
+              "contract": "Último contrato oficial CAI hasta el 31/12/2026; no se anunció renovación.",
+              "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1714659118_mastrolorenzo-renovo-su-contrato",
+              "marketValueChecked": {
+                "date": "2026-12-26",
+                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
+                "sourceLabel": "Transfermarkt"
+              },
+              "transfer": "outgoing",
+              "note": "Integró la Reserva y fue convocado ante Boca el 03/12/2026. Su último contrato oficial venció el 31/12/2026 y el balance periodístico del 02/01 lo incluye entre quienes dejaron el club, sin renovación anunciada ni destino confirmado.",
+              "contractExtraSource": "https://buscador.ole.com.ar/futbol-primera/independiente-reconstruccion-river-dirigencia-elecciones_0_oKRkUDkcXy.html",
+              "statusSource": "https://x.com/Mati_Martinez/status/2139442880192086325"
             }
           ]
         },
@@ -1258,9 +1286,9 @@
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
               "transfer": "negotiation",
-              "status": "Salida informada · rescisión pendiente",
-              "note": "El club busca interrumpir el préstamo de Argentinos Juniors. La rescisión sigue pendiente de un acuerdo por la deuda; no hay firma ni desvinculación oficial.",
-              "statusSource": "https://www.infiernorojo.com/independiente/fin-de-un-ciclo-fugaz-morales-no-seguira-en-independiente/",
+              "status": "Salida informada · rescisión pendiente de confirmación",
+              "note": "El 02/01 fue incluido entre las bajas informadas del mercado. La cesión desde Argentinos Juniors se busca interrumpir anticipadamente; no consta firma ni anuncio institucional de rescisión y quedan por esclarecer las condiciones vinculadas a deuda.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2139442880192086325",
               "marketValue": {
                 "amount": 1200000,
                 "currency": "EUR",
@@ -1850,11 +1878,11 @@
             },
             {
               "name": "Diego Tarzia",
-              "status": "Acuerdo entre clubes informado · pendiente formalización",
-              "note": "El 24/12 se informó el cierre por el 50% de los derechos económicos a USD 1.600.000. La cifra corrige el monto de USD 1.650.000 mencionado el 23/12. Pendiente comunicación oficial y precisión del porcentaje total retenido. No consta firma definitiva ni presentación oficial al 27/12.",
-              "contract": "Transferencia a Vitória informada por el 50% del pase · USD 1.600.000. Pendiente anuncio formal y condiciones del contrato.",
-              "contractSource": "https://x.com/FacuFazio91",
-              "transfer": "negotiation",
+              "status": "Salida confirmada · ejecución de obligación de compra por Vitória informada",
+              "note": "El 02/01 se informó que Vitória notificó formalmente la ejecución de la obligación original de compra por USD 2.300.000 netos por el 70%. El acuerdo verbal anterior de USD 1.600.000 por el 50% quedó descartado. Con los USD 200.000 ya abonados por el 10%, el monto total asciende a USD 2.500.000 por el 80%; Independiente conserva el 20% económico. La ejecución comunicada entre clubes fue reportada por la prensa; no se localizó un nuevo comunicado público institucional.",
+              "contract": "Transferencia definitiva a Vitória · USD 2.300.000 netos por 70% según ejecución informada; USD 2.500.000 acumulados por el 80%, incluyendo USD 200.000 previos.",
+              "contractSource": "https://www.tycsports.com/independiente/numeros-finales-venta-diego-tarzia-independiente-vitoria-que-dan-que-hablar-id712435.html",
+              "transfer": "outgoing",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/27._tarzia.jpg",
               "photoSource": "https://clubaindependiente.com.ar/futbol/plantel",
               "photoCrop": [
@@ -1877,7 +1905,7 @@
                 "source": "https://www.besoccer.com/player/diego-tarzia-3257753",
                 "detailSource": "https://www.espn.com.ar/futbol/equipo/resultados/_/id/11/independiente"
               },
-              "statusSource": "https://www.infiernorojo.com/independiente/se-encamina-la-venta-de-tarzia-al-vitoria-de-brasil/",
+              "statusSource": "https://x.com/Mati_Martinez/status/2139442880192086325",
               "marketValue": {
                 "amount": 2500000,
                 "currency": "EUR",
@@ -1887,8 +1915,14 @@
               },
               "loanClub": "Vitória (Brasil)",
               "loanClubSource": "https://www.tycsports.com/independiente/independiente-jugadores-prestamo--id774835.html",
-              "loanClubStatus": "Entrenó en Independiente el 26/12; transferencia a Vitória pendiente de formalización",
-              "loanClubStatusSource": "https://www.elchubut.com.ar/puerto-madryn/2026-12-27-19-47-0-el-primer-rival-de-madryn-inicio-la-pretemporada"
+              "loanClubStatus": "Transferencia definitiva a Vitória informada tras ejecución de obligación de compra",
+              "loanClubStatusSource": "https://x.com/Mati_Martinez/status/2139442880192086325",
+              "contractExtraSource": "https://elcrackdeportivo.com.ar/independiente/independiente-concreto-la-venta-de-una-joya-en-23-millones-de-dolares-jugara-en-vitoria-20270102-0006.html",
+              "preseason": {
+                "active": false,
+                "date": "2027-01-02",
+                "source": "https://x.com/Mati_Martinez/status/2139442880192086325"
+              }
             },
             {
               "name": "Santiago Salle",
@@ -2254,8 +2288,8 @@
             {
               "name": "Tomás Rambert",
               "role": "Delantero",
-              "status": "Vencimiento de préstamo · situación en evaluación",
-              "note": "Incluido en el listado de retornos de fin de temporada tras la cesión a Ciudad de Bolívar. No se confirmó que integre el plantel definitivo.",
+              "status": "Sin lugar en el primer equipo (salida informada) · destino por definir",
+              "note": "Terminó su cesión a Ciudad de Bolívar el 31/12/2026. El 02/01 fue incluido entre las bajas informadas de Independiente; no se publicó el nuevo destino ni la modalidad de eventual desvinculación, y el contrato informado hasta diciembre de 2027 no fue oficialmente cancelado. No integra la nómina activa.",
               "contract": "Propio · contrato informado hasta diciembre de 2027. Cesión a Ciudad de Bolívar hasta diciembre de 2026, sin cargo ni opción.",
               "contractSource": "https://locoxelrojo.com/independiente/2026/01/05/rambert-sale-a-prestamo-y-fue-presentado-en-ciudad-de-bolivar/",
               "photo": "https://clubaindependiente.com.ar/img/plantel/2023/18_tomas_rambert.jpg",
@@ -2265,7 +2299,7 @@
                 "height": 1.81,
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/tomasrambert"
               },
-              "statusSource": "https://www.paredonrojo.com/nota/con-sed-de-revancha",
+              "statusSource": "https://x.com/Mati_Martinez/status/2139442880192086325",
               "transfer": "negotiation",
               "marketValue": {
                 "amount": 25000,
@@ -2276,7 +2310,9 @@
                 "playerId": 1120276
               },
               "loanClub": "Ciudad de Bolívar",
-              "loanClubSource": "https://www.delacunaalinfierno.com.ar/2026/11/que-jugadores-vuelven-independiente-en.html"
+              "loanClubSource": "https://www.delacunaalinfierno.com.ar/2026/11/que-jugadores-vuelven-independiente-en.html",
+              "loanClubStatus": "Cesión anterior finalizada · salida informada, destino y modalidad pendientes",
+              "loanClubStatusSource": "https://x.com/Mati_Martinez/status/2139442880192086325"
             },
             {
               "name": "Joel González",
@@ -2304,6 +2340,27 @@
               "loanClub": "San Telmo",
               "loanClubSource": "https://www.delacunaalinfierno.com.ar/2026/11/que-jugadores-vuelven-independiente-en.html",
               "loanClubStatus": "Último club informado; vínculo con el Rojo pendiente de corroboración"
+            },
+            {
+              "name": "Mauro Zurita",
+              "role": "Defensor central",
+              "transfer": "negotiation",
+              "status": "Sin lugar en el primer equipo (salida informada) · vínculo por corroborar",
+              "note": "El 02/01 fue incluido entre las bajas informadas. Se había publicado que quedaría libre al finalizar la cesión a Villa Dálmine y el contrato con CAI el 31/12/2026; otros registros indican vínculo con CAI hasta 2027. No hay comunicado institucional de baja ni nuevo destino confirmado. No integra la nómina activa.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2139442880192086325",
+              "contract": "Cesión a Villa Dálmine finalizada 31/12/2026 · vencimiento CAI reportado para 31/12/2026, pero un registro público señala 31/12/2027; pendiente conciliación.",
+              "contractSource": "https://www.delacunaalinfierno.com.ar/2026/11/que-jugadores-vuelven-independiente-en.html",
+              "contractExtraSource": "https://www.transfermarkt.com.ar/mauro-zurita/profil/spieler/927766",
+              "bio": {
+                "birth": "2000-02-16",
+                "place": "Florencio Varela, Buenos Aires",
+                "height": 1.84,
+                "source": "https://www.transfermarkt.com.ar/mauro-zurita/profil/spieler/927766"
+              },
+              "loanClub": "Villa Dálmine",
+              "loanClubSource": "https://www.soloascenso.com.ar/notas/villa-dalmine/villa-dalmine-suma-experiencia-y-jerarquia-en-el-fondo/224140",
+              "loanClubStatus": "Cesión anterior finalizada · baja informada de Independiente, pendiente confirmación institucional",
+              "loanClubStatusSource": "https://x.com/Mati_Martinez/status/2139442880192086325"
             }
           ]
         },
@@ -4183,30 +4240,6 @@
                 "active": true,
                 "date": "2026-12-29",
                 "source": "https://x.com/JuanchiEgido/status/2137960108575412399"
-              }
-            },
-            {
-              "name": "Thiago Román Mastrolorenzo",
-              "role": "Mediocampista",
-              "photo": "https://clubaindependiente.com.ar/img/plantel/2023/__26_mastrolorenzo.jpg",
-              "photoSource": "https://clubaindependiente.com.ar/futbol/reserva/plantel",
-              "photoCrop": [
-                50,
-                25,
-                50
-              ],
-              "status": "Convocado ante Boca (03/12)",
-              "bio": {
-                "birth": "2005-01-27",
-                "height": 1.72,
-                "source": "https://origin.app.promiedos.com.ar/team/independiente-res./ghjfh"
-              },
-              "contract": "Vínculo profesional informado hasta 31/12/2026; continuidad pendiente.",
-              "contractSource": "https://buscador.ole.com.ar/futbol-primera/independiente-reconstruccion-river-dirigencia-elecciones_0_oKRkUDkcXy.html",
-              "marketValueChecked": {
-                "date": "2026-12-26",
-                "source": "https://www.transfermarkt.com.ar/ca-independiente-ii/kader/verein/15372",
-                "sourceLabel": "Transfermarkt"
               }
             },
             {
