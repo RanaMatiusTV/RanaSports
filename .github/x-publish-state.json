@@ -1,6 +1,56 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/independiente-sigue-negociando-con-alianza-lima-por-juan-manuel-fedorco/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-sigue-negociando-con-alianza-lima-por-juan-manuel-fedorco/",
+      "title": "INDEPENDIENTE SIGUE NEGOCIANDO CON ALIANZA LIMA POR JUAN MANUEL FEDORCO",
+      "articleDate": "2027-01-02T19:33:00.000Z",
+      "dueAt": "2027-01-02T20:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b39570b8cfcedbdef53716d",
+      "createdAt": "2027-01-02T19:59:07.406Z"
+    },
+    "https://ranasports.com.ar/futbol/el-balance-provisional-del-mercado-de-independiente-ingresos-por-2-3-millones-de-dolares/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/el-balance-provisional-del-mercado-de-independiente-ingresos-por-2-3-millones-de-dolares/",
+      "title": "EL BALANCE PROVISIONAL DEL MERCADO DE INDEPENDIENTE: INGRESOS POR 2,3 MILLONES DE DÓLARES",
+      "articleDate": "2027-01-02T19:25:00.000Z",
+      "dueAt": "2027-01-02T20:30:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b39570b5871fb99d530f147",
+      "createdAt": "2027-01-02T19:59:07.201Z"
+    },
+    "https://ranasports.com.ar/futbol/enzo-taborda-tiene-acordada-su-continuidad-a-prestamo-en-barracas-central/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/enzo-taborda-tiene-acordada-su-continuidad-a-prestamo-en-barracas-central/",
+      "title": "ENZO TABORDA TIENE ACORDADA SU CONTINUIDAD A PRÉSTAMO EN BARRACAS CENTRAL",
+      "articleDate": "2027-01-02T19:17:00.000Z",
+      "dueAt": "2027-01-02T20:20:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b39570a5871fb99d530f146",
+      "createdAt": "2027-01-02T19:59:06.983Z"
+    },
+    "https://ranasports.com.ar/futbol/santiago-salle-acordo-de-palabra-continuar-un-ano-mas-en-sarmiento/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/santiago-salle-acordo-de-palabra-continuar-un-ano-mas-en-sarmiento/",
+      "title": "SANTIAGO SALLE ACORDÓ DE PALABRA CONTINUAR UN AÑO MÁS EN SARMIENTO",
+      "articleDate": "2027-01-02T19:01:00.000Z",
+      "dueAt": "2027-01-02T20:10:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b39570a8cfcedbdef53716c",
+      "createdAt": "2027-01-02T19:59:06.723Z"
+    },
+    "https://ranasports.com.ar/futbol/joaquin-blazquez-acordo-de-palabra-su-llegada-a-universidad-catolica-de-ecuador/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/joaquin-blazquez-acordo-de-palabra-su-llegada-a-universidad-catolica-de-ecuador/",
+      "title": "JOAQUÍN BLÁZQUEZ ACORDÓ DE PALABRA SU LLEGADA A UNIVERSIDAD CATÓLICA DE ECUADOR",
+      "articleDate": "2027-01-02T18:23:00.000Z",
+      "dueAt": "2027-01-02T19:59:05.423Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b39570985d68a419cfa42b5",
+      "createdAt": "2027-01-02T19:59:06.509Z"
+    },
     "https://ranasports.com.ar/futbol/alan-laprida-tiene-encaminada-su-salida-definitiva-a-gimnasia/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/alan-laprida-tiene-encaminada-su-salida-definitiva-a-gimnasia/",
@@ -4240,6 +4290,26 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/basquet/lebron-james-extendio-su-record-con-un-triple-doble-a-los-42-anos/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/basquet/lebron-james-extendio-su-record-con-un-triple-doble-a-los-42-anos/",
+      "title": "LEBRON JAMES EXTENDIÓ SU RÉCORD CON UN TRIPLE DOBLE A LOS 42 AÑOS",
+      "articleDate": "2027-01-02T06:37:00.000Z",
+      "dueAt": "2027-01-02T22:00:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b39570b4ded4d9c91b79a69",
+      "createdAt": "2027-01-02T19:59:07.838Z"
+    },
+    "https://ranasports.com.ar/futbol/asesinaron-en-ecuador-a-la-esposa-de-jordy-alcivar-futbolista-de-independiente-del-valle/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/asesinaron-en-ecuador-a-la-esposa-de-jordy-alcivar-futbolista-de-independiente-del-valle/",
+      "title": "ASESINARON EN ECUADOR A LA ESPOSA DE JORDY ALCÍVAR, FUTBOLISTA DE INDEPENDIENTE DEL VALLE",
+      "articleDate": "2027-01-02T03:04:00.000Z",
+      "dueAt": "2027-01-02T21:45:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b39570b6f411e80c740f0a7",
+      "createdAt": "2027-01-02T19:59:07.615Z"
+    },
     "https://ranasports.com.ar/futbol/el-futbol-comenzo-el-2027-de-luto-seis-futbolistas-fallecidos/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/el-futbol-comenzo-el-2027-de-luto-seis-futbolistas-fallecidos/",
@@ -4318,7 +4388,9 @@
       "dueAt": "2027-01-02T19:45:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3937b17dc5efb273f0d198",
-      "createdAt": "2027-01-02T17:45:21.433Z"
+      "createdAt": "2027-01-02T17:45:21.433Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139447908114055672",
+      "sentAt": "2027-01-02T19:45:05.128Z"
     },
     "https://ranasports.com.ar/futbol/julian-alvarez-volvio-a-la-convocatoria-del-atletico-de-madrid/": {
       "account": "sports",
@@ -10541,22 +10613,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6af73a6938a1decc7496d289",
       "createdAt": "2026-11-13T16:27:21.900Z"
-    },
-    "https://ranasports.com.ar/polideportivo/argentina-vencio-a-portugal-y-gano-su-primer-oro-juvenil-en-futsal/": {
-      "account": "sports",
-      "title": "ARGENTINA VENCIÓ A PORTUGAL Y GANÓ SU PRIMER ORO JUVENIL EN FUTSAL",
-      "dueAt": "2026-11-13T16:27:19.392Z",
-      "mode": "shareNow",
-      "bufferPostId": "6af73a67705172d78f6c0223",
-      "createdAt": "2026-11-13T16:27:21.539Z"
-    },
-    "https://ranasports.com.ar/federal-a/kimberley-y-olimpo-empataron-1-1-en-la-ida-de-los-cuartos-de-la-revalida/": {
-      "account": "sports",
-      "title": "KIMBERLEY Y OLIMPO EMPATARON 1-1 EN LA IDA DE LOS CUARTOS DE LA REVÁLIDA",
-      "dueAt": "2026-11-13T09:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af6c3a4c1a0010a5b094795",
-      "createdAt": "2026-11-13T08:00:36.741Z"
     }
   },
   "nextAt": {
@@ -10569,8 +10625,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T19:35:57.564Z",
-    "lastNewsSignature": "3274fed6598c524f3499d7ba65565e8f7c7ace10050e25ff06e04b9418d8e2ce"
+    "lastSnapshotAt": "2027-01-02T19:59:04.946Z",
+    "lastNewsSignature": "1cbd67d798cdb18190e1f3037e0073b4830f956fa71beaac2783d8cd16c79577"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
