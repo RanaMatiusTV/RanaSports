@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/independiente-oficializo-la-llegada-de-agustin-marchesin-como-refuerzo/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/independiente-oficializo-la-llegada-de-agustin-marchesin-como-refuerzo/",
+      "title": "INDEPENDIENTE OFICIALIZÓ LA LLEGADA DE AGUSTÍN MARCHESÍN COMO REFUERZO",
+      "articleDate": "2027-01-02T17:08:00.000Z",
+      "dueAt": "2027-01-02T17:19:39.090Z",
+      "mode": "shareNow",
+      "bufferPostId": "6b3931ab8cfcedbdef402ffb",
+      "createdAt": "2027-01-02T17:19:40.267Z"
+    },
     "https://ranasports.com.ar/f1/yuki-tsunoda-cerca-de-cadillac-como-piloto-de-reserva/": {
       "account": "f1",
       "formattedFor": "https://f1.ranasports.com.ar/f1/yuki-tsunoda-cerca-de-cadillac-como-piloto-de-reserva/",
@@ -19,7 +29,9 @@
       "dueAt": "2027-01-02T17:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b392aea392b2fb2d362d62f",
-      "createdAt": "2027-01-02T16:50:50.999Z"
+      "createdAt": "2027-01-02T16:50:50.999Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139410357655355471",
+      "sentAt": "2027-01-02T17:15:52.401Z"
     },
     "https://ranasports.com.ar/f1/oliver-bearman-conto-como-afronto-la-caida-de-rendimiento-de-haas/": {
       "account": "f1",
@@ -29,7 +41,9 @@
       "dueAt": "2027-01-02T17:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b392aea392b2fb2d362d62c",
-      "createdAt": "2027-01-02T16:50:50.477Z"
+      "createdAt": "2027-01-02T16:50:50.477Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139410118244446269",
+      "sentAt": "2027-01-02T17:14:55.334Z"
     },
     "https://ranasports.com.ar/f1/lando-norris-quiere-que-uno-de-los-pilotos-que-apoya-ocupe-su-butaca-en-formula-1/": {
       "account": "f1",
@@ -51,7 +65,9 @@
       "dueAt": "2027-01-02T17:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b392ae87dc5efb273e99fe9",
-      "createdAt": "2027-01-02T16:50:48.841Z"
+      "createdAt": "2027-01-02T16:50:48.841Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139410118957584531",
+      "sentAt": "2027-01-02T17:14:55.482Z"
     },
     "https://ranasports.com.ar/futbol/ignacio-maestro-puch-regreso-a-independiente-y-se-sumo-a-la-pretemporada/": {
       "account": "main",
@@ -4196,6 +4212,16 @@
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
     },
+    "https://ranasports.com.ar/futbol/neymar-y-el-plantel-de-santos-despidieron-a-diogenes/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/neymar-y-el-plantel-de-santos-despidieron-a-diogenes/",
+      "title": "NEYMAR Y EL PLANTEL DE SANTOS DESPIDIERON A DIÓGENES",
+      "articleDate": "2027-01-01T17:56:00.000Z",
+      "dueAt": "2027-01-02T19:15:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3931ac392b2fb2d36700b1",
+      "createdAt": "2027-01-02T17:19:40.601Z"
+    },
     "https://ranasports.com.ar/futbol/mateo-pellegrino-marco-dos-goles-y-fiorentina-le-quito-el-invicto-a-la-lazio/": {
       "account": "sports",
       "formattedFor": "https://ranasports.com.ar/futbol/mateo-pellegrino-marco-dos-goles-y-fiorentina-le-quito-el-invicto-a-la-lazio/",
@@ -4274,7 +4300,9 @@
       "dueAt": "2027-01-02T17:15:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3928766f411e80c728da4a",
-      "createdAt": "2027-01-02T16:40:22.391Z"
+      "createdAt": "2027-01-02T16:40:22.391Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139410356141207636",
+      "sentAt": "2027-01-02T17:15:52.204Z"
     },
     "https://ranasports.com.ar/racing/baltasar-rodriguez-se-disculpo-con-los-hinchas-de-racing-tras-su-salida/": {
       "account": "sports",
@@ -4284,7 +4312,9 @@
       "dueAt": "2027-01-02T17:00:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3928757dc5efb273e89b00",
-      "createdAt": "2027-01-02T16:40:22.091Z"
+      "createdAt": "2027-01-02T16:40:22.091Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139406399104848338",
+      "sentAt": "2027-01-02T17:00:08.641Z"
     },
     "https://ranasports.com.ar/futbol/river-agoto-las-entradas-para-recibir-al-inter-miami-de-lionel-messi/": {
       "account": "sports",
@@ -10463,14 +10493,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6af619f0b3f03c1403eac854",
       "createdAt": "2026-11-12T19:56:32.415Z"
-    },
-    "https://ranasports.com.ar/futbol/el-dt-de-andorra-desmintio-que-owono-haya-decidido-retirarse/": {
-      "account": "sports",
-      "title": "EL DT DE ANDORRA DESMINTIÓ QUE OWONO HAYA DECIDIDO RETIRARSE",
-      "dueAt": "2026-11-12T20:00:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af619efa8bebaf3942b29e6",
-      "createdAt": "2026-11-12T19:56:31.265Z"
     }
   },
   "nextAt": {
@@ -10483,8 +10505,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T16:59:49.980Z",
-    "lastNewsSignature": "b27e5fe4482ffd74a9d84dfc74dac6097608d5c0689b318437de70e3bd2f7d9a"
+    "lastSnapshotAt": "2027-01-02T17:19:38.555Z",
+    "lastNewsSignature": "904de5b6a839b320a8fe30d208e107d5a57feeddc7dcbb244a5fbd09d5b9f71e"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
