@@ -389,6 +389,40 @@
       "sport": "INDEPENDIENTE",
       "date": "2027-01-02T13:30:00-03:00",
       "image": "https://media.tycsports.com/files/2026/12/10/1010695/marchesin-se-ira-libre-de-boca_1440x810.webp?v=1"
+    },
+    {
+      "from": "/boca/boca-inicia-la-pretemporada-con-tres-jugadores-fuera-de-las-practicas-de-futbol/",
+      "to": "/futbol/boca-inicio-la-pretemporada-con-una-semana-de-concentracion-en-ezeiza/",
+      "portals": [
+        "sports"
+      ],
+      "title": "BOCA INICIÓ LA PRETEMPORADA CON UNA SEMANA DE CONCENTRACIÓN EN EZEIZA",
+      "sport": "BOCA JUNIORS",
+      "date": "2027-01-02T13:07:00-03:00",
+      "image": "https://tn.com.ar/resizer/v2/boca-arranco-la-pretemporada-para-un-ano-lleno-de-objetivos-triple-turno-y-varios-jugadores-apartados-foto-x-bocajrsoficial-ZXTBZP3OJFE6HHQQYO2C2UMTRU.jpg?auth=4befca91e87dbb89c88319e23522ddf6bb8ddca0310263963111abe6fd2ad1a6&width=767"
+    },
+    {
+      "from": "/futbol/julian-alvarez-volvio-a-la-convocatoria-del-atletico-de-madrid/",
+      "to": "/futbol/julian-alvarez-y-giuliano-simeone-le-dieron-el-triunfo-al-atletico-ante-rayo-vallecano/",
+      "portals": [
+        "sports"
+      ],
+      "title": "JULIÁN ÁLVAREZ Y GIULIANO SIMEONE LE DIERON EL TRIUNFO AL ATLÉTICO ANTE RAYO VALLECANO",
+      "sport": "FÚTBOL INTERNACIONAL",
+      "date": "2027-01-02T12:14:00-03:00",
+      "image": "https://assets.laliga.com/assets/2027/01/02/xlarge/ccc1ba9615524d1b085fdbb48cb14eb2.jpeg"
+    },
+    {
+      "from": "/f1/ferrari-debate-el-reemplazo-de-vasseur-y-la-posible-llegada-de-horner/",
+      "to": "/f1/los-hinchas-de-ferrari-reclamaron-cambios-en-las-redes-de-benedetto-vigna/",
+      "portals": [
+        "sports",
+        "f1"
+      ],
+      "title": "LOS HINCHAS DE FERRARI RECLAMARON CAMBIOS EN LAS REDES DE BENEDETTO VIGNA",
+      "sport": "FÓRMULA 1",
+      "date": "2027-01-02T12:40:00-03:00",
+      "image": "https://cdn.racingnews365.com/XPB_1441901_HiRes.jpg?crop=4400%2C2750%2C248%2C0&height=455&quality=85&v=1798460763&width=728"
     }
   ]
 }
