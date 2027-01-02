@@ -49,7 +49,9 @@
       "dueAt": "2027-01-02T12:35:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38e99885d68a419cc41f77",
-      "createdAt": "2027-01-02T12:12:08.998Z"
+      "createdAt": "2027-01-02T12:12:08.998Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139339694512935311",
+      "sentAt": "2027-01-02T12:35:05.044Z"
     },
     "https://ranasports.com.ar/f1/alpine-dejo-atras-el-rosa-y-anticipo-su-nueva-imagen-para-2027/": {
       "account": "f1",
@@ -59,7 +61,9 @@
       "dueAt": "2027-01-02T12:25:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b38e9986f411e80c7099fc2",
-      "createdAt": "2027-01-02T12:12:08.809Z"
+      "createdAt": "2027-01-02T12:12:08.809Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139337160687755712",
+      "sentAt": "2027-01-02T12:25:00.864Z"
     },
     "https://ranasports.com.ar/f1/liam-lawson-apunta-a-pelear-por-victorias-mas-alla-de-racing-bulls/": {
       "account": "f1",
@@ -69,7 +73,9 @@
       "dueAt": "2027-01-02T12:12:07.284Z",
       "mode": "shareNow",
       "bufferPostId": "6b38e9974ded4d9c91808499",
-      "createdAt": "2027-01-02T12:12:08.445Z"
+      "createdAt": "2027-01-02T12:12:08.445Z",
+      "externalLink": "https://x.com/2095690134515572737/status/2139333917198942468",
+      "sentAt": "2027-01-02T12:12:07.679Z"
     },
     "https://ranasports.com.ar/futbol/norberto-outes-fue-critico-con-las-gestiones-que-llevaron-a-independiente-a-su-crisis/": {
       "account": "main",
@@ -4105,6 +4111,26 @@
       "mode": "customScheduled",
       "bufferPostId": "6ae5806bb84259308bbd51d4",
       "createdAt": "2026-10-31T05:45:15.190Z"
+    },
+    "https://ranasports.com.ar/futbol/gonzalo-montiel-recibio-el-ano-nuevo-y-soplo-las-velitas-sobre-un-pan-dulce/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/gonzalo-montiel-recibio-el-ano-nuevo-y-soplo-las-velitas-sobre-un-pan-dulce/",
+      "title": "GONZALO MONTIEL RECIBIÓ EL AÑO NUEVO Y SOPLÓ LAS VELITAS SOBRE UN PAN DULCE",
+      "articleDate": "2027-01-01T13:15:00.000Z",
+      "dueAt": "2027-01-02T14:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38f0575871fb99d5fcab67",
+      "createdAt": "2027-01-02T12:40:56.052Z"
+    },
+    "https://ranasports.com.ar/futbol/benja-el-hijo-de-enzo-fernandez-recibio-el-2027-a-puro-baile/": {
+      "account": "sports",
+      "formattedFor": "https://ranasports.com.ar/futbol/benja-el-hijo-de-enzo-fernandez-recibio-el-2027-a-puro-baile/",
+      "title": "BENJA, EL HIJO DE ENZO FERNÁNDEZ, RECIBIÓ EL 2027 A PURO BAILE",
+      "articleDate": "2027-01-01T12:10:00.000Z",
+      "dueAt": "2027-01-02T14:25:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b38f057392b2fb2d3457673",
+      "createdAt": "2027-01-02T12:40:55.739Z"
     },
     "https://ranasports.com.ar/ajedrez/faustino-oro-subio-a-2595-de-elo-clasico-en-el-ranking-de-enero/": {
       "account": "sports",
@@ -10329,22 +10355,6 @@
       "mode": "customScheduled",
       "bufferPostId": "6af4e5f88a1a2f52b5064e48",
       "createdAt": "2026-11-11T22:02:32.598Z"
-    },
-    "https://ranasports.com.ar/boca/ascacibar-y-valencia-llegan-tocados-a-la-semifinal-de-boca-ante-banfield/": {
-      "account": "sports",
-      "title": "ASCACIBAR Y VALENCIA LLEGAN TOCADOS A LA SEMIFINAL DE BOCA ANTE BANFIELD",
-      "dueAt": "2026-11-11T22:35:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af4e5f7cb4c7286fdf7c1c5",
-      "createdAt": "2026-11-11T22:02:31.302Z"
-    },
-    "https://ranasports.com.ar/futbol/seis-juveniles-de-boca-y-river-fueron-citados-al-mundial-sub-17/": {
-      "account": "sports",
-      "title": "SEIS JUVENILES DE BOCA Y RIVER FUERON CITADOS AL MUNDIAL SUB 17",
-      "dueAt": "2026-11-11T22:05:00.000Z",
-      "mode": "customScheduled",
-      "bufferPostId": "6af4e5f677f44b6536fb8eff",
-      "createdAt": "2026-11-11T22:02:30.587Z"
     }
   },
   "nextAt": {
@@ -10357,8 +10367,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T12:12:07.095Z",
-    "lastNewsSignature": "a167046337ea770ba2d3edf9d14c45ad65684def6aca42076bf2b01214e4636e"
+    "lastSnapshotAt": "2027-01-02T12:40:55.000Z",
+    "lastNewsSignature": "34515e4e4b2f30098c3e12ac23146dc97458042c54b06242030ea249e81cf59d"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
