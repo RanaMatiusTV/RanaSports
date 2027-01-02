@@ -9,7 +9,9 @@
       "dueAt": "2027-01-02T04:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b387e7c7dc5efb2739c0887",
-      "createdAt": "2027-01-02T04:35:08.185Z"
+      "createdAt": "2027-01-02T04:35:08.185Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139222657614643265",
+      "sentAt": "2027-01-02T04:50:01.214Z"
     },
     "https://ranasports.com.ar/futbol/siete-jugadoras-no-continuaran-en-el-futbol-femenino-de-independiente/": {
       "account": "main",
@@ -19,7 +21,9 @@
       "dueAt": "2027-01-02T04:40:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b3875515871fb99d5c7db70",
-      "createdAt": "2027-01-02T03:56:01.555Z"
+      "createdAt": "2027-01-02T03:56:01.555Z",
+      "externalLink": "https://x.com/768913759301754880/status/2139220140537336305",
+      "sentAt": "2027-01-02T04:40:01.164Z"
     },
     "https://ranasports.com.ar/futbol/santiago-arias-negocia-su-salida-de-independiente-y-medellin-toma-fuerza/": {
       "account": "main",
@@ -4040,7 +4044,9 @@
       "dueAt": "2027-01-02T05:05:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b386cb97dc5efb27395cb19",
-      "createdAt": "2027-01-02T03:19:21.102Z"
+      "createdAt": "2027-01-02T03:19:21.102Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139226433943671150",
+      "sentAt": "2027-01-02T05:05:01.561Z"
     },
     "https://ranasports.com.ar/futbol/abel-ferreira-fue-elegido-el-mejor-entrenador-de-america-por-segunda-vez/": {
       "account": "sports",
@@ -4050,7 +4056,9 @@
       "dueAt": "2027-01-02T04:50:00.000Z",
       "mode": "customScheduled",
       "bufferPostId": "6b386cb8392b2fb2d30d9a62",
-      "createdAt": "2027-01-02T03:19:20.701Z"
+      "createdAt": "2027-01-02T03:19:20.701Z",
+      "externalLink": "https://x.com/2109735358208327680/status/2139222657128173667",
+      "sentAt": "2027-01-02T04:50:01.102Z"
     },
     "https://ranasports.com.ar/futbol/daniel-garnero-volvio-a-libertad-y-tendra-su-tercer-ciclo-en-paraguay/": {
       "account": "sports",
@@ -4061,7 +4069,7 @@
       "mode": "customScheduled",
       "bufferPostId": "6b38616b392b2fb2d3093ac4",
       "createdAt": "2027-01-02T02:31:07.523Z",
-      "externalLink": "https://twitter.com/RanaSportsAR/status/2139218884372664359",
+      "externalLink": "https://x.com/2109735358208327680/status/2139218884372664359",
       "sentAt": "2027-01-02T04:35:01.592Z"
     },
     "https://ranasports.com.ar/futbol/rey-tarragona-y-cristaldo-los-jugadores-que-quedaron-libres-al-arrancar-2027/": {
@@ -10273,8 +10281,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T04:35:07.884Z",
-    "lastNewsSignature": "cd9ea0eeba02362a0587f61d9b25362313cdaf954306094d0c495a062704b48b"
+    "lastSnapshotAt": "2027-01-02T05:12:18.370Z",
+    "lastNewsSignature": "ca60e6133e39608e2bf9daf02bd0e1ce4af95378f34c1e4b74c054fe8d47fa09"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
