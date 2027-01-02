@@ -1635,6 +1635,97 @@
       "country": "Argentina / Italia",
       "source": "https://www.transfermarkt.com.ar/santiago-varela/profil/spieler/1516093",
       "representation": "Doble nacionalidad; selección no confirmada"
+    },
+    "Futsal masculino|joaquin mardones": {
+      "scope": "Futsal masculino",
+      "name": "Joaquín Mardones",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/futsal/noticias/1791834700_a-defender-el-sudamericano",
+      "representation": "Selección argentina Sub-20"
+    },
+    "Futsal masculino|guido consoni": {
+      "scope": "Futsal masculino",
+      "name": "Guido Consoni",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://ferrocarriloeste.com.ar/index1.php?noti=19347",
+      "representation": "Selección argentina de fútbol para ciegos"
+    },
+    "Futsal masculino|facundo bonari": {
+      "scope": "Futsal masculino",
+      "name": "Facundo Bonari",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/4449/posts/la-seleccion-sub-20-continua-con-los-entrenamientos-de-cara-al-sudamericano",
+      "representation": "Convocatoria Selección argentina Sub-20"
+    },
+    "Futsal masculino|facundo gassmann": {
+      "scope": "Futsal masculino",
+      "name": "Facundo Gassmann",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://sanlorenzo.com.ar/futsal-masculino/noticias/1537369174_de-boedo-al-mundo",
+      "representation": "Selección argentina Sub-18 (2018)"
+    },
+    "Futsal masculino|biagio russo": {
+      "scope": "Futsal masculino",
+      "name": "Biagio Russo",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.afa.com.ar/e/posts/matias-lucuix-convoco-a-la-seleccion-mayor-de-futsal-para-una-semana-de-trabajo-en-ezeiza",
+      "representation": "Convocatoria Selección argentina mayor"
+    },
+    "Futsal masculino|tomas pescio": {
+      "scope": "Futsal masculino",
+      "name": "Tomás Pescio",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://futsal.rfef.es/jugador/Tom%C3%A1s%20Pescio-10577/10577/2027",
+      "representation": "Selección argentina mayor"
+    },
+    "Futsal masculino|gonzalo alarcon": {
+      "scope": "Futsal masculino",
+      "name": "Gonzalo Alarcón",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.ogol.com.br/jogador/gonzalo-alarcon/3615002"
+    },
+    "Fútbol masculino|tiziano gabriel chamma": {
+      "scope": "Fútbol masculino",
+      "name": "Tiziano Gabriel Chamma",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.besoccer.com/player/t-chamma-3810907"
+    },
+    "Fútbol masculino|julian islas": {
+      "scope": "Fútbol masculino",
+      "name": "Julián Islas",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://clubaindependiente.com.ar/futbol/juvenil/noticias/1747336768_cuatro-convocados",
+      "representation": "Convocatoria Selección argentina Sub-16"
+    },
+    "Fútbol masculino|luciano gael palo": {
+      "scope": "Fútbol masculino",
+      "name": "Luciano Gael Palo",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://es.besoccer.com/jugador/l-palo-3810723?redirected=rf"
+    },
+    "Fútbol masculino|thiago nahuel": {
+      "scope": "Fútbol masculino",
+      "name": "Thiago Nahuel",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.besoccer.com/player/nahuel-3869001"
+    },
+    "Fútbol masculino|nicolas garrido aparicio": {
+      "scope": "Fútbol masculino",
+      "name": "Nicolás Garrido Aparicio",
+      "countryCode": "AR",
+      "country": "Argentina",
+      "source": "https://www.zerozero.pt/jogador/nicolas-garrido/2538149"
     }
   }
 }
