@@ -845,7 +845,16 @@
       "countryCode": "AR",
       "country": "Argentina",
       "source": "https://www.afa.com.ar/referees/posts/perfil-de-cada-uno-de-nuestros-protagonistas",
-      "representation": "Selección argentina mayor"
+      "representation": "Selección argentina mayor",
+      "bio": {
+        "birth": "1992-08-31",
+        "place": "Rafael Calzada, Buenos Aires, Argentina",
+        "height": 1.72,
+        "source": "https://www.afa.com.ar/es/posts/nicolas-tagliafico",
+        "extraSource": "https://www.afa.com.ar/upload/boletines/SquadLists-Spanish.pdf?_t=1668519674"
+      },
+      "nickname": "Taglia",
+      "nicknameSource": "https://brownonline.com.ar/101123-brown/deportes-tagliafico-el-chico-de-calzada-que-se-subio-a-la-cima-del-futbol-mundial-2022-12/"
     },
     "Fútbol masculino|sergio barreto": {
       "name": "Sergio Barreto",
@@ -855,7 +864,13 @@
       "source": "https://tuzos.com.mx/jugadores/sergio-barreto/",
       "representation": "Doble nacionalidad; selección no confirmada",
       "nickname": "Checho",
-      "nicknameSource": "https://soydelrojo.com/sergio-barreto-y-una-bomba-sobre-la-seleccion/"
+      "nicknameSource": "https://www.infiernorojo.com/independiente/debuto-el-checho/",
+      "bio": {
+        "birth": "1999-04-24",
+        "place": "Clorinda, Formosa, Argentina",
+        "height": 1.83,
+        "source": "https://tuzos.com.mx/jugadores/sergio-barreto/"
+      }
     },
     "Fútbol masculino|alan franco argentina": {
       "name": "Alan Franco (Argentina)",
@@ -863,7 +878,13 @@
       "countryCode": "AR",
       "country": "Argentina",
       "source": "https://www.transfermarkt.com.ar/alan-franco/profil/spieler/503343",
-      "representation": "Selección argentina mayor"
+      "representation": "Selección argentina mayor",
+      "bio": {
+        "birth": "1996-10-11",
+        "place": "Buenos Aires, Argentina",
+        "height": 1.76,
+        "source": "https://www.tigres.com.mx/es/plantel/alan-franco/"
+      }
     },
     "Fútbol masculino|alan franco ecuador": {
       "name": "Alan Franco (Ecuador)",
@@ -871,7 +892,13 @@
       "countryCode": "EC",
       "country": "Ecuador",
       "source": "https://www.national-football-teams.com/player/72022/Alan_Franco_1.html",
-      "representation": "Selección ecuatoriana mayor"
+      "representation": "Selección ecuatoriana mayor",
+      "bio": {
+        "birth": "1998-08-21",
+        "place": "Alfredo Baquerizo Moreno, Ecuador",
+        "height": 1.7,
+        "source": "https://fe-en.clt-prd.deltatre.digital/news/charlotte-fc-ficha-al-mediocampista-alan-franco-del-atletico-mineiro"
+      }
     },
     "Fútbol masculino|lucas blondel": {
       "name": "Lucas Blondel",
@@ -879,7 +906,13 @@
       "countryCode": "CH",
       "country": "Suiza",
       "source": "https://www.tycsports.com/mundial/lucas-blondel-mundial-2026-suiza-id731626.html",
-      "representation": "Selección suiza mayor; nacido en Argentina"
+      "representation": "Selección suiza mayor; nacido en Argentina",
+      "bio": {
+        "birth": "1996-09-14",
+        "place": "Buenos Aires, Argentina",
+        "height": 1.78,
+        "source": "https://www.transfermarkt.com.ar/lucas-blondel/profil/spieler/503348/"
+      }
     },
     "Fútbol masculino|cristian tarragona": {
       "name": "Cristian Tarragona",
@@ -913,7 +946,15 @@
       "countryCode": "CL",
       "country": "Chile",
       "source": "https://www.transfermarkt.com.ar/felipe-loyola/profil/spieler/843286",
-      "representation": "Selección chilena mayor"
+      "representation": "Selección chilena mayor",
+      "bio": {
+        "birth": "2000-11-09",
+        "place": "Santiago de Chile, Chile",
+        "height": 1.8,
+        "source": "https://www.transfermarkt.es/felipe-loyola/profil/spieler/843286"
+      },
+      "nickname": "Pipe / Vikingo",
+      "nicknameSource": "https://www.encancha.cl/chilenos-por-el-mundo/2024/08/20/la-rompe-en-el-rojo-felipe-loyola-conto-como-nacio-su-particular-apodo-y-que-es-lo-que-va-a-estudiar/"
     },
     "Fútbol masculino|agustin modica": {
       "name": "Agustín Módica",
@@ -935,7 +976,13 @@
       "countryCode": "PY",
       "country": "Paraguay",
       "source": "https://www.apf.org.py/jugadores-seleccion-absoluta-masculina",
-      "representation": "Selección paraguaya mayor"
+      "representation": "Selección paraguaya mayor",
+      "bio": {
+        "birth": "1995-06-16",
+        "place": "Carapeguá, Paraguay",
+        "height": 1.88,
+        "source": "https://csir.com.ar/plantel/alex-arce"
+      }
     },
     "Fútbol masculino|lucas ferreira": {
       "name": "Lucas Ferreira",
@@ -964,7 +1011,15 @@
       "countryCode": null,
       "country": "Argentina / Paraguay",
       "source": "https://www.abc.com.py/deportes/futbol/seleccion-paraguaya/2026/01/08/milton-gimenez-obtiene-la-ciudadania-paraguaya-y-es-opcion-para-alfaro/",
-      "representation": "Doble nacionalidad; habilitado para Paraguay, sin debut confirmado"
+      "representation": "Doble nacionalidad; habilitado para Paraguay, sin debut confirmado",
+      "bio": {
+        "birth": "1996-08-12",
+        "place": "Grand Bourg, Buenos Aires, Argentina",
+        "height": 1.84,
+        "source": "https://www.transfermarkt.com.ar/milton-gimenez/profil/spieler/730779"
+      },
+      "nickname": "Cabo",
+      "nicknameSource": "https://www.tycsports.com/boca-juniors/boca-milton-gimenez-apodo-cabo-id603041.html"
     },
     "Fútbol masculino|fausto vera": {
       "name": "Fausto Vera",
@@ -990,7 +1045,9 @@
       "countryCode": "AR",
       "country": "Argentina",
       "source": "https://www.transfermarkt.com.ar/fabricio-bustos/profil/spieler/275381",
-      "representation": "Selección argentina mayor"
+      "representation": "Selección argentina mayor",
+      "nickname": "Tractor",
+      "nicknameSource": "https://www.band.com.br/esportes/futebol/brasileirao-serie-a/coritiba-anuncia-fabricio-bustos-ex-river-plate-e-selecao-argentina"
     },
     "Fútbol masculino|juan carlos portillo": {
       "name": "Juan Carlos Portillo",
@@ -1007,7 +1064,9 @@
       "countryCode": "SY",
       "country": "Siria",
       "source": "https://fbref.com/en/players/ffab97dd/matchlogs/nat_tm/summary/Jalil-Elias-Match-Logs",
-      "representation": "Selección siria mayor; nacido en Argentina"
+      "representation": "Selección siria mayor; nacido en Argentina",
+      "nickname": "Turco",
+      "nicknameSource": "https://catigre.com.ar/noticias/bienvenido-jalil-elias/"
     }
   }
 }
