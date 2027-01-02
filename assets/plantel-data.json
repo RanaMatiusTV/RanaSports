@@ -1981,7 +1981,7 @@
             },
             {
               "name": "Alan Laprida",
-              "status": "Gimnasia LP: gestiones avanzadas, sin firma oficial",
+              "status": "Acuerdo entre clubes informado · salida a Gimnasia LP pendiente de oficialización",
               "contract": "Propio · primer contrato hasta diciembre de 2027. Cesión a Central Córdoba hasta 31/12/2026.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1731166448_laprida-con-contrato",
               "transfer": "negotiation",
@@ -2019,10 +2019,10 @@
               },
               "loanClub": "Central Córdoba de Santiago del Estero",
               "loanClubSource": "https://www.cacentralcordoba.com/alan-laprida-se-sumo-a-central-cordoba/",
-              "note": "Finalizó la cesión a Central Córdoba el 31/12/2026. Gimnasia avanzó por su incorporación; modalidad, condiciones y firma aún no oficializadas.",
-              "statusSource": "https://x.com/Nicobozza/status/2139023978584813643",
-              "loanClubStatus": "Cesión finalizada 31/12/2026; nuevo destino en negociación",
-              "loanClubStatusSource": "https://www.eldia.com/deportes/gimnasia-avanzo-por-la-llegada-de-alan-laprida-deportes_1798822826"
+              "note": "Finalizó la cesión a Central Córdoba el 31/12/2026. El 02/01 se informó que deja Independiente para continuar en Gimnasia y Esgrima La Plata; medios platenses lo ubican cerca de incorporarse al Lobo. Pendiente comunicación institucional, firma y precisión de las condiciones económicas de la salida.",
+              "statusSource": "https://x.com/Mati_Martinez/status/2139413058372112866",
+              "loanClubStatus": "Cesión anterior finalizada · salida a Gimnasia LP informada",
+              "loanClubStatusSource": "https://www.puntocapitalnoticias.com/el-lobo-sigue-sumando-caras-nuevas-llego-alan-laprida/"
             },
             {
               "name": "Walter Mazzantti",
@@ -2189,8 +2189,8 @@
             {
               "name": "Sergio Ortiz",
               "role": "Mediocampista",
-              "status": "Vencimiento de cesión · situación en evaluación",
-              "note": "Incluido en el listado de retornos de fin de año desde Los Andes. Su anterior renovación fue hasta diciembre de 2026; hay información posterior contradictoria sobre el vencimiento, aún no conciliada. No se anunció continuidad.",
+              "status": "Acuerdo entre clubes informado · salida a Chacarita pendiente de oficialización",
+              "note": "El 02/01 se informó que deja Independiente: Chacarita recibiría los derechos federativos y el 50% de los económicos sin cargo, quedando el 50% económico restante en el Rojo. No equivale a mantenerlo en el plantel; pendiente comunicación institucional y formalización de la operación. Su préstamo anterior era a Los Andes.",
               "contract": "Propio · contrato oficial previo hasta 31/12/2026; se informó extensión hasta diciembre de 2027, pendiente corroborar. Cesión a Los Andes hasta diciembre 2026, sin cargo ni opción.",
               "contractSource": "https://clubaindependiente.com.ar/futbol/noticias/1688096522_renovo-el-melli-ortiz",
               "photo": "https://clubaindependiente.com.ar/cache/plantel/42-ortiz.jpg",
@@ -2201,7 +2201,7 @@
                 "height": 1.73,
                 "source": "https://clubaindependiente.com.ar/futbol/plantel/perfil/sergioortiz"
               },
-              "statusSource": "https://www.paredonrojo.com/nota/con-sed-de-revancha",
+              "statusSource": "https://x.com/Mati_Martinez/status/2139412552723681728",
               "transfer": "negotiation",
               "contractExtraSource": "https://launion.com.ar/deportes/se-destacaron-los-andes-y-ahora-estan-la-mira-dos-grandes-de-la-primera-nacional-n5448501",
               "marketValue": {
@@ -2213,7 +2213,9 @@
                 "playerId": 1034081
               },
               "loanClub": "Los Andes",
-              "loanClubSource": "https://www.delacunaalinfierno.com.ar/2026/11/que-jugadores-vuelven-independiente-en.html"
+              "loanClubSource": "https://www.delacunaalinfierno.com.ar/2026/11/que-jugadores-vuelven-independiente-en.html",
+              "loanClubStatus": "Cesión anterior finalizada · salida a Chacarita informada",
+              "loanClubStatusSource": "https://x.com/Mati_Martinez/status/2139412552723681728"
             },
             {
               "name": "Rodrigo Márquez",
