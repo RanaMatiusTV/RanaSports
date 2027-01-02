@@ -1,6 +1,16 @@
 {
   "activationAt": "2026-10-08T03:00:00.000Z",
   "processed": {
+    "https://ranasports.com.ar/futbol/siete-jugadoras-no-continuaran-en-el-futbol-femenino-de-independiente/": {
+      "account": "main",
+      "formattedFor": "https://rojo.ranasports.com.ar/futbol/siete-jugadoras-no-continuaran-en-el-futbol-femenino-de-independiente/",
+      "title": "SIETE JUGADORAS NO CONTINUARÁN EN EL FÚTBOL FEMENINO DE INDEPENDIENTE",
+      "articleDate": "2027-01-02T01:24:00.000Z",
+      "dueAt": "2027-01-02T04:40:00.000Z",
+      "mode": "customScheduled",
+      "bufferPostId": "6b3875515871fb99d5c7db70",
+      "createdAt": "2027-01-02T03:56:01.555Z"
+    },
     "https://ranasports.com.ar/futbol/santiago-arias-negocia-su-salida-de-independiente-y-medellin-toma-fuerza/": {
       "account": "main",
       "formattedFor": "https://rojo.ranasports.com.ar/futbol/santiago-arias-negocia-su-salida-de-independiente-y-medellin-toma-fuerza/",
@@ -10239,8 +10249,8 @@
     "f1ChannelId": "6aa429fccd8b9c702c4e8494",
     "lastLinksRefreshAt": "2026-10-12T18:07:01.294Z",
     "sportsChannelId": "6acd4182778b240e2fec3d2b",
-    "lastSnapshotAt": "2027-01-02T03:51:44.241Z",
-    "lastNewsSignature": "da887e89da35306478f129a5e11ff394fb8a9488f88b81490af7328dade7cad9"
+    "lastSnapshotAt": "2027-01-02T03:56:01.190Z",
+    "lastNewsSignature": "0dfc99477eec7818eba695df2e9e49c2f4d53ca0fe6a037b4ae8e804c92112ed"
   },
   "lockedUntil": {
     "sports": "2026-12-24T14:09:41.079Z"
